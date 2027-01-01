@@ -1,0 +1,75 @@
+GST v2.141 v2141a • 2026-12-09 • DOI 10.5281/zenodo.24975451
+
+These are author-side calculations. No independent external verification
+has been completed. Generation used Linux, Python 3.12.16 and Node.js
+v24.22.3. Each of 12 numerical stages has a JSON receipt and a stdout
+log in checks/. A receipt lists the command, exit code, time, selected
+input hashes, stdout SHA-256 and cumulative maximum child RSS of the
+corresponding capture process. The nine selected inputs are the entry
+file, budget.py, five continuation files and two inherited Python files.
+The complete file list is in SHA256SUMS.txt.
+
+catalog141     Clipping, translation, 4872 rows and all 24 test cells
+separate141    Exact elimination, 3564 resultants and all edge cases
+census141      Degrees 0 to 40 and last equalities through degree 12
+graph141       Fresh 367-layer BFS and 66525 exact-spare comparisons
+query141       Examples and compact billion-degree queries
+boundary141    23037 direct and moment fractions at seven odd sizes
+ray91          90 adjacent signs, 680944 Newton entries and 4788 small rows
+pool217        Timing profiles and compression
+weights217     All 5044302 profile integers and all 46655 arc weights
+rotation141    10124135 start-arc pairs and pool-reader checks
+expanded217    Full logical stream from timing formulas
+decode217      Full logical stream from compressed profiles
+
+All 12 exit codes are zero. The largest recorded child RSS is 3246858240
+bytes. Generation included overlapping jobs on a machine with less than
+11 GB physical RAM. A child maximum is not an aggregate machine reading.
+For reproduction the driver runs sequentially. The Windows job budget is
+27500000000 bytes. The Linux driver limits the virtual address space per
+process to at most that amount. Node also limits old space to 4096 MiB.
+
+Before finalizing the initial inventory the following run was logged in
+checks/quick141.log.
+
+    python -B -X utf8 verify141.py --quick --skip-manifest
+
+It passed in 110.046 seconds. All nine repeated stage output hashes
+matched. The edge test checked through order 92. Full ray91, expanded217
+and decode217 calculations ran during generation. They were omitted in
+this quick rerun. The saved evidence audit is run separately after the
+generation receipts are complete. On a clean extraction, omit
+--skip-manifest to check the inventory and run the audit automatically.
+
+The two 217-arm reports agree on 274611330 labelled rows plus one header
+and 104577074399 ASCII bytes. Parts 1 through 24 cover nine consecutive
+tail labels each, starting at zero. Part 25 covers only tail 216. The
+header belongs to part 1. The maximum logical part has 4407689065 bytes.
+The whole-stream SHA-256 is
+6e4466d2b57ff08988e86b18566038b5a33d5d8654fbf320de95a0c24361334c
+All 25 part hashes agree. No expanded parts or complete streams are saved.
+
+Author reruns for v2141a
+------------------------
+The clean initial extraction passed its 83-line inventory, the original
+nine short stages, parity and the evidence audit. See initial_replay.log
+in checks/. The full rank calculation (both signs on both quadrants,
+small rows and adjacent comparisons) and both full stream calculations
+were rerun as separate commands. They matched the three original stdout
+logs byte for byte. checks/replay141.json records all four jobs and
+references the identical logs rather than duplicating their contents.
+These jobs overlapped on a machine with less than 11 GB physical memory.
+Each job inherited an address-space limit of 6,700,000 KiB. Peak RSS
+is per job, not a sum. The 12 original generation receipts retain the
+cumulative child peak of each capture process, so equal consecutive
+values do not imply equal memory requirements for the individual jobs.
+
+The new degree-eight check (audit141.py) reads the regional catalogue.
+It reconstructs the coefficients by convolution and tests all integers
+49 through 511 followed by a translated-basis proof at 512. Its output
+is checks/audit141.log. The revised quick run included this check and
+used --skip-manifest before packaging. See checks/quick_v2141a.log.
+The separate evidence141.py run is in checks/audit_evidence_v2141a.log.
+That audit concerns the original receipts and stored numerical evidence.
+In a clean extraction, verify141.py --quick runs the inventory and
+evidence audit as well. No independent external verification is claimed.

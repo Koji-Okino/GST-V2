@@ -1,0 +1,83 @@
+START catalog141.py : python -B -X utf8 catalog141.py
+PASS clipped rows, checked addresses, moves, upper starts 4872 7625 8860 25
+PASS 24 catalogue cells; totals 15,18,10; profiles 23,25,14
+PASS catalog141.py 0.488 seconds stdout_sha256 24f07faa86e861960d4e22692edcaa1872a53be1da4e57ae0759535af3bec8f5
+START separate141.py : python -B -X utf8 separate141.py
+PASS shift 1 positive resultant roots with multiplicity by pair 13
+PASS shift 2 positive resultant roots with multiplicity by pair 7
+PASS shift 3 positive resultant roots with multiplicity by pair 7
+PASS shift 4 positive resultant roots with multiplicity by pair 9
+PASS shift 5 positive resultant roots with multiplicity by pair 7
+PASS shift 6 positive resultant roots with multiplicity by pair 7
+PASS shift 7 positive resultant roots with multiplicity by pair 7
+PASS shift 8 positive resultant roots with multiplicity by pair 7
+PASS shift 9 positive resultant roots with multiplicity by pair 7
+PASS shift 10 positive resultant roots with multiplicity by pair 7
+PASS shift 11 positive resultant roots with multiplicity by pair 7
+PASS all pairs {'same_0': 105, 'same_1': 153, 'same_ray': 26, 'same_2': 45, 'interior_resultants': 3564, 'edge_01': 2970, 'edge_12': 1980, 'edge_02': 1650} exception [[(1, 0, 1, 2, 0), (1, 0, 2, 0, 0), [-1, 2, 0]]]
+PASS separate141.py 8.743 seconds stdout_sha256 4294bfe4059998bda6a475b7f887a5b3da306f6c456356d71507ba0e2439f4c7
+START census141.py : python -B -X utf8 census141.py
+degree 1 forms 21 last equal evaluation 4
+degree 2 forms 43 last equal evaluation 8
+degree 3 forms 61 last equal evaluation 13
+degree 4 forms 79 last equal evaluation 11
+degree 5 forms 97 last equal evaluation 17
+degree 6 forms 115 last equal evaluation 17
+degree 7 forms 133 last equal evaluation 20
+degree 8 forms 151 last equal evaluation 48
+degree 9 forms 169 last equal evaluation 26
+degree 10 forms 187 last equal evaluation 29
+degree 11 forms 205 last equal evaluation 32
+degree 12 forms 223 last equal evaluation 35
+PASS all addresses through 40, direct polynomial comparison through 12
+PASS census141.py 5.263 seconds stdout_sha256 470590b4b4c03c0f911a799d76b1d68897089117ac24b9bb891538e505994875
+START graph141.py : python -B -X utf8 graph141.py
+PASS fresh BFS and all lower counts by exact spare use {'states': 1184105, 'edges': 401234, 'starts': 1138057, 'movable': 327766, 'lower_checked': 66525, 'digest': '28b1a1e92c3a45672d632b71a008ecd9a795f382f78733157a4353764fdfe547'}
+PASS graph141.py 8.796 seconds stdout_sha256 f6aa14bf32d43ef81e374ba417761adca246012c91a06cbf5de6f74f67edaf76
+START query141.py : python -B -X utf8 query141.py
+PASS 211-ticket pair, degree-eight coincidence, billion-degree census and address
+PASS query141.py 0.121 seconds stdout_sha256 9378489cdd4eda42fa0e870bcd9f5bca45f9c59b5b68ff5eb71f830866b76bc6
+START boundary141.py : python -B -X utf8 boundary141.py
+(3289, 91, 3195, 92, 91, 90) 3285
+(3291, 91, 3197, 92, 91, 90) 3287
+(3293, 91, 3199, 92, 91, 90) 3289
+(3295, 91, 3201, 91, 92, 91) 3291
+(3297, 91, 3203, 91, 92, 91) 3293
+(3299, 91, 3205, 91, 92, 91) 3295
+(3301, 91, 3207, 91, 92, 91) 3297
+spans 23037
+PASS boundary141.py 26.588 seconds stdout_sha256 a23c2aeb6a4e00c093a52c7d6eb4a96d0478177da1d176734520e9e799af4463
+START pool217.mjs : node --max-old-space-size=4096 pool217.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 46655 857 274611330 267968663 6642667 5044302
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 217,
+  distinctInteriorWeights217: 213,
+  interiorArcs217: 22791
+}
+PASS pool217.mjs 50.192 seconds stdout_sha256 d5d441e0775cd9dea471388f5e39ef45a6a399c4c60bad1dcbaf25d37c56eb42
+START weights217.py : python -B -X utf8 weights217.py
+PASS: 5,044,302 timing integers, 46,655 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	430	215	23328	2507652
+forward	23005	214	135384425	23005
+interior	22791	213	131686398	2461428
+single	428	214	874404	1644804
+double	1	1	108	5778
+PASS weights217.py 5.939 seconds stdout_sha256 0c111eb9a2db6b1021fccfa90778e7a4acc3549e49556de658e5fe8208c549dc
+START rotation141.py : python -B -X utf8 rotation141.py
+PASS cyclic relabelling for 217 starts and 46655 arcs: 10124135 pairs
+PASS pool reader on eight starts including 215 and 216, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation141.py 5.764 seconds stdout_sha256 fc89d7ff6659157faea0b6675f2cab192621cfde3c282b9cf4ca1a8a74bda678
+START degree-eight certificate : python -B -X utf8 audit141.py
+PASS degree 8: 151 polynomials, 150 values at m=48, one tied pair
+PASS 151 values at each m=49..511 and 150 positive adjacent gaps for all m>=512
+PASS direct convolution of (H-1)^k, degrees 1..12, counts: [[1, 21], [2, 43], [3, 61], [4, 79], [5, 97], [6, 115], [7, 133], [8, 151], [9, 169], [10, 187], [11, 205], [12, 223]]
+PASS degree-eight certificate 0.11 seconds stdout_sha256 e632a6a3d6ecb17720fc1d005f51701a7c0a241b10521e1012c7b4cb1b83cd32
+START parity edges : node --max-old-space-size=4096 ray91.mjs --edge-only
+{"leastPositive":[90,91],"checkedThrough":92}
+PASS parity edges 0.565 seconds stdout_sha256 1bc5bcf5645dd612aa60325d0e7328e0546234bf9d403b829c68d3a9fcb6f188
+PASS quick (large reruns omitted) 112.571 seconds
+Largest child peak RSS bytes 2652975104

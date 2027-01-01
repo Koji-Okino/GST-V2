@@ -1,0 +1,66 @@
+{
+  "scope": "Author rerun on the unmodified initial extraction, Linux, Python 3.12.16, Node.js v24.22.3",
+  "stages": [
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "verify141.py",
+        "--quick"
+      ],
+      "exit_code": 0,
+      "elapsed": 113.54,
+      "max_child_rss_bytes": 2646315008,
+      "stdout_sha256": "53e559791eea8cca4b0010c84fbe2fa4f55579a287fec98fec9e2fb3b7724c81",
+      "quick_pass": true,
+      "log": "checks/initial_replay.log",
+      "stage": "quick"
+    },
+    {
+      "argv": [
+        "node",
+        "--max-old-space-size=4096",
+        "ray91.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed": 531.508,
+      "max_child_rss_bytes": 1405992960,
+      "stdout_sha256": "5fa737d4279638cac773466289390b86d63032b841862c649da0f2be60141377",
+      "exact_log_match": true,
+      "log": "checks/ray91.log",
+      "stage": "ray91"
+    },
+    {
+      "argv": [
+        "node",
+        "--max-old-space-size=4096",
+        "expanded217.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed": 257.26,
+      "max_child_rss_bytes": 3242725376,
+      "stdout_sha256": "e29c76171f10330b66d7960566aa970f35dd89399ddc98a230bb19de67bcf871",
+      "exact_log_match": true,
+      "log": "checks/expanded217.log",
+      "stage": "expanded217"
+    },
+    {
+      "argv": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "decode217.py"
+      ],
+      "exit_code": 0,
+      "elapsed": 159.248,
+      "max_child_rss_bytes": 2048819200,
+      "stdout_sha256": "283a21a4a3452a7c4a1b1684ce5ece7efbb86685e46afe4eeb5c2d21f6b4492c",
+      "exact_log_match": true,
+      "log": "checks/decode217.log",
+      "stage": "decode217"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+PASS shift 1 positive resultant roots with multiplicity by pair 13
+PASS shift 2 positive resultant roots with multiplicity by pair 7
+PASS shift 3 positive resultant roots with multiplicity by pair 7
+PASS shift 4 positive resultant roots with multiplicity by pair 9
+PASS shift 5 positive resultant roots with multiplicity by pair 7
+PASS shift 6 positive resultant roots with multiplicity by pair 7
+PASS shift 7 positive resultant roots with multiplicity by pair 7
+PASS shift 8 positive resultant roots with multiplicity by pair 7
+PASS shift 9 positive resultant roots with multiplicity by pair 7
+PASS shift 10 positive resultant roots with multiplicity by pair 7
+PASS shift 11 positive resultant roots with multiplicity by pair 7
+PASS all pairs {'same_0': 105, 'same_1': 153, 'same_ray': 26, 'same_2': 45, 'interior_resultants': 3564, 'edge_01': 2970, 'edge_12': 1980, 'edge_02': 1650} exception [[(1, 0, 1, 2, 0), (1, 0, 2, 0, 0), [-1, 2, 0]]]

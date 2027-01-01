@@ -1,0 +1,1 @@
+PASS fresh BFS and all lower counts by exact spare use {'states': 1184105, 'edges': 401234, 'starts': 1138057, 'movable': 327766, 'lower_checked': 66525, 'digest': '28b1a1e92c3a45672d632b71a008ecd9a795f382f78733157a4353764fdfe547'}

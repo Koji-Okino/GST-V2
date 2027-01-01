@@ -1,0 +1,79 @@
+"""Build the English PDF from PROOF_en.md with Pandoc and pdfLaTeX."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import subprocess as sp
+import os, re, shutil
+root=Path(__file__).resolve().parent
+def table(match):
+    a=[[t.strip() for t in l.strip('|').split('|')] for l in match[0].strip().splitlines()]
+    spec=''.join('r' if t.endswith(':') else 'l' for t in a[1])
+    rows=[r'\begingroup\fontsize{10}{12.4}\selectfont\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}',
+          r'\vspace{2pt}\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}'+spec+r'@{}}\toprule',
+          ' & '.join(r'{\color{accent}\bfseries '+x+'}' for x in a[0])+r'\\ \midrule']
+    for line in a[2:]:
+        if line[0].startswith('Total'):rows.append(r'\midrule')
+        rows.append(' & '.join(line)+r'\\')
+    return '\n'.join(rows+[r'\bottomrule\end{tabular*}\par\endgroup\vspace{2pt}',''])
+head=r'''\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=23mm,top=23mm,bottom=22mm,headheight=20pt,headsep=12pt,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,mathpazo}
+\usepackage[scaled=.92]{helvet}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{microtype,booktabs,array,xcolor,titlesec,fancyhdr,enumitem}
+\usepackage[unicode,hidelinks]{hyperref}
+\definecolor{navy}{HTML}{132F48}
+\definecolor{accent}{HTML}{00675F}
+\definecolor{ink}{HTML}{142332}
+\definecolor{rule}{HTML}{A4BABC}
+\hypersetup{pdfauthor={Koji Okino},pdftitle={Generative Structural Theory v2.141 — Counting Shortest Restarts of Optimal Coverage Lotteries, 18j+7 Polynomials at Every Degree j ≥ 2, Identification by Three Leading Coefficients, and Shortest-Chain Counts for Every 217-Arm Pool},pdfsubject={SD Lab LLC, DOI 10.5281/zenodo.24975451}}
+\setcounter{secnumdepth}{-1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.8pt}
+\setlength{\emergencystretch}{1.3em}
+\newcommand{\tightlist}{}
+\setlist[enumerate]{leftmargin=1.8em,label={[\arabic*]},topsep=3pt,itemsep=3pt,parsep=0pt}
+\titleformat{\subsection}{\color{navy}\Large\bfseries}{}{0pt}{}
+\titleformat{\subsubsection}{\color{accent}\large\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{9pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{7pt}{2pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{navy}\bfseries GENERATIVE STRUCTURAL THEORY\quad\textcolor{accent}{v2.141}}
+\fancyhead[R]{\sffamily\footnotesize\color{navy}Koji Okino\quad / \quad SD Lab LLC}
+\fancyfoot[L]{\sffamily\footnotesize\color{navy}DOI 10.5281/zenodo.24975451\quad\textcolor{accent}{\textbar}\quad CC BY 4.0}
+\fancyfoot[R]{\sffamily\small\color{accent}\bfseries\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height .45pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height .45pt\hfill}\vskip 5pt}
+\raggedbottom
+\begin{document}
+\color{ink}\fontsize{11.15}{14.5}\selectfont
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\pdfbookmark[1]{Generative Structural Theory v2.141}{gst141}
+{\raggedright\color{navy}\fontsize{18.5}{22}\selectfont\bfseries TITLE\par}
+\vspace{3pt}
+{\sffamily\small \textbf{Koji Okino}\quad / \quad SD Lab LLC\qquad ORCID 0009-0003-9273-9813\\
+December 9, 2026\qquad DOI 10.5281/zenodo.24975451\qquad Preprint\qquad CC BY 4.0\par}
+'''
+s=(root/'PROOF_en.md').read_text(encoding='utf8')
+title=s.splitlines()[2][3:]
+s=s[s.index('### Abstract'):]
+s=re.sub(r'(?m)(?:^\|[^\n]*\|\n)+',table,s)
+body=sp.run(['pandoc','-f','markdown+tex_math_single_backslash','-t','latex','--wrap=none'],input=s,encoding='utf8',capture_output=True,check=True).stdout
+body=body.replace(r'\begin{enumerate}',r'\small'+'\n'+r'\begin{enumerate}')
+body=body.replace(r'\subsubsection{Abstract}',r'\subsection{Abstract}')
+tex=head.replace('TITLE',title)+body+'\n'+r'\end{document}'
+with TemporaryDirectory() as d:
+    work=Path(d)
+    (work/'paper.tex').write_text(tex,encoding='utf8')
+    env=dict(os.environ,SOURCE_DATE_EPOCH='1796774400',FORCE_SOURCE_DATE='1')
+    for _ in range(2):
+        r=sp.run(['pdflatex','-interaction=nonstopmode','-halt-on-error','paper.tex'],cwd=d,env=env,capture_output=True)
+        if r.returncode:
+            print(r.stdout.decode(errors='replace')[-2000:])
+            raise RuntimeError('pdfLaTeX failed')
+    for l in (work/'paper.log').read_text(errors='replace').splitlines():
+        if 'Overfull' in l or 'Warning' in l or 'Output written' in l:print(l)
+    shutil.copyfile(work/'paper.pdf',root/'GST_v2.141_EN.pdf')
+
