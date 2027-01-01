@@ -1,0 +1,365 @@
+[
+  {
+    "N": 18,
+    "start": {
+      "ABCD": 5,
+      "ACBD": 1,
+      "CABD": 2,
+      "CADB": 6,
+      "CBAD": 4
+    },
+    "length": 22,
+    "histories": [
+      {
+        "add_moves": [
+          1,
+          2
+        ],
+        "spares": 2,
+        "paths": 64
+      },
+      {
+        "add_moves": [
+          10,
+          11
+        ],
+        "spares": 0,
+        "paths": 64
+      }
+    ]
+  },
+  {
+    "N": 33,
+    "start": {
+      "ABCD": 9,
+      "ACBD": 2,
+      "CABD": 5,
+      "CADB": 11,
+      "CBAD": 6
+    },
+    "length": 37,
+    "histories": [
+      {
+        "add_moves": [
+          1,
+          2
+        ],
+        "spares": 2,
+        "paths": 512
+      },
+      {
+        "add_moves": [
+          7,
+          8
+        ],
+        "spares": 0,
+        "paths": 512
+      },
+      {
+        "add_moves": [
+          10,
+          11
+        ],
+        "spares": 0,
+        "paths": 512
+      },
+      {
+        "add_moves": [
+          13,
+          14
+        ],
+        "spares": 0,
+        "paths": 512
+      },
+      {
+        "add_moves": [
+          16,
+          17
+        ],
+        "spares": 0,
+        "paths": 512
+      },
+      {
+        "add_moves": [
+          25,
+          26
+        ],
+        "spares": 0,
+        "paths": 512
+      }
+    ]
+  },
+  {
+    "N": 34,
+    "start": {
+      "ABCD": 9,
+      "ACBD": 2,
+      "CABD": 4,
+      "CADB": 12,
+      "CBAD": 7
+    },
+    "length": 42,
+    "histories": [
+      {
+        "add_moves": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "spares": 4,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          2,
+          6,
+          7
+        ],
+        "spares": 2,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          2,
+          12,
+          13
+        ],
+        "spares": 2,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          2,
+          15,
+          16
+        ],
+        "spares": 2,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          2,
+          18,
+          19
+        ],
+        "spares": 2,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          2,
+          21,
+          22
+        ],
+        "spares": 2,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          2,
+          30,
+          31
+        ],
+        "spares": 2,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          3,
+          6,
+          7
+        ],
+        "spares": 1,
+        "paths": 2048
+      },
+      {
+        "add_moves": [
+          1,
+          3,
+          12,
+          13
+        ],
+        "spares": 1,
+        "paths": 2048
+      },
+      {
+        "add_moves": [
+          1,
+          3,
+          15,
+          16
+        ],
+        "spares": 1,
+        "paths": 2048
+      },
+      {
+        "add_moves": [
+          1,
+          3,
+          18,
+          19
+        ],
+        "spares": 1,
+        "paths": 2048
+      },
+      {
+        "add_moves": [
+          1,
+          3,
+          21,
+          22
+        ],
+        "spares": 1,
+        "paths": 2048
+      },
+      {
+        "add_moves": [
+          1,
+          3,
+          30,
+          31
+        ],
+        "spares": 1,
+        "paths": 2048
+      }
+    ]
+  },
+  {
+    "N": 35,
+    "start": {
+      "ABCD": 10,
+      "ACBD": 2,
+      "CABD": 4,
+      "CADB": 12,
+      "CBAD": 7
+    },
+    "length": 41,
+    "histories": [
+      {
+        "add_moves": [
+          1,
+          2,
+          3
+        ],
+        "spares": 3,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          5,
+          6
+        ],
+        "spares": 1,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          11,
+          12
+        ],
+        "spares": 1,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          14,
+          15
+        ],
+        "spares": 1,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          17,
+          18
+        ],
+        "spares": 1,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          20,
+          21
+        ],
+        "spares": 1,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          1,
+          29,
+          30
+        ],
+        "spares": 1,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          2,
+          5,
+          6
+        ],
+        "spares": 0,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          2,
+          11,
+          12
+        ],
+        "spares": 0,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          2,
+          14,
+          15
+        ],
+        "spares": 0,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          2,
+          17,
+          18
+        ],
+        "spares": 0,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          2,
+          20,
+          21
+        ],
+        "spares": 0,
+        "paths": 1024
+      },
+      {
+        "add_moves": [
+          2,
+          29,
+          30
+        ],
+        "spares": 0,
+        "paths": 1024
+      }
+    ]
+  }
+]

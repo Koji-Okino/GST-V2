@@ -1,0 +1,11 @@
+{
+  "cmd": [
+    "node",
+    "--max-old-space-size=4096",
+    "expanded213.mjs"
+  ],
+  "elapsed_seconds": 222.809,
+  "returncode": 0,
+  "peak_child_RSS_bytes": 2673266688,
+  "stdout_sha256": "66d36548b6a81348107764e77f423d9638f6cf4ebc4e65d87fb8646c4cf9323a"
+}

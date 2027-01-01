@@ -1,0 +1,11 @@
+{
+  "cmd": [
+    "node",
+    "--max-old-space-size=4096",
+    "ray89.mjs"
+  ],
+  "elapsed_seconds": 486.717,
+  "returncode": 0,
+  "peak_child_RSS_bytes": 1327386624,
+  "stdout_sha256": "5b1614c3fbf1c14bfb5ec6cd611c52eeae14813ab81eea89ffdc1711755df859"
+}

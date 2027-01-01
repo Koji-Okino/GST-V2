@@ -1,0 +1,63 @@
+START peaks139.py : python -B -X utf8 peaks139.py
+PASS 327766 positive movable centers, 7982 keys, 13 joint classes. Digest 0c71168ab4d2e3f2e1530c3299701229ee89965a486846c99bb22b6d8197fdde
+PASS peaks139.py 6.518 seconds stdout_sha256 95bed6e5ab323a02d0c0c55bf46e3bf30804fc3ac40d08763e99993d288549bc
+START local139.py : python -B -X utf8 local139.py
+PASS exact set equation, including all neighbors through 364: {'checked_positive': 1138057, 'isolated': 810291, 'movable': 327766, 'edges': 390550, 'upward_toward_zero': 44272, 'all_keys': 28640, 'movable_keys': 7982, 'mask_counts': {0: 810291, 1: 270928, 2: 32850, 3: 20602, 4: 880, 5: 1936, 6: 76, 8: 11, 11: 220, 16: 43, 22: 220}}
+PASS local139.py 11.228 seconds stdout_sha256 22a03bfe26826f4818596073dd036ebede1ff30e1c19b388bbb20e94eac2aa9a
+START cuts139.py : python -B -X utf8 cuts139.py
+PASS six cuts, 18 local multisets, 6390 starts at 33m+26, 33 sharpness witnesses, five monotone 33-blocks
+PASS cuts139.py 1.948 seconds stdout_sha256 85b66211e1f6895fe427d3998ce48f2d8f428d65250bb556fa62ac53dffc6052
+START census139.py : python -B -X utf8 census139.py
+PASS ten support classes, 15 blocks, nine hole types, 23782 stable cells. Exceptions [1, 2, 4, 5, 7]
+PASS census139.py 2.468 seconds stdout_sha256 aa432e2bea126b2ba1dee7de8ead6226695a203da7ef8b627ec972810420757f
+START bfs139.py : python -B -X utf8 bfs139.py
+PASS raw BFS, all distances and divisible counts, peak totals at unrestricted length: {'vertices': 79953, 'edges': 27280, 'starts': 72363, 'ceilings': 137, 'comparisons': 361815, 'finite': 103989, 'sha256': '55763cb3b9e8a29f6a3e29a6b9d7433c2567e55bfeea2de2f2f68eb4baa0c021', 'isolated': 51239, 'by_support': {'0': 17479, '01': 1191, '013': 10, '02': 130, '1': 2204, '12': 13, '124': 10, '2': 68, '3': 4, '4': 15}, 'longer_at_minimum': {2: 652, 4: 152}, 'earlier_examples': [[7, 11, 17, 8], [12, 13, 18, 16], [13, 13, 19, 16], [12, 14, 16, 32], [13, 14, 15, 8], [33, 33, 37, 2560]]}
+PASS bfs139.py 9.311 seconds stdout_sha256 44f8ec80e3a605f6f790e9ad4e076ecbf59776afc663b8030d4aa4f0472ed944
+START shapes139.py : python -B -X utf8 shapes139.py
+PASS exact-peak divisibility, monotone polynomial and size histories: {'positive_peak_counts_including_zero': 351261, 'multiples_checked': 1221, 'ceilings': 71, 'finite_capped_starts': 19201, 'size_history_classes': 59734, 'largest_history_count': 100, 'sha256': '0715cece9e630f0c233290d1bde35e4440cbaa284a532cc2d8fbbd82b90945c6'}
+PASS shapes139.py 5.356 seconds stdout_sha256 a171cc15823d0b694e086cd7515fd7feec1b030b0b04a26476339e4be8af9d92
+START query139.py : python -B -X utf8 query139.py
+PASS first and last paths for all ten supports, earlier examples and 33-ticket ceilings: 39 records
+PASS query139.py 0.769 seconds stdout_sha256 d134d651530ec5d25e709e4a021fe27f3780ab6fd22777a1544a4f027d5e119a
+START boundary139.py : python -B -X utf8 boundary139.py
+(3215, 89, 3123, 90, 89, 88) 3211
+(3217, 89, 3125, 90, 89, 88) 3213
+(3219, 89, 3127, 90, 89, 88) 3215
+(3221, 89, 3129, 89, 90, 89) 3217
+(3223, 89, 3131, 89, 90, 89) 3219
+(3225, 89, 3133, 89, 90, 89) 3221
+(3227, 89, 3135, 89, 90, 89) 3223
+spans 22519
+PASS boundary139.py 23.996 seconds stdout_sha256 84d93b86a36595d43edf9a171b484dd024c700dccdde3a99e3c9b0b8e7ebdaf7
+START pool213.mjs : node --max-old-space-size=4096 pool213.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 44943 841 254871753 248592683 6279070 4769311
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 213,
+  distinctInteriorWeights213: 209,
+  interiorArcs213: 21945
+}
+PASS pool213.mjs 40.629 seconds stdout_sha256 f3d9984fc86b4dee315a51d0097fd2fd3860a5ed9296f6bf81dd9b692c340af9
+START weights213.py : python -B -X utf8 weights213.py
+PASS: 4,769,311 timing integers, 44,943 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	422	211	22472	2370690
+forward	22155	210	125618850	22155
+interior	21945	209	122123925	2326170
+single	420	210	827330	1554490
+double	1	1	106	5565
+PASS weights213.py 5.111 seconds stdout_sha256 eb308d9ef4eceb696978fc594c097e0722504d55d4041c50eb0318110139c834
+START rotation139.py : python -B -X utf8 rotation139.py
+PASS cyclic relabelling for 213 starts and 44943 arcs: 9572859 pairs
+PASS pool reader on eight starts including 211 and 212, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation139.py 4.864 seconds stdout_sha256 6fc22c50ac3686227978967268c791f35ca6f5f4072782b762000ef19b8a7651
+START parity edges : node --max-old-space-size=4096 ray89.mjs --edge-only
+{"leastPositive":[88,89],"checkedThrough":90}
+PASS parity edges 0.494 seconds stdout_sha256 ce646cfa30866d1d0e56cf73d3b2dc514a92ae1a36e7752159e3ff7bbebad58a
+START documents and evidence : python -B -X utf8 evidence139.py
+PASS 14 generation receipts, inherited inputs, peak classes, rank signs and whole plus 24 part digests
+PASS documents and evidence 0.045 seconds stdout_sha256 bd8037d8e78313cf0cb487b948e6a8ea6168a0012bf123f08042c63abdc657e3
+PASS quick (large reruns omitted) 112.739 seconds
+Largest child peak RSS bytes 1340444672

@@ -1,0 +1,15 @@
+{
+  "cmd": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify139.py",
+    "--quick",
+    "--skip-manifest"
+  ],
+  "elapsed_seconds": 126.084,
+  "returncode": 0,
+  "peak_child_RSS_bytes": 1619959808,
+  "stdout_sha256": "225d89e6b4151b7244db81d3aaeda61a277d5e74c046e54d38760a90a6b8fb8f"
+}

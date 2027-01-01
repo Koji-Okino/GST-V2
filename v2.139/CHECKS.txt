@@ -1,0 +1,54 @@
+GST v2.139 | v2139a | 2026-12-09 | DOI 10.5281/zenodo.24975370
+
+Author-side computations. Independent external verification remains open.
+
+All 14 generation stages finished with exit code zero. The JSON receipts
+record portable commands, selected source hashes, versions, elapsed time,
+the stdout digest and the highest child RSS so far for that capture process.
+The logs retain the corresponding output. SHA256SUMS.txt covers the complete
+archive except itself. SOURCE139.json identifies the v2138a source archive.
+Some stages ran concurrently during preparation. The supplied verification
+driver runs sequentially with a calculation limit of 27,500,000,000 bytes.
+
+The finite set equation used 1,138,057 positive states through size 363.
+The separate breadth-first calculation used 137 ceilings and 361,815
+start-ceiling comparisons, including 103,989 reachable pairs. For 804 pairs
+the constrained distance exceeded the unrestricted distance. Counts at that
+longer length were computed separately. The size-history test covered
+59,734 nonempty classes through starting size 66.
+
+The large rank calculation and both complete 213-arm stream traversals
+were executed as individual stages. The stream comparison covers all
+94,793,403,433 logical bytes and 24 contiguous parts. The expanded bytes
+were processed incrementally. Only compressed inputs and evidence are kept.
+
+checks/quick139.log records a separate quick run before manifest creation.
+That run checked the saved evidence for the three large stages and repeated
+the smaller calculations. It did not repeat the three large stages. See
+README.md for commands to repeat the computations in a clean extraction.
+
+Distribution reruns, December 9, 2026
+-------------------------------------
+checks/repeat/ has a log and a JSON receipt for each of four commands.
+The verification was split into a quick run and the three large jobs.
+The quick run omitted the manifest while the documents were being prepared.
+Its 11 original numerical stages, parity test and evidence test reproduced
+the prior stdout hashes. It also ran histories139.py and joint139.py.
+The latter checked all 195 joint populations in the first 15 blocks and
+compared the radius-five neighborhoods at 946 starts in layer 686.
+
+The other three jobs reran ray89.mjs in full, expanded213.mjs and
+decode213.py. Each stdout was byte-identical to its generation log.
+Together these jobs and the quick run repeated all 14 original numerical
+stages. This was not a second external verification. The largest individual
+peak child RSS in these four receipts was 2,673,266,688 bytes. During
+preparation the jobs overlapped on a host with under 11 GB physical RAM.
+The supplied driver runs sequentially. The logical streams are never kept
+as complete local files. A receipt reports the largest child RSS for that
+invocation, not an aggregate measurement across overlapping invocations.
+
+All study data and generation logs were preserved. For the two adapted
+files edited after the study, SOURCE139.json has both study_sha256 and
+sha256 in addition to original_sha256. The earlier supplements and
+programs are cited for their original scope. The optional PDF build is
+separate from numerical verification.

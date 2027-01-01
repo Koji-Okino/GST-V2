@@ -1,0 +1,13 @@
+{
+  "cmd": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "decode213.py"
+  ],
+  "elapsed_seconds": 142.058,
+  "returncode": 0,
+  "peak_child_RSS_bytes": 1890455552,
+  "stdout_sha256": "abc70020e78502e2d6680733dc80c7fc0dcf05939111374a5f0b9b19f1da74ca"
+}

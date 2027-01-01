@@ -1,0 +1,9 @@
+{
+  "positive_peak_counts_including_zero": 351261,
+  "multiples_checked": 1221,
+  "ceilings": 71,
+  "finite_capped_starts": 19201,
+  "size_history_classes": 59734,
+  "largest_history_count": 100,
+  "sha256": "0715cece9e630f0c233290d1bde35e4440cbaa284a532cc2d8fbbd82b90945c6"
+}
