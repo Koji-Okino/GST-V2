@@ -1,0 +1,401 @@
+{
+  "pair_rows": 861,
+  "distinct_rows": 318,
+  "minimal_rows": 22,
+  "local_cases": 25,
+  "bounded_vectors_examined": 2699703,
+  "components": [
+    {
+      "component": "A",
+      "cases": [
+        {
+          "k": 0,
+          "candidates": 1,
+          "minimal": 1,
+          "length_counts": {
+            "0": 1
+          },
+          "price_memberships": {
+            "15": 1
+          }
+        },
+        {
+          "k": 1,
+          "candidates": 4,
+          "minimal": 2,
+          "length_counts": {
+            "1": 2
+          },
+          "price_memberships": {
+            "15": 2
+          }
+        },
+        {
+          "k": 2,
+          "candidates": 9,
+          "minimal": 3,
+          "length_counts": {
+            "2": 3
+          },
+          "price_memberships": {
+            "15": 3
+          }
+        },
+        {
+          "k": 3,
+          "candidates": 16,
+          "minimal": 4,
+          "length_counts": {
+            "3": 4
+          },
+          "price_memberships": {
+            "15": 4
+          }
+        },
+        {
+          "k": 4,
+          "candidates": 25,
+          "minimal": 5,
+          "length_counts": {
+            "4": 5
+          },
+          "price_memberships": {
+            "15": 5
+          }
+        }
+      ]
+    },
+    {
+      "component": "B",
+      "cases": [
+        {
+          "k": 0,
+          "candidates": 1,
+          "minimal": 1,
+          "length_counts": {
+            "0": 1
+          },
+          "price_memberships": {
+            "15": 1
+          }
+        },
+        {
+          "k": 1,
+          "candidates": 256,
+          "minimal": 9,
+          "length_counts": {
+            "3": 7,
+            "4": 2
+          },
+          "price_memberships": {
+            "3": 4,
+            "12": 2,
+            "15": 3
+          }
+        },
+        {
+          "k": 2,
+          "candidates": 6561,
+          "minimal": 32,
+          "length_counts": {
+            "6": 23,
+            "7": 6,
+            "8": 3
+          },
+          "price_memberships": {
+            "3": 17,
+            "12": 9,
+            "15": 6
+          }
+        },
+        {
+          "k": 3,
+          "candidates": 65536,
+          "minimal": 79,
+          "length_counts": {
+            "9": 54,
+            "10": 12,
+            "11": 9,
+            "12": 4
+          },
+          "price_memberships": {
+            "3": 44,
+            "12": 25,
+            "15": 10
+          }
+        },
+        {
+          "k": 4,
+          "candidates": 390625,
+          "minimal": 160,
+          "length_counts": {
+            "12": 105,
+            "13": 20,
+            "14": 18,
+            "15": 12,
+            "16": 5
+          },
+          "price_memberships": {
+            "3": 90,
+            "12": 55,
+            "15": 15
+          }
+        }
+      ]
+    },
+    {
+      "component": "C",
+      "cases": [
+        {
+          "k": 0,
+          "candidates": 1,
+          "minimal": 1,
+          "length_counts": {
+            "0": 1
+          },
+          "price_memberships": {
+            "15": 1
+          }
+        },
+        {
+          "k": 1,
+          "candidates": 8,
+          "minimal": 2,
+          "length_counts": {
+            "1": 1,
+            "2": 1
+          },
+          "price_memberships": {
+            "15": 2
+          }
+        },
+        {
+          "k": 2,
+          "candidates": 27,
+          "minimal": 3,
+          "length_counts": {
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "price_memberships": {
+            "15": 3
+          }
+        },
+        {
+          "k": 3,
+          "candidates": 64,
+          "minimal": 4,
+          "length_counts": {
+            "3": 1,
+            "4": 1,
+            "5": 1,
+            "6": 1
+          },
+          "price_memberships": {
+            "15": 4
+          }
+        },
+        {
+          "k": 4,
+          "candidates": 125,
+          "minimal": 5,
+          "length_counts": {
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "price_memberships": {
+            "15": 5
+          }
+        }
+      ]
+    },
+    {
+      "component": "D",
+      "cases": [
+        {
+          "k": 0,
+          "candidates": 1,
+          "minimal": 1,
+          "length_counts": {
+            "0": 1
+          },
+          "price_memberships": {
+            "15": 1
+          }
+        },
+        {
+          "k": 1,
+          "candidates": 16,
+          "minimal": 3,
+          "length_counts": {
+            "1": 1,
+            "2": 2
+          },
+          "price_memberships": {
+            "15": 3
+          }
+        },
+        {
+          "k": 2,
+          "candidates": 81,
+          "minimal": 6,
+          "length_counts": {
+            "2": 1,
+            "3": 2,
+            "4": 3
+          },
+          "price_memberships": {
+            "15": 6
+          }
+        },
+        {
+          "k": 3,
+          "candidates": 256,
+          "minimal": 10,
+          "length_counts": {
+            "3": 1,
+            "4": 2,
+            "5": 3,
+            "6": 4
+          },
+          "price_memberships": {
+            "15": 10
+          }
+        },
+        {
+          "k": 4,
+          "candidates": 625,
+          "minimal": 15,
+          "length_counts": {
+            "4": 1,
+            "5": 2,
+            "6": 3,
+            "7": 4,
+            "8": 5
+          },
+          "price_memberships": {
+            "15": 15
+          }
+        }
+      ]
+    },
+    {
+      "component": "E",
+      "cases": [
+        {
+          "k": 0,
+          "candidates": 1,
+          "minimal": 1,
+          "length_counts": {
+            "0": 1
+          },
+          "price_memberships": {
+            "15": 1
+          }
+        },
+        {
+          "k": 1,
+          "candidates": 512,
+          "minimal": 10,
+          "length_counts": {
+            "2": 1,
+            "3": 9
+          },
+          "price_memberships": {
+            "5": 3,
+            "10": 3,
+            "15": 4
+          }
+        },
+        {
+          "k": 2,
+          "candidates": 19683,
+          "minimal": 43,
+          "length_counts": {
+            "4": 1,
+            "5": 9,
+            "6": 33
+          },
+          "price_memberships": {
+            "5": 18,
+            "10": 15,
+            "15": 10
+          }
+        },
+        {
+          "k": 3,
+          "candidates": 262144,
+          "minimal": 129,
+          "length_counts": {
+            "6": 1,
+            "7": 9,
+            "8": 33,
+            "9": 86
+          },
+          "price_memberships": {
+            "5": 64,
+            "10": 45,
+            "15": 20
+          }
+        },
+        {
+          "k": 4,
+          "candidates": 1953125,
+          "minimal": 315,
+          "length_counts": {
+            "8": 1,
+            "9": 9,
+            "10": 33,
+            "11": 86,
+            "12": 186
+          },
+          "price_memberships": {
+            "5": 175,
+            "10": 105,
+            "15": 35
+          }
+        }
+      ]
+    }
+  ],
+  "global_checks": [
+    {
+      "k": 1,
+      "designs": 1080,
+      "by_cover_multiplicity": {
+        "2": 504,
+        "1": 432,
+        "4": 144
+      },
+      "per_price_system": [
+        588,
+        588,
+        420,
+        420
+      ]
+    },
+    {
+      "k": 2,
+      "designs": 74304,
+      "by_cover_multiplicity": {
+        "2": 24732,
+        "1": 46332,
+        "4": 3240
+      },
+      "per_price_system": [
+        34776,
+        31050,
+        22680,
+        20250
+      ]
+    }
+  ],
+  "incompatible_pairs": 6,
+  "polynomial_values_checked": 80,
+  "ratio_values_checked": 68,
+  "all_passed": true
+}

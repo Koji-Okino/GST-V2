@@ -1,0 +1,85 @@
+PASS title equals structured metadata
+PASS DOI matches supplied DOI
+PASS all keyword strings agree in order
+PASS entire description agrees
+PASS five references agree
+PASS references agree in proof and publication text
+PASS main claims and author identifiers in PROOF_en.md
+PASS no assembly placeholder in PROOF_en.md
+PASS main claims and author identifiers in PROOF_ja.md
+PASS no assembly placeholder in PROOF_ja.md
+PASS both residues modulo 189 in TIMING189.md
+PASS both residues modulo 189 in PROOF_en.md
+PASS both residues modulo 189 in PROOF_ja.md
+PASS both endpoints rotate modulo 189 in weights189.py
+PASS release date in publication text and both proofs
+PASS reported numerical generation seconds
+PASS reported quick verification seconds
+PASS reported numerical largest child peak rss bytes
+PASS reported quick largest child peak rss bytes
+PASS inherited collision113.py
+PASS inherited count_code.py
+PASS inherited cutoff112.py
+PASS inherited mix116.py
+PASS inherited digits.py
+PASS inherited periods113.py
+PASS inherited phase.py
+PASS inherited rectangles.py
+PASS inherited two_digits.py
+PASS inherited data/design115.json
+PASS inherited data/changes115.json
+PASS inherited paper/compare_pdf.py
+PASS inherited baseline107/scripts/records.py
+PASS inherited baseline107/scripts/timing.mjs
+PASS inherited baseline107/baseline106/scripts/exact_rows.py
+PASS inherited baseline107/baseline106/scripts/direct_rows.py
+PASS inherited baseline107/baseline106/scripts/support.py
+PASS inherited baseline107/baseline106/scripts/rank56.py
+PASS inherited baseline107/baseline106/scripts/extrema.py
+PASS inherited baseline107/baseline106/scripts/pc_limit.py
+PASS specialized rank77.py
+PASS specialized ray77.mjs
+PASS specialized pool189.mjs
+PASS specialized expanded189.mjs
+PASS specialized decode189.py
+PASS specialized weights189.py
+PASS specialized generate127.py
+PASS specialized TIMING189.md
+PASS specialized paper/build_pdf.py
+PASS specialized paper/preamble.tex
+PASS specialized copycheck127.py
+PASS specialized budget_check127.py
+PASS no bytecode cache
+PASS only English PDF supplied
+PASS all supplied files below 400 MB
+PASS no execution path in confirmation_copycheck127.log
+PASS no execution path in confirmation_mutations127.log
+PASS no execution path in confirmation_pdf127.log
+PASS no execution path in confirmation_pdf_delivery127.log
+PASS no execution path in confirmation_pool189.log
+PASS no execution path in confirmation_quick127.log
+PASS no execution path in confirmation_rank77.log
+PASS no execution path in confirmation_rotation127.log
+PASS no execution path in confirmation_text127.log
+PASS no execution path in decode189.log
+PASS no execution path in decode189_readback.log
+PASS no execution path in document127.log
+PASS no execution path in edge77.log
+PASS no execution path in expanded189.log
+PASS no execution path in generate127.log
+PASS no execution path in lineage127.log
+PASS no execution path in minimal127.log
+PASS no execution path in pdf_delivery127.log
+PASS no execution path in pool189.log
+PASS no execution path in pool189_readback.log
+PASS no execution path in quick127.log
+PASS no execution path in quick127_first_failure.log
+PASS no execution path in rank77.log
+PASS no execution path in ray77.log
+PASS no execution path in text_scope127.log
+PASS no execution path in verify_minimal127.log
+PASS no execution path in weights189.log
+PASS all Python sources parse
+PASS PDF DOI and main numerical markers
+PASS PDF verification status and date
+PASS document checks

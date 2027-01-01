@@ -1,0 +1,92 @@
+GST v2.127 executed checks
+DOI 10.5281/zenodo.24891458
+Author-side checks, not independent verification.
+Publication date: December 8, 2026 (Asia/Tokyo).
+
+RELEASE NOTE
+The proposal calculations and measurements below were recorded on December 7.
+The December 8 correction affects the two residues in TIMING189.md. The
+proof formulas, program and numerical outputs already used 189. The release
+checks are recorded in CONFIRMATION127.txt and checks/confirmation_*.
+The original environment, quick-run and PDF logs describe the proposal.
+The regenerated lineage and document logs describe the corrected release.
+
+NEW DESIGN CLASSIFICATION
+The formula generator and the separately written bounded-vector verifier
+agree. The verifier rebuilds 861 labelled class-pair rows, 318 distinct rows
+and 22 minimal rows. It checks 2,699,703 candidate vectors in 25 component
+and distance cases (five components at k=0,...,4). Global distinct designs
+are enumerated at k=1 and k=2: 1,080 and 74,304. All six pairs of the four
+lower-bound witnesses are certified. Total-polynomial identities are
+checked at 80 distances and the concentration identity at 68 distances.
+The stored length catalogue covers k=0,...,40. Finite tests supplement the
+proofs of the all-k statements; finite agreement is not an all-k proof.
+
+RANK AND SHORTEST CHAINS
+K(77)=2,785. Direct and moment sums agree for 19,453 spans at seven odd arm
+counts from 2,777 through 2,789. Four triangular Newton tables contain
+124,750 entries each, 499,000 in total; none is negative. The small-domain
+certificate checks 4,788 signed rows and 1,312 translated rows. Both parity
+edges are checked through 78. These stages were recomputed here.
+
+For 189 arms, shortest length is 95 and there are 35,343 optional arcs.
+The 745 timing profiles contain 4,465 time pairs and 3,326,425 integers.
+Direct expansion and a separate decoder agree on all 157,806,495 labelled
+bins: 153,434,131 positive and 4,372,364 zero. All 21 partition hashes and
+the complete digest agree. Stream size is 50,612,313,857 bytes; its SHA-256 is
+589dcf540bd6d38b972614618d1da8897201770542fe445a4b42572767c689f1.
+The stream is hashed incrementally and is not distributed as a large file.
+
+MEASUREMENTS AND MEMORY
+Numerical generation seconds: 567.704.
+Quick verification seconds: 8.182.
+Numerical largest child peak RSS bytes: 1,670,594,560.
+Quick largest child peak RSS bytes: 61,677,568.
+These elapsed times and peak-child measurements describe this execution,
+not the user's PC. The numerical generator includes rank and timing stages;
+the separate new-design scripts are recorded in their own logs. The quick
+run was performed before assembly with --skip-manifest. The final assembled
+manifest is checked separately. See checks/environment127.json.
+
+The launcher budget is exactly 27,500,000,000 bytes. Linux address-space
+inheritance and preservation of a stricter pre-existing limit were tested.
+Windows job-object constants and configuration were checked statically;
+Windows runtime enforcement was not tested. No near-limit allocation test
+was performed. Numerical stages run sequentially.
+
+SOURCE, DOCUMENT AND PDF CHECKS
+Twenty inherited files agree with the checked v2.126 source hashes. Twelve
+source patches apply to that source and reproduce the destinations exactly.
+The source distribution SHA-256 is recorded in INHERITED127.json.
+Structured publication metadata, DOI, references, proof markers, reported
+measurements, source hashes and Python syntax are checked by document127.py.
+Only one PDF is distributed, in English. Japanese text is PROOF_ja.md.
+All six rendered English PDF pages were inspected for clipping, overlap,
+missing glyphs and readable formulas; no such problem was observed. A
+non-fatal bookmark-anchor warning occurred during the two-pass PDF build.
+Delivery comparison separately checks all six pages' extracted text,
+108-dpi rendered pixels and URI links. The final standalone PDF is copied
+byte-for-byte into the ZIP. See checks/pdf_visual127.json and
+checks/pdf_delivery127.log. Text attribution checks cover authored text,
+PDF text, bookmarks and document metadata, not opaque delivery provenance.
+
+DEVELOPMENT EVENTS
+An initial directory setup invocation failed before execution because its
+working directory did not yet exist. It was created from the existing
+workspace, after which generation ran successfully.
+The first quick run found a missed output-name specialization: the decoder
+still wrote decoded187.json and the pool metadata referred to that name.
+Both references were corrected to decoded189.json; the existing JSON was
+renamed without changing its bytes. Pool and decoder read-only reruns both
+passed, and the corrected quick run passed. The original failed quick log
+is retained with execution paths redacted. No computed value changed.
+A later read-only inspection used the wrong working directory and failed
+before reading; it was repeated from the correct directory.
+
+LIMITS
+The original history enumeration and basic timing theory are inherited.
+This release includes author-side checks. Independent verification
+of the proofs, implementations, inherited inputs and certificates remains
+pending. No user's PC drive was accessed. No Zenodo upload was performed.
+After review and finalization, copy both deliverables to the requested PC
+and Drive folders and read them back to compare size and SHA-256.

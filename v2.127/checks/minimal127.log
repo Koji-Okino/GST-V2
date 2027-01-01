@@ -1,0 +1,7 @@
+PASS exact length spectra at k=0,...,40; degree-14 total polynomial
+PASS four binary price systems and six incompatibility witnesses
+k 1 total 1080 shortest 14 longest 72
+k 3 total 1630560 shortest 216 longest 5504
+k 12 total 1241259974682 shortest 23829 longest 15994160
+k 13 total 3061272695040 shortest 32046 longest 27256152
+k 40 total 2710488132256478679 shortest 2355081 longest 86578491279

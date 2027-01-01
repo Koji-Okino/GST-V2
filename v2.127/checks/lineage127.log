@@ -1,0 +1,15 @@
+PASS applied source patch and destination hash rank77.py
+PASS applied source patch and destination hash ray77.mjs
+PASS applied source patch and destination hash pool189.mjs
+PASS applied source patch and destination hash expanded189.mjs
+PASS applied source patch and destination hash decode189.py
+PASS applied source patch and destination hash weights189.py
+PASS applied source patch and destination hash generate127.py
+PASS applied source patch and destination hash TIMING189.md
+PASS applied source patch and destination hash paper/build_pdf.py
+PASS applied source patch and destination hash paper/preamble.tex
+PASS applied source patch and destination hash copycheck127.py
+PASS applied source patch and destination hash budget_check127.py
+PASS 12 patches and 20 unchanged source hashes
+PASS source ZIP SHA-256 1ff87b66c4739c816f0e8fb8d494d6fd2b80a6a74bd246209b96bac03d22f0a6
+PASS corrected TIMING189.md SHA-256 d68b1ff44a452eeccdca1c53df9c1b2ba23f0e21af62a8b2aa73ecd4a791e3a4

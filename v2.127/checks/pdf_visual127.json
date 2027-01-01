@@ -1,0 +1,27 @@
+{
+  "pages": 6,
+  "bookmarks": 11,
+  "fonts": [
+    "ARIUHX+DejaVuSerif-Italic",
+    "CQLYQC+DejaVuSerif",
+    "GMNQOQ+LatinModernMath-Regular-Identity-H",
+    "HJKTFG+DejaVuSerif-Bold"
+  ],
+  "pages_visually_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "visual_checks": [
+    "clipping",
+    "overlap",
+    "missing glyphs",
+    "formula readability"
+  ],
+  "observed_problems": [],
+  "build_passes": 2,
+  "build_warning": "non-fatal hyperref bookmark-anchor warning"
+}

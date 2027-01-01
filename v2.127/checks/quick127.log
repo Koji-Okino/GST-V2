@@ -1,0 +1,38 @@
+PASS exact catalogue, rank certificate, timing summaries and 21 stream digests
+RUN budget_check127.py
+PASS Windows configured BUDGET 27500000000
+PASS Linux limit and child inheritance {"before": [27500000000, 27500000000], "child": [27500000000, 27500000000], "effective": [27500000000, 27500000000], "mode": "inherited"}
+PASS Linux limit and child inheritance {"before": [27499000000, 27500000000], "child": [27499000000, 27499000000], "effective": [27499000000, 27499000000], "mode": "stricter_soft"}
+PASS Linux limit and child inheritance {"before": [27498000000, 27498000000], "child": [27498000000, 27498000000], "effective": [27498000000, 27498000000], "mode": "stricter_hard"}
+OPEN Windows job-object runtime was not executed on this Linux host
+RUN minimal127.py
+PASS exact length spectra at k=0,...,40; degree-14 total polynomial
+PASS four binary price systems and six incompatibility witnesses
+k 1 total 1080 shortest 14 longest 72
+k 3 total 1630560 shortest 216 longest 5504
+k 12 total 1241259974682 shortest 23829 longest 15994160
+k 13 total 3061272695040 shortest 32046 longest 27256152
+k 40 total 2710488132256478679 shortest 2355081 longest 86578491279
+RUN verify_minimal127.py
+PASS rebuilt 861 pair constraints, 318 distinct rows, 22 minimal rows
+PASS exhaustive component A k=0,...,4
+PASS exhaustive component B k=0,...,4
+PASS exhaustive component C k=0,...,4
+PASS exhaustive component D k=0,...,4
+PASS exhaustive component E k=0,...,4
+PASS global distinct vectors 1 1080
+PASS global distinct vectors 2 74304
+PASS bounded vectors examined 2699703 local cases 25
+PASS four-system lower bound, degree and exact concentration ratio
+RUN weights189.py
+PASS: 3,326,425 timing integers, 35,343 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	374	187	17672	1652238
+forward	17391	186	77633424	17391
+interior	17205	185	75203055	1617270
+single	372	186	579886	1081094
+double	1	1	94	4371
+RUN ray77.mjs --edge-only
+{"leastPositive":[76,77],"checkedThrough":78}
+Largest child peak RSS bytes 61677568
+PASS quick seconds 8.182

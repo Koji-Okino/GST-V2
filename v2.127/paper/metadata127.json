@@ -1,0 +1,24 @@
+{
+  "title": "Generative Structural Theory v2.127 — All Irredundant Fixed Interval Designs, Exact Counts by Length, a Sharp Cover by Four Binary Price Vectors, and Shortest-Chain Counts for Every 189-Arm Pool",
+  "description": "For a fixed continued-fraction experiment with 70 compatible histories in 42 observational classes, this work classifies every irredundant fixed interval design at every substitution and marked-erasure budget. A trusted indexed increment tail fixes the denominator at 1,003,944. Each reading returns both endpoints as one symbol; equivalent indices leave 41 labelled types. An irredundant design loses the required separation guarantee when any one reading is removed. It need not be a shortest design. Repeated readings are allowed and reading order is ignored.\n\nPut k = 2e + u + 1. Four fixed price vectors with entries one and two make every irredundant design optimal for at least one vector, simultaneously for every k. Give price two to types 106 and 113, choose either 117 or 120 also to have price two, and optionally give price two to 100, 102 and 104 together; all other prices are one. Their minimum costs are 20k or 21k. Four price vectors are necessary at every positive k even if arbitrary positive real prices are allowed. Two is the smallest universal positive integer price bound on the full repertoire. This covers the union of optimal vectors; it does not reproduce every individual optimum family or preserve an original numerical minimum cost.\n\nAn explicit generating polynomial counts designs separately at every reading length from 17k through 21k, with every intermediate length attained. The total is a polynomial of degree fourteen with leading coefficient 1/34560. It gives 1,080 designs at k = 1, 74,304 at k = 2, and 1,630,560 at k = 3. At k = 3 the shortest and longest designs use 51 and 63 readings, with counts 216 and 5,504. The four price vectors cover exactly 1,203,360 designs once, 395,200 twice and 32,000 four times; none is covered three times. The largest optimal family for a single price vector occupies a fraction 1 - 20/k + O(k^-2) of all irredundant designs as k grows, although exact coverage still requires four price vectors at every finite positive k.\n\nThe classification has a direct proof by tight row constraints and explicit nonnegative-coordinate parametrizations. Separate exhaustive enumeration checks 2,699,703 local candidate vectors and all global designs at distances one and two. The work also establishes K(77) = 2,785 and gives shortest length 95 and exact shortest-chain counts for every one of the 2^35343 fixed optional-arc pools on 189 arms. The package contains English and Japanese proof texts, an English PDF, exact arithmetic programs, length catalogues, timing profiles, logs and SHA-256 checksums. This release includes author-side checks. Independent verification remains pending.",
+  "keywords": [
+    "Generative Structural Theory",
+    "irredundant observation design",
+    "positive query costs",
+    "binary prices",
+    "generating polynomial",
+    "total unimodularity",
+    "exact enumeration",
+    "error correction",
+    "continued fractions",
+    "strongly connected digraphs"
+  ],
+  "references": [
+    "Okino, K. (2026). Generative Structural Theory v2.126 — All Positive-Cost Optimal Fixed Interval Designs, a Sharp Three-Price Realization Theorem, and Shortest-Chain Counts for Every 187-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891431",
+    "Okino, K. (2026). Generative Structural Theory v2.125 — Shortest Fixed Interval Designs in All 302,818,560 Separating Repertoires, Decomposition into Minimum Repertoires, and Shortest-Chain Counts for Every 185-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891397",
+    "Okino, K. (2026). Generative Structural Theory v2.123 — All 302,818,560 Separating Interval Repertoires, Optimal First Queries in 289,259,520 Repertoires at Every Error Budget, and Shortest-Chain Counts for Every 181-Arm Pool. Zenodo. DOI 10.5281/zenodo.24863839",
+    "Okino, K. (2026). Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860215",
+    "Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476"
+  ],
+  "doi": "10.5281/zenodo.24891458"
+}

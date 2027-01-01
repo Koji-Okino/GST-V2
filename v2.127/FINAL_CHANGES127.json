@@ -1,0 +1,197 @@
+{
+  "scope": "Received proposal versus checked release, excluding this file and SHA256SUMS.txt",
+  "added": [
+    {
+      "path": "CONFIRMATION127.txt",
+      "sha256": "3ba5af576beca4073e5a54657c986247fe493de36cfda529959826263dafdc9b"
+    },
+    {
+      "path": "checks/confirmation_copycheck127.log",
+      "sha256": "f1534ae8aaeb99601d64d04575cfa63173fdce8f9a24c71d320ef98f38f0ac16"
+    },
+    {
+      "path": "checks/confirmation_environment127.json",
+      "sha256": "38c9e86aa6668ef1658a4bd311bc337deef4db450267549196748d549dabe409"
+    },
+    {
+      "path": "checks/confirmation_mutations127.log",
+      "sha256": "e1b7c92854d5b032171db97b08a6aed154d85a6dc323e5f1f4a5d0bfc958325c"
+    },
+    {
+      "path": "checks/confirmation_pdf127.log",
+      "sha256": "303221513a66b840b79a44b01be8178c2b6be17f5b14367600c9d4cfb25eae34"
+    },
+    {
+      "path": "checks/confirmation_pdf_delivery127.log",
+      "sha256": "977d111c7ad01ed802d20507ec3e5187634e0cb7f44910a6e61ac83c26a4ee49"
+    },
+    {
+      "path": "checks/confirmation_pool189.log",
+      "sha256": "db8ad413ce3151cbb3dc6c176c395919f20d492faffc1640464eb8f2e8a3edf0"
+    },
+    {
+      "path": "checks/confirmation_quick127.log",
+      "sha256": "ad6a91bdcd080122b189efbb4b582195ded8ca114c5287287ea3144c1fd84ca3"
+    },
+    {
+      "path": "checks/confirmation_rank77.log",
+      "sha256": "48243e2afd18f17f366f08b00bd7e781806bf3b413eb7b6903186c65a51f3354"
+    },
+    {
+      "path": "checks/confirmation_rotation127.log",
+      "sha256": "d18a4892b3427c241017f3369649a7723ffe5216ed89c2107a8cb2c11ee3cb30"
+    },
+    {
+      "path": "checks/confirmation_text127.log",
+      "sha256": "b3e6bfac6b62c360cacd39ed6ae09714f8cdc6d7750b81af72e1735ed626494a"
+    },
+    {
+      "path": "rotation127.py",
+      "sha256": "9f0cedabb74b51fa24cd1cd77fd073f5d2f545a443bf2164aa3d02be4d4ac114"
+    }
+  ],
+  "changed": [
+    {
+      "path": "CHECKS.txt",
+      "before_sha256": "6fdaca68b7d4e029650def004d4e2a1ce1aefb76feb34609b846fef9d232c91b",
+      "after_sha256": "3c4199dacc276f8f739b0072b6365d4bbe97260f966843d3e6700aec88922488"
+    },
+    {
+      "path": "GST_v2.127_EN.pdf",
+      "before_sha256": "62c185ef5d92ac296de31ff912981839f67d889c72e157a19b878e6698b28f64",
+      "after_sha256": "19df74b88d6f0f7896b6ceb5f85d227dc0578d2196961a7d340eea7e89813522"
+    },
+    {
+      "path": "INHERITED127.json",
+      "before_sha256": "e720fac50e85543cb4ee9e86e325dc457e97730eda968a7458a332e2d960b7e3",
+      "after_sha256": "11447a91180789f2ab0f2c936207f481cdbaf54bda52bf6565dfb567d8e51fb8"
+    },
+    {
+      "path": "PROOF_en.md",
+      "before_sha256": "484d31a7845fb163f40f87fca4ff2049af27b1c1c9e4d6cb1d6435d11f9cbc13",
+      "after_sha256": "0f893ec4f8cf985adabb021cd6dafeeeadd37e9a2f3c9b1b0f9e9bba1ca35518"
+    },
+    {
+      "path": "PROOF_ja.md",
+      "before_sha256": "463cc80cde7ff124b941f2dfda33b1132ebf094b00a07273097f6a858a326e0c",
+      "after_sha256": "6b70ee2e1810513d206a15d2a168c057e3b2be3f9634d0342bc2e426cd4f8db3"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "5451fd4faa12342367375a7027af75d31503c8f7804e2cd377db7f8d97377a62",
+      "after_sha256": "46ef2f470148adc62f8908d6f39a5907e5b0eb3645c13dbf0e3abecb89865eec"
+    },
+    {
+      "path": "REVIEW127.md",
+      "before_sha256": "9728c56eafcd437d0fd2e6ba75f81ba13317b9109489b3dbc1a870527d6018b8",
+      "after_sha256": "4dc46a9273ddf01dc18abd1abfd2d7ccd740d684ea39869004b5576997b76b54"
+    },
+    {
+      "path": "SOURCE_DIFF127.patch",
+      "before_sha256": "87672445799c7074083397030f89047a25397c14b2a4fd17dbeb9644ee9e16e7",
+      "after_sha256": "47251504b722f86fa05b6d203e03c4b5e943e695a3cf1bd72e266365e6a61a4c"
+    },
+    {
+      "path": "TIMING189.md",
+      "before_sha256": "9ae4e43e0bdb66c747bc2795f8ca50cf884b71ebf40b6c01e037f301b95c7552",
+      "after_sha256": "d68b1ff44a452eeccdca1c53df9c1b2ba23f0e21af62a8b2aa73ecd4a791e3a4"
+    },
+    {
+      "path": "ZENODO.txt",
+      "before_sha256": "b762abfa689b6f9e30e724b38978debcc04fb8c40f2dfbc03f10496a7218acfb",
+      "after_sha256": "12c1a6160c485e55cdc4497a16985fb022c533fec3ae48defd9a2fa8904789c4"
+    },
+    {
+      "path": "checks/document127.log",
+      "before_sha256": "9175677d86fef30d341aad746350b17357bc508b3f0d880e233b4a52c1fee1e6",
+      "after_sha256": "3b56205346596d9db72703a9216d8e873ac1ca63910677f96b81d8b2475ea83c"
+    },
+    {
+      "path": "checks/lineage127.log",
+      "before_sha256": "82a24fb1ff75d01e25e1c1bb898657237d046fb239f515162a400516aef8826b",
+      "after_sha256": "d01a4d14367a9c5ac9f9ed4bc53a64ef4446084f4a726b64576c4123d233b462"
+    },
+    {
+      "path": "document127.py",
+      "before_sha256": "63e36a6bc1fb24f1ebc381f746c795d9f1468cca8ec548c418afe497a9b1c4a6",
+      "after_sha256": "00be34368814cc12b0e66c143998e7ca6f925b9a5f9d313bfffdf89249ad8f21"
+    },
+    {
+      "path": "paper/metadata127.json",
+      "before_sha256": "952ee36d37f46f59ccb948645711dce4944a271dd63ec879a562979de159fd7e",
+      "after_sha256": "f57e534bd6b75baf484cfd730a8bece1edbc957c999edc67ea3b5b220d1a497d"
+    },
+    {
+      "path": "verify127.py",
+      "before_sha256": "cb8816ecee4a6c4247519fdd2d1b3ff1b096a85c601acb6dc344f1ed1674245a",
+      "after_sha256": "3d8ada8410b12c402085395233e8d93e15ce0c476ef6d812d1606ffd0808f018"
+    }
+  ],
+  "removed": [],
+  "unchanged": [
+    "REFERENCES.txt",
+    "REFERENCE_CHECK127.txt",
+    "baseline107/baseline106/scripts/direct_rows.py",
+    "baseline107/baseline106/scripts/exact_rows.py",
+    "baseline107/baseline106/scripts/extrema.py",
+    "baseline107/baseline106/scripts/pc_limit.py",
+    "baseline107/baseline106/scripts/rank56.py",
+    "baseline107/baseline106/scripts/support.py",
+    "baseline107/scripts/records.py",
+    "baseline107/scripts/timing.mjs",
+    "budget_check127.py",
+    "checks/decode189.log",
+    "checks/decode189_readback.log",
+    "checks/edge77.log",
+    "checks/environment127.json",
+    "checks/expanded189.log",
+    "checks/generate127.log",
+    "checks/minimal127.log",
+    "checks/pdf_delivery127.log",
+    "checks/pdf_visual127.json",
+    "checks/pool189.log",
+    "checks/pool189_readback.log",
+    "checks/quick127.log",
+    "checks/quick127_first_failure.log",
+    "checks/rank77.log",
+    "checks/ray77.log",
+    "checks/text_scope127.log",
+    "checks/verify_minimal127.log",
+    "checks/weights189.log",
+    "collision113.py",
+    "copycheck127.py",
+    "count_code.py",
+    "cutoff112.py",
+    "data/arcs.tsv",
+    "data/changes115.json",
+    "data/decoded189.json",
+    "data/design115.json",
+    "data/expanded189.json",
+    "data/families.tsv",
+    "data/minimal127.json",
+    "data/pool189.json",
+    "data/rank77.json",
+    "data/ray77.json",
+    "data/spans77.json",
+    "data/timing189_profiles.tsv",
+    "data/verification127.json",
+    "decode189.py",
+    "digits.py",
+    "expanded189.mjs",
+    "generate127.py",
+    "minimal127.py",
+    "mix116.py",
+    "paper/build_pdf.py",
+    "paper/compare_pdf.py",
+    "paper/preamble.tex",
+    "periods113.py",
+    "phase.py",
+    "pool189.mjs",
+    "rank77.py",
+    "ray77.mjs",
+    "rectangles.py",
+    "two_digits.py",
+    "verify_minimal127.py",
+    "weights189.py"
+  ]
+}

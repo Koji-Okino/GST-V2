@@ -1,0 +1,9 @@
+PASS rejected modulus 187 at endpoint u in TIMING189.md
+PASS rejected modulus 187 at endpoint v in TIMING189.md
+PASS rejected modulus 187 at endpoint u in PROOF_en.md
+PASS rejected modulus 187 at endpoint v in PROOF_en.md
+PASS rejected modulus 187 at endpoint u in PROOF_ja.md
+PASS rejected modulus 187 at endpoint v in PROOF_ja.md
+PASS rejected modulus 187 at endpoint u in weights189.py
+PASS rejected modulus 187 at endpoint v in weights189.py
+PASS clean copy before and after all eight single-endpoint mutations

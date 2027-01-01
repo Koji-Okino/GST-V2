@@ -1,0 +1,13 @@
+PASS English source rebuilt with two XeLaTeX passes
+PASS six pages and eleven unchanged bookmarks
+PASS page 1 pixels at 108 dpi and text compared with proposal outside date and status lines
+PASS page 2 pixels at 108 dpi and text compared with proposal identical
+PASS page 3 pixels at 108 dpi and text compared with proposal identical
+PASS page 4 pixels at 108 dpi and text compared with proposal identical
+PASS page 5 pixels at 108 dpi and text compared with proposal identical
+PASS page 6 pixels at 108 dpi and text compared with proposal identical
+PASS embedded fonts 4
+PASS no overfull boxes or missing characters in second build pass
+NOTE non-fatal hyperref bookmark-anchor warning
+PASS six rendered pages visually inspected for clipping and overlap
+PASS supplied PDF SHA-256 19df74b88d6f0f7896b6ceb5f85d227dc0578d2196961a7d340eea7e89813522

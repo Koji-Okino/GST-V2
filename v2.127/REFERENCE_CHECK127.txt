@@ -1,0 +1,13 @@
+Reference record, December 7, 2026 (Asia/Tokyo)
+
+The five bibliographic entries and DOI strings were read from the locally
+available v2.126 checked distribution and its publication metadata. The
+v2.126 source is the name-corrected release with ZIP SHA-256
+1ff87b66c4739c816f0e8fb8d494d6fd2b80a6a74bd246209b96bac03d22f0a6.
+The experiment, pair-row data, previous rank normalization and timing
+formulas are inherited from that source. The new classification uses the
+explicit row proof in this paper; the polynomial degree follows directly
+from its product formula rather than a newly invoked external theorem.
+Zenodo landing pages were not independently checked during this execution.
+The v2.127 DOI 10.5281/zenodo.24891458 was supplied by the author. This
+package does not assert that Zenodo publication has already occurred.

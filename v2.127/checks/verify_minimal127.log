@@ -1,0 +1,10 @@
+PASS rebuilt 861 pair constraints, 318 distinct rows, 22 minimal rows
+PASS exhaustive component A k=0,...,4
+PASS exhaustive component B k=0,...,4
+PASS exhaustive component C k=0,...,4
+PASS exhaustive component D k=0,...,4
+PASS exhaustive component E k=0,...,4
+PASS global distinct vectors 1 1080
+PASS global distinct vectors 2 74304
+PASS bounded vectors examined 2699703 local cases 25
+PASS four-system lower bound, degree and exact concentration ratio

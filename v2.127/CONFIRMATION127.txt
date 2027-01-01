@@ -1,0 +1,73 @@
+GST v2.127 checked release
+DOI 10.5281/zenodo.24891458
+December 8, 2026 (Asia/Tokyo)
+These are author-side checks. Independent verification remains pending.
+
+INPUT AND REPORTED REVIEW
+The received proposal ZIP was 6,212,245 bytes with SHA-256
+99c98c7e31edc6894b851d9280a2eb7a4877c4ba5ab6155af9a3d94f12af79d1.
+All 79 manifest entries matched. Its English PDF matched the standalone
+113,470-byte PDF with SHA-256
+62c185ef5d92ac296de31ff912981839f67d889c72e157a19b878e6698b28f64.
+
+The supplied v2127a summary reports 72 checks (67 PASS, 1 FAIL, 4 OPEN)
+using chk2127a_v2.py. The external program and PC logs were not bundled
+with the proposal. The proposal counts remain historical. This record does
+not reclassify the four OPEN items or claim a new external result.
+
+CORRECTION
+Line 52 of TIMING189.md gave 187 as the modulus of each endpoint in the
+formula for N_b(S). Both moduli are now 189. Only these two digits changed
+in this file. The factor 187 in 189 times 187 optional arcs is correct.
+The English and Japanese statements of Theorem 6 and the pool reader
+already used 189. No theorem, proof argument or numerical value changed.
+The two proof bodies match the proposal byte for byte from the abstract
+and Japanese Section 1 onward, respectively. All 13 data files and the
+numerical implementations remain byte-identical. The verification launcher
+has only a docstring edit. The date and release status in the front matter
+were updated. ZENODO.txt has the new date and an updated description ending.
+Title, DOI, keywords and all five references are unchanged.
+
+The v2.126 distribution with SHA-256
+1ff87b66c4739c816f0e8fb8d494d6fd2b80a6a74bd246209b96bac03d22f0a6
+was used to regenerate the source patch and inherited-file digests.
+All 12 patches applied with zero fuzz and reproduced the destinations.
+All 20 unchanged sources matched. See checks/lineage127.log.
+
+RECHECKS
+The release document checker now tests both endpoint moduli in all three
+formula texts and the pool reader. It rejected all eight single-endpoint
+changes back to 187 in temporary copies. The clean copy passed before and
+after the mutations. The new rotation127.py compares modular subtraction
+with an explicit cyclic list for 189 starts and 35,343 optional arcs
+(6,679,827 combinations). Eleven actual queries also checked wraparound,
+multiple arcs and duplicate handling. See checks/confirmation_rotation127.log
+and checks/confirmation_mutations127.log.
+
+The quick run on the edited working copy skipped its old manifest. It
+recomputed the design catalogue, 2,699,703 bounded candidates, the global
+designs at k=1 and 2, 3,326,425 timing integers, all 35,343 weights and
+the parity edges. The rank boundary and timing profile generator were
+also rerun in read-only mode. The 19,453 spans and 745 profiles agreed.
+The full Newton tables and the 157,806,495-bin expansion and decoding were
+not recomputed for this correction. Their stored outputs and original logs
+are unchanged. See checks/confirmation_quick127.log, confirmation_rank77.log
+and confirmation_pool189.log in checks/. The numerical limit remains
+27,500,000,000 bytes. Linux child inheritance was checked. Windows job
+enforcement was not exercised on this host. copycheck127.py passed its
+self-test. The release manifest is generated after the logs.
+
+PDF AND DELIVERY
+The first build could not locate xelatex.fmt. A local format was generated
+from xelatex.ini, then the supplied two-pass build succeeded. The second
+pass had a non-fatal bookmark-anchor warning. All six rendered pages were
+inspected. All eleven bookmarks agree with the proposal. At 108 dpi only
+the two lines for date and status on page one differ from the proposal.
+The delivered PDF was read back and compared with the build for text,
+pixels and links. Its 113,472 bytes have SHA-256
+19df74b88d6f0f7896b6ceb5f85d227dc0578d2196961a7d340eea7e89813522.
+The same bytes are included in the ZIP. Historical PDF and environment
+logs describe the proposal. The confirmation logs describe this release.
+FINAL_CHANGES127.json compares against the proposal and excludes itself
+and SHA256SUMS.txt. No PC or Drive placement or Zenodo upload was performed
+when preparing this revision. See README.md for post-review delivery.

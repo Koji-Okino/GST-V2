@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "system": "Linux",
+  "kernel": "6.18.64",
+  "machine": "x86_64",
+  "memory_budget_bytes": 27500000000,
+  "publication_date": "2026-12-07",
+  "publication_timezone": "Asia/Tokyo",
+  "measurement_scope": "largest child process peak RSS, Linux resource.getrusage(RUSAGE_CHILDREN); elapsed wall time per launcher"
+}

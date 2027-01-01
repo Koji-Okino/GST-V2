@@ -1,0 +1,4 @@
+PASS 76 UTF-8 files without reviewing-system attribution
+PASS PDF text, Info, XMP and bookmarks without reviewing-system attribution
+PASS 11 bookmarks unchanged after delivery
+Opaque delivery provenance is not altered or treated as paper text.
