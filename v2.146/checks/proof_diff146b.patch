@@ -1,0 +1,43 @@
+--- v2146a/PROOF_en.md
++++ v2146b/PROOF_en.md
+@@ -77,7 +77,7 @@
+  F_j(\rho)=D/R_m(x,y),\qquad
+  f_{j,k}=F_j^{(k)}(0)/k!.
+ \]
+-These are the actual polynomial ratios, analytically continued through rho=0 after cancellation. Lemma 1 of [1] applies for every fixed derivative order r: on a fixed small interval \([0,\delta]\), the shifted ratios converge in \(C^r\), uniformly for alpha in a compact subset of (0,1). Its endpoint extension and dependence on alpha apply to \(\alpha_j=(j+c)/(3j)\). We use this analytic lemma as an inherited input, not as a consequence of finite checks.
++These are the actual polynomial ratios, analytically continued through \(\rho=0\) after cancellation. Lemma 1 of [1] applies for every fixed derivative order r: on a fixed small interval \([0,\delta]\), the shifted ratios converge in \(C^r\), uniformly for \(\alpha\) in a compact subset of (0,1). Its endpoint extension and dependence on \(\alpha\) apply to \(\alpha_j=(j+c)/(3j)\). We use this analytic lemma as an inherited input, not as a consequence of finite checks.
+ 
+ Let \((u)_s\) and \(u^{\overline s}\) denote falling and rising factorials. Normalize \(R_m(x,y)\) by its leading coefficient \(2^x4^y/(x!y!)\). Extracting P gives
+ \[
+@@ -148,7 +148,7 @@
+ 
+ ## 5. Computing the first omitted term
+ 
+-The new terms needed at total order four in h and rho are listed below. Lower-order terms are those of [1, Section 4].
++The new terms needed at total order four in h and \(\rho\) are listed below. Lower-order terms are those of [1, Section 4].
+ 
+ | k | Coefficient of \(h^{4-k}\) in \(f_{j,k}\) |
+ |--:|:--|
+@@ -222,7 +222,7 @@
+ | 7 | \(-44532005/2592\) |
+ | 8 | \(-6189262281/234256\) |
+ 
+-For any fixed c and any epsilon>0, eventually the real error lies between \((E_c-\epsilon)/j\) and \((E_c+\epsilon)/j\). This is an asymptotic enclosure with an unspecified onset.
++For any fixed c and any \(\epsilon>0\), eventually the real error lies between \((E_c-\epsilon)/j\) and \((E_c+\epsilon)/j\). This is an asymptotic enclosure with an unspecified onset.
+ 
+ ### What the correction does and does not change
+ 
+@@ -321,11 +321,11 @@
+ \[
+  (2m-s)_q[P_qw^4B_s\ \pm\ L_q(U_sB_s-4mw^4N_s)].
+ \]
+-For the coefficient of \(\binom mj\), set a=2j−s, b=s−j and nu=202. On quadrants beginning at (0,600) and (1200,−202), multiply by
++For the coefficient of \(\binom mj\), set a=2j−s, b=s−j and \(\nu=202\). On quadrants beginning at (0,600) and (1200,−202), multiply by
+ \[
+  \frac{2^{2\nu}(b+\nu)!a!(j-1)_{\nu+3}}{2^a j!}.
+ \]
+-The total degree is at most 3nu+6=612. Each triangular Newton table therefore has 188,191 entries; four tables have 752,764. The full regeneration gives 628,524 positive, 124,240 zero and no negative entries. The 4,788 signed small rows have no failed coefficient test; 1,640 are explicitly translated.
++The total degree is at most \(3\nu+6=612\). Each triangular Newton table therefore has 188,191 entries; four tables have 752,764. The full regeneration gives 628,524 positive, 124,240 zero and no negative entries. The 4,788 signed small rows have no failed coefficient test; 1,640 are explicitly translated.
+ 
+ Outside both quadrants, s≤2397, covered by those small rows. At larger s choose horizontal orders (96,96) for plus and minus at even s, and (95,97) at odd s. Their vertical-order-zero coefficients are positive. The common parity ensures that the chosen order is at most p, with p>95 for minus, and that b≥600 and j≤m. Plus at p=q gives \(E_{95}>0\); both signs at p>q give \(E_{95}>|E_p|\). With the adjacent comparisons and the last failure at 3,475, this proves Theorem 3. The supplement supplies the degree bound and strict-positivity coverage.
+ 

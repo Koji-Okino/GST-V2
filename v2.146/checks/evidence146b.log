@@ -1,0 +1,5 @@
+PASS source provenance, 10 generation receipts and 70 selected input hashes
+PASS 5 identities, 531 certificates, 29 root intervals, 2182 values and 462 scale identities
+PASS threshold 3477, 24311 spans and 752764 Newton entries
+PASS 227 arms, 897 profiles, whole stream and 26 parts
+PASS title, references, DOI and principal totals

@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify146.py",
+    "--quick"
+  ],
+  "exit_code": 0,
+  "elapsed_outer_seconds": 100.804,
+  "max_child_rss_bytes": 3118182400,
+  "stdout_sha256": "1e7bf6c132f1a9605f2e3bd7d4fc6c9b0832be438c8cef8fce9e6cc67f4cb5ea",
+  "stage_sha256": "948aff31d36b6640ffec97672df10fc2f5dc33f51dc6e0039d97e9f1ac998005",
+  "scope": "Quick mode on a fresh staged ZIP extraction; large stages checked from saved evidence, not rerun."
+}

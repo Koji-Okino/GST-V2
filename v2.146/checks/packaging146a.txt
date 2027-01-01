@@ -1,0 +1,53 @@
+GST v2.146 / v2146a packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003469
+
+BASE
+The finalized v2145c ZIP has SHA-256
+a536b6404906225f67631b3c7e84373c6862e6b9e4092ebca06cf91d1540cf8c.
+Its 100 members and 99 manifest entries were verified before use.
+SOURCE146.json distinguishes inherited and adapted files. All new numerical
+outputs are regenerated. The old catalogue, endpoint formulas and baseline
+certificates are retained under explicit old-version filenames.
+
+STAGED QUICK RUN
+The staged ZIP has 83 members, 82 manifest rows and 11,100,104 bytes.
+Its SHA-256 is 948aff31d36b6640ffec97672df10fc2f5dc33f51dc6e0039d97e9f1ac998005.
+It was newly extracted and verify146.py --quick exited with code 0.
+The driver reports 100.747 seconds; the outer recorder reports
+100.804 seconds. The largest child peak RSS is
+3,118,182,400 bytes, below the 27,500,000,000-byte cap.
+The complete stdout, receipt and exact staged inventory are retained.
+Quick mode regenerates its named smaller calculations and checks saved
+large-run evidence. It does not regenerate the 531 certificates, rational
+root intervals, original-definition values, full rank grids or streams.
+Those ten generation stages were completed individually, with receipts.
+The full driver was not rerun end to end.
+
+FINAL PACKAGE
+The final ZIP adds exactly four files to that tested stage:
+PACKAGING146.txt, checks/quick146.json, checks/quick146.log and
+checks/stage_inventory146.json. All stage files except SHA256SUMS.txt retain
+their exact bytes. The manifest is regenerated for the final inventory.
+The final archive contains 87 files and 86 manifest rows. CRC, duplicate
+names, path safety, exact membership and every manifest hash are checked.
+A fresh final extraction runs verify146.py --manifest-only and
+evidence146.py. These final checks are not another numerical quick run.
+
+PDF AND DELIVERY
+The English PDF has 11 pages. All fonts are embedded; every page was
+rendered and visually inspected, and the English source scan found no
+bare subscript identifiers outside math or code. PDF build reports no
+overfull boxes. Page records are in checks/pdf_layout146.json.
+The saved standalone PDF was read back. Every page's text, pixels at
+108 dpi, link targets and link rectangles match the typeset PDF.
+Delivery metadata changes its bytes but does not alter page content.
+The exact saved bytes are embedded in the ZIP; see pdf_delivery146.json.
+The saved ZIP is read back and compared byte-for-byte with the local
+archive. Final size, SHA-256 and MD5 are reported in the delivery message.
+
+There is one English PDF and no Japanese PDF. Japanese proof text is only
+PROOF_ja.md. No file exceeds 400 MB. No full expanded stream is stored.
+External independent verification remains open. The all-orders theorem
+is a fixed-c asymptotic result; no sufficient onset or convergence of the
+infinite formal series is claimed. Final designation and Zenodo upload
+remain with the author.

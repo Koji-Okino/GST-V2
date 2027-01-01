@@ -1,0 +1,10 @@
+certificates through 64
+certificates through 128
+certificates through 192
+certificates through 256
+certificates through 320
+certificates through 384
+certificates through 448
+certificates through 512
+PASS 531 regenerated certificates; c3 corrected errors [10, 41] ray mismatches 12
+PASS 1062 rational sign evaluations and 29 real-root enclosures

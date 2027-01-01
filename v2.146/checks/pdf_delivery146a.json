@@ -1,0 +1,12 @@
+{
+  "pages": 11,
+  "all_page_text_equal": true,
+  "all_rendered_pixels_equal_108dpi": true,
+  "all_link_targets_and_rectangles_equal": true,
+  "typeset_size_bytes": 205665,
+  "typeset_sha256": "69426aa4e6c3be0beceb309d30fe4146d481aa2e67e6a2efff88a0e5b0c47961",
+  "saved_size_bytes": 247736,
+  "saved_sha256": "7a597bde38f434589226cbd7e9934322377d27088ca72615479dc99a7a03362b",
+  "saved_md5": "ad2275923af482115c6ef94cf0498705",
+  "note": "Delivery metadata changes PDF bytes; all page content is unchanged. Exact saved bytes are embedded in the ZIP."
+}

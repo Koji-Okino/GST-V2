@@ -1,0 +1,21 @@
+v2146b PDF build summary (not a complete console transcript)
+
+The original build_pdf.py is used unchanged.
+
+Attempt 1 stopped because pdflatex.fmt was absent in this environment.
+After creating a local format from installed TeX files, attempt 2 stopped
+because the local font map lacked scalable font mappings. A local
+pdftex.map was completed from the installed maps. No source or numerical
+program change was made for these environment repairs.
+
+Successful revised build output:
+Output written on paper.pdf (11 pages, 205833 bytes).
+No overfull-box or warning lines were printed by build_pdf.py.
+
+Successful original-source comparison build output:
+Output written on paper.pdf (11 pages, 205665 bytes).
+All original-source page text and rendered pixels match v2146a.
+
+Engine: pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian).
+The local format and map restore installed environment resources; they
+are not required additions to a normal TeX Live installation.

@@ -1,0 +1,46 @@
+GST v2.146 / v2146a computation record
+2026-12-10 / DOI 10.5281/zenodo.25003469
+
+TEN INDIVIDUAL GENERATION STAGES
+Stage             Seconds     Maximum child RSS so far (bytes)
+algebra146             1.092        11534336  PASS
+tail146              270.881       224931840  PASS
+recheck146           186.932       224931840  PASS
+boundary146           30.075        37076992  PASS
+ray96                610.227      1580113920  PASS
+pool227               53.012      3077734400  PASS
+weights227             6.627      3077734400  PASS
+rotation146            6.860       109412352  PASS
+expanded227          317.510      3403423744  PASS
+decode227            194.506      3403423744  PASS
+
+Receipts contain command, selected input hashes, stdout hash, versions,
+exit code, elapsed wall time and cumulative child maximum RSS for that
+recorder process. They are not a measurement of combined simultaneous RSS.
+Separate generation pipelines overlapped. No serial full-driver runtime
+is inferred from these stage times. Each stream was computed in bounded
+buffers and its expanded output was not saved.
+
+CORRECTED DEVELOPMENT TEST
+The first adapted rotation audit passed the cyclic mapping but failed its
+multi-arc query fixture, which still contained old leaf labels. The fixture
+was corrected to derive boundary labels from n. The complete rotation audit
+was rerun successfully before the final stream calculations. The retained
+rotation receipt and log describe that successful execution. This was a
+test-fixture correction, not a failed mathematical identity.
+
+SCOPE
+The 531 reduced-polynomial certificates were regenerated and compared with
+their v2.145 baseline coefficients and changes. The two real-root evaluators
+share the catalogue and definitions; they do not constitute external
+independent verification. The analytic all-orders proof requires review.
+No sufficient onset is established. All finite discrepancies are retained.
+
+The staged extraction is tested with verify146.py --quick; its receipt,
+inventory and log are supplied separately. That run omits the large
+recalculations but audits their saved evidence. The full driver was not
+rerun end to end. See PACKAGING146.txt for final archive additions.
+
+The calculation limit is 27,500,000,000 bytes. Generation used Python
+3.12.16 and Node.js v24.22.3. Node old-space limit: 4096 MiB.
+No external independent verification is claimed.

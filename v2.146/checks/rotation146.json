@@ -1,0 +1,25 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "rotation146.py",
+    "--write"
+  ],
+  "inputs": {
+    "rotation146.py": "5798925c7913bf65ecb9c633e1fdc90a6be54cd8c1d8ff0d78234e013c4b8108",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+  },
+  "exit_code": 0,
+  "elapsed": 6.86,
+  "max_child_rss_so_far_bytes": 109412352,
+  "stdout_sha256": "ec064026c4afce983446eeedc4b7ae06eb90b3408fc807f174a9375b6422cbf2",
+  "python": "3.12.16",
+  "node": "v24.22.3"
+}

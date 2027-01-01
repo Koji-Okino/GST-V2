@@ -1,0 +1,8 @@
+{
+  "pairs": 531,
+  "evaluations": 2182,
+  "values_sha256": "00f97bebb1c5fbf383f3baa35c28d0c0caaa3eeac9f8041736589edd760a8d3c",
+  "all_signs_match": true,
+  "exact_scale_identity_points": 462,
+  "exact_scale_identity_sha256": "fd0cb1687e199bac2a1c0fa109d8f926aa5f0b3aaf06f9e4596901e8043ee2d0"
+}

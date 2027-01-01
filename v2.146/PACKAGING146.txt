@@ -1,0 +1,51 @@
+GST v2.146 / v2146b packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003469
+
+BASE AND EDITORIAL SCOPE
+The baseline is v2146a, SHA-256
+cf3912c5fb78d26c093ca95cf04909bef6522a02ca4b87f662e3359ed26262d4.
+Its size, MD5, 87-file inventory and 86-row manifest were verified.
+Only the named-reviewer sentence, seven inline Greek-symbol occurrences,
+revision/handoff descriptions and derived packaging/PDF records change.
+See REVISION146b.md, checks/proof_diff146b.patch and
+checks/revision146b.json for the exact scope.
+
+COMPUTATIONAL RECORDS
+All numerical code, data, inherited material and original computation
+receipts retain their v2146a bytes. SOURCE146.json still records the
+mathematical/computational provenance from v2145c. The ten individual
+runs and staged quick run in CHECKS.txt were performed for v2146a.
+They are not presented as new v2146b runs. Quick mode and the full driver
+were not rerun in this editorial revision. evidence146.py is rerun
+read-only; its saved-evidence audit is checks/evidence146b.log.
+
+HISTORICAL RECORDS
+The original packaging statement is checks/packaging146a.txt.
+The original PDF records are checks/pdf_layout146a.json and
+checks/pdf_delivery146a.json. Their sizes and hashes describe v2146a.
+The current records checks/pdf_layout146.json and
+checks/pdf_delivery146.json explicitly identify v2146b.
+
+PDF
+The English PDF has 11 pages; all fonts are embedded. All pages were
+rendered and visually inspected. The build has no overfull boxes or
+warnings. The baseline source rebuild matches all original page text
+and rendered pixels at 108 dpi. Revision changes are confined to pages
+3, 5, 6 and 9; the other pages match in text and pixels.
+After saving, all 11 pages' text, rendered pixels at 108 dpi, link targets
+and link rectangles match the typeset revised PDF. Delivery metadata
+changes the file bytes. The exact read-back PDF bytes are embedded.
+
+ARCHIVE
+The archive has 95 files and 94 manifest rows. The manifest excludes only
+itself. CRC, unique names, safe paths, exact membership and every SHA-256
+are checked. A fresh extraction is checked with verify146.py
+--manifest-only and evidence146.py; these are not a numerical quick run.
+The saved ZIP is read back and compared byte for byte with the local ZIP.
+Final sizes, SHA-256 and MD5 are reported at handoff.
+
+There is one English PDF and no Japanese PDF. Japanese proof text is only
+PROOF_ja.md. No file exceeds 400 MB. No expanded stream is stored.
+The calculation limit remains 27,500,000,000 bytes. External independent
+verification is not claimed. Final designation and Zenodo upload remain
+with the author.

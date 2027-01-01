@@ -1,0 +1,131 @@
+{
+  "pages": 11,
+  "size_bytes": 205665,
+  "sha256": "69426aa4e6c3be0beceb309d30fe4146d481aa2e67e6a2efff88a0e5b0c47961",
+  "source_sha256": "feabc7b7e5139aa1b90f96875ea2f64887d4464c89e07782abe02ffef1cee3bf",
+  "all_pages_visually_inspected": true,
+  "render_dpi": 108,
+  "build_overfull_boxes": 0,
+  "bare_subscript_identifiers": [],
+  "font_report": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nRAVFBF+NimbusSanL-Bold               Type 1            Custom           yes yes yes     78  0\nWSKHZU+NimbusSanL-Regu               Type 1            Custom           yes yes yes     79  0\nQNBOTD+URWPalladioL-Bold             Type 1            Custom           yes yes yes     81  0\nMBIWCJ+URWPalladioL-Roma             Type 1            Custom           yes yes yes     82  0\nZJIQXP+CMSY10                        Type 1            Builtin          yes yes yes     83  0\nFTAPGT+URWPalladioL-Ital             Type 1            Custom           yes yes yes     84  0\nSOSTRQ+CMR10                         Type 1            Builtin          yes yes yes     85  0\nVUABVQ+CMMI10                        Type 1            Builtin          yes yes yes     86  0\nWKBSMU+PazoMath-Italic               Type 1            Builtin          yes yes yes     87  0\nQSQKOP+PazoMath                      Type 1            Builtin          yes yes yes     94  0\nSXWZIY+CMEX10                        Type 1            Builtin          yes yes yes    100  0\nTMHVPV+MSAM10                        Type 1            Builtin          yes yes yes    106  0\nAYZZEF+LMMono12-Regular              Type 1            Custom           yes yes yes    112  0\n",
+  "page_records": [
+    {
+      "page": 1,
+      "text_sha256": "95e8ebb3f364480c8becf84f0ead45b6a0e56c4f4d01a11113112c8ce4c039e6",
+      "pixels_sha256": "b6bef01475a6f15c9396771640ddac597d4bd8767943f5d5365d321be4f4fbf9",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://orcid.org/0009-0003-9273-9813",
+        "https://doi.org/10.5281/zenodo.25003469",
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 2,
+      "text_sha256": "88d190ff1c0b121cd9b0d81a09a8e24c46c33bdc5f8816f57fbaebd78debc4ad",
+      "pixels_sha256": "21d469866223434e41f0baf79541b65bf57d83f40acf969e8205d7192b26597c",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 3,
+      "text_sha256": "eb0665efc3639856c96b94c0523c87b760ac64df9e43d8d315495eac798db47f",
+      "pixels_sha256": "4c233404a065416d961b43c55aaaac0c4563673c4c1fed17d6af5bc27c455091",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 4,
+      "text_sha256": "f6d63f9eeccccd8b109478a446b5572c8798ef858bcb5c34ba8e1a7a6b3e11b4",
+      "pixels_sha256": "684ae47259b06c7d59161163d259e2927d7d509dd2561136017baa2a37f4cc1d",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 5,
+      "text_sha256": "0a4994d4298b87d1c416f9eeae7d4b2525bcfa2181a3cba8257656664368d243",
+      "pixels_sha256": "6a24aed5f4b89a0b875c200f09f3389918e7f28deb2e872f452043cd9e4fb237",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 6,
+      "text_sha256": "2b42a6bf2a379269d94be265cb276c3949d56b274ad1ccc28589904b132f51a4",
+      "pixels_sha256": "bf9ad16ffc8447d162b9138c16d3805bd608de9501c0bc34ac7d7586e45c0efe",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 7,
+      "text_sha256": "667653147b5dfabd124c9b45cee9fc9fbe3fe824367e8eaa6092a8e323b3ac80",
+      "pixels_sha256": "9047c44c3365c4a25dddcfbf647a04879dceb8d17402a4ecae3d2d14f7fc23bd",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 8,
+      "text_sha256": "d802cd91afbf066366b226ea377f988c52a58b1063c785426147e5fa8772b0a4",
+      "pixels_sha256": "e144f5745dd03e9c71e86e2c71f43ebe48e151e7c5d8733916adb77bedfc1364",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 9,
+      "text_sha256": "e95c182bf5b5f95c05e85905fa864ca33ad54b316791b1f996ef667660cf07de",
+      "pixels_sha256": "1cde33cf6489f553a939a54ffdfd28e4e08c844b9e1c89c70032cfabe5c9b562",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 10,
+      "text_sha256": "07bf0df13f21716faf886cccda94faf0ff1b9ac69012e5ec338676fa760643b9",
+      "pixels_sha256": "97790798c2521461909d0601202ddd04c9bf7860bca5eb82cacb064a3bb9e0a6",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    },
+    {
+      "page": 11,
+      "text_sha256": "c9d6e23c6e01b0f8e39596ad289edfff10ecbf21d3d0363c3e23c17a0539b7bb",
+      "pixels_sha256": "6bfec242bab6694691e03ba04e6d7b297ae514370557380a512e0627cf63e1c6",
+      "width": 893,
+      "height": 1263,
+      "links": [
+        "https://doi.org/10.5281/zenodo.25003449",
+        "https://doi.org/10.5281/zenodo.25003449",
+        "https://doi.org/10.5281/zenodo.25003361",
+        "https://doi.org/10.5281/zenodo.25003361",
+        "https://doi.org/10.5281/zenodo.24975451",
+        "https://doi.org/10.5281/zenodo.24575476",
+        "https://doi.org/10.5281/zenodo.25003469"
+      ]
+    }
+  ]
+}
