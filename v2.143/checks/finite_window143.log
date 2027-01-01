@@ -1,0 +1,4 @@
+PASS construction window through degree 128: 13 pairs, each exactly one reversal
+degrees: 92, 95, 98, 101, 104, 107, 110, 113, 116, 119, 122, 125, 128
+positions x: 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43
+data_sha256 35e27d31bb5c28c34fa3c807a3ce86040bbb10ca39c81177276a29bf13d40b09

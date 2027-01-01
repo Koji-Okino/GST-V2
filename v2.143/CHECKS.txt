@@ -1,0 +1,134 @@
+GST v2.143 / v2143b
+Koji Okino, SD Lab LLC
+2026-12-10 / DOI 10.5281/zenodo.25003345
+
+Revision checks
+
+The supplied v2143a archive was checked against its reported size,
+MD5 and SHA-256, and its complete 75-entry inventory passed.
+checks/SHA256SUMS_v2143a.txt preserves that received inventory.
+
+One sequential full execution of the supplied verify143.py completed
+successfully on the unchanged v2143a extraction. It took
+1286.925 seconds in the capture wrapper. The driver's own
+elapsed time is in checks/full143_v2143a.log. The receipt is
+checks/full143_v2143a.json. It records Python 3.12.16, Node.js
+v24.22.3, exit status zero, the original archive and inventory
+hashes, the driver hash and the output hash. The largest child peak RSS
+was 3,262,251,008 bytes. This is not aggregate memory. The staged quick run overlapped part of
+the rank stage; the full driver itself executed its stages sequentially.
+These wall times are not isolated benchmark timings.
+
+This run includes the census, second coefficient construction, all four
+rank grids and both complete logical streams. The original computational
+programs, original numerical data and all 29 SOURCE143.json members
+are byte-identical in v2143b. The record is an author-side rerun.
+Independent external verification remains open.
+
+The added finite_window143.py checks the clarification using the defining
+binomial sum. It imports neither census143.py nor recheck143.py, but shares
+their catalogue and the paper's sign-variation argument. For the 13 pairs
+selected through degree 128, the translated difference has one coefficient
+sign variation, positive constant and negative leading coefficient. Thus
+each pair has exactly one reversal on all integers m > j.
+checks/finite_window143.log and data/finite_window143.json record the result.
+
+A normal quick run on a clean v2143b staging extraction is recorded in
+checks/quick143_v2143b_staged.log and its JSON receipt. The receipt binds
+the staging archive and inventory; the staging inventory is preserved in
+checks/SHA256SUMS_v2143b_staged.txt. After that run, its records, the full-run records and the
+final explanatory notes are added and the final inventory is regenerated.
+The delivered PDF also receives provenance metadata before final packaging.
+Its page rendering, text and URI targets are compared with the typeset PDF.
+The final archive is checked against that inventory, and the two PDF
+copies are compared byte for byte. No final-archive quick timing is claimed.
+
+The reported 109.102-second v2143a run remains a historical report
+without a supplied execution log. It has not been reconstructed or used
+as the evidence for this revision. The two older quick logs below are
+retained as historical records.
+
+The English PDF was rebuilt from PROOF_en.md with the unchanged
+build_pdf.py, visually reviewed on all 12 pages and checked for all 19
+URI links (18 DOI and one ORCID). The revision adds a Section 6 paragraph;
+it does not change any theorem statement or census total.
+checks/pdf_delivery143.json records the comparison of the delivered PDF
+with the typeset PDF, including rendered pixels, text and URI targets.
+
+Historical v2143a record (the remaining text refers to that revision)
+==================================================================
+
+GST v2.143 / v2143a
+Koji Okino, SD Lab LLC
+2026-12-10 / DOI 10.5281/zenodo.25003345
+
+Author-side generation record
+
+Python 3.12.16 and Node.js v24.22.3. Each of the following ten
+stages completed with exit status zero. Calculations were captured in
+separate runs, with some overlap. The verification driver runs sequentially.
+No single timed execution of the full driver is claimed.
+
+Stage             Seconds       Child RSS     Command
+limit143           15.843      18,087,936     python -B -X utf8 limit143.py --write
+census143          97.079     445,587,456     python -B -X utf8 census143.py --write
+recheck143         57.710     232,439,808     python -B -X utf8 recheck143.py --write
+boundary143        30.130      35,901,440     python -B -X utf8 boundary143.py --write
+ray93             597.749   1,448,910,848     node --max-old-space-size=4096 ray93.mjs
+pool221            49.926   2,872,541,184     node --max-old-space-size=4096 pool221.mjs --write
+weights221          7.205   2,872,541,184     python -B -X utf8 weights221.py --write
+rotation143         5.851   2,872,541,184     python -B -X utf8 rotation143.py --write
+expanded221       286.612   3,300,753,408     node --max-old-space-size=4096 expanded221.mjs --write
+decode221         178.205   2,872,541,184     python -B -X utf8 decode221.py --write
+
+The RSS column is the Linux maximum child peak in bytes so far within
+one capture process. It can repeat a preceding child's value. The largest
+recorded child peak is 3,300,753,408 bytes. This is not aggregate memory.
+The verification driver sets a Windows job limit or a Linux per-process
+address-space limit of 27,500,000,000 bytes. Node old space is 4096 MiB.
+
+Each checks/<stage>.json records an entry point, eight selected common
+files, versions, portable command, time, child RSS, exit status and stdout
+hash. These are selected hashes. The package inventory covers all files
+except itself. SOURCE143.json records provenance relative to v2.142.
+
+Saved additional checks
+
+python -B -X utf8 verify143.py --quick --skip-manifest
+python -B -X utf8 evidence143.py
+
+checks/quick143.log records the first command before inventory creation.
+It took 111.274 seconds, with largest child peak RSS 1,643,126,784 bytes.
+Five generation outputs recur verbatim. The sixth run is the rank parity
+edge test, with first positive orders 92 and 93 and checks through 94.
+checks/evidence143.log records the second command run separately.
+Normal quick verification includes the inventory and evidence checks.
+A clean post-packaging run, if reported separately, is outside this log.
+
+The census has 149,500 polynomials, 115,545,318 pairs and 1,121 double
+reversals. The independent arithmetic route within the package reconstructs
+the vectors and tests candidates using the same catalogue. The limiting
+sign certificate has 2,763 comparisons and 36,837 terminal intervals.
+It does not mechanically establish the analytical convergence argument.
+
+The complete logical streams each have 295,475,895 data rows plus one
+header and 115,156,471,704 bytes. All 25 part lengths and digests agree,
+as do the full stream length and digest. Part one includes the header.
+The maximum part size is 4,764,448,283 bytes. The last part covers tails
+216 through 220. No expanded stream is stored.
+
+SHA-256 8dc907d1060cbc2bd3507535e3c8dfe5525d6878cf6270831096ecf979bea4c6
+
+Independent external verification remains open.
+
+Staged archive and final inventory
+
+checks/quick143_staged.log records a further normal --quick run on a
+clean extraction with the then-current 74-entry inventory and the evidence
+audit enabled. It completed in 108.173 seconds. The staging ZIP had SHA-256
+86d965d300271b35e89172d47b66cb53568536228c6ce55c9bf567c0000d10cd.
+The delivered standalone PDF contains provenance data. Its rendered pages,
+text and URI targets were compared with the typeset PDF and agree on every
+page. The delivered PDF was placed in the final archive, this note and the
+staged log were included, and the inventory was regenerated. Numerical
+programs and their inputs did not change. The final inventory has 75 entries.

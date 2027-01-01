@@ -1,0 +1,9 @@
+{
+  "pages": 12,
+  "text_equal": true,
+  "rendered_pixels_equal": true,
+  "uri_targets_equal": true,
+  "typeset_sha256": "0816f9761c56943fb03d8124f8e680a1b2a27d69aac51483065616c19a2e0400",
+  "delivered_sha256": "2783967451fab940edafece687fdb750e525dc4bfc2dbf1141734ea2021e6f22",
+  "delivered_size_bytes": 256514
+}

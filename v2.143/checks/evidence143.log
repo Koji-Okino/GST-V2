@@ -1,0 +1,6 @@
+PASS source list 29 files, 10 receipts, 90 input hashes and 6 quick hashes
+PASS 18 codes, 2763 comparisons, 36837 leaves, depth 18
+PASS 149500 forms, 115545318 pairs, 1139 candidates, 1121 double reversals, longest interval 207096
+PASS 23541 spans, threshold 3367, four grids, 709240 entries
+PASS 221 arms, 873 profiles, whole stream and 25 parts
+PASS key totals, example, references and title

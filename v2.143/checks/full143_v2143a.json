@@ -1,0 +1,21 @@
+{
+  "review_revision": "v2143a",
+  "date": "2026-12-10",
+  "command": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify143.py"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1286.925,
+  "max_child_rss_bytes": 3262251008,
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "archive_sha256": "0f625c526ec6578ba6a9174369797edf337c12c8a665974eba809d4ea32b6a1e",
+  "manifest_sha256": "39c6cf083a594754911c0e917d2efb4e639736aa750f553b06cf94d65f9b3e64",
+  "driver_sha256": "27ac923de139b64cd2bf378f37472dbbdfe1d829def6ffae5cc4a35bdf8e27fa",
+  "stdout_sha256": "5c28a13141525124aafa5669c6f6c89517fd79b647c640e2ab343d62e780081d",
+  "scope": "One sequential full execution of the supplied driver on the unchanged v2143a extraction; author-side rerun, not independent verification."
+}

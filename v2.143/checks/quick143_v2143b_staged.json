@@ -1,0 +1,22 @@
+{
+  "review_revision": "v2143b",
+  "date": "2026-12-10",
+  "command": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify143.py",
+    "--quick"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 107.224,
+  "max_child_rss_bytes": 2868264960,
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "archive_sha256": "61ebab9195f968d4273443deb7ac50c7788a7306888d77089bbe8041a9f16ef5",
+  "manifest_sha256": "62014713842840838501722e5a99e60d6c58c5a9b1a16a7dbc2d2732f0347e84",
+  "driver_sha256": "27ac923de139b64cd2bf378f37472dbbdfe1d829def6ffae5cc4a35bdf8e27fa",
+  "stdout_sha256": "6d37c2cb1edb9c04b220b4fad4120c4c10009597974099cc03970126012bd53d",
+  "scope": "Normal quick run on a clean staging archive extraction, before adding this receipt and log to the final archive. Original numerical files are unchanged after this run."
+}

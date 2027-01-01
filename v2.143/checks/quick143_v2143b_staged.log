@@ -1,0 +1,65 @@
+PASS manifest 79 members
+START limit143.py : python -B -X utf8 limit143.py
+0 153 412 9
+1 324 2534 12
+2 324 3454 12
+3 324 3944 14
+4 324 4325 13
+5 324 4764 18
+6 324 5022 14
+7 324 5370 15
+8 90 1645 12
+9 90 1795 11
+10 90 1872 10
+11 18 401 10
+12 18 420 10
+13 18 431 10
+14 18 448 10
+PASS limit143.py 14.03 seconds stdout_sha256 430cf35701340ae0aba4202fe6f70e1af633c3b5c55abc5d60855a1955723ca7
+START boundary143.py : python -B -X utf8 boundary143.py
+(3361, 93, 3265, 94, 93, 92) 3357
+(3363, 93, 3267, 94, 93, 92) 3359
+(3365, 93, 3269, 94, 93, 92) 3361
+(3367, 93, 3271, 93, 94, 93) 3363
+(3369, 93, 3273, 93, 94, 93) 3365
+(3371, 93, 3275, 93, 94, 93) 3367
+(3373, 93, 3277, 93, 94, 93) 3369
+spans 23541
+PASS boundary143.py 29.094 seconds stdout_sha256 2027f0b7c0cf84b2b6b2d932cfe3b9f2cdc696cf1fca64e07ddcfe1356f0f07b
+START pool221.mjs : node --max-old-space-size=4096 pool221.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 48399 873 295475895 288455859 7020036 5329665
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 221,
+  distinctInteriorWeights221: 217,
+  interiorArcs221: 23653
+}
+PASS pool221.mjs 50.819 seconds stdout_sha256 19a8e44fd1eb6d51382f939d53e837ab39600694886b1508068b303555f0005a
+START weights221.py : python -B -X utf8 weights221.py
+PASS: 5,329,665 timing integers, 48,399 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	438	219	24200	2649790
+forward	23871	218	145708584	23871
+interior	23653	217	141799735	2601830
+single	436	218	923230	1738550
+double	1	1	110	5995
+PASS weights221.py 6.465 seconds stdout_sha256 65c1914fe8c1376b049647f4d4aacd16f1a0304944c340d9461fc957b13de2aa
+START rotation143.py : python -B -X utf8 rotation143.py
+PASS cyclic relabelling for 221 starts and 48399 arcs: 10696179 pairs
+PASS pool reader on eight starts including 219 and 220, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation143.py 5.978 seconds stdout_sha256 d545da28f9afadac31ebe0eece61d03db22959a9b962a6db73811e4adfa6df08
+START parity edges : node --max-old-space-size=4096 ray93.mjs --edge-only
+{"leastPositive":[92,93],"checkedThrough":94}
+PASS parity edges 0.635 seconds stdout_sha256 dafa8677ce2da489eafb4d30d735c4bc16558109b1cabdf714036df96f1a9237
+START evidence : python -B -X utf8 evidence143.py
+PASS source list 29 files, 10 receipts, 90 input hashes and 6 quick hashes
+PASS 18 codes, 2763 comparisons, 36837 leaves, depth 18
+PASS 149500 forms, 115545318 pairs, 1139 candidates, 1121 double reversals, longest interval 207096
+PASS 23541 spans, threshold 3367, four grids, 709240 entries
+PASS 221 arms, 873 profiles, whole stream and 25 parts
+PASS key totals, example, references and title
+PASS evidence 0.043 seconds stdout_sha256 a1b6afc13630d8dddd5125c671a8706b18f3fd105adc528d7529e318bf9a86b0
+PASS quick (large reruns omitted) 107.14 seconds
+Largest child peak RSS bytes 2868264960
