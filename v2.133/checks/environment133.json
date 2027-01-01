@@ -1,0 +1,7 @@
+{
+  "system": "Linux",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "xelatex": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "budget_bytes": 27500000000
+}

@@ -1,0 +1,9 @@
+PASS 42504 five-element sets, 20 at eight, 3 at 33, one common set
+PASS unique common set ABCD ACBD CABD CADB CBAD
+PASS coordinate minima 14 46 (2, -1, 0, 2, 0)
+PASS coordinate minima 25 57 (5, 0, 2, 6, 2)
+PASS coordinate minima 47 79 (11, 1, 5, 11, 4)
+PASS unique maximum leading coefficient at residue 13
+PASS timing summary and relocated zero count
+PASS reviewed archive identity and 68 members
+PASS 64 unchanged members including the PDF, both proofs, metadata, code and data

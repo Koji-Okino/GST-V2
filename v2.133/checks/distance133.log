@@ -1,0 +1,2 @@
+PASS 15000 exact cross-comparisons, seven witness tests and four strict benchmark bounds
+PASS 165 Newton coefficients at 13 and 11 at 26, with the finite initial ranges

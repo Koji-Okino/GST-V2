@@ -1,0 +1,12 @@
+PASS source lineage 6 unchanged and 14 specializations
+PASS tickets133.py 0.994 seconds
+PASS check_tickets133.py 0.582 seconds
+PASS tables133.py 0.077 seconds
+PASS distance133.py 0.257 seconds
+PASS certificates133.py 0.048 seconds
+PASS weights201.py 4.7 seconds
+PASS rotation133.py 4.329 seconds
+PASS ray83.mjs 0.482 seconds
+PASS parity witnesses and stored stream reports
+PASS quick verification 11.469 seconds
+Largest child peak RSS bytes 79695872

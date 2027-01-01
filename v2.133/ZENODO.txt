@@ -1,0 +1,45 @@
+Title
+Generative Structural Theory v2.133 — Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool
+
+Description
+How should N equally likely tickets be allocated when both the coverage target and the separation distance are unknown? Each ticket specifies an order for adding four price settings. One draw supplies all four stages. The benchmark knows the target alone and may use arbitrary probabilities. Both test parameters are independent of the realized draw.
+
+For a fixed experiment with 70 continued-fraction histories, 42 observational classes and 41 query types, the sharp fractions of the benchmark success probability are a/N, b/N, a/N and 1. Here a = floor(2N/3), and b is the largest nonnegative integer j satisfying j + ceil(j/2) + ceil(j/3) ≤ N. One lottery attains all four bounds. It retains the unrestricted guarantees exactly when N is divisible by 33.
+
+Among permutations of the four maximal families, exactly one set of five orders attains the sharp factors with minimum support for every N. Only the ticket allocations need to change. The cases N = 8 and N = 33 force this set. Four orders suffice at 24 tickets, and five are necessary for every N ≥ 25.
+
+The total number of simultaneously optimal laws and the vector of counts by support size have least quasiperiod 33, with sharp starting points 14 and 47. At N = 33m the total is (2m + 1)(m + 1). A separate continuation establishes K(83) = 3,003 and gives exact shortest-chain counts for every fixed pool of the 39,999 optional arcs on 201 arms. The shortest length is 101.
+
+Keywords
+Generative Structural Theory, equal-probability lotteries, coverage probability, target-oblivious optimization, nested price settings, minimum support, quasipolynomials, interval identification, error correction, strongly connected digraphs, shortest-chain counting
+
+DOI
+10.5281/zenodo.24938456
+
+Version
+v2.133
+
+Publication date
+2026-12-09
+
+Creator
+Okino, Koji
+SD Lab LLC
+ORCID 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English
+
+License
+Creative Commons Attribution 4.0 International
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.132 — Target-Oblivious Coverage Lotteries, Sharp Guarantees with Five Nested Orders, and Shortest-Chain Counts for Every 199-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938398
+2. Okino, K. (2026). Generative Structural Theory v2.131 — Optimal Success Probabilities at Every Coverage Target, Minimum Nested Lotteries, and Shortest-Chain Counts for Every 197-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938380
+3. Okino, K. (2026). Generative Structural Theory v2.128 — Maximum Coverage of Irredundant Interval Designs by One to Four Price Vectors, Uniqueness from Distance Two, and Shortest-Chain Counts for Every 191-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891476
+4. Okino, K. (2026). Generative Structural Theory v2.127 — All Irredundant Fixed Interval Designs, Exact Counts by Length, a Sharp Cover by Four Binary Price Vectors, and Shortest-Chain Counts for Every 189-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891458
+5. Okino, K. (2026). Generative Structural Theory v2.126 — All Positive-Cost Optimal Fixed Interval Designs, a Sharp Three-Price Realization Theorem, and Shortest-Chain Counts for Every 187-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891431
+6. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

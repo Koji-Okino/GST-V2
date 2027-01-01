@@ -1,0 +1,4 @@
+PASS 24 orders, 7 core orders, template counts [[1, 4, 10], [28, 127, 341]]
+PASS exact enumeration for N=1..132, laws 72363
+PASS universal catalogue, uniqueness at 8 and 33, +33 allocation rule from 25
+PASS total and support thresholds, 33 residue certificates, minimum supports

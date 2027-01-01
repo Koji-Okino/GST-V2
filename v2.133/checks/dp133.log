@@ -1,0 +1,3 @@
+PASS 15,000 coverage ratios, 7 exact witness sets, 8,000 endpoint inclusions
+PASS direct 24-column DP, N=1..132, all support histograms, total laws 72363
+PASS minimum laws supplied for N=1..46 and exact exceptions to both polynomial formulas

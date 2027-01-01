@@ -1,0 +1,4 @@
+PASS 1081 residue cases, 363 polynomial rows, 46 small rows
+PASS N=13 before sign restrictions 936, rejected in row 5 only: 2, row 7 only: 12
+PASS S=0 outside multisets and support corrections at [25, 28, 31, 34, 40, 46]
+PASS translation by 33 for all recorded residue cases through N=132

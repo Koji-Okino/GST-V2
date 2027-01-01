@@ -1,0 +1,69 @@
+GST v2.133 | v2133b | 2026-12-09 | DOI 10.5281/zenodo.24938456
+
+Scope of author-side calculations for the reviewed build v2133a
+
+Both input manifests matched, with 21 and 85 entries respectively.
+All six inherited files were compared against the predecessor by content.
+The 14 nonempty source differences reproduced their respective targets
+when applied with zero fuzz. See INHERITED133.json for input digests.
+
+The initial and current DP, small-count and coefficient tables agree
+byte for byte. The ticket report agrees after changing the version label
+and the minimum-vector key. All seven signed boundary hashes and the
+initial timing summary agree with the regenerated results after aligning
+the position of the zero count. The study includes zero inside timing_summary.
+In pool201.json take summary together with the top-level zero field.
+
+tickets133.py                 PASS  72,363 laws at 1 through 132
+check_tickets133.py           PASS  separate DP and 8,000 endpoint checks
+tables133.py                  PASS  1,081 cases and 363 polynomial rows
+distance133.py                PASS  15,000 ratios and 176 Newton entries
+rank83.py                     PASS  20,993 signed errors, seven windows
+ray83.mjs --edge-only         PASS  horizontal orders 82 and 83 through 84
+ray83.mjs                     PASS  82 differences, 573,520 Newton entries
+                                    4,788 small rows, 1,415 translations
+pool201.mjs                   PASS  793 profiles, 45 five-arm bins,
+                                    197 interior weights via the error formula
+weights201.py                 PASS  4,004,650 timing integers, 39,999 weights
+rotation133.py                PASS  8,039,799 relabellings and pool queries
+expanded201.mjs               PASS  201,994,950 labelled rows
+decode201.py                  PASS  identical whole and 23 part reports
+certificates133.py            PASS  report consistency
+document133.py                PASS  metadata, bounds, embedded fonts and tables
+
+Logical stream including the ASCII header and LF line endings
+69,920,465,439 bytes
+SHA-256 fe3d0f5980ff8bf50f3586a95506a464f4a67f261ff523d447d183f4f0f929e8
+
+All heavy components were run individually in this build. A second complete
+end-to-end execution of the full driver was not performed. checks/quick133.log
+comes from --quick --skip-manifest before packaging. The quick-run memory
+measurement describes only its child processes. The full streams were hashed
+incrementally. The reports compare cryptographic digests and lengths. For the
+profile integers, the Python formula comparison was entry by entry.
+
+The proof relies on the prior maximal-family reduction, the definition of
+the signed error and the five timing identities. The distance comparisons
+use exact polynomial bounds. The extension in N uses the translation by 33.
+All results here are author-side. No independent review, Windows execution
+of the distributed programs, publication or placement on the author's PC is claimed.
+
+The delivered standalone PDF was read back after transfer. Its byte size
+changed during transfer. All nine pages agree with the typeset PDF in text,
+page boxes, links and rendered pixels at 144 dpi. Title, author, subject
+and outline also agree. The distribution includes the exact returned PDF.
+Both digests are recorded in checks/pdf_delivery133.log, source first.
+
+Finalization of v2133b
+
+The reported v2133a review has 87 items, 82 PASS, 0 FAIL and 5 OPEN.
+REVIEW133.md records the scope. The trial comparison was corrected in
+the external checker. The distribution data required no change.
+The v2133b checks cover the three windows of minima, the unique leading
+coefficient maximum and all five-element subsets at eight and 33 tickets.
+The original study and the reviewed archive are optional comparison inputs.
+The current quick log was produced with --quick --skip-manifest before
+packaging. The document checker also ran against the unchanged paper.
+The heavy rank and stream calculations above belong to v2133a. They were
+not repeated for this finalization. Quick mode reruns the rotations and
+the separate ticket DP, and compares the stored stream reports.
