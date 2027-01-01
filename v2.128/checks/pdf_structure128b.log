@@ -1,0 +1,3 @@
+PASS delivered PDF: 7 pages, 11 bookmarks, 4 embedded font objects, in-page text and no Japanese PDF.
+PASS original and revised delivered PDFs each carry one Content Credentials attachment.
+DEVELOPMENT NOTE: An auxiliary inspection initially assumed zero embedded files and stopped. The original and revised delivery PDFs both carry Content Credentials; the inspection was corrected to compare their actual structure. No mathematical or document source change resulted.

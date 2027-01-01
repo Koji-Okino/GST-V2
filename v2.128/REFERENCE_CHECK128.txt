@@ -1,0 +1,12 @@
+Reference record for GST v2.128, December 8, 2026 in Japan
+
+The author supplied DOI 10.5281/zenodo.24891476 for this proposal.
+The title and DOI of reference 1 agree with the v2.127 checked distribution
+metadata. Its archive SHA-256 is
+ad2687b5a78a80fa906ca93ca593fd7ab19027d35602e7999f301e02c3f5f872.
+Entries 2 through 5 agree with entries 1, 2, 3 and 5 in that distribution.
+The title and DOI of reference 2 also agree with the v2.126 metadata.
+The previous rank sections are Section 6 of v2.127 and Section 7 of v2.126.
+This local comparison does not check the status of any public deposit.
+The underlying experiments, rank construction and one-arc timing method
+are inherited. No new external source is needed for the coverage proof.

@@ -1,0 +1,11 @@
+PASS A local families 3 minimal counts [2, 3, 4, 5]
+PASS C local families 3 minimal counts [2, 3, 4, 5]
+PASS D local families 7 minimal counts [3, 6, 10, 15]
+PASS B local families 51 minimal counts [9, 32, 79, 160]
+PASS E local families 155 minimal counts [10, 43, 129, 315]
+PASS class-pair reduction, common-equality closures, bounded vectors 2699698 and local price vectors 355178
+PASS k 1 real [2, 2, 432, 46656] binary [2, 2, 18, 81]
+PASS k 2 real [1, 1, 1, 1] binary [1, 1, 1, 1]
+PASS k 3 real [1, 1, 1, 1] binary [1, 1, 1, 1]
+PASS k 4 real [1, 1, 1, 1] binary [1, 1, 1, 1]
+PASS 273440 candidate collections, 1705944 global designs and 1200 union values

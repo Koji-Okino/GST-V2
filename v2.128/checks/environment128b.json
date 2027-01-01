@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "os": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "pandoc": "pandoc 3.1.11.1",
+  "xelatex": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "fitz": "1.26.6",
+  "calculation_limit_bytes": 27500000000,
+  "scope": "Revised review distribution v2128b; full verification on the unmodified received extraction, document checks on the revised extraction.",
+  "pdf_format_setup": "The host lacked xelatex.fmt. It was generated in an external temporary build directory with xelatex -ini -etex -jobname=xelatex and the installed xelatex.ini, then selected with TEXFORMATS. No PDF source or build program change was required."
+}

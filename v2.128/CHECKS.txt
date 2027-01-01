@@ -1,0 +1,140 @@
+GST v2.128 revised review distribution v2128b
+2026-12-08 (Asia/Tokyo), DOI 10.5281/zenodo.24891476
+Author-side reproduction. Independent verification remains pending.
+
+REVISION CHECKS
+The received proposal passed its 80-entry manifest and 81-member ZIP CRC
+checks; its standalone PDF matched the archive member. The only proof
+changes are the mathematical comma in the 36,099 arc count, in both
+PROOF_en.md and PROOF_ja.md. All program sources and data are unchanged.
+
+A fresh complete read-only run of python -B -X utf8 verify128.py passed
+on the received, unmodified extraction. It began with the 80-entry manifest.
+Elapsed time: 576.939 seconds.
+Largest reported child peak RSS: 1,713,074,176 bytes.
+This is a child measurement, not an aggregate. The configured limit was
+27,500,000,000 bytes. See checks/full_recompute128b.log and environment128b.json
+under checks/ for the run and host information.
+
+The run recomputed the local candidate/price scans, 273,440 candidate
+collections, 1,705,944 global designs, 1,200 union counts, timing weights,
+rotations, seven rank boundary cases, 753 timing profiles, the large
+Newton certificate and both timing streams. All stored results matched.
+The 511,060 triangular Newton coefficients have no negative entries.
+The 164,611,440-bin streams agree in all 22 partition digests and the
+whole digest f22589047de8f3da28cb5c9073f8c8e579dec2df89c0846721bd52bd869efc76.
+The 53,465,468,204-byte logical stream was never saved as one file.
+
+The revised document check passes: 16 paired displays, all listed tables,
+metadata, references, eight endpoint perturbations and 11 bookmarks.
+Pages 1-5 and 7 are pixel-identical to the original at 108 dpi. On page 6
+only the comma spacing changes. All seven page renders were inspected.
+The delivered PDF is 121,129 bytes and is byte-identical to the PDF in
+this package. Delivery metadata leaves text, rendered pixels and links
+unchanged. See checks/document128b.log, pdf_revision128b.json,
+pdf_delivery128b.log, pdf_build128b.log and pdf_structure128b.log.
+
+The host initially lacked xelatex.fmt; generating it locally resolved the
+build setup without changing the build program. An auxiliary PDF check
+initially assumed no embedded files. Both the received and revised PDFs
+carry Content Credentials, so that auxiliary check was corrected to
+compare the actual structure. These preparation events did not change
+any mathematical source or result.
+
+The earlier review report's unrecomputed Newton/stream evidence has now
+been recomputed here. Its OPEN labels are not renumbered: an author-side
+rerun does not replace independent derivation, formal proof, or Windows
+runtime verification. No final PC placement or Zenodo upload is asserted.
+
+ORIGINAL PROPOSAL RECORD (historical, retained below)
+The following records the received proposal's earlier runs. Its statement
+that the full driver was not separately repeated refers to that earlier
+stage and is superseded for v2128b by the fresh run above.
+
+GST v2.128 proposal · 2026-12-08 · DOI 10.5281/zenodo.24891476
+Author-side checks. Independent verification remains pending.
+
+DESIGNS
+The formula catalogue and a separate checker were run with --write, then
+recomputed in read-only mode. The checker starts with supplied answers,
+reduces 861 pairs to 318 different rows and 22 minimal rows, then tests
+2,699,698 local vectors at k = 1 through 4. This omits the five trivial
+k = 0 cases of the previous version. Closure by tight rows and zero
+coordinates gives 3, 51, 3, 7, 155 families in A, B, C, D, E.
+The bounded price scans test 355,178 local vectors summed over five
+components and four bounds, counting a vector again at each larger bound.
+At bound three they realize all local families.
+
+The checker uses private-point necessity to reduce the search. It tests
+273,440 candidate collections across distances 1 through 4. It enumerates
+the Cartesian product of local design indices once per global design at
+k = 1, 2, 3 (1,705,944 total) and checks 1,200 union values using membership
+cells for k = 1 through 80. Higher distances follow from the proof. It does
+not enumerate all 41-dimensional integer price vectors. Their counts use
+local multiplicities and the product structure. See checks/coverage128.log,
+checks/check_coverage128.log and data/verification128.json.
+
+NUMERICAL SERIES
+All seven stages of generate128.py completed in sequence. The final run
+took 584.414 seconds on this host. The largest reported child peak RSS
+was 1,850,720,256 bytes. This is a child measurement, not an aggregate.
+The Linux address-space and child-inheritance tests passed with the
+27,500,000,000-byte setting and two tighter limits. Windows configuration
+was inspected. Its job-object runtime has not been executed here.
+
+Direct and moment rows agree on 19,705 spans. All 511,060 coefficients
+in the large triangular tables are nonnegative. The two signed edges
+start at 77 and 78 with positivity checked through 79. The small-domain
+check covers 4,788 signed rows with 1,330 translations. See checks/rank78.log,
+edge78.log and ray78.log in checks/.
+
+There are 36,099 optional arcs and 753 profiles with 4,560 entries each.
+All 3,433,680 timing integers were compared to the specialized formulas.
+The two 164,611,440-bin reports match byte for byte, including all 22
+partition hashes and the complete SHA-256. The logical stream has
+53,465,468,204 bytes. Only rolling blocks and reports are retained.
+Full stream SHA-256
+f22589047de8f3da28cb5c9073f8c8e579dec2df89c0846721bd52bd869efc76
+The rotation check covers 6,894,909 start/arc pairs plus eight singleton
+and three multi-arc reader tests. See checks/pool191.log, weights191.log,
+expanded191.log, decode191.log and rotation128.log in checks/.
+
+DOCUMENTS AND REPRODUCTION
+The 20 unchanged inputs and 14 source patches were checked against the
+v2.127 distribution. Each patch was applied with zero fuzz and the
+destination bytes were compared. The inventory in INHERITED128.json
+is for source lineage. SHA256SUMS.txt covers all other delivered files.
+The quick log was recorded before sealing, with --skip-manifest.
+The numerical generation and separate checks above were run by stage.
+The full read-only driver was not separately repeated end to end.
+The original history input and general rank and timing constructions
+were inherited. A finite scan alone cannot prove the all-distance claims.
+
+The final document check compares 16 displayed expressions across the
+two proof texts, ignoring spacing, terminal periods and the bilingual
+separator between the two private designs. It tests eight single-endpoint
+changes to 189 in memory. It checks 11 PDF bookmark destinations.
+All seven pages were inspected as renders. The delivered PDF and the
+local final typeset file agree in extracted text, 108 dpi pixels and URI
+links. The delivered bytes include additional metadata. See checks/
+document128.log, pdf_visual128.json and pdf_delivery128.log.
+
+DEVELOPMENT RECORD
+The initial numerical generation stopped at a singleton assertion that
+used the forward arc count 17,766. The correct divisor from 190*189/2
+is 17,955. The original failure is retained in first_generation128.log
+with the local directory redacted. After correcting the assertion the
+entire numerical generation ran again from the first stage.
+An exploratory check requested strict positivity at every difference
+order. Two degree-nine gaps have zero tenth differences. The final test
+requires a positive constant and nonnegative higher differences.
+The draft finite-difference expansion for A_* was corrected before the
+catalogue run. The delivered program compares it to the direct sum for
+bounds 1 through 59. PDF pagination and table fit were revised. The
+initial typesetting order caused incorrect bookmark destinations.
+Loading titlesec before hyperref resolved them. The texts of all seven
+pages stayed unchanged, with a small rendering change on page five.
+During document-check preparation one inline display was aligned with
+the English display, and whitespace in PDF math extraction was normalized.
+
+No Windows execution, final PC placement or Zenodo upload is asserted.

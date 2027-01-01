@@ -1,0 +1,44 @@
+PASS exact catalogue, rank certificate, timing summaries and 22 partition digests plus whole stream
+RUN budget_check128.py
+PASS Windows configured BUDGET 27500000000
+PASS Linux limit and child inheritance {"before": [27500000000, 27500000000], "child": [27500000000, 27500000000], "effective": [27500000000, 27500000000], "mode": "inherited"}
+PASS Linux limit and child inheritance {"before": [27499000000, 27500000000], "child": [27499000000, 27499000000], "effective": [27499000000, 27499000000], "mode": "stricter_soft"}
+PASS Linux limit and child inheritance {"before": [27498000000, 27498000000], "child": [27498000000, 27498000000], "effective": [27498000000, 27498000000], "mode": "stricter_hard"}
+OPEN Windows job-object runtime was not executed on this Linux host
+RUN coverage128.py
+PASS 15 canonical unions at each of 80 distances and five nonnegative Newton certificates with positive constants
+1 [588, 864, 1008, 1080] [[['00'], ['01']], [['00', '11'], ['01', '10']], [['00', '01', '10'], ['00', '01', '11']], [['00', '01', '10', '11']]]
+2 [34776, 53406, 67014, 74304] [[['00']], [['00', '01']], [['00', '01', '10']], [['00', '01', '10', '11']]]
+3 [725760, 1114560, 1450560, 1630560] [[['00']], [['00', '01']], [['00', '01', '10']], [['00', '01', '10', '11']]]
+4 [8268750, 12600000, 16734375, 18900000] [[['00']], [['00', '10']], [['00', '01', '10']], [['00', '01', '10', '11']]]
+12 [523313720748, 1016935882872, 1132372733037, 1241259974682] [[['00']], [['00', '10']], [['00', '01', '10']], [['00', '01', '10', '11']]]
+13 [1328936212800, 2548430619840, 2815863603840, 3061272695040] [[['10']], [['00', '10']], [['00', '10', '11']], [['00', '01', '10', '11']]]
+PASS integer-price collection counts and unit-distance exceptions
+RUN check_coverage128.py
+PASS A local families 3 minimal counts [2, 3, 4, 5]
+PASS C local families 3 minimal counts [2, 3, 4, 5]
+PASS D local families 7 minimal counts [3, 6, 10, 15]
+PASS B local families 51 minimal counts [9, 32, 79, 160]
+PASS E local families 155 minimal counts [10, 43, 129, 315]
+PASS class-pair reduction, common-equality closures, bounded vectors 2699698 and local price vectors 355178
+PASS k 1 real [2, 2, 432, 46656] binary [2, 2, 18, 81]
+PASS k 2 real [1, 1, 1, 1] binary [1, 1, 1, 1]
+PASS k 3 real [1, 1, 1, 1] binary [1, 1, 1, 1]
+PASS k 4 real [1, 1, 1, 1] binary [1, 1, 1, 1]
+PASS 273440 candidate collections, 1705944 global designs and 1200 union values
+RUN weights191.py
+PASS: 3,433,680 timing integers, 36,099 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	378	189	18050	1705630
+forward	17766	188	80995194	17766
+interior	17578	187	78485770	1669910
+single	376	188	598310	1116250
+double	1	1	95	4465
+RUN rotation128.py
+PASS cyclic relabelling for 191 starts and 36099 arcs: 6894909 pairs
+PASS pool reader on eight starts including 189 and 190, with a duplicate arc
+PASS three multi-arc wraparound queries
+RUN ray78.mjs --edge-only
+{"leastPositive":[77,78],"checkedThrough":79}
+Largest child peak RSS bytes 70664192
+PASS quick seconds 12.615

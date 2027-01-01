@@ -1,0 +1,5 @@
+PASS Windows configured BUDGET 27500000000
+PASS Linux limit and child inheritance {"before": [-1, -1], "child": [27500000000, 27500000000], "effective": [27500000000, 27500000000], "mode": "inherited"}
+PASS Linux limit and child inheritance {"before": [27499000000, -1], "child": [27499000000, 27499000000], "effective": [27499000000, 27499000000], "mode": "stricter_soft"}
+PASS Linux limit and child inheritance {"before": [27498000000, 27498000000], "child": [27498000000, 27498000000], "effective": [27498000000, 27498000000], "mode": "stricter_hard"}
+OPEN Windows job-object runtime was not executed on this Linux host

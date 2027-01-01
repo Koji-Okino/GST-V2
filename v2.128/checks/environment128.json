@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Tokyo",
+  "os": "Linux",
+  "architecture": "x86_64",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "pandoc": "pandoc 3.1.11.1",
+  "xelatex": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "fitz": "1.26.6",
+  "calculation_limit_bytes": 27500000000
+}

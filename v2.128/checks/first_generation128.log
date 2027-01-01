@@ -1,0 +1,14 @@
+RUN python3 -B rank78.py --write
+PASS rank78 15.192
+RUN node pool191.mjs --write
+PASS pool191 26.126
+RUN python3 -B weights191.py --write
+Traceback (most recent call last):
+  File "<redacted>/weights191.py", line 118, in <module>
+    else:make(args.write)
+         ^^^^^^^^^^^^^^^^
+  File "<redacted>/weights191.py", line 84, in make
+    assert weights[0,2]*17766==C
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+

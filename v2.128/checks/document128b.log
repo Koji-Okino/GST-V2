@@ -1,0 +1,7 @@
+PASS metadata, references, price and coverage tables, Newton rows and 16 paired displays
+PASS both moduli and two single-endpoint negative controls PROOF_en.md
+PASS both moduli and two single-endpoint negative controls PROOF_ja.md
+PASS both moduli and two single-endpoint negative controls TIMING191.md
+PASS both moduli and two single-endpoint negative controls weights191.py
+PASS 34 inherited or specialized destination hashes
+PASS English PDF, 7 pages, 11 bookmark destinations, selected figures, two residues and 5 citations

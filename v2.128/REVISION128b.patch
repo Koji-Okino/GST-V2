@@ -1,0 +1,22 @@
+--- v2128a/PROOF_en.md
++++ v2128b/PROOF_en.md
+@@ -216,7 +216,7 @@
+ \[
+ N_b(S)=3C+\sum_{(u,v)\in S}w((u-b)\bmod191,(v-b)\bmod191).
+ \]
+-The graph has a directed rim and both centre arcs at each leaf. Optional arcs are the remaining directed distinct-leaf arcs, numbering \(191\cdot189=36,099\). A state is an inclusion-minimal strongly connected spanning subgraph. A step deletes at most two arcs with simultaneous additions allowed. Start at the rim with both centre arcs at \(b\) and end at the bidirectional star.
++The graph has a directed rim and both centre arcs at each leaf. Optional arcs are the remaining directed distinct-leaf arcs, numbering \(191\cdot189=36{,}099\). A state is an inclusion-minimal strongly connected spanning subgraph. A step deletes at most two arcs with simultaneous additions allowed. Start at the rim with both centre arcs at \(b\) and end at the bidirectional star.
+ 
+ *Proof.* Removing the rim requires at least 96 steps, attained by the empty pool [5]. The one remaining deletion slot permits at most one optional arc, used in one consecutive interval. The empty contribution is \(3C\). Classify all other shortest chains by that arc and rotate both endpoints. The weight \(w\) is the sum of the timing contributions in TIMING191.md. In particular \(w(0,2)=2\cdot188!/2^{95}=C/17955\). There are 753 profiles of 4,560 time pairs each, comprising 3,433,680 integers. Direct expansion and separate decoding agree on 164,611,440 labelled bins, with 160,097,419 positive and 4,514,021 zero. All 22 partition digests and the complete digest agree. The last partition contains tails 189 and 190.
+ 
+--- v2128a/PROOF_ja.md
++++ v2128b/PROOF_ja.md
+@@ -245,7 +245,7 @@
+ N_b(S)=3C+\sum_{(u,v)\in S}w((u-b)\bmod191,(v-b)\bmod191).
+ \]
+ 
+-有向の外周と各葉から中心への弧および逆弧を持つ。残りの異なる葉間の有向弧 \(191\cdot189=36,099\) 本が補助弧候補である。状態は包含最小な強連結全域部分グラフ。各手で高々2弧を削除し同時追加を許す。外周とbの中心往復弧から始めて双方向星で終わる。
++有向の外周と各葉から中心への弧および逆弧を持つ。残りの異なる葉間の有向弧 \(191\cdot189=36{,}099\) 本が補助弧候補である。状態は包含最小な強連結全域部分グラフ。各手で高々2弧を削除し同時追加を許す。外周とbの中心往復弧から始めて双方向星で終わる。
+ 
+ **証明。** 外周の削除に少なくとも96手必要で、空プールで達成できる[5]。余る削除枠は1個なので、使える補助弧は高々1本で使用期間は連続する。空プール分は \(3C\)。その他の最短列をその弧で分類して両端を回転する。重みwは TIMING191.md にある時刻別寄与の和。特に \(w(0,2)=2\cdot188!/2^{95}=C/17955\)。753プロファイルに各4,560時刻対、計3,433,680整数がある。直接展開と別復号が計164,611,440区画で一致した。正が160,097,419、零が4,514,021。22分割の各ダイジェストと全体のダイジェストが一致した。最終分割は始端189と190を含む。
+ 

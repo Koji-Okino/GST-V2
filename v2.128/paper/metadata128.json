@@ -1,0 +1,24 @@
+{
+  "title": "Generative Structural Theory v2.128 — Maximum Coverage of Irredundant Interval Designs by One to Four Price Vectors, Uniqueness from Distance Two, and Shortest-Chain Counts for Every 191-Arm Pool",
+  "description": "How many irredundant fixed interval designs can be made optimal using only two or three price vectors? At distance three there are 1,630,560 such designs. The sharp maxima for one, two, three and four price vectors are 725,760, 1,114,560, 1,450,560 and 1,630,560. A design is counted once if it minimizes the cost for at least one of the chosen vectors.\n\nThe experiment starts from a trusted indexed increment tail at denominator 1,003,944. The 70 compatible continued-fraction histories form 42 observational classes. Each reading returns both endpoints of an admissible interval as one symbol. Equivalent indices give 41 labelled types. Repeated readings are allowed and order is ignored. An irredundant design loses the separation guarantee when any one reading is removed.\n\nFor k = 2e + u + 1, where e is the substitution budget and u the marked-erasure budget, we determine the maximum coverage for every positive k. Prices may be arbitrary positive real numbers. Prices one and two attain all maxima. The best pair changes at k = 2 and k = 4. The best single family and the best triple change between k = 12 and k = 13. The fractions missed by one, two and three optimally chosen price vectors are asymptotic to 20/k, 90/k^2 and 1800/k^3, respectively.\n\nFor each k of at least two and each collection size from one through four, the maximizing unordered collection of optimum families is unique. Many price vectors can realize the same family. At k = 1 there are 46,656 four-family covers, of which 81 are realizable with prices one and two. We count the actual unordered collections of price vectors attaining each unrestricted maximum for every positive integer price bound. Exactly 2^82 unordered sets of four binary price vectors cover all irredundant designs simultaneously at every distance.\n\nSeparate finite checks examine 355,178 local price vectors and 273,440 candidate collections after reduction, and enumerate 1,705,944 global designs across distances one through three. The work also establishes K(78) = 2,821 and gives shortest length 96 and exact shortest-chain counts for all 2^36099 fixed optional-arc pools on 191 arms. The package includes English and Japanese proof texts, an English PDF, exact arithmetic programs, catalogues, timing profiles, logs and SHA-256 checksums. These are author-side checks. Independent verification remains pending.",
+  "keywords": [
+    "Generative Structural Theory",
+    "irredundant observation design",
+    "maximum coverage",
+    "positive query costs",
+    "optimal families",
+    "binary prices",
+    "exact enumeration",
+    "error correction",
+    "continued fractions",
+    "strongly connected digraphs"
+  ],
+  "references": [
+    "Okino, K. (2026). Generative Structural Theory v2.127 — All Irredundant Fixed Interval Designs, Exact Counts by Length, a Sharp Cover by Four Binary Price Vectors, and Shortest-Chain Counts for Every 189-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891458",
+    "Okino, K. (2026). Generative Structural Theory v2.126 — All Positive-Cost Optimal Fixed Interval Designs, a Sharp Three-Price Realization Theorem, and Shortest-Chain Counts for Every 187-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891431",
+    "Okino, K. (2026). Generative Structural Theory v2.125 — Shortest Fixed Interval Designs in All 302,818,560 Separating Repertoires, Decomposition into Minimum Repertoires, and Shortest-Chain Counts for Every 185-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891397",
+    "Okino, K. (2026). Generative Structural Theory v2.123 — All 302,818,560 Separating Interval Repertoires, Optimal First Queries in 289,259,520 Repertoires at Every Error Budget, and Shortest-Chain Counts for Every 181-Arm Pool. Zenodo. DOI 10.5281/zenodo.24863839",
+    "Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476"
+  ],
+  "doi": "10.5281/zenodo.24891476"
+}
