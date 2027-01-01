@@ -1,0 +1,4 @@
+PASS exact primal/dual certificates, all 14 competing collections, two degree-ten certificates, 3000 unions, nested marginals
+Guarantees [[54, 73], [855372, 943577], [59153123, 60106283], [1, 1]]
+First probabilities [[19, 73], [705640, 943577], [50249020, 60106283]]
+Nested interval [422439178, 4387758659] [19, 73]

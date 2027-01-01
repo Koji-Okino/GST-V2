@@ -1,0 +1,12 @@
+before bytes 100296 SHA256 5019821dd7ca43cddb5c2d7ddbc2e5b1e9e37f5e8d3b5441e7f7da622ee25311
+after bytes 135931 SHA256 a1a60709d3d0028dd86625e8df440e8b638d6928cb7b5fe8ebe3cffabfc25d01
+PASS page 1 text, rendered pixels at 108 dpi and URI links identical
+PASS page 2 text, rendered pixels at 108 dpi and URI links identical
+PASS page 3 text, rendered pixels at 108 dpi and URI links identical
+PASS page 4 text, rendered pixels at 108 dpi and URI links identical
+PASS page 5 text, rendered pixels at 108 dpi and URI links identical
+PASS page 6 text, rendered pixels at 108 dpi and URI links identical
+PASS page 7 text, rendered pixels at 108 dpi and URI links identical
+PASS page 8 text, rendered pixels at 108 dpi and URI links identical
+PASS PDF content and rendering comparison 8 pages
+PASS bookmarks identical; delivered PDF adopted as canonical archive member.

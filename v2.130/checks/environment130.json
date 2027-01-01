@@ -1,0 +1,9 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "machine": "x86_64",
+  "node": "v24.22.3",
+  "calculation_limit_bytes": 27500000000,
+  "largest_generation_child_peak_rss_bytes": 1896697856,
+  "commands_use_portable_names": true
+}

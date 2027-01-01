@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "scope": "author-side separate checker; no random130 import",
+  "local_candidate_vectors": 2699698,
+  "distances": 200,
+  "unions": 3000,
+  "dual_collections": 14,
+  "newton_coefficients": 22,
+  "nested_permutations": 24
+}

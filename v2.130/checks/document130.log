@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "pages": 8,
+  "pdf_text_spans": 1029,
+  "scanned_text_members": 80,
+  "metadata": "consistent",
+  "numeric_anchors": "consistent",
+  "out_of_bounds": 0,
+  "service_name_hits": 0,
+  "absolute_environment_paths": 0,
+  "scope": "text and geometry checks; visual inspection recorded separately"
+}

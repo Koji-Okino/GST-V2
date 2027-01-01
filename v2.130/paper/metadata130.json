@@ -1,0 +1,25 @@
+{
+  "title": "Generative Structural Theory v2.130 — Budget-Oblivious Randomized Price Settings: Optimal Expected Coverage, Nested Lotteries, and Shortest-Chain Counts for Every 195-Arm Pool",
+  "description": "Randomizing price settings before the error budget is known gives sharp expected coverage guarantees in a fixed interval-identification experiment with 70 compatible continued-fraction histories, 42 observational classes and 41 query types. The distance k=2e+u+1 is fixed independently of the lottery outcome. Coverage counts distinct irredundant fixed designs and is normalized by the maximum achievable with the same number of settings chosen after learning k.\n\nFor one, two, three and four settings, the optimal uniform expected fractions are 54/73, 855372/943577, 59153123/60106283 and one. Each of the first three optima is attained by a unique mixture of two collections of full maximal optimum families, after prices inducing the same family are identified. The upper certificates use distances 3 and an infinite-distance limit, 1 and 15, and 2 and 26, respectively. Exact finite checks and degree-ten Newton expansions establish the lower bounds at every positive integer distance.\n\nOne nested lottery, adding settings without replacement, simultaneously attains all four optima. All induced family-order laws form a closed one-parameter interval on five possible orders. Its endpoints use four orders, and fewer than four cannot attain every stage's optimum. Binary prices one and two realize the required families.\n\nA separate continuation establishes K(80)=2895 and shortest length 98 for every fixed optional-arc pool on 195 arms. Exact timing profiles and arc weights give the number of shortest chains for each starting leaf and pool. Direct expansion and a separate decoder agree on 178879155 labelled timing bins. The distribution includes English and Japanese proof sources, the English PDF, exact computation programs, numerical certificates and checksums.",
+  "version": "v2.130",
+  "doi": "10.5281/zenodo.24891524",
+  "publication_date": "2026-12-08",
+  "creator": "Okino, Koji",
+  "affiliation": "SD Lab LLC",
+  "orcid": "0009-0003-9273-9813",
+  "resource_type": "Publication / Preprint",
+  "language": "English",
+  "license": "CC BY 4.0",
+  "keywords": [
+    "fixed interval designs",
+    "randomized price settings",
+    "budget-oblivious optimization",
+    "expected coverage",
+    "minimax guarantee",
+    "nested lotteries",
+    "Newton expansion",
+    "error-correcting observations",
+    "continued fractions",
+    "shortest-chain counting"
+  ]
+}

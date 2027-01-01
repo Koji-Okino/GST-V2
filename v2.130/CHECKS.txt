@@ -1,0 +1,57 @@
+GST v2.130 - author-side execution scope
+Date: December 8, 2026. Status: finalized distribution; independent verification pending.
+
+PASS - exact randomized coverage generator:
+  3 mixture systems, 14 maximal collections in dual witnesses,
+  2 degree-ten Newton certificates (22 coefficients), 24 positive finite gaps,
+  15 unions at each of 200 distances (3000 total), all nested marginals.
+PASS - separate checker without importing random130.py:
+  2699698 local candidate vectors, inherited class-row reconstruction,
+  membership-cell counts, upper scores, finite gaps and all 24 permutations.
+PASS - unchanged control and 12 single-field corruptions detected.
+  This is selected mutation coverage, not exhaustive defect detection.
+PASS - rank-80 direct sums and moments: all 20223 boundary spans agree.
+PASS - rank ray: 79 adjacent pairs, 535612 nonnegative large-domain
+  coefficients, 4788 signed small-domain rows; 1364 rows translated.
+PASS - odd-q parity witnesses: first positive orders 79/80, through 81.
+PASS - 769 timing profiles, 3655057 integers, all 37635 optional weights.
+PASS - direct expansion and separate decoding: 178879155 labelled bins;
+  174072707 positive and 4806448 zero; all 22 partition hashes and total agree.
+  Logical stream size: 59652168956 bytes; streamed, never saved in full.
+  SHA-256: c3d535e060645d1c9c532184334d25790cfeea7973bbed41530d8ba3260042c8
+PASS - all starting-leaf endpoint rotations, duplicate and wraparound cases.
+PASS - quick reproduction after generation, including separate enumeration.
+PASS - English PDF: 8 pages, visual review of all pages and text geometry.
+PASS - publication metadata, numerical anchors and references agree.
+PASS - public text scan: no named-service strings or absolute environment paths.
+
+The continuation stages were generated sequentially, with one corrected
+specialization and restart recorded in REVIEW130.md. The first two stages
+(rank, pool) took 17.157 and 26.501 seconds; the successful resumed stages
+took 583.313 seconds. These are observed times, not performance guarantees.
+Largest generation child peak RSS: 1896697856 bytes.
+PC calculation ceiling: 27500000000 bytes. No delivered file exceeds 400 MB.
+
+The full logical streams and rank certificates were regenerated here.
+The final quick run is not labelled as a new full recomputation.
+Inherited mathematical reductions and written proofs remain review dependencies.
+Manifest/readback checks of the sealed distribution are performed after sealing;
+their later execution records are outside this pre-seal file.
+
+PASS - delivered PDF compared against the build: all eight pages have
+identical text, pixels, geometry, links and bookmarks. Delivered bytes
+are adopted inside the archive to match the standalone PDF exactly.
+
+Finalization record (v2130b)
+Supplied proposal review: 60 items, PASS 54, FAIL 1, OPEN 5.
+The reported FAIL concerns the message apostrophe only. Both canonical
+archive description fields already use U+0027 and remain unchanged.
+The five OPEN items are retained verbatim in substance in REVIEW130.md.
+No new 60-item reviewer-checker result is claimed.
+
+Finalization checks are recorded in checks/quick130b.log,
+checks/document130b.log and checks/finalization130b.json. The quick run
+recomputes the selected certificates, local checks, weights and rotations;
+it does not regenerate the large rank tables or complete logical streams.
+The mathematical sources, data, programs, publication fields and English
+PDF have identical bytes to the reviewed proposal.

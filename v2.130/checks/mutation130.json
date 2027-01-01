@@ -1,0 +1,54 @@
+{
+  "control": "PASS",
+  "mutations": [
+    {
+      "test": "mixture_probability",
+      "detected": true
+    },
+    {
+      "test": "guarantee",
+      "detected": true
+    },
+    {
+      "test": "dual_weight",
+      "detected": true
+    },
+    {
+      "test": "dual_score",
+      "detected": true
+    },
+    {
+      "test": "dual_slack",
+      "detected": true
+    },
+    {
+      "test": "pair_newton",
+      "detected": true
+    },
+    {
+      "test": "triple_newton",
+      "detected": true
+    },
+    {
+      "test": "finite_gap",
+      "detected": true
+    },
+    {
+      "test": "union_count",
+      "detected": true
+    },
+    {
+      "test": "expected_ratio",
+      "detected": true
+    },
+    {
+      "test": "nested_bound",
+      "detected": true
+    },
+    {
+      "test": "nested_mass",
+      "detected": true
+    }
+  ],
+  "scope": "12 single-field changes; local enumeration skipped in repeated trials; not exhaustive fault coverage"
+}

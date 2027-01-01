@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "pages": 8,
+  "review": "all eight rendered pages inspected; mathematical tables and proof text legible",
+  "missing_glyph_warnings": 0,
+  "overfull_warnings": 0,
+  "clipping_observed": false,
+  "source_sha256": "09be9b903ea27e8dafddb174c56021d2c246207ed5518a05ffc20d1c070fe285",
+  "pdf_sha256": "a1a60709d3d0028dd86625e8df440e8b638d6928cb7b5fe8ebe3cffabfc25d01",
+  "delivered_pdf": "identical text, pixels, geometry, links and bookmarks to visually reviewed build"
+}
