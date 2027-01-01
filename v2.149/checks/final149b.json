@@ -1,0 +1,12 @@
+{
+  "draft": "v2149b",
+  "command": "python -B -X utf8 verify149.py --quick",
+  "exit_code": 0,
+  "elapsed_seconds": 116.441,
+  "largest_child_peak_rss_bytes": 3225071616,
+  "stdout_sha256": "b0c0a87be8dec4066707f1847f6310ba4fda6df7333693d3b378753ea20e7b87",
+  "input_snapshot_sha256": "2f9ac646cbdec5577c4986c09b9996c6f778743ad97765c9ff5faad2a2564018",
+  "manifest_rows_at_start": 82,
+  "manifest_sha256_at_start": "6c47447dd0edb0af9766156cf05ebb6b3e7ac1a820690c6d6598bc48195840a6",
+  "note": "The final manifest is regenerated after adding this receipt, its log and the CHECKS summary. Full rank grids and both timing streams were omitted."
+}

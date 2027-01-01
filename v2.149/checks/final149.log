@@ -1,0 +1,76 @@
+PASS manifest 78 members
+START block149.py
+PASS block family (1,) {'products': 80, 'blocks': 3240, 'prime_tests': 81000, 'necessary_powers': 33599, 'prime_equivalences': 51616, 'valuation_bounds': 81000, 'large_valuations': 51616, 'positive_large_valuations': 13720}
+PASS block family (3,) {'products': 80, 'blocks': 3240, 'prime_tests': 81000, 'necessary_powers': 122159, 'prime_equivalences': 51616, 'valuation_bounds': 77760, 'large_valuations': 51457, 'positive_large_valuations': 13642}
+PASS block family (1, 3) {'products': 1024, 'blocks': 32768, 'prime_tests': 819200, 'necessary_powers': 275766, 'prime_equivalences': 579184, 'valuation_bounds': 753664, 'large_valuations': 578160, 'positive_large_valuations': 16973}
+PASS block family (2, 5) {'products': 576, 'blocks': 13824, 'prime_tests': 345600, 'necessary_powers': 147801, 'prime_equivalences': 261912, 'valuation_bounds': 304128, 'large_valuations': 259612, 'positive_large_valuations': 6035}
+PASS block family (3, 6) {'products': 400, 'blocks': 8000, 'prime_tests': 200000, 'necessary_powers': 141084, 'prime_equivalences': 156916, 'valuation_bounds': 184000, 'large_valuations': 156516, 'positive_large_valuations': 2930}
+PASS block family (1, 4) {'products': 576, 'blocks': 13824, 'prime_tests': 345600, 'necessary_powers': 146532, 'prime_equivalences': 261912, 'valuation_bounds': 317952, 'large_valuations': 261336, 'positive_large_valuations': 6227}
+PASS block family (1, 2, 4) {'products': 1000, 'blocks': 14500, 'prime_tests': 362500, 'necessary_powers': 79557, 'prime_equivalences': 294819, 'valuation_bounds': 333500, 'large_valuations': 294819, 'positive_large_valuations': 135}
+PASS block family (1, 3, 7) {'products': 1000, 'blocks': 14500, 'prime_tests': 362500, 'necessary_powers': 41212, 'prime_equivalences': 294819, 'valuation_bounds': 319000, 'large_valuations': 290834, 'positive_large_valuations': 40}
+PASS block family (2, 5, 8) {'products': 512, 'blocks': 5888, 'prime_tests': 147200, 'necessary_powers': 34181, 'prime_equivalences': 122981, 'valuation_bounds': 129536, 'large_valuations': 121958, 'positive_large_valuations': 74}
+PASS block family (1, 2, 3, 4) {'products': 625, 'blocks': 5625, 'prime_tests': 140625, 'necessary_powers': 8007, 'prime_equivalences': 118351, 'valuation_bounds': 129375, 'large_valuations': 118351, 'positive_large_valuations': 1}
+PASS block family (1, 3, 5, 7) {'products': 625, 'blocks': 5625, 'prime_tests': 140625, 'necessary_powers': 3627, 'prime_equivalences': 118351, 'valuation_bounds': 118125, 'large_valuations': 115857, 'positive_large_valuations': 0}
+PASS block family (1, 2, 3, 4, 5) {'products': 243, 'blocks': 1458, 'prime_tests': 36450, 'necessary_powers': 279, 'prime_equivalences': 30900, 'valuation_bounds': 32076, 'large_valuations': 30900, 'positive_large_valuations': 0}
+PASS block totals {'products': 6741, 'blocks': 122492, 'prime_tests': 3062300, 'necessary_powers': 1033804, 'prime_equivalences': 2343377, 'valuation_bounds': 2780116, 'large_valuations': 2331416, 'positive_large_valuations': 59777}
+PASS block149.py 11.791 seconds stdout_sha256 bb90f9e931a38fcf77c5a81152e52a69762de8c8c61cbc5f578009182b39c7db
+START product149.py
+PASS coefficient-free family {'bases': (1, 3), 'exponent_limit': 24, 'y_limit': 16, 'blocks': 8080, 'nontrivial_parts': 3802}
+PASS coefficient-free family {'bases': (2, 5), 'exponent_limit': 20, 'y_limit': 14, 'blocks': 4836, 'nontrivial_parts': 1780}
+PASS coefficient-free family {'bases': (1, 2, 4), 'exponent_limit': 7, 'y_limit': 9, 'blocks': 2275, 'nontrivial_parts': 42}
+PASS coefficient-free family {'bases': (1, 3, 7), 'exponent_limit': 6, 'y_limit': 9, 'blocks': 1386, 'nontrivial_parts': 8}
+PASS coefficient-free family {'bases': (1, 2, 3, 4), 'exponent_limit': 4, 'y_limit': 8, 'blocks': 1224, 'nontrivial_parts': 0}
+PASS product149.py 0.49 seconds stdout_sha256 67bf845641aefdde9ef98ceef7c6913c13b06eb726a15d4e9b49676aa4479de3
+START sharp149.py
+PASS sharp gaps 32 and upper equalities 16
+PASS three exact large-prime examples, two exceptional-prime failures, two shorter windows and the inherited Q=25 counterexample
+PASS sharp149.py 0.103 seconds stdout_sha256 f1533ee9883701fc33c1a2b2648d0ac0564c93df616b4967d874ccec3971f018
+START boundary149.py
+(3579, 99, 3477, 100, 99, 98) 3575
+(3581, 99, 3479, 100, 99, 98) 3577
+(3583, 99, 3481, 100, 99, 98) 3579
+(3585, 99, 3483, 99, 100, 99) 3581
+(3587, 99, 3485, 99, 100, 99) 3583
+(3589, 99, 3487, 99, 100, 99) 3585
+(3591, 99, 3489, 99, 100, 99) 3587
+spans 25067
+PASS boundary149.py 31.05 seconds stdout_sha256 1c7f224c41979f0baa8d0d540154c7269c84c8389e0bc0f44223d73d41592842
+START weights233.py
+PASS: 6,249,906 timing integers, 53,823 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	462	231	26912	3108220
+forward	26565	230	180243525	26565
+interior	26335	229	175654450	3054860
+single	460	230	1080540	2041020
+double	1	1	116	6670
+PASS weights233.py 6.466 seconds stdout_sha256 b00500cdfd4b637f581ded6619d706f3aeee21fa58ed767e7b7b19ed0d80db20
+START rotation149.py
+PASS cyclic relabelling for 233 starts and 53823 arcs: 12540759 pairs
+PASS pool reader on eight starts including 231 and 232, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation149.py 6.171 seconds stdout_sha256 7f3a4d61a2d791c9ae1b2d2d3fc05ab5288b1ccfc4087b78bd2b62dfeab8196f
+START pool233.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 53823 921 365242878 357005543 8237335 6249906
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 233,
+  distinctInteriorWeights233: 229,
+  interiorArcs233: 26335
+}
+PASS pool233.mjs 64.293 seconds stdout_sha256 3349f80b436b3a83b02cdb7a7ec84aaadca5bf3140ddb17b90c85e119cfd9893
+START parity edges
+{"leastPositive":[98,99],"checkedThrough":100}
+PASS parity edges 0.781 seconds stdout_sha256 459c36bc80b055e484bdab54f6cf3981daceabce2df27562f82091ffa7a7e18c
+START evidence
+PASS source map: 11 retained, 12 adapted; source inventory 92/93
+PASS 10 generation receipts, saved input hashes and stdout digests
+PASS arithmetic counters, product identities and sharpness examples
+PASS rank boundary and all-degree report, 797584 nonnegative coefficients
+PASS compressed data, rotation and both complete streams, 26 parts
+PASS metadata, English-only PDF and delivery comparison at two resolutions
+PASS quick input snapshot and four changed-input controls
+PASS evidence149; independent verification and comprehensive priority search remain OPEN
+PASS evidence 0.115 seconds stdout_sha256 6786606accb835099a8183dd3403af06071e379f60b8182e481bf9957b4bf57e
+PASS quick (large reruns omitted) 121.333 seconds
+Largest child peak RSS bytes 3225116672

@@ -1,0 +1,57 @@
+{
+  "scope": "Detection of changed saved inputs, not coverage of every mathematical assertion",
+  "cases": [
+    {
+      "name": "block149",
+      "change": "block total increased by one",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "bb90f9e931a38fcf77c5a81152e52a69762de8c8c61cbc5f578009182b39c7db"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "d16ef571daa1dfd5500433199928efbd2148ef16088a6f19d2733109a991bac7"
+      },
+      "detected": true
+    },
+    {
+      "name": "product149",
+      "change": "product total increased by one",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "67bf845641aefdde9ef98ceef7c6913c13b06eb726a15d4e9b49676aa4479de3"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "422bd49fec6b81aa9231d7bbe02e851fa8b5cf3a78136f1b104c02f659ec2a35"
+      },
+      "detected": true
+    },
+    {
+      "name": "sharp149",
+      "change": "inherited gcd changed from 20 to 25",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "f1533ee9883701fc33c1a2b2648d0ac0564c93df616b4967d874ccec3971f018"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "518bf8a8b82162bc131ec2fb83bd7e34903b6e3190d2cc1c3fc34d3e468ac139"
+      },
+      "detected": true
+    },
+    {
+      "name": "manifest",
+      "change": "one file changed after manifest creation",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "371ed022603718d810c536b4e2550428e70d0f01d78a270407aaa0773abc6ac8"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "22018ccbaad1e3fe561e78d286393f21b9053c91920c66ff4edeb785160940f6"
+      },
+      "detected": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "command": "python -B -X utf8 verify149.py --quick",
+  "exit_code": 0,
+  "elapsed_seconds": 121.333,
+  "largest_child_peak_rss_bytes": 3225116672,
+  "stdout_sha256": "079b9b17d9c21575ebce1029504871b5c5e3211ebce68a8cb532ab9e6265f544",
+  "input_snapshot_sha256": "2f9ac646cbdec5577c4986c09b9996c6f778743ad97765c9ff5faad2a2564018",
+  "manifest_rows_at_start": 78,
+  "note": "The final manifest is regenerated after adding this receipt and the final log."
+}

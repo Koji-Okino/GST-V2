@@ -1,0 +1,43 @@
+{
+  "source_draft": "v2149a",
+  "target_draft": "v2149b",
+  "changed_pdf_pages": [
+    3
+  ],
+  "unchanged_pdf_pages": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "baseline_rebuild_sha256": "4979d0aae56eb26359e344f556a73f8ffdb583c511b7cb9b3a63c1b706e12f35",
+  "japanese_inline_math": 266,
+  "japanese_display_math": 27,
+  "mathematical_code_and_data_unchanged": 36,
+  "source_zip": {
+    "bytes": 11878375,
+    "sha256": "342f05c45b1f5d60c27f1caa0a2ca81fe4a3ab05d2cb03994b8a51a095d33467",
+    "md5": "bae2ab523aaaa13c8d43da9b764e7cb6",
+    "members": 81,
+    "manifest_rows": 80
+  },
+  "changed_existing_files_except_manifest": [
+    "CHECKS.txt",
+    "GST_v2.149_EN.pdf",
+    "PROOF_en.md",
+    "PROOF_ja.md",
+    "README.md",
+    "REVIEW149.md",
+    "checks/build_pdf149.json",
+    "checks/pdf_delivery149.json"
+  ],
+  "current_pdf_delivery_sha256": "75559f49b816c5bc4ca95c4fad8138ed0116f5782a8ae8fb1734cb85f7eceef7",
+  "english_change_is_two_exponent_typos_only": true,
+  "public_review_heading_is_neutral": true
+}

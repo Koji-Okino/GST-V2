@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "build_pdf.py": "bb378cb03b7c6bc9a8ff11a5151fc7d6e878e9d1e24f296fbb551eff0cd0fed2",
+    "PROOF_en.md": "7d74007cd7eb0ae621a9a0968572fe20611cb3dcebe3854b35ed9e70bd833150"
+  },
+  "generated_bytes": 221846,
+  "generated_sha256": "3278b78301b750a515ea1098492a6e8429b6eebbe8984faf91af9429cedc86d4",
+  "pages": 11,
+  "bookmarks": 13,
+  "hyperlinks": 18,
+  "overfull_boxes": 0,
+  "visual_pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "engine": "pdfLaTeX (TeX Live 2025/dev/Debian)",
+  "source_date_epoch": 1796947200
+}

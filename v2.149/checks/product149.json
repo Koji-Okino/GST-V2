@@ -1,0 +1,26 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "product149.py",
+    "--write"
+  ],
+  "inputs": {
+    "product149.py": "d7b2b809be0c0245a05f89ae2fee1bee134dccd15f36d37b77a729e4e18b8470",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+    "coeff149.py": "f01100a1167abe6974bcfb80e6a4431ae99d6cf9e90fb85b44399c7aece28f2c"
+  },
+  "exit_code": 0,
+  "elapsed": 0.449,
+  "max_child_rss_so_far_bytes": 11010048,
+  "stdout_sha256": "67bf845641aefdde9ef98ceef7c6913c13b06eb726a15d4e9b49676aa4479de3",
+  "python": "3.12.16",
+  "node": "v24.22.3"
+}

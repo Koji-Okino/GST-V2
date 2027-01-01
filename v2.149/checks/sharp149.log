@@ -1,0 +1,2 @@
+PASS sharp gaps 32 and upper equalities 16
+PASS three exact large-prime examples, two exceptional-prime failures, two shorter windows and the inherited Q=25 counterexample

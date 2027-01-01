@@ -1,0 +1,84 @@
+GST v2.149 review draft v2149b
+2026-12-11 / DOI 10.5281/zenodo.25003628
+Author-side checking; independent verification not performed.
+
+GENERATION RECEIPTS INHERITED UNCHANGED FROM v2149a (10 stages)
+block149: exit 0; 11.933 s; cumulative child RSS 10878976 bytes; 8 saved inputs
+product149: exit 0; 0.449 s; cumulative child RSS 11010048 bytes; 8 saved inputs
+sharp149: exit 0; 0.118 s; cumulative child RSS 10878976 bytes; 8 saved inputs
+boundary149: exit 0; 31.149 s; cumulative child RSS 38928384 bytes; 7 saved inputs
+ray99: exit 0; 578.773 s; cumulative child RSS 1580048384 bytes; 7 saved inputs
+pool233: exit 0; 61.701 s; cumulative child RSS 3166461952 bytes; 7 saved inputs
+weights233: exit 0; 6.389 s; cumulative child RSS 105758720 bytes; 10 saved inputs
+rotation149: exit 0; 5.874 s; cumulative child RSS 116674560 bytes; 10 saved inputs
+expanded233: exit 0; 339.28 s; cumulative child RSS 3540840448 bytes; 7 saved inputs
+decode233: exit 0; 218.64 s; cumulative child RSS 2763198464 bytes; 9 saved inputs
+
+ARITHMETIC
+6741 products; 122492 consecutive-coefficient blocks.
+3062300 block-prime pairs; primes through 97.
+1033804 necessary prime-power assertions.
+2343377 prime equivalences, including exceptional primes.
+2780116 nonexceptional-prime valuation bounds.
+2331416 exact large-prime valuations; 59777 positive.
+17801 shifted-exponent product identities; 5632 nontrivial coprime parts.
+32 sharp lower endpoints; 16 upper endpoints; 3 large-prime examples.
+2 exceptional-prime failures; 2 shorter-window examples; inherited Q=25 example.
+
+RANK
+K(99)=3585; failure at 3583 arms.
+25067 direct/moment spans; 98 adjacent differences.
+Degree bound 630; 797584 Newton coefficients: 665910 positive, 131674 zero, 0 negative.
+4788 small sign rows; 1691 explicit translations.
+Even s: horizontal indices (98,100); odd s: (99,99).
+
+POOLS
+233 arms; shortest length 117; 53823 optional arcs; 921 profiles.
+6249906 profile integers; 365242878 labelled timing bins.
+357005543 positive; 8237335 zero; 12540759 rotation pairs.
+151892744304 stream bytes, processed without storing the expanded stream.
+Whole-stream SHA-256: 9e47dc4b81693bb5e537e2562a2b2eb41f88e58dfbfcc8c45b1cc20684a5930c
+26 part digests match between direct expansion and decoding.
+Calculation cap: 27500000000 bytes.
+
+v2149a RERUNS AND DELIVERY (HISTORICAL)
+Generation quick rerun: 112.456 s; largest child peak RSS 3075063808 bytes.
+The quick rerun omits the complete rank grids and the two full streams.
+Four altered-input controls: all baselines passed; all altered inputs failed as expected.
+These controls check saved-data/manifest detection, not every mathematical assertion.
+Source v2148c: 93 members, 92 manifest entries checked; 11 retained and 12 adapted files.
+English PDF: 11 pages, all visually inspected.
+Generated and delivered PDF bytes differ; text, geometry, bookmarks and links match.
+All 22 page renders match at 108 and 144 dpi.
+The delivered PDF, not the source PDF container, is included in the ZIP.
+
+REVIEW NOTES
+During drafting the stream-header description and the singleton description were corrected against the code.
+The singleton arc (0,2) contributes C/26796; no singleton maximum is claimed.
+The positive/zero counts are in pool233.json; the two stream reports hold sizes and digests.
+Weights and rotation were rerun after expanding their recorded dependency lists.
+The decoder receipt was refreshed with its compact-data input hashes.
+The initial PDF build required local TeX format/font-map initialization; the final build has no overfull boxes.
+
+OPEN SCOPE
+Independent mathematical and computational verification.
+Comprehensive priority investigation; see LITERATURE149.md for what was actually read.
+Explicit eventual no-tie onset for each fixed c from v2.148.
+Historical inherited proofs are sources, not rerun by the current verifier.
+
+v2149a FINAL RERUN (HISTORICAL)
+Full quick command including manifest and evidence audit: 121.333 s; largest child RSS 3225116672 bytes; exit 0.
+The final receipt/log were then added and the complete manifest was regenerated.
+
+v2149b CURRENT REVISION
+Two English and one Japanese exponent typos corrected.
+Public review heading neutralized; Japanese inline math delimiters restored.
+Japanese inline/display math: 266/27, parsed by Pandoc.
+English PDF: 11 pages; only page 3 changes; ten other pages pixel-identical at 108 dpi.
+All pages visually reviewed; 13 bookmarks; 18 hyperlinks; 0 overfull boxes.
+Saved PDF readback: text, geometry, bookmarks, links and 22 renders match.
+All 36 program/data files unchanged from v2149a.
+Current quick rerun: 116.441 s; largest child RSS 3225071616 bytes; exit 0.
+Full rank grids and both complete timing streams were not rerun in v2149b.
+The four altered-input controls and ten generation receipts are inherited from v2149a.
+See checks/final149b.json, checks/final149b.log and REVISION149.md.
