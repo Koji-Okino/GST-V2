@@ -1,0 +1,3 @@
+# Preserve every byte of versioned research distributions, including original CRLF.
+# For files requiring Git LFS, append their specific LFS rules after this rule.
+v2.*/** -text

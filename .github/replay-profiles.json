@@ -1,0 +1,10 @@
+{
+  "v2.150": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify150.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify150.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify150.py", "--manifest-only"]]
+  }
+}

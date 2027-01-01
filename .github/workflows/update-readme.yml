@@ -1,0 +1,55 @@
+name: GST Automatic README Update
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows:
+      - GST Research Verification
+    types:
+      - completed
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gst-v2-readme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Update latest registered version
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 -B .github/scripts/update_readme.py
+            if git diff --quiet -- README.md; then
+              echo "README already current."
+              exit 0
+            fi
+            git add README.md
+            git commit -m "Automatically update latest GST paper"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep "$((attempt * 2))"
+          done
+          echo "README update push failed after three attempts." >&2
+          exit 1

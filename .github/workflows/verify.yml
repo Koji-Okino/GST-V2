@@ -1,0 +1,89 @@
+name: GST Research Verification
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'GST version (blank = latest)'
+        required: false
+        type: string
+      mode:
+        description: 'Verification scope'
+        required: true
+        default: full
+        type: choice
+        options:
+          - full
+          - quick
+          - manifest
+  push:
+    branches:
+      - main
+    paths:
+      - 'v2.*/**'
+      - '.github/replay-profiles.json'
+      - '.github/scripts/detect.py'
+      - '.github/scripts/replay.py'
+      - '.github/workflows/verify.yml'
+      - '.gitattributes'
+
+permissions:
+  contents: read
+
+jobs:
+  detect:
+    name: Detect GST versions
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.detect.outputs.matrix }}
+      has_targets: ${{ steps.detect.outputs.has_targets }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Detect verification targets
+        id: detect
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REQUESTED_VERSION: ${{ inputs.version }}
+          REQUESTED_MODE: ${{ inputs.mode }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: python3 -B .github/scripts/detect.py
+
+  verify:
+    name: Verify ${{ matrix.version }} (${{ matrix.mode }})
+    needs: detect
+    if: needs.detect.outputs.has_targets == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix: ${{ fromJSON(needs.detect.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Runtime versions
+        run: |
+          python --version
+          node --version
+      - name: Verify research distribution
+        env:
+          GST_VERSION: ${{ matrix.version }}
+          GST_MODE: ${{ matrix.mode }}
+        run: python -B .github/scripts/replay.py "$GST_VERSION" --mode "$GST_MODE"
+      - name: Verification completed
+        env:
+          GST_VERSION: ${{ matrix.version }}
+          GST_MODE: ${{ matrix.mode }}
+        run: |
+          printf '## GST %s — %s verification passed\n' "$GST_VERSION" "$GST_MODE" >> "$GITHUB_STEP_SUMMARY"
