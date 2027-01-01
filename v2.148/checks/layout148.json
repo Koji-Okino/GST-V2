@@ -1,0 +1,174 @@
+{
+  "title": "Generative Structural Theory v2.148 — Two Order Reversals Without Integer Ties, a Prime-Power Test for Adjacent Coefficients, and Shortest-Chain Counts for Every 231-Arm Pool",
+  "pages": 13,
+  "pdf_bytes": 265696,
+  "sha256": "95b5df202d890a329929803192663ea25a598ce0351f87e52ff91b68c0e85c99",
+  "md5": "98ba234ab77849e18285a9532e66e218",
+  "links": [
+    "https://orcid.org/0009-0003-9273-9813",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003589",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.24975451",
+    "https://doi.org/10.5281/zenodo.24575476",
+    "https://doi.org/10.5281/zenodo.25003589"
+  ],
+  "render": [
+    {
+      "page": 1,
+      "text_bounds_pt": [
+        64.6,
+        65.1,
+        530.5,
+        596.0
+      ],
+      "words": 297,
+      "rgb_108dpi": "8df5fefb452d330e661a3c04f1591f2788e0ab7ad3cca1fa0ef4d82a7b6618a5"
+    },
+    {
+      "page": 2,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        530.1,
+        464.2
+      ],
+      "words": 275,
+      "rgb_108dpi": "ff0c973ea1476d83a597e247ca43e2352c7462c6ebf613864eca98ffe2feb7f1"
+    },
+    {
+      "page": 3,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        532.1,
+        461.2
+      ],
+      "words": 252,
+      "rgb_108dpi": "d3bbc8a56bfd6c39474876e250961a583cd90a61dbc4dec5f9b61c5a2d9dcde9"
+    },
+    {
+      "page": 4,
+      "text_bounds_pt": [
+        64.8,
+        66.5,
+        532.0,
+        534.1
+      ],
+      "words": 291,
+      "rgb_108dpi": "e82a221e48e0b50f789fbf5393394b95d01f73875f952a6d6d1a34852c337890"
+    },
+    {
+      "page": 5,
+      "text_bounds_pt": [
+        64.8,
+        67.3,
+        531.5,
+        466.2
+      ],
+      "words": 267,
+      "rgb_108dpi": "970c9a379c8203fbe15d192786107d12a75ac8b6e3b2a41297e175b4a2f159a1"
+    },
+    {
+      "page": 6,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        531.5,
+        466.5
+      ],
+      "words": 252,
+      "rgb_108dpi": "aecca7a5b4552edd721039c1f30b151d11f0d19d139f7aa3cbbb028ba0ef3075"
+    },
+    {
+      "page": 7,
+      "text_bounds_pt": [
+        64.6,
+        65.9,
+        532.3,
+        548.0
+      ],
+      "words": 368,
+      "rgb_108dpi": "d380373b23d559eae4438765edc808487ef40f0048a626641dbb2ddfc9d3a498"
+    },
+    {
+      "page": 8,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        530.3,
+        531.3
+      ],
+      "words": 267,
+      "rgb_108dpi": "c78b755b12421e6d0ebbc00df3d1835481bfce8baf39afa4dda71ccce1d761f2"
+    },
+    {
+      "page": 9,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        532.1,
+        463.4
+      ],
+      "words": 286,
+      "rgb_108dpi": "420bf18bb730c815968e042343608769a8de979ea08023f870201b948cb8b00e"
+    },
+    {
+      "page": 10,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.0,
+        511.8
+      ],
+      "words": 337,
+      "rgb_108dpi": "4ff86bbf2fc93e125d612e06bb19e143d6c29705ff0e4497fb5f9b58c3d94ff8"
+    },
+    {
+      "page": 11,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.0,
+        556.3
+      ],
+      "words": 372,
+      "rgb_108dpi": "07de5c12a7baa07945d05cfdfa38cb3f58f756c120c504a9bd8e3b6828ecd63d"
+    },
+    {
+      "page": 12,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.1,
+        558.7
+      ],
+      "words": 320,
+      "rgb_108dpi": "708c0c2a9955c2796dc05ab132887b87cdc24a61d1d21dedb3198e89209192e1"
+    },
+    {
+      "page": 13,
+      "text_bounds_pt": [
+        62.2,
+        67.3,
+        532.0,
+        515.5
+      ],
+      "words": 290,
+      "rgb_108dpi": "91f8f8a01c31f973e590ec6917cdbf6ac8c7492fb28de8f7fe937045ebf087a1"
+    }
+  ]
+}

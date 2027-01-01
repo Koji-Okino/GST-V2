@@ -1,0 +1,3 @@
+PASS Section 6 exact tail: 781 cases, even 391, odd 390, n=720..1500
+PASS nine checks per case: modes, binomials, modal bounds, tenth power, fifteenth power, height
+PASS row stream SHA-256 fd854b21073391da98caba745b200d25ac5c203e7bd0aacf0d9a57f96ed1850c

@@ -1,0 +1,7 @@
+PASS: 6,089,710 timing integers, 52,899 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	458	229	26450	3028410
+forward	26106	228	174100914	26106
+interior	25878	227	169630290	2975970
+single	456	228	1053170	1988350
+double	1	1	115	6555

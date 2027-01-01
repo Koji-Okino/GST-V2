@@ -1,0 +1,27 @@
+{
+  "generator": 220300,
+  "delivery": 265696,
+  "generator_sha256": "316ea64e4adf9eb50a76e64dbd0b5d98c4b7ed75694c14abccb5a1c04b6c62f8",
+  "delivery_sha256": "95b5df202d890a329929803192663ea25a598ce0351f87e52ff91b68c0e85c99",
+  "identical_bookmarks": true,
+  "identical_text_rect_and_uris": true,
+  "different_pages_at_108dpi": [],
+  "different_pages_at_144dpi": [],
+  "delivery_method": "Saved PDF read back after container conversion; text, geometry, bookmarks, ordered URI links and every page at 108/144 dpi match the generated PDF.",
+  "revision_comparison": {
+    "source": "v2148a supplied PDF",
+    "text_changed_pages": [
+      7
+    ],
+    "render_changed_pages": {
+      "108": [
+        7
+      ],
+      "144": [
+        7
+      ]
+    },
+    "same_bookmarks": true,
+    "same_ordered_uri_links": true
+  }
+}

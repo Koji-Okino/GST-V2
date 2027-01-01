@@ -1,0 +1,118 @@
+GST v2.148 / v2148c revised review draft
+2026-12-11 / DOI 10.5281/zenodo.25003589
+
+CHANGES FROM v2148b
+README.md now identifies the PDF comparison explicitly: it compares
+the freshly generated v2148b PDF with the delivered v2148b PDF after
+container conversion. It does not describe v2148a as unchanged.
+The v2148c PDF and both proof sources are byte-identical to v2148b.
+
+The supplementary Section 6 test for every integer 720<=n<=1500 is
+now supplied in four files:
+  tail148.py                 executable exact-arithmetic checker
+  data/tail148.json          781 row records and arithmetic digests
+  checks/tail148.log         complete deterministic stdout
+  checks/tail148.json        command, input hashes, timing and memory
+The original v2148b test was described without its program or record
+in the distribution. This revision includes a newly recorded rerun;
+it does not present the new receipt as the earlier execution record.
+
+Both verify148.py --quick and the full verifier invoke tail148.py.
+The evidence audit checks its receipt, row coverage and digest chain.
+All 19 pre-existing data files, height148.py, the proof sources,
+ZENODO.md and the delivered English PDF are unchanged from v2148b.
+The two existing programs changed are verify148.py and evidence148.py.
+SOURCE148.json updates their two target hashes. Its source version
+remains v2147b, with 23 identical and 13 adapted mappings; the other
+34 target files are unchanged from v2148b.
+
+EXACT TAIL CHECK
+The new checker covers 781 integers: 391 even and 390 odd. It performs
+nine checks at each n using integers only:
+  1. mode index for probability 5/43;
+  2. mode index for probability 10/33;
+  3. unweighted binomial coefficient comparison;
+  4. first modal-probability lower bound;
+  5. second modal-probability lower bound;
+  6. combined modal lower bound for V_n(B0)/4^B0;
+  7. displayed exponential lower bound, raised to the tenth power;
+  8. final tail comparison, raised to the fifteenth power;
+  9. V_n(B0) > 12*4096*n^5*4^B0.
+The source specifies every cross-product and the byte encoding of
+its row digests. The JSON includes all n, parity, B0, k, t and row
+hashes, together with per-check counts and the ordered stream hash.
+All 7,029 checks passed. The finite test supplements the proof for
+all n>=720; it does not replace that proof.
+
+Standalone reproduction, without modifying data or records:
+  python -B -X utf8 tail148.py
+Use --write only in a separate generation copy. Ordinary reproduction
+compares the newly computed JSON byte for byte with data/tail148.json.
+The generation rerun took 72.24 seconds, with largest child
+peak RSS 12,562,432 bytes. Its exit code is zero.
+
+RECEIPTS AND QUICK VERIFICATION
+The 11 pre-existing generation receipts are retained byte for byte
+from v2148b. The twelfth receipt records the new tail148.py run.
+Each records seven selected input hashes, command, software versions,
+exit code, elapsed time and stdout digest. All exit codes are zero.
+Memory fields describe the largest child peak RSS so far for their
+recorder, rather than an aggregate across overlapping processes.
+
+The updated quick input inventory contains 61 files. The quick run
+completed in 208.421 seconds, with largest child peak RSS 3,178,733,568
+bytes. It reran the earlier sign certificates, strip, height, tail,
+audit, gcd, rank boundary, weights, rotations, profiles and parity
+edges. The deterministic stdout matches the retained or new logs.
+Final manifest and evidence audits were run separately on a fresh
+extraction of the completed ZIP.
+
+The calculation limit is 27,500,000,000 bytes, and Node old space is
+limited to 4096 MiB. Verification stages run sequentially. The full
+rank tables and two full streams were not rerun for v2148c. Their
+v2148a generation receipts and data remain retained through v2148b.
+The original stream comprised 145,276,923,604 bytes and was processed
+in buffers without storing it as a single file.
+
+SOURCE AND DELIVERY
+The input v2148b ZIP has 89 members / 88 manifest rows and SHA-256
+488c2ca319a7535cf389a7188d283cd5c4831f80f0199b22d86539dc1dc82a15.
+Its complete manifest and equality with the standalone PDF were checked.
+The v2147b source archive was not re-obtained in this revision; its
+36 mapped target hashes and retained source metadata were audited.
+
+The v2148c ZIP has 93 members / 92 manifest rows. Relative to v2148b,
+it adds four files and changes nine existing files. No files are removed.
+The English PDF remains 13 pages / 265,696 bytes, SHA-256
+95b5df202d890a329929803192663ea25a598ce0351f87e52ff91b68c0e85c99,
+MD5 98ba234ab77849e18285a9532e66e218. The standalone PDF and the
+ZIP member have identical bytes. No PDF rebuild was needed for v2148c.
+No Japanese PDF is included.
+
+HISTORICAL CORRECTIONS AND PDF COMPARISONS
+v2148a corrected the interior backward-arc count to 25,878 and old
+literals in the rank and singleton displays before delivery.
+v2148b corrected Section 6's odd-n floor loss, replaced 40*n^2 by
+120*n^2, and changed the final constant from 2^21 to 2^23. The theorem
+statements and onset n=720 were maintained. Its height record gave
+464,345 pairs, 699 row minima and the minimum at (22,71).
+The v2148b quick run took 139.698 seconds with peak child RSS
+3,074,973,696 bytes. The current quick log is the v2148c run above.
+
+In v2148b, only page 7 differed from v2148a in extracted text and
+renderings at 108 and 144 dpi; the other 12 pages, bookmarks and URI
+links agreed. The freshly generated v2148b PDF (220,300 bytes) and
+its delivered container (265,696 bytes) agreed in text, rectangles,
+bookmarks, URI links and all pages at both resolutions. The retained
+layout and delivery JSON records refer to those v2148b comparisons.
+v2148c reuses that delivered PDF byte for byte.
+
+PREPARATION NOTE
+An initial command to refresh the quick input inventory used a relative
+path from the wrong working directory and stopped with FileNotFoundError
+before writing any file. The inventory was then regenerated using the
+absolute path. The arithmetic run was unaffected. All 61 inventory
+hashes and the final evidence audit passed.
+
+All computations are author-side. Independent verification and a
+prior-literature investigation of the number-theoretic result remain open.

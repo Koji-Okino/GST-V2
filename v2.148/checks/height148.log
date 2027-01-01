@@ -1,0 +1,2 @@
+PASS height 464345 pairs, 699 rows, minimum at (22, 71) 117699060128104808379/70461371981127221248
+PASS exponential tail from 720 with floor loss > 1/3 and denominator 120*n^2
