@@ -6,5 +6,85 @@
     "full": [["python", "-B", "-X", "utf8", "verify150.py"]],
     "quick": [["python", "-B", "-X", "utf8", "verify150.py", "--quick"]],
     "manifest_check": [["python", "-B", "-X", "utf8", "verify150.py", "--manifest-only"]]
+  },
+  "v2.149": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify149.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify149.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify149.py", "--manifest-only"]]
+  },
+  "v2.148": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify148.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify148.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify148.py", "--manifest-only"]]
+  },
+  "v2.147": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify147.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify147.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify147.py", "--manifest-only"]]
+  },
+  "v2.146": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify146.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify146.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify146.py", "--manifest-only"]]
+  },
+  "v2.145": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify145.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify145.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify145.py", "--manifest-only"]]
+  },
+  "v2.144": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify144.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify144.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify144.py", "--manifest-only"]]
+  },
+  "v2.143": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify143.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify143.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify143.py", "--manifest-only"]]
+  },
+  "v2.142": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify142.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify142.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify142.py", "--manifest-only"]]
+  },
+  "v2.141": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify141.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify141.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify141.py", "--manifest-only"]]
+  },
+  "v2.140": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "-X", "utf8", "verify140.py"]],
+    "quick": [["python", "-B", "-X", "utf8", "verify140.py", "--quick"]],
+    "manifest_check": [["python", "-B", "-X", "utf8", "verify140.py", "--manifest-only"]]
   }
 }
