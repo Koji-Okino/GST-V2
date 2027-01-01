@@ -1,0 +1,11 @@
+window through 128 pairs 13
+window through 256 pairs 80
+window through 384 pairs 210
+window through 512 pairs 396
+window through 640 pairs 600
+window through 768 pairs 869
+window through 896 pairs 1194
+window through 1024 pairs 1575
+window totals: 1575 410 1165 first [383, 8349] last single degree 1000
+longest window interval: (115103, 1023, 342, 1433, 116536)
+critical-ray cases: 24

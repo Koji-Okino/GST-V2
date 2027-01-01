@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "critical144.py",
+    "--write"
+  ],
+  "exit_code": 0,
+  "elapsed": 255.694,
+  "max_child_rss_so_far_bytes": 63856640,
+  "stdout_sha256": "71499ff6c2dceb4f0fa72b3af7951682f00b8e4a1a9924909ea2eed1a66cb1a4",
+  "python": "3.12.16",
+  "inputs": {
+    "critical144.py": "7ca273feade576f9a017b71ce9164c86f6faf62d5fbfa182ed6dc8b924baf1ee",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+  }
+}

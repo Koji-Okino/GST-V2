@@ -1,0 +1,44 @@
+GST v2.144 / v2144b packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003361
+
+The source ZIP and standalone PDF match the supplied v2144a hashes.
+The source archive has 79 files and passes its 78-entry manifest.
+The new mathematical text is the Section 4 continuity paragraph and C2
+triangle inequality in both proof languages. Statements, results, data,
+computational programs and the PDF builder are unchanged. Review and
+execution-scope documentation are updated for v2144b.
+
+The revised English PDF has 10 pages. All rendered pages were inspected.
+The saved standalone PDF was read back, then compared against the typeset
+PDF. All ten page texts, rendered pixels and link targets match.
+The exact saved standalone PDF is embedded in the archive. See
+checks/pdf_layout144.json and checks/pdf_delivery144.json.
+
+A staged ZIP was extracted into a fresh directory and tested by
+python -B -X utf8 verify144.py --quick. Exit code: 0.
+Outer elapsed time: 88.120 seconds.
+Largest child peak RSS: 1,655,988,224 bytes.
+The driver's elapsed time is in checks/quick144.log. The exact tested
+inventory and archive/manifest hashes are in checks/stage_inventory144.json.
+The full verification driver and large-stage regeneration were not run
+for this expository revision. This quick run does not close the supplied
+review's OPEN items or establish independent external verification.
+
+After the tested stage, only these four files were added:
+  checks/quick144.log
+  checks/quick144.json
+  checks/stage_inventory144.json
+  PACKAGING144.txt
+SHA256SUMS.txt was regenerated. No source, data, proof or PDF was changed
+after the staged quick test. The historical v2144a records remain under
+checks/v2144a/ and describe that earlier draft only.
+
+The final ZIP passes CRC, its complete inventory and embedded-PDF equality.
+It has 86 files and 85 manifest rows. A quick rerun of this final ZIP is not
+claimed; the enclosed quick log identifies the exact staged ZIP it tested.
+The final saved ZIP is read back and checked before handoff.
+
+No Japanese PDF or expanded logical stream is included. Both deliverables
+are below 400 MB. Review this revision in V2\v2.144\work\02\.
+Final copying to both author directories awaits final designation.
+The author performs the Zenodo upload.

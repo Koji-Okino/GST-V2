@@ -1,0 +1,8 @@
+Arcs, profiles, bins, positive, zero, profile entries: 49283 881 306343128 299129163 7213965 5476296
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 223,
+  distinctInteriorWeights223: 219,
+  interiorArcs223: 24090
+}

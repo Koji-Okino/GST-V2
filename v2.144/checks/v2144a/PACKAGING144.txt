@@ -1,0 +1,28 @@
+GST v2.144 / v2144a packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003361
+
+The ten computation stages were generated individually. They are not claimed
+as one serial execution of the full verification driver. The staged ZIP was
+extracted into a fresh directory and tested with verify144.py --quick.
+The quick log, receipt and exact stage inventory are included under checks/.
+Outer elapsed time: 88.353 seconds. Exit code: 0.
+The driver reports its own elapsed time in quick144.log; it excludes part
+of the outer process startup/teardown and may differ slightly.
+
+After the tested stage, only these files were added:
+  checks/quick144.log
+  checks/quick144.json
+  checks/stage_inventory144.json
+  PACKAGING144.txt
+SHA256SUMS.txt was regenerated. No computational source, data, proof or PDF
+was changed. The final ZIP passes CRC and complete inventory checks and is
+read back after delivery. No final-archive quick rerun is claimed.
+
+The embedded English PDF is the exact saved standalone PDF. The delivery
+comparison with the typeset PDF is in checks/pdf_delivery144.json: all ten
+page texts, rendered pixels and link targets agree. Delivery provenance
+metadata accounts for the byte difference from the typeset PDF.
+
+No Japanese PDF or expanded logical stream is included. The final ZIP and
+standalone PDF are each below 400 MB. Placement and review instructions are
+in REVIEW144.md. Final copying to both author directories awaits designation.

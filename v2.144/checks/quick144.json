@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify144.py",
+    "--quick"
+  ],
+  "stage_archive_sha256": "9a781de1c6acc3a4ec47f526ad9af1843309cb4c6fbb500a1fd006b379f29e57",
+  "stage_manifest_sha256": "9e9d9cedaaac125fa4837298fe353c691fcd16df42950147251d6f434b659a5b",
+  "exit_code": 0,
+  "outer_elapsed_seconds": 88.12,
+  "largest_child_peak_rss_bytes": 1655988224,
+  "stdout_sha256": "1e90ab4d51dd475c127812a28bb2e0750a777a55e53bb272e307960ecec2f6ec",
+  "python": "3.12.16",
+  "node": "v24.22.3"
+}

@@ -1,0 +1,64 @@
+{
+  "endpoint_audit": {
+    "pairs": 231,
+    "exact_endpoint_derivatives_sha256": "09283c44c0058e15befbbfe613e583a1417568fc5e50d1d2063b46c84a79f8ea"
+  },
+  "v_root_bracket": [
+    "1771592491/10000000000",
+    "442898123/2500000000"
+  ],
+  "kappa_bracket": [
+    "1400087287/1000000000",
+    "175010911/125000000"
+  ],
+  "first_positive_tail": [
+    273,
+    92
+  ],
+  "last_negative_tail": [
+    1000,
+    334
+  ],
+  "all_positive_tails_from": 1001,
+  "expansion_rows": [
+    [
+      -2,
+      "-27/2",
+      "351/4",
+      "-337/24",
+      "-81",
+      "25029/4",
+      "-103/108"
+    ],
+    [
+      0,
+      "-15/2",
+      "117/4",
+      "-67/8",
+      "-45",
+      "8397/4",
+      "-311/300"
+    ],
+    [
+      3,
+      "3/2",
+      "-9/4",
+      "1/8",
+      "9",
+      "-81/4",
+      "1/4"
+    ],
+    [
+      7,
+      "27/2",
+      "243/4",
+      "275/24",
+      "81",
+      "19359/4",
+      "-239/324"
+    ]
+  ],
+  "F_limit_first_derivative": "-1/6",
+  "F_limit_second_derivative": "-1/18",
+  "onset_of_all_double_reversals": "not established"
+}

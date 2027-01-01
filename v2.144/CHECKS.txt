@@ -1,0 +1,67 @@
+GST v2.144 / v2144b computation checks
+2026-12-10 / DOI 10.5281/zenodo.25003361
+
+TEN GENERATION STAGES (inherited unchanged from v2144a)
+Stage              elapsed seconds   child peak RSS so far (bytes)
+analytic144                 0.138                         11,272,192
+critical144               255.694                         63,856,640
+recheck144                 51.023                         12,648,448
+boundary144                27.762                         36,446,208
+ray94                     540.706                      1,238,847,488
+pool223                    50.730                      2,953,416,704
+weights223                  6.089                      2,953,416,704
+rotation144                 5.442                      2,953,416,704
+expanded223               279.658                      3,332,505,600
+decode223                 175.270                      3,332,505,600
+
+All ten stages exited with code 0. Generation used Python 3.12.16 and
+Node.js v24.22.3 on Linux. Receipts bind selected input hashes and stdout.
+The RSS field is the largest child peak observed by that recorder so far;
+it is not a per-stage incremental value or a simultaneous aggregate peak.
+Generation pipelines overlapped. There is no claimed serial full-driver
+elapsed time. Every child ran within the 27,500,000,000-byte limit.
+
+MAIN RESULTS
+Selected interval: 1,575 pairs; 410 single; 1,165 double reversals.
+Additional critical rays: 24 cases, including five window duplicates.
+Original-formula recheck: 1,594 distinct pairs; 8,730 values; all signs match.
+Endpoint coefficient audit: 231 exact small-degree comparisons.
+First selected double: j=273,x=92, change blocks 383 and 8349.
+Last selected single through 1024: j=1000,x=334, change block 1377.
+Longest selected interval: 115103 blocks at j=1023,x=342.
+Degree 3000 example: changes 4201 and 1000750; interval 996549.
+Positive-tail cutoff 1001 is exact; sufficient double-reversal cutoff open.
+
+CONTINUATION
+K(94)=3403; 23,793 signed fractions; no disagreement.
+Four Newton tables: 723,604 entries; positive 604,200; zero 119,404; negative 0.
+223 arms; every pool shortest 112; 49,283 arcs; 881 profiles.
+5,476,296 profile entries; 10,990,109 rotation pairs.
+Both streams: 306,343,128 data lines; 120,653,379,891 bytes.
+Full SHA-256 and all 25 contiguous parts agree.
+
+EXPLORATION AND SCOPE
+An exploratory run with smaller critical-ray positions was interrupted.
+Some trial choices did not have a negative sample at m=3j (including
+c=5,x=41 and c=8,x=41 or 101). They are not included as certified cases.
+The final additional ray grid uses x=301,501,701,1001 and c=1,2,3,4,5,8.
+Every selected interval pair through 1024 is included without filtering.
+The failed exploratory sign condition does not refute an eventual theorem.
+
+The ten generation records are not a single end-to-end verification run.
+The full verification driver has not been executed end to end. A staged
+archive extraction is tested in quick mode; see checks/quick144.log,
+checks/quick144.json and checks/stage_inventory144.json. These are added
+after the tested stage, and the final manifest is regenerated. Final
+packaging and readback checks are described in PACKAGING144.txt.
+
+The draft inherits definitions and the analytic uniform C2 estimate.
+Finite exact checks do not establish that analytic estimate. The separate
+binomial-convolution implementation shares the catalogue and mathematical
+definition. It is author-side corroboration, not independent verification.
+External independent verification remains open. The supplied v2144a
+author-side review requested a continuity clarification; v2144b adds it
+in Section 4 of both proofs. Its acceptance remains for the reviewer.
+See REVISION144.md. No large generation stage was rerun for this
+expository revision; the quick run is newly recorded on its staged archive.
+Historical v2144a PDF/quick records are under checks/v2144a/.

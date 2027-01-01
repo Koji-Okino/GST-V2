@@ -1,0 +1,202 @@
+{
+  "source_version": "v2.143 v2143b",
+  "source_doi": "10.5281/zenodo.25003345",
+  "source_archive_sha256": "7dc9e1a402bb70ee4c7da06cd2ca0381d7364bdb8ae0de50841ddb904d47c6c9",
+  "source_manifest_entries_verified": 86,
+  "mathematical_inputs": [
+    "v2.143 Lemma 1: uniform C2 comparison extensions, including endpoints",
+    "v2.141: regional code catalogue and its polynomial definition",
+    "v2.139: shortest-restart normalization",
+    "v2.37 and subsequent versions: shortest odd-arm chains and timing formulas"
+  ],
+  "new_programs": [
+    "critical144.py",
+    "recheck144.py",
+    "analytic144.py",
+    "evidence144.py"
+  ],
+  "files": [
+    {
+      "path": "RANK94.md",
+      "sha256": "dfd7c4d28efb39671ce8a85aa33a666432f7070ead94c7b52b3f60f5bbdd0c2b",
+      "source_path": "RANK93.md",
+      "source_sha256": "90f3c3b452619cf3b0f1fea4d2e0a91fb1c4ea82366aa03c8d7eee2cd730c5c6",
+      "status": "adapted"
+    },
+    {
+      "path": "TIMING223.md",
+      "sha256": "24270503c67d8129b179b487c84d0a4cf1df26cd9bf39489f2f2274a15addc17",
+      "source_path": "TIMING221.md",
+      "source_sha256": "4bfe4134abcc145dd0b498683b19f3b0e5416d77c572ea0ed3dcf5dde1143d03",
+      "status": "adapted"
+    },
+    {
+      "path": "boundary144.py",
+      "sha256": "57308fd96c5f7a75f016a01d5d5e419ad6963fe816c0fb49f696145624f5eb26",
+      "source_path": "boundary143.py",
+      "source_sha256": "408e6a28dea9c978fcc7fe4531aad18097c69fd78e1d8d824acfeacb74e20fe2",
+      "status": "adapted"
+    },
+    {
+      "path": "budget.py",
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+      "source_path": "budget.py",
+      "source_sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+      "status": "unchanged"
+    },
+    {
+      "path": "build_pdf.py",
+      "sha256": "15bd20c3fca62e466c907b043d14519404fe4ed0fd0e287f70b5df3dd8986cbc",
+      "source_path": "build_pdf.py",
+      "source_sha256": "38689fd582febcce5eff16de3808e992e90e442084357b5c3e185b3ff077ba48",
+      "status": "adapted"
+    },
+    {
+      "path": "continuation/direct_rows.py",
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+      "source_path": "continuation/direct_rows.py",
+      "source_sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+      "status": "unchanged"
+    },
+    {
+      "path": "continuation/exact_rows.py",
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+      "source_path": "continuation/exact_rows.py",
+      "source_sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+      "status": "unchanged"
+    },
+    {
+      "path": "continuation/pc_limit.py",
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+      "source_path": "continuation/pc_limit.py",
+      "source_sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+      "status": "unchanged"
+    },
+    {
+      "path": "continuation/rank56.py",
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+      "source_path": "continuation/rank56.py",
+      "source_sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+      "status": "unchanged"
+    },
+    {
+      "path": "continuation/timing.mjs",
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+      "source_path": "continuation/timing.mjs",
+      "source_sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+      "status": "unchanged"
+    },
+    {
+      "path": "data/catalog141.json",
+      "sha256": "b660a1a9b663c9db5bf95ce2ad303acac42c9cb3b0d8e680a91ccc3e88cd1f51",
+      "source_path": "data/catalog141.json",
+      "source_sha256": "b660a1a9b663c9db5bf95ce2ad303acac42c9cb3b0d8e680a91ccc3e88cd1f51",
+      "status": "unchanged"
+    },
+    {
+      "path": "decode223.py",
+      "sha256": "6910f936398e99b4cb64dcfa4d60bf2e2e1b0c38f122005565d23c28b4550313",
+      "source_path": "decode221.py",
+      "source_sha256": "b320440102d8ff53a430ce1b31a328854496a3f796826ad68114c9278afb0b4b",
+      "status": "adapted"
+    },
+    {
+      "path": "expanded223.mjs",
+      "sha256": "d8f7ffc4b2bce99f862ab4493a80d575a0c25a5f4a2616999271fcc3e78f88ee",
+      "source_path": "expanded221.mjs",
+      "source_sha256": "09b713fd3db9fad4eb2e55250958905441a27fafc95f506004797af207f4e6b4",
+      "status": "adapted"
+    },
+    {
+      "path": "inherited/PROOF138_en.md",
+      "sha256": "1d2ac41e3c2c35dea579dfee6937485f4814f0ceb647192c38ab169bfa955e29",
+      "source_path": "inherited/PROOF138_en.md",
+      "source_sha256": "1d2ac41e3c2c35dea579dfee6937485f4814f0ceb647192c38ab169bfa955e29",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/PROOF139_en.md",
+      "sha256": "2c097e0077b49cb6b4e5f9634524efd4203ed6d23ea234f1a27f0f875ec2aeb9",
+      "source_path": "inherited/PROOF139_en.md",
+      "source_sha256": "2c097e0077b49cb6b4e5f9634524efd4203ed6d23ea234f1a27f0f875ec2aeb9",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/PROOF140_en.md",
+      "sha256": "e2927cfbd59103a20ad4b3b491acf85efeafefe28c267403f2779f317309a305",
+      "source_path": "inherited/PROOF140_en.md",
+      "source_sha256": "e2927cfbd59103a20ad4b3b491acf85efeafefe28c267403f2779f317309a305",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/PROOF141_en.md",
+      "sha256": "1500a26a077fc0b13c5e2a6c94ecf56822e25bbbc9a13710e3df2ee23238a05d",
+      "source_path": "inherited/PROOF141_en.md",
+      "source_sha256": "1500a26a077fc0b13c5e2a6c94ecf56822e25bbbc9a13710e3df2ee23238a05d",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/PROOF142_en.md",
+      "sha256": "61c995e2006a850249e05f6ed1fc016d30a9842cc4a8c12860526f4c3f514d9a",
+      "source_path": "inherited/PROOF142_en.md",
+      "source_sha256": "61c995e2006a850249e05f6ed1fc016d30a9842cc4a8c12860526f4c3f514d9a",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/PROOF143_en.md",
+      "sha256": "9136e6c07cee8ccff2c8f0b7aa4c78173126abd56ec3e4e1859204e166030859",
+      "source_path": "PROOF_en.md",
+      "source_sha256": "9136e6c07cee8ccff2c8f0b7aa4c78173126abd56ec3e4e1859204e166030859",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/raw136.py",
+      "sha256": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a",
+      "source_path": "inherited/raw136.py",
+      "source_sha256": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a",
+      "status": "unchanged"
+    },
+    {
+      "path": "inherited/tickets133.py",
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc",
+      "source_path": "inherited/tickets133.py",
+      "source_sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc",
+      "status": "unchanged"
+    },
+    {
+      "path": "pool223.mjs",
+      "sha256": "68a33f90a682ca27cbe68280d2b811b6e52f77ae7422e57cbb02cc7044db2e40",
+      "source_path": "pool221.mjs",
+      "source_sha256": "bd523e1396c86370be9c79f8d37b163cfe820e874a4fa404bde5692aaaba127b",
+      "status": "adapted"
+    },
+    {
+      "path": "ray94.mjs",
+      "sha256": "89e96b054761a1c78ee774b9ddaa6f5f5b69a47c6007347a79a3d929cb8e6856",
+      "source_path": "ray93.mjs",
+      "source_sha256": "92192c257bcae7a59c101922e149e1271a682c91c5f2365be9d7069a1bd3130f",
+      "status": "adapted"
+    },
+    {
+      "path": "rotation144.py",
+      "sha256": "844cd1b9a8256a75f506577c3e65e1496018ef836d621064775eda11c0912bf5",
+      "source_path": "rotation143.py",
+      "source_sha256": "e77db8b161fe440473cb799e77ca0f73bfd5b6ead30a4e7a29ca4055caac2ea7",
+      "status": "adapted"
+    },
+    {
+      "path": "verify144.py",
+      "sha256": "f9cb1731c6bd6fca666a745d91c60137bb1e1afca50074fe22c9034a1a8ce2d3",
+      "source_path": "verify143.py",
+      "source_sha256": "27ac923de139b64cd2bf378f37472dbbdfe1d829def6ffae5cc4a35bdf8e27fa",
+      "status": "adapted"
+    },
+    {
+      "path": "weights223.py",
+      "sha256": "4c9add5eec3511b8c747cdfc57ab7673fba307cf46c5551811b5852efb2fbc8f",
+      "source_path": "weights221.py",
+      "source_sha256": "a4733923672d190bb02e7f75ac1056baffdd656df62f84929ce490ce56f3e37d",
+      "status": "adapted"
+    }
+  ]
+}

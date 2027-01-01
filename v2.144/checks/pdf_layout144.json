@@ -1,0 +1,63 @@
+{
+  "pages": 10,
+  "size_bytes": 194089,
+  "sha256": "02a65e3e2dbb0225dea567e94f10ba2cb95da30cbc1b605489af510e4a68390f",
+  "page_text_lengths": [
+    1935,
+    1874,
+    1432,
+    2678,
+    1654,
+    2150,
+    2531,
+    1378,
+    2356,
+    2968
+  ],
+  "links": [
+    "https://orcid.org/0009-0003-9273-9813",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003345",
+    "https://doi.org/10.5281/zenodo.25003345",
+    "https://doi.org/10.5281/zenodo.24975451",
+    "https://doi.org/10.5281/zenodo.24975370",
+    "https://doi.org/10.5281/zenodo.24575476",
+    "https://doi.org/10.5281/zenodo.25003361"
+  ],
+  "prior_pdf_page_text_equal": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "prior_pdf_page_text_equal_after_whitespace_and_line_hyphen_normalization": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "prior_pdf_note": "Only page 4 content changes; page 5 differs only in the line hyphenation of unbounded.",
+  "typesetting_log": "Output written on paper.pdf (10 pages, 194089 bytes).\n",
+  "visual_review": "All ten rendered pages inspected; no clipping or overlap observed. The revised Section 4 fits on page 4. All fonts are embedded."
+}

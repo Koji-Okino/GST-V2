@@ -1,0 +1,7 @@
+original-formula pairs 256 evaluations 1158
+original-formula pairs 512 evaluations 2528
+original-formula pairs 768 evaluations 3972
+original-formula pairs 1024 evaluations 5436
+original-formula pairs 1280 evaluations 6908
+original-formula pairs 1536 evaluations 8394
+{'pairs': 1594, 'evaluations': 8730, 'values_sha256': '1909c5d2ad58f649be97faeb2e5b4f37fb3191c9f18a93de0e299833a91841b8', 'all_signs_match': True}

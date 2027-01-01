@@ -1,0 +1,45 @@
+{
+  "typeset_bytes": 192482,
+  "typeset_sha256": "d72161ee5cfce9dfbb0c1d787d5b3a8b1cba2a9c5496b876374076ac33b1c256",
+  "delivered_bytes": 234761,
+  "delivered_sha256": "84e3736f33d86abe5765edfdb9ca41ab0bf7919327324a573dcb14a5a0e9db26",
+  "delivered_md5": "f9ac13f790d3118bf3c1c6e67793b37d",
+  "pages": 10,
+  "page_text_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_pixels_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_link_targets_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "note": "Delivery adds provenance metadata. The embedded PDF is the exact delivered standalone file."
+}

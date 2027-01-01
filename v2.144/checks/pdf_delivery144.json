@@ -1,0 +1,45 @@
+{
+  "typeset_bytes": 194089,
+  "typeset_sha256": "02a65e3e2dbb0225dea567e94f10ba2cb95da30cbc1b605489af510e4a68390f",
+  "delivered_bytes": 236382,
+  "delivered_sha256": "a8d7bfeb2e18aff52125a59fbb0a74f6592e05347f2a6e74678b45015b6a5da3",
+  "delivered_md5": "39044d559da044ed13b61bb589e9a059",
+  "pages": 10,
+  "page_text_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_pixels_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_link_targets_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "note": "Saved delivery adds provenance metadata. The saved PDF was read back; its texts, rendered pages and link targets match the typeset PDF. This exact read-back PDF is embedded in the ZIP."
+}
