@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "lattice150.py",
+    "--write"
+  ],
+  "inputs": {
+    "lattice150.py": "c7a40ae0967f2936fdae25448c68a2d1d56cad6f439e966a7eda85696083288d",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+    "coeff150.py": "013c135780b9147ecce7698a627e157a4023f95ace21da12f10a95ad3f271086",
+    "coeff149.py": "f01100a1167abe6974bcfb80e6a4431ae99d6cf9e90fb85b44399c7aece28f2c"
+  },
+  "exit_code": 0,
+  "elapsed": 4.986,
+  "max_child_rss_so_far_bytes": 16117760,
+  "stdout_sha256": "3048447ee55094e5f79603725ec01804139bed42ffe533e2322bc5cd04886180",
+  "python": "3.12.16",
+  "node": "v24.22.3"
+}

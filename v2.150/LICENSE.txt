@@ -1,0 +1,12 @@
+Copyright (c) 2026 Koji Okino
+
+This distribution is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution: Okino, Koji (SD Lab LLC), Generative Structural Theory v2.150,
+DOI 10.5281/zenodo.25003650.
+
+Cited third-party works are identified by bibliographic references and are
+not included as full-text copies in this distribution.

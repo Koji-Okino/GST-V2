@@ -1,0 +1,3 @@
+PASS cyclic relabelling for 235 starts and 54755 arcs: 12867425 pairs
+PASS pool reader on eight starts including 233 and 234, with a duplicate arc
+PASS three multi-arc wraparound queries

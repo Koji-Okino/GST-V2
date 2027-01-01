@@ -1,0 +1,164 @@
+{
+  "auditor_sha256": "3b1812fe614c150a43bdff08fe627335a369d2ce6b52bc50285e47ee79d2df76",
+  "generated": {
+    "bytes": 229656,
+    "sha256": "8969e39fee59c293f1938d1c0be649fcb556d39577ea04473dcd74687dda35b7",
+    "md5": "532770fb5c334f3f313f7d5865b6a77b"
+  },
+  "delivered": {
+    "bytes": 273040,
+    "sha256": "720ea781df17b8a70d527edfcadcb7eaba83f4cff9b383fc9aa7d46891bde902",
+    "md5": "da437e939bd74be98875f492081c4dc6"
+  },
+  "pages": 12,
+  "text_equal": true,
+  "geometry_equal": true,
+  "bookmarks_equal": true,
+  "links_equal": true,
+  "render_checks": [
+    {
+      "page": 1,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "bf9bf075205b57ebb35f494626362826bba25fc761880c97dd09cf84fec113bb"
+    },
+    {
+      "page": 2,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "3fbdb40142e83e71ecd0b4df313c8b747dcb80ea0b373c509e874d99221d3b42"
+    },
+    {
+      "page": 3,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "fcc8e92b5cf399fc40b7fdcf2f3b355bbc731645853be0f0361147121e233b95"
+    },
+    {
+      "page": 4,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "2df39c7fdf6c9b62c4d6af0d9aa033714ca54610cafb31aa9137615c45b34a2e"
+    },
+    {
+      "page": 5,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "eed4f725cba0e562045d2e3335cb0c213a91cb9a78b2a53f3209c292e621c46e"
+    },
+    {
+      "page": 6,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "5039c0cd26635ffd29118f2698686528f17adc6680d5b2ed66fa7c6dd7b13dfb"
+    },
+    {
+      "page": 7,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "b6fbca69b6e5bf2126f23e35a2813ba8d252242cfaae1df97853e24b77ebc60a"
+    },
+    {
+      "page": 8,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "365f3b43c215452368d35bb143e9240c0ed7514201a390f7dc1f63c939538ef0"
+    },
+    {
+      "page": 9,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "50923a5ac9629781e429cf9600bbe26f91612f7895576a040202ca34389326d7"
+    },
+    {
+      "page": 10,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "c3074389b527bf17fa2119770b365b8382f261d0acca567e32c90737078da438"
+    },
+    {
+      "page": 11,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "cf04f85f1addd00982b6e3e6b5895c629628a2cc719c4a6db199a9e9ad545e4f"
+    },
+    {
+      "page": 12,
+      "dpi": 108,
+      "equal": true,
+      "pixels_sha256": "1b2f2d92e91323cc27595947ebe49bc730c4ac6c73e7aa4f050cecfe2b5bdef3"
+    },
+    {
+      "page": 1,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "5a2f505b9dfa954c0fd09e68dd74a1acece993f24a055db6469cc67f37f545fc"
+    },
+    {
+      "page": 2,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "652ef89f9e776a9ca27cd89db14e1beff380925efa0b625184cd5947ac4187ff"
+    },
+    {
+      "page": 3,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "51cb58e6775f411253db820f950399ea64d2ce7391aa501b390bdd81649a4733"
+    },
+    {
+      "page": 4,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "559f1ea3d21d2aba50394251215aaabc59cc7221aaf33868c220c3756c537e21"
+    },
+    {
+      "page": 5,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "980226d97fd3cbabe4691b4be09e351930d21473c3cf038c28bff812667658e7"
+    },
+    {
+      "page": 6,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "528ff1c113c4186337e54f247583f7b7f956f7b750a0638534aebcdebe2f007b"
+    },
+    {
+      "page": 7,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "d3ad1bfe0976a38ff9b4e28aa3ce348ee296ab87b3c42a17c2ddc4040b917a59"
+    },
+    {
+      "page": 8,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "dcb184fe06d2753645c46ee57474e47c28364f01000f0287eacbe75739a4cd6e"
+    },
+    {
+      "page": 9,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "2aa4fea51a0f2ecf260109590514041bf11f01a4a9523128d9ee1da12beb6afb"
+    },
+    {
+      "page": 10,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "0a95b7be4827f34414d3d90f1b2e9f0a547c3ec15963df1c921f2200a34e9779"
+    },
+    {
+      "page": 11,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "1ceb99b87109faf37151bdffa343c9a59d01664db3006e6b5f550b5e413783b5"
+    },
+    {
+      "page": 12,
+      "dpi": 144,
+      "equal": true,
+      "pixels_sha256": "08711eda5d3c588095e2318daddec1a327a2f098ad3db4877888b43ba92e8a95"
+    }
+  ]
+}

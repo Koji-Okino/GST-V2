@@ -1,0 +1,58 @@
+{
+  "revision": "v2150b",
+  "predecessor": "v2150a",
+  "predecessor_zip_sha256": "b96b363a8a25551f0ec70aa95d60dcbe57eefb365876c7709ddd3beb3c05e242",
+  "predecessor_members": 82,
+  "final_members": 89,
+  "final_manifest_rows": 88,
+  "changed_original_files_excluding_manifest": [
+    {
+      "path": "CHECKS.txt",
+      "before_sha256": "350e6dd39be9371dbb79308056cfac47a4d0572c4c39291994c0a6718e5daec7",
+      "after_sha256": "3b756d832346b65ed9b3a2f6b9162db604aa5e96764d09557e2711aa82254780"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "7a1d57e81200eabb5b9d27f2e04b2f70cf750268bd323456ef880e351b2d2bda",
+      "after_sha256": "9b4a8110d6d018b0a97c951a3edaebd3a5800d9797a8d65b83ddf55f3938d71b"
+    },
+    {
+      "path": "REVIEW150.md",
+      "before_sha256": "eeaea67f1e208a2e764435c7662e5ff915d08fecc5d6ffbe2580375ab8b6395d",
+      "after_sha256": "6817ee3f6856dc941eebd29f4b1a3d456c4f5866c7d895b089106f890e9aec0c"
+    },
+    {
+      "path": "SOURCE150.json",
+      "before_sha256": "c5b947034c91c9ad3beed352162d41d0884aacb2f34298d0416966b1ef5637d2",
+      "after_sha256": "d7023e5498461d086036b46b3e88643944a0f508277126ebd7c45d0399369f83"
+    },
+    {
+      "path": "capture150.py",
+      "before_sha256": "ff65548adb90cf21249bce333c8c4507d82bb70f986d9b209cc72201dfc13ec8",
+      "after_sha256": "25063cb691b86ac2cc01a7c90dafc339485c1ee27fddcc07a559a84bfa3482ff"
+    },
+    {
+      "path": "checks/quick_inputs.txt",
+      "before_sha256": "c63cf3eefa76fd2dc62584ab3480570b83fd78bab740bbca2bde59070e17ad6b",
+      "after_sha256": "af60a564ae6799d0bc5235a4451592da3ec75fa4478302d20db0f44b015ffc47"
+    }
+  ],
+  "manifest_regenerated": true,
+  "added_files": [
+    "REVISION150.md",
+    "checks/recorder150_v2150b.json",
+    "checks/recorder150_v2150b.log",
+    "checks/revision150_v2150b.json",
+    "checks/v2150a_quick_inputs.txt",
+    "checks/verify150_v2150b.json",
+    "checks/verify150_v2150b.log"
+  ],
+  "removed_files": [],
+  "unchanged_original_files": 75,
+  "english_pdf_sha256": "720ea781df17b8a70d527edfcadcb7eaba83f4cff9b383fc9aa7d46891bde902",
+  "all_mathematical_sources_and_data_unchanged": true,
+  "verification_programs_unchanged": true,
+  "prior_generation_receipts_unchanged": true,
+  "large_stages_rerun_for_revision": false,
+  "verification_scope": "Drafting-side correction check; not independent verification."
+}

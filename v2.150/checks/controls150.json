@@ -1,0 +1,57 @@
+{
+  "scope": "Saved-data and manifest corruption detection; not mutation coverage of every mathematical assertion",
+  "cases": [
+    {
+      "name": "period150",
+      "change": "periods increased by one",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "f38055919cf8d4fd1ea9db1fad9b9ebbfa2c35d6a4b6d7eb8f8a19c6a20dbdb1"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "2675dfdd52f75f8972cc4297b2543660fbf4c1d7468eb29865af3145e31305e1"
+      },
+      "detected": true
+    },
+    {
+      "name": "lattice150",
+      "change": "exponent_vectors increased by one",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "3048447ee55094e5f79603725ec01804139bed42ffe533e2322bc5cd04886180"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "eab281d83724a7e6eb97cc3a22551ea968608ec5d1cde0a41cac130547ad3db3"
+      },
+      "detected": true
+    },
+    {
+      "name": "boundary150",
+      "change": "candidate_rank increased by one",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "2ffa8ab68e7c90aa35b7d7ec4f2bf30db5d061cd906cdce6dad8ffbd8435a27c"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "0d49de5fba460b11a7e41ce56fb22c772df14b0d3ee4d1be14768aa2d0f9fad8"
+      },
+      "detected": true
+    },
+    {
+      "name": "manifest",
+      "change": "file changed after manifest creation",
+      "baseline": {
+        "exit_code": 0,
+        "stdout_sha256": "4e7ee7526c12a823ef535ecdb4c0a52cbe168a8a1514235c508edfd08fa577ba"
+      },
+      "altered": {
+        "exit_code": 1,
+        "stdout_sha256": "107ab444e702c893909e385df372dc9c89b8924e56ea96ed7e9f8897f9bc5a33"
+      },
+      "detected": true
+    }
+  ]
+}

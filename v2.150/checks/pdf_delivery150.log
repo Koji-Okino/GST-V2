@@ -1,0 +1,19 @@
+PASS PDF text, geometry, bookmarks, links and 24 renders
+{
+  "auditor_sha256": "3b1812fe614c150a43bdff08fe627335a369d2ce6b52bc50285e47ee79d2df76",
+  "generated": {
+    "bytes": 229656,
+    "sha256": "8969e39fee59c293f1938d1c0be649fcb556d39577ea04473dcd74687dda35b7",
+    "md5": "532770fb5c334f3f313f7d5865b6a77b"
+  },
+  "delivered": {
+    "bytes": 273040,
+    "sha256": "720ea781df17b8a70d527edfcadcb7eaba83f4cff9b383fc9aa7d46891bde902",
+    "md5": "da437e939bd74be98875f492081c4dc6"
+  },
+  "pages": 12,
+  "text_equal": true,
+  "geometry_equal": true,
+  "bookmarks_equal": true,
+  "links_equal": true
+}

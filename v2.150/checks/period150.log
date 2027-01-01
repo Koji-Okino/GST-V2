@@ -1,0 +1,2 @@
+PASS periods, valuation oracle and exceptional losses {"exceptional_families": 1152, "large_exponent_windows": 20, "periods": 11520, "proper_divisor_failures": 10536, "window_values": 76405}
+digest 48bb4436fbcda6e3ae41f7ff915796bc70045972e0d8f91775d0520dac19bad7

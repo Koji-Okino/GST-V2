@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "elapsed_wall": 124.944,
+  "max_child_rss_bytes": 3076644864,
+  "inputs_sha256": "c63cf3eefa76fd2dc62584ab3480570b83fd78bab740bbca2bde59070e17ad6b",
+  "stdout_sha256": "69511025c3f06fd093256a8368f7419b6ebb64d1e2707d54ca27e8b4c3af2ed2",
+  "programs": 8,
+  "large_stages_rerun_in_this_quick_check": false
+}

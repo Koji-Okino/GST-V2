@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "elapsed_wall": 128.001,
+  "max_child_rss_bytes": 3135533056,
+  "inputs_sha256": "af60a564ae6799d0bc5235a4451592da3ec75fa4478302d20db0f44b015ffc47",
+  "stdout_sha256": "d827961d740285a4d0fbce3f3d304f886e88201254359bd1fbb37269df908dac",
+  "manifest_at_run_sha256": "d4bd96b5ca32a71eb6f21b99c4a900d105acf5d07e5713c138eda84dc554e8db",
+  "manifest_rows_at_run": 84,
+  "programs": 8,
+  "large_stages_rerun_in_this_quick_check": false,
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "inputs_unchanged": true
+}

@@ -1,0 +1,5826 @@
+{
+  "cases": 116,
+  "exponent_vectors": 171636,
+  "digest": "5049ebb638f0f6154019410e15a6ba182980c8e21549573f63d341a803de1c23",
+  "rows": [
+    {
+      "bases": [
+        1
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 3,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 3,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 9
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 9
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 5,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 5,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 7,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 7
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 7,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 7
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 3,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 3,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 5,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 5,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 7,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 7
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 7,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 7
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        3
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        3
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 3,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 3,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 9
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 9
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 5,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 5,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 1,
+      "exponent_vectors": 7,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 7
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 7,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 7
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 1,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        5
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        5
+      ],
+      "valuations": [
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 81,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 27
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        3
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        6
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 81,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 27
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        4
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        12
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 81,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 3,
+      "distinct_products": 27
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 125
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        1
+      ],
+      "kernel": 5,
+      "distinct_products": 125
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        6
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        30
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        1,
+        2
+      ],
+      "kernel": 9,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 81,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        1,
+        2
+      ],
+      "kernel": 27,
+      "distinct_products": 3
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        3,
+        6
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        3,
+        18
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 3,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 9,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 9
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 3,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 81,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 81
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        1,
+        2
+      ],
+      "kernel": 25,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 25,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        1,
+        2
+      ],
+      "kernel": 25,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        1,
+        2
+      ],
+      "kernel": 125,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        1,
+        2
+      ],
+      "kernel": 125,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 2,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 49,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 49
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 2,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        5,
+        10
+      ],
+      "p": 7,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        5,
+        50
+      ],
+      "valuations": [
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        2,
+        4
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        1,
+        2,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 125
+    },
+    {
+      "bases": [
+        1,
+        2,
+        4
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        1,
+        2,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 125
+    },
+    {
+      "bases": [
+        1,
+        2,
+        4
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        1,
+        2,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 15625
+    },
+    {
+      "bases": [
+        1,
+        2,
+        4
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        1,
+        2,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 15625
+    },
+    {
+      "bases": [
+        1,
+        2,
+        4
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        1,
+        2,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        1,
+        2,
+        4
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 5,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        1,
+        2,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        1,
+        10,
+        1650
+      ],
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "kernel": 25,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        1,
+        10,
+        1650
+      ],
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "kernel": 25,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        1,
+        10,
+        1650
+      ],
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "kernel": 125,
+      "distinct_products": 125
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        1,
+        10,
+        1650
+      ],
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "kernel": 125,
+      "distinct_products": 125
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        1,
+        10,
+        1650
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 5,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        1,
+        10,
+        1650
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        1,
+        26,
+        51
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        1,
+        50,
+        828750
+      ],
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "kernel": 25,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        26,
+        51
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        1,
+        50,
+        828750
+      ],
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "kernel": 25,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        26,
+        51
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        1,
+        50,
+        828750
+      ],
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "kernel": 625,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1,
+        26,
+        51
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        1,
+        50,
+        828750
+      ],
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "kernel": 625,
+      "distinct_products": 25
+    },
+    {
+      "bases": [
+        1,
+        26,
+        51
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        1,
+        50,
+        828750
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        1,
+        26,
+        51
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 5,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        1,
+        50,
+        828750
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        5,
+        10,
+        15
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        5,
+        50,
+        750
+      ],
+      "valuations": [
+        1,
+        2,
+        3
+      ],
+      "kernel": 125,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        5,
+        10,
+        15
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 125,
+      "invariant_factors": [
+        5,
+        50,
+        750
+      ],
+      "valuations": [
+        1,
+        2,
+        3
+      ],
+      "kernel": 125,
+      "distinct_products": 1
+    },
+    {
+      "bases": [
+        5,
+        10,
+        15
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 3,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        5,
+        50,
+        750
+      ],
+      "valuations": [
+        1,
+        2,
+        3
+      ],
+      "kernel": 3125,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        5,
+        10,
+        15
+      ],
+      "p": 5,
+      "h": 2,
+      "y": 4,
+      "exponent_vectors": 15625,
+      "invariant_factors": [
+        5,
+        50,
+        750
+      ],
+      "valuations": [
+        1,
+        2,
+        3
+      ],
+      "kernel": 3125,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        5,
+        10,
+        15
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 3,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        5,
+        50,
+        750
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        5,
+        10,
+        15
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 5,
+      "exponent_vectors": 343,
+      "invariant_factors": [
+        5,
+        50,
+        750
+      ],
+      "valuations": [
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 343
+    },
+    {
+      "bases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        2,
+        6,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 625
+    },
+    {
+      "bases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        2,
+        6,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 6,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        2,
+        6,
+        24
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "p": 5,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 625,
+      "invariant_factors": [
+        1,
+        10,
+        150,
+        132000
+      ],
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "kernel": 125,
+      "distinct_products": 5
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 4,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        10,
+        150,
+        132000
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    },
+    {
+      "bases": [
+        1,
+        6,
+        11,
+        16
+      ],
+      "p": 7,
+      "h": 1,
+      "y": 6,
+      "exponent_vectors": 2401,
+      "invariant_factors": [
+        1,
+        10,
+        150,
+        132000
+      ],
+      "valuations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "kernel": 1,
+      "distinct_products": 2401
+    }
+  ],
+  "cluster_cases": 294,
+  "clusters": [
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 625
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 625
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 625
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 1,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 48828125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 1220703125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 625
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 390625
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 9765625
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 244140625
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 2,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 48828125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 244140625
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 30517578125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 3814697265625
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 625
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 244140625
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 30517578125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 3,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 244140625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 9765625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 6103515625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 3814697265625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 2384185791015625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 15625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 244140625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 152587890625
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 5
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 25
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 125
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 3125
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 78125
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 1953125
+    },
+    {
+      "p": 5,
+      "q": 4,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 244140625
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 1,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 1977326743
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 96889010407
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 5764801
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 282475249
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 2,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 1977326743
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 4747561509943
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 1628413597910449
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 4747561509943
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 3,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 282475249
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 678223072849
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 1628413597910449
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 3909821048582988049
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 33232930569601
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 4,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 282475249
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 4747561509943
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 79792266297612001
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 1341068619663964900807
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 2401
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 117649
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 33232930569601
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 7
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 49
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 343
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 16807
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 823543
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 40353607
+    },
+    {
+      "p": 7,
+      "q": 5,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 13841287201
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 1,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 285311670611
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1
+      ],
+      "distinct_products": 34522712143931
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 214358881
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 25937424601
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 2,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3
+      ],
+      "distinct_products": 285311670611
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 4177248169415651
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2
+      ],
+      "distinct_products": 5559917313492231481
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4
+      ],
+      "distinct_products": 4177248169415651
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 3,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 25937424601
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 379749833583241
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 5559917313492231481
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "distinct_products": 81402749386839761113321
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "distinct_products": 45949729863572161
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 4,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 1,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 2,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 3,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 4,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 25937424601
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 5,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 4177248169415651
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 6,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 672749994932560009201
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 1,
+      "h": 7,
+      "valuations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "distinct_products": 108347059433883722041830251
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 1,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 2,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 3,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 14641
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 4,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 1771561
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 5,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 6,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 3138428376721
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 2,
+      "h": 7,
+      "valuations": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "distinct_products": 45949729863572161
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 1,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 11
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 2,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 121
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 3,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 1331
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 4,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 161051
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 5,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 19487171
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 6,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 2357947691
+    },
+    {
+      "p": 11,
+      "q": 5,
+      "t": 3,
+      "h": 7,
+      "valuations": [
+        0,
+        3,
+        6,
+        9,
+        12
+      ],
+      "distinct_products": 3138428376721
+    }
+  ],
+  "small_prime_counterexample": {
+    "p": 2,
+    "h": 1,
+    "y": 2,
+    "exponents": [
+      0,
+      2
+    ],
+    "base": 1
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "-X",
+    "utf8",
+    "capture150.py",
+    "period150.py"
+  ],
+  "recorder_sha256": "25063cb691b86ac2cc01a7c90dafc339485c1ee27fddcc07a559a84bfa3482ff",
+  "stage_receipt": {
+    "argv": [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "period150.py",
+      "--write"
+    ],
+    "inputs": {
+      "period150.py": "92f113f9c19be5e87e74adfb43b2a93f6b4a92a41213f1d060c7acd955098a0d",
+      "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+      "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+      "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+      "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+      "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+      "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+      "coeff150.py": "013c135780b9147ecce7698a627e157a4023f95ace21da12f10a95ad3f271086",
+      "coeff149.py": "f01100a1167abe6974bcfb80e6a4431ae99d6cf9e90fb85b44399c7aece28f2c"
+    },
+    "exit_code": 0,
+    "elapsed": 10.442,
+    "max_child_rss_so_far_bytes": 11141120,
+    "stdout_sha256": "f38055919cf8d4fd1ea9db1fad9b9ebbfa2c35d6a4b6d7eb8f8a19c6a20dbdb1",
+    "python": "3.12.16",
+    "node": "v24.22.3"
+  },
+  "stage_inputs_equal_v2150a": true,
+  "stage_argv_equal_v2150a": true,
+  "stage_stdout_equal_v2150a": true,
+  "stage_data_equal_v2150a": true,
+  "scope": "One actual period150 generation via the corrected recorder in a disposable copy. Other generation stages were not rerun through capture150."
+}

@@ -1,0 +1,118 @@
+{
+  "source_sha256": "07fda7050fdc4cc1d068a6351ad5f93c05c624faf1a0b4ce7517f822c502340b",
+  "source_bytes": 11884421,
+  "source_members": 85,
+  "source_manifest_rows": 84,
+  "rows": [
+    {
+      "source": "continuation/direct_rows.py",
+      "target": "continuation/direct_rows.py",
+      "verified": true
+    },
+    {
+      "source": "continuation/exact_rows.py",
+      "target": "continuation/exact_rows.py",
+      "verified": true
+    },
+    {
+      "source": "continuation/pc_limit.py",
+      "target": "continuation/pc_limit.py",
+      "verified": true
+    },
+    {
+      "source": "continuation/rank56.py",
+      "target": "continuation/rank56.py",
+      "verified": true
+    },
+    {
+      "source": "continuation/timing.mjs",
+      "target": "continuation/timing.mjs",
+      "verified": true
+    },
+    {
+      "source": "budget.py",
+      "target": "budget.py",
+      "verified": true
+    },
+    {
+      "source": "coeff149.py",
+      "target": "coeff149.py",
+      "verified": true
+    },
+    {
+      "source": "PROOF_en.md",
+      "target": "inherited/PROOF149_en.md",
+      "verified": true
+    },
+    {
+      "source": "RANK99.md",
+      "target": "inherited/RANK99.md",
+      "verified": true
+    },
+    {
+      "source": "TIMING233.md",
+      "target": "inherited/TIMING233.md",
+      "verified": true
+    },
+    {
+      "source": "ray99.mjs",
+      "target": "ray100.mjs",
+      "verified": true
+    },
+    {
+      "source": "boundary149.py",
+      "target": "boundary150.py",
+      "verified": true
+    },
+    {
+      "source": "pool233.mjs",
+      "target": "pool235.mjs",
+      "verified": true
+    },
+    {
+      "source": "weights233.py",
+      "target": "weights235.py",
+      "verified": true
+    },
+    {
+      "source": "rotation149.py",
+      "target": "rotation150.py",
+      "verified": true
+    },
+    {
+      "source": "expanded233.mjs",
+      "target": "expanded235.mjs",
+      "verified": true
+    },
+    {
+      "source": "decode233.py",
+      "target": "decode235.py",
+      "verified": true
+    },
+    {
+      "source": "capture149.py",
+      "target": "capture150.py",
+      "verified": true
+    },
+    {
+      "source": "TIMING233.md",
+      "target": "TIMING235.md",
+      "verified": true
+    },
+    {
+      "source": "RANK99.md",
+      "target": "RANK100.md",
+      "verified": true
+    },
+    {
+      "source": "build_pdf.py",
+      "target": "build_pdf.py",
+      "verified": true
+    },
+    {
+      "source": "pdf_audit149.py",
+      "target": "pdf_audit150.py",
+      "verified": true
+    }
+  ]
+}

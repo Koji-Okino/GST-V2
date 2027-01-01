@@ -1,0 +1,7 @@
+PASS source inventory 84/85 and 22 source mappings
+PASS nine generation receipts, all recorded input hashes and stdout digests
+PASS period, lattice, window and exceptional-family counters and digests
+PASS K(100) boundary and all-degree report, 812812 nonnegative coefficients
+PASS 235-arm compact data, rotation and two full stream reports, 27 parts
+PASS metadata, English PDF delivery, quick inputs and four changed-input controls
+PASS evidence150; independent verification and comprehensive priority search remain OPEN

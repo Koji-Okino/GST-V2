@@ -1,0 +1,11 @@
+{
+  "inputs": {
+    "PROOF_en.md": "223b90f2938793262004ee72edcc7de0d0b2fcc365afeaf3fec4548fffd36310",
+    "build_pdf.py": "5df79c43ad88dfd2f774a8bc14c28450333a58b5c16818e9d20bcb61cb97d7b5"
+  },
+  "generated_sha256": "8969e39fee59c293f1938d1c0be649fcb556d39577ea04473dcd74687dda35b7",
+  "pages": 12,
+  "bytes": 229656,
+  "pandoc": "pandoc 3.1.11.1",
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)"
+}

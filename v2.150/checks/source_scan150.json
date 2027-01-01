@@ -1,0 +1,22 @@
+{
+  "PROOF_en.md": {
+    "sha256": "223b90f2938793262004ee72edcc7de0d0b2fcc365afeaf3fec4548fffd36310",
+    "math_nodes": {
+      "InlineMath": 179,
+      "DisplayMath": 30
+    },
+    "inline_pairs": 179,
+    "display_pairs": 30,
+    "page_breaks": 11
+  },
+  "PROOF_ja.md": {
+    "sha256": "34d7e697bb3472f8115c45a62d667db03cfd2b074027b78ea7c7feb9bd993704",
+    "math_nodes": {
+      "InlineMath": 237,
+      "DisplayMath": 30
+    },
+    "inline_pairs": 237,
+    "display_pairs": 30,
+    "page_breaks": 0
+  }
+}

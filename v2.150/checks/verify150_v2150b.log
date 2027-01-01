@@ -1,0 +1,57 @@
+PASS manifest 84 members
+START period150.py
+PASS periods, valuation oracle and exceptional losses {"exceptional_families": 1152, "large_exponent_windows": 20, "periods": 11520, "proper_divisor_failures": 10536, "window_values": 76405}
+digest 48bb4436fbcda6e3ae41f7ff915796bc70045972e0d8f91775d0520dac19bad7
+PASS period150.py 10.06 seconds stdout_sha256 f38055919cf8d4fd1ea9db1fad9b9ebbfa2c35d6a4b6d7eb8f8a19c6a20dbdb1
+START lattice150.py
+PASS 116 finite boxes; 171636 exponent vectors; 294 cluster cases
+digest 5049ebb638f0f6154019410e15a6ba182980c8e21549573f63d341a803de1c23
+PASS lattice150.py 5.006 seconds stdout_sha256 3048447ee55094e5f79603725ec01804139bed42ffe533e2322bc5cd04886180
+START boundary150.py
+(3615, 100, 3512, 101, 100, 99) 3611
+(3617, 100, 3514, 101, 100, 99) 3613
+(3619, 100, 3516, 101, 100, 99) 3615
+(3621, 100, 3518, 100, 101, 100) 3617
+(3623, 100, 3520, 100, 101, 100) 3619
+(3625, 100, 3522, 100, 101, 100) 3621
+(3627, 100, 3524, 100, 101, 100) 3623
+spans 25319
+PASS boundary150.py 32.137 seconds stdout_sha256 2ffa8ab68e7c90aa35b7d7ec4f2bf30db5d061cd906cdce6dad8ffbd8435a27c
+START weights235.py
+PASS: 6,412,887 timing integers, 54,755 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	466	233	27378	3189420
+forward	27028	232	186547256	27028
+interior	26796	231	181837656	3135132
+single	464	232	1108380	2094612
+double	1	1	117	6786
+PASS weights235.py 6.69 seconds stdout_sha256 2cc766f91568fc634f1b5301aa195e6d50b263844f44dd6a8bbed254ae91be9d
+START rotation150.py
+PASS cyclic relabelling for 235 starts and 54755 arcs: 12867425 pairs
+PASS pool reader on eight starts including 233 and 234, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation150.py 5.782 seconds stdout_sha256 15cd48af9bf8739662ebd27c82a80bdd839422a4abe477c8fe6ac393fcd95555
+START pool235.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 54755 929 377973765 369520787 8452978 6412887
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 235,
+  distinctInteriorWeights235: 231,
+  interiorArcs235: 26796
+}
+PASS pool235.mjs 67.499 seconds stdout_sha256 ce578a558fc06345e2587cbbf5b61eaa0b7b9a62a6390e17fb19dd2cacd08cc6
+START parity edges
+{"leastPositive":[99,100],"checkedThrough":101}
+PASS parity edges 0.62 seconds stdout_sha256 221b3b9d364339783c56b763532f5d9e1d4448c4f9b0bde29850a11e1e5f6bef
+START evidence
+PASS source inventory 84/85 and 22 source mappings
+PASS nine generation receipts, all recorded input hashes and stdout digests
+PASS period, lattice, window and exceptional-family counters and digests
+PASS K(100) boundary and all-degree report, 812812 nonnegative coefficients
+PASS 235-arm compact data, rotation and two full stream reports, 27 parts
+PASS metadata, English PDF delivery, quick inputs and four changed-input controls
+PASS evidence150; independent verification and comprehensive priority search remain OPEN
+PASS evidence 0.092 seconds stdout_sha256 c09d72c07a0bdf42585e506184b414c625b4f0fa014e751b53bbb9824193a507
+PASS quick (large reruns omitted) 127.968 seconds
+Largest child peak RSS bytes 3135533056

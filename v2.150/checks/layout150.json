@@ -1,0 +1,80 @@
+{
+  "pages": 12,
+  "render_dpi": 108,
+  "generated_sha256": "8969e39fee59c293f1938d1c0be649fcb556d39577ea04473dcd74687dda35b7",
+  "text_within_page": true,
+  "rows": [
+    {
+      "page": 1,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "bf9bf075205b57ebb35f494626362826bba25fc761880c97dd09cf84fec113bb"
+    },
+    {
+      "page": 2,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "3fbdb40142e83e71ecd0b4df313c8b747dcb80ea0b373c509e874d99221d3b42"
+    },
+    {
+      "page": 3,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "fcc8e92b5cf399fc40b7fdcf2f3b355bbc731645853be0f0361147121e233b95"
+    },
+    {
+      "page": 4,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "2df39c7fdf6c9b62c4d6af0d9aa033714ca54610cafb31aa9137615c45b34a2e"
+    },
+    {
+      "page": 5,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "eed4f725cba0e562045d2e3335cb0c213a91cb9a78b2a53f3209c292e621c46e"
+    },
+    {
+      "page": 6,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "5039c0cd26635ffd29118f2698686528f17adc6680d5b2ed66fa7c6dd7b13dfb"
+    },
+    {
+      "page": 7,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "b6fbca69b6e5bf2126f23e35a2813ba8d252242cfaae1df97853e24b77ebc60a"
+    },
+    {
+      "page": 8,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "365f3b43c215452368d35bb143e9240c0ed7514201a390f7dc1f63c939538ef0"
+    },
+    {
+      "page": 9,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "50923a5ac9629781e429cf9600bbe26f91612f7895576a040202ca34389326d7"
+    },
+    {
+      "page": 10,
+      "visually_reviewed": true,
+      "identical_to_first_layout": false,
+      "pixels_sha256": "c3074389b527bf17fa2119770b365b8382f261d0acca567e32c90737078da438"
+    },
+    {
+      "page": 11,
+      "visually_reviewed": true,
+      "identical_to_first_layout": false,
+      "pixels_sha256": "cf04f85f1addd00982b6e3e6b5895c629628a2cc719c4a6db199a9e9ad545e4f"
+    },
+    {
+      "page": 12,
+      "visually_reviewed": true,
+      "identical_to_first_layout": true,
+      "pixels_sha256": "1b2f2d92e91323cc27595947ebe49bc730c4ac6c73e7aa4f050cecfe2b5bdef3"
+    }
+  ]
+}
