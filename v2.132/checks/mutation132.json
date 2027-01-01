@@ -1,0 +1,22 @@
+{
+  "clean_control": "PASS",
+  "detected": 16,
+  "fields": [
+    "competitive_ratios.1.0",
+    "endpoint_targets.1.1.1",
+    "upper_certificates.1.rows.0.success.1",
+    "upper_certificates.0.dual_weights.0.0",
+    "nested.rank",
+    "nested.matrix.3.1",
+    "nested.affine_mass.4.1.0",
+    "nested.vertices.2.mass.1.0",
+    "nested.minimum_support",
+    "nested.minimum_laws",
+    "fixed_certificates.triple.coefficients.10",
+    "normalized_gap_newton_at_13.00,01.4",
+    "series.0.unions.00,01",
+    "series.999.success.3.7.0",
+    "finite_scan.normalized_checks",
+    "finite_scan.minimum_ratios.0.0.1"
+  ]
+}

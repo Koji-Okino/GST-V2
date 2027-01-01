@@ -1,0 +1,4 @@
+PASS original v2132a archive and all 78 original member hashes
+PASS all reviewed data, numerical programs, provenance and submission fields unchanged
+PASS initial study rerun and two matching output logs (LF normalized on Windows)
+PASS 32 endpoint minima, k=1 and 6 example, m0=1483 and nine section headings in both languages

@@ -1,0 +1,5 @@
+PASS exact finite upper certificates; competitive ratios [[2, 3], [6, 11], [2, 3], [1, 1]]
+PASS seven orders, rank five, two-parameter triangle; minimum support 5 minimum laws 3
+PASS 32000 exact endpoint comparisons at 1000 distances
+PASS 15 gap polynomials, 165 coefficients at base 13
+DOI 10.5281/zenodo.24938398 date 2026-12-09

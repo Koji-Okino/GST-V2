@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "Separate author-side implementation",
+  "local_candidate_vectors": 2699698,
+  "distances": 1000,
+  "unions": 15000,
+  "success_probabilities": 32000,
+  "upper_action_rows": 14,
+  "gap_coefficients": 165,
+  "triple_coefficients": 11,
+  "permutations": 24,
+  "bases": 21,
+  "nonsingular": 13,
+  "vertices": 3,
+  "minimum_support": 5
+}

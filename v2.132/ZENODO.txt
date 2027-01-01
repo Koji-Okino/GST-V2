@@ -1,0 +1,46 @@
+Title
+Generative Structural Theory v2.132 — Target-Oblivious Coverage Lotteries, Sharp Guarantees with Five Nested Orders, and Shortest-Chain Counts for Every 199-Arm Pool
+
+Description
+How much success probability can one lottery retain if it must be chosen before both the coverage target and the separation distance are known? We study a fixed interval-identification experiment with 70 continued-fraction histories, 42 observational classes and 41 query types. Both the target and the distance are independent of the realized draw.
+
+The benchmark knows the target and still faces an unknown distance. Relative to its optimal worst-case success probability, the sharp factors for one, two, three and four price settings are 2/3, 6/11, 2/3 and 1. For two settings the benchmark takes the values 1, 1/2 and 1/3. One lottery guarantees success probabilities of at least 6/11, 3/11 and 2/11 in the corresponding target ranges.
+
+A single random order attains all four factors through its successive prefixes. Among orders of the four full maximal families, all simultaneously optimal laws form a triangle. Its three vertices are exactly the laws with minimum support, each using five orders. The relative interiors of the edges require six orders and the interior requires seven.
+
+Disjoint success events give finite upper bounds. Polynomial certificates establish the coverage comparisons for every positive integer distance. A separate continuation gives K(82) = 2,967 and exact shortest-chain counts for every fixed pool of the 39,203 optional arcs on 199 arms. The shortest length is 100.
+
+Keywords
+Generative Structural Theory, target-oblivious optimization, coverage probability, competitive ratio, randomized price settings, nested lotteries, minimum support, interval identification, error correction, strongly connected digraphs, shortest-chain counting
+
+DOI
+10.5281/zenodo.24938398
+
+Version
+v2.132
+
+Publication date
+2026-12-09
+
+Creator
+Okino, Koji
+SD Lab LLC
+ORCID 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English
+
+License
+Creative Commons Attribution 4.0 International
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.131 — Optimal Success Probabilities at Every Coverage Target, Minimum Nested Lotteries, and Shortest-Chain Counts for Every 197-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938380
+2. Okino, K. (2026). Generative Structural Theory v2.130 — Budget-Oblivious Randomized Price Settings: Optimal Expected Coverage, Nested Lotteries, and Shortest-Chain Counts for Every 195-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891524
+3. Okino, K. (2026). Generative Structural Theory v2.129 — Budget-Oblivious Price Settings: Sharp Uniform Coverage Guarantees, Unique Optimal Families, and Shortest-Chain Counts for Every 193-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891520
+4. Okino, K. (2026). Generative Structural Theory v2.128 — Maximum Coverage of Irredundant Interval Designs by One to Four Price Vectors, Uniqueness from Distance Two, and Shortest-Chain Counts for Every 191-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891476
+5. Okino, K. (2026). Generative Structural Theory v2.127 — All Irredundant Fixed Interval Designs, Exact Counts by Length, a Sharp Cover by Four Binary Price Vectors, and Shortest-Chain Counts for Every 189-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891458
+6. Okino, K. (2026). Generative Structural Theory v2.126 — All Positive-Cost Optimal Fixed Interval Designs, a Sharp Three-Price Realization Theorem, and Shortest-Chain Counts for Every 187-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891431
+7. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

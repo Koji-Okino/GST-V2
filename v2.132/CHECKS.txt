@@ -1,0 +1,61 @@
+GST v2.132 / v2132b / author-side execution record
+
+Numerical results from the reviewed v2132a build
+
+Initial archive   15,433 bytes
+SHA-256 f288fa59c2bf80244c637d11d571e4ce60c3843ab0face4774c11c87fb42f692
+Predecessor       7,957,304 bytes
+SHA-256 2074c14626cb4dacbd4e7b59a44760fd51c2def3b2fceea739b9c895362f4177
+
+Both archive manifests were checked. The unmodified initial checker passed.
+Its original output is inherited/study132/exact_check.log. The new run is
+checks/study132_rerun.log.
+The current numerical files were calculated from source. The following
+components ran in generation mode or as separate checks in this environment.
+
+targetblind132.py --write       PASS  32,000 endpoint comparisons
+check_targetblind132.py         PASS  2,699,698 local candidates, 15,000 unions
+mutation132.py --write          PASS  clean control, 16 selected changes rejected
+rank82.py --write               PASS  20,727 signed row agreements
+ray82.mjs --edge-only           PASS  81 and 82 through 83
+ray82.mjs                       PASS  560,740 entries, 4,788 small signed rows
+pool199.mjs --write             PASS  39,203 arcs, 785 profiles
+weights199.py --write           PASS  3,885,750 exact integers and arc table
+rotation132.py                  PASS  7,801,397 pairs and pool input checks
+expanded199.mjs --write         PASS  194,054,850 labelled bins
+decode199.py --write            PASS  same bytes and all 23 partition digests
+certificates132.py              PASS  report consistency
+document132.py                  PASS  metadata, text bounds, fonts and key data
+
+The direct and decoded stream JSON files agree byte for byte.
+Logical length 66,324,047,255 bytes including header, hashed incrementally.
+SHA-256 6e61578e12a098caa2eb09168ea9d0eb71b823cb54c2407bf94c8d090346f956
+
+The original v2132a quick log in checks/quick132.log was generated with --quick --skip-manifest before
+packaging. Archive integrity and quick verification are tested separately
+on a clean extraction. Heavy components were run individually in the build.
+The full driver was not timed as a separate end-to-end second run.
+No Windows execution or independent verification is claimed.
+
+The review of the initial study covered the supplied records. Its four
+observations are addressed in REVIEW132.md. The previous combinatorial
+reduction, rank polynomial framework and graph timing derivation remain
+dependencies. A finite scan alone cannot prove an all-distance statement.
+
+Finalization of v2132b
+
+The reviewed numerical files and programs remain byte-identical.
+The heavy calculations above belong to the v2132a build and were not
+repeated for the editorial revision. The current quick run checks
+the stored stream reports and regenerates the lightweight calculations.
+The checks in document132.py cover the delivered PDF and both sources.
+The original initial-study log is reproduced by check_finalization132b.py.
+
+The standalone PDF was read back before assembly. Its text, outline,
+page geometry, links and 144 dpi pixels agree with the local typeset copy.
+See checks/pdf_delivery132.log for both byte counts and SHA-256 digests.
+The reviewed version and final version differ on pages 1, 5 and 7.
+The other six pages agree in text and 144 dpi pixels.
+
+The review reported 62 PASS, 0 FAIL and 5 OPEN for v2132a.
+REVIEW132.md distinguishes that report from this finalization.

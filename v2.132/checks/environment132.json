@@ -1,0 +1,8 @@
+{
+  "system": "Linux",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "pymupdf": "1.26.6",
+  "xelatex": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)",
+  "pc_ceiling_bytes": 27500000000
+}

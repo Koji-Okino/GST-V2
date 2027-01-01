@@ -1,0 +1,11 @@
+PASS source lineage 21 unchanged and 13 specializations
+PASS certificates132.py 0.042 seconds
+PASS targetblind132.py 1.858 seconds
+PASS check_targetblind132.py 4.64 seconds
+PASS mutation132.py 3.024 seconds
+PASS weights199.py 3.873 seconds
+PASS rotation132.py 3.833 seconds
+PASS ray82.mjs 0.437 seconds
+PASS stored stream-report agreement (not stream recomputation)
+PASS quick verification 17.709 seconds
+Largest child peak RSS bytes 77717504
