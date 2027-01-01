@@ -1,0 +1,32 @@
+[
+  {
+    "start": 361,
+    "ceiling": 366,
+    "vertices": 1176230,
+    "edges": 400130,
+    "comparisons": 35015,
+    "finite": 7406,
+    "maximum_finite": 407,
+    "sha256": "1397d265b9969b485acd7c788b0ca44a5a4b8173bf0050f9dd2ae8e7c6e39ce9"
+  },
+  {
+    "start": 362,
+    "ceiling": 367,
+    "vertices": 1184105,
+    "edges": 401234,
+    "comparisons": 276,
+    "finite": 276,
+    "maximum_finite": 406,
+    "sha256": "4b0065f73b7a0cb6ae48bb22db77bd5320e4c2728067773b149c0ed836d98225"
+  },
+  {
+    "start": 363,
+    "ceiling": 368,
+    "vertices": 1185281,
+    "edges": 403538,
+    "comparisons": 276,
+    "finite": 276,
+    "maximum_finite": 407,
+    "sha256": "d7b4318e75116fa044b9da6818cb0c66e130d31acd21ffd9958dd50431b65356"
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "version": "v2.138",
+  "date": "2026-12-09",
+  "doi": "10.5281/zenodo.24975330",
+  "predecessor": {
+    "revision": "v2137b",
+    "doi": "10.5281/zenodo.24975268",
+    "file": "GST_v2.137_distribution.zip",
+    "bytes": 8459369,
+    "sha256": "db9ebb3ef284b1aa1909d790abc06317c9968034529fa284a4cec4917cf45cfe"
+  },
+  "inherited_files": [
+    {
+      "destination": "budget.py",
+      "source": "budget.py",
+      "bytes": 482,
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    {
+      "destination": "continuation/direct_rows.py",
+      "source": "continuation/direct_rows.py",
+      "bytes": 1568,
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    {
+      "destination": "continuation/exact_rows.py",
+      "source": "continuation/exact_rows.py",
+      "bytes": 2425,
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    {
+      "destination": "continuation/pc_limit.py",
+      "source": "continuation/pc_limit.py",
+      "bytes": 1716,
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    },
+    {
+      "destination": "continuation/rank56.py",
+      "source": "continuation/rank56.py",
+      "bytes": 2286,
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    {
+      "destination": "continuation/timing.mjs",
+      "source": "continuation/timing.mjs",
+      "bytes": 7349,
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    {
+      "destination": "inherited/PROOF137_en.md",
+      "source": "PROOF_en.md",
+      "bytes": 23143,
+      "sha256": "79b0b14c7cd6e63d61762ccd0ba625c1e06db99859dd25ad0a8157fed28c284b"
+    },
+    {
+      "destination": "inherited/induction137.json",
+      "source": "data/induction137.json",
+      "bytes": 5946,
+      "sha256": "cb673d2db580f6b8e3a5e0d2ddd249580cc7b632caf49f27c4cdb0bb1c0b61a6"
+    },
+    {
+      "destination": "inherited/raw136.py",
+      "source": "inherited/raw136.py",
+      "bytes": 9999,
+      "sha256": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a"
+    },
+    {
+      "destination": "inherited/restart137.json",
+      "source": "data/restart137.json",
+      "bytes": 20061,
+      "sha256": "457a1441dddfea68245384f7bc7a3e48f03aaa1db89965ad2839e4a7571ff231"
+    },
+    {
+      "destination": "inherited/tickets133.py",
+      "source": "inherited/tickets133.py",
+      "bytes": 8752,
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    }
+  ],
+  "adapted": {
+    "capture138.py": {
+      "source": "capture137.py",
+      "original_sha256": "3a69e01df2d5902a77579b91a89c24c7f5ac8fd6cf98c263dfe7bb69cf3e6f57",
+      "current_sha256": "a08b613c4b825e31023b1ed32e04618f322712b46e73aae405cef6157b96a580"
+    },
+    "decode211.py": {
+      "source": "decode209.py",
+      "original_sha256": "614951b7010d05720369ad972c75663ac3977ccc4e830cb242f736e0c838c38d",
+      "current_sha256": "d2740b625ea404b779e540f839315ee4470cc7973ddb0f2c93c10bd844540d4a"
+    },
+    "expanded211.mjs": {
+      "source": "expanded209.mjs",
+      "original_sha256": "86ee5f009f22d6e3a2ef6f5e8ff03ab68ca8e5a074d59fd434383995ed380dde",
+      "current_sha256": "0fb5b82ef8634e8528ace73b7c40edd1828de3132c08ffcd8d284c151525a9ac"
+    },
+    "pool211.mjs": {
+      "source": "pool209.mjs",
+      "original_sha256": "ffdcee1e386336b97ec319bcf518ae7d349025c8e495f03bec5a45444af1b7cc",
+      "current_sha256": "3ad8a76960dd524743d36b88f6780eeb310dc5c9c3fd3c0dc43f0024286ccc8a"
+    },
+    "weights211.py": {
+      "source": "weights209.py",
+      "original_sha256": "53d69efb3d18fe484b447a1ac5084f14f499bb409c295eec369ae8bca82926d4",
+      "current_sha256": "26d4e4172bbfdcb2bd6df840e789fce6eac3b2bdd4d8f1015d7a504387a8afc3"
+    },
+    "rotation138.py": {
+      "source": "rotation137.py",
+      "original_sha256": "a372b9c5e2ed0a9d5fb0cf47d2d4ba17859cb953d13298aa20effd3f16da2f6f",
+      "current_sha256": "37b477d92e72c43007729cc8dd8e26ea5e0ff4bcd0de06e3ebd5c82c0eb3dc68"
+    },
+    "ray88.mjs": {
+      "source": "ray87.mjs",
+      "original_sha256": "11a5173252c9db6d0f17aecf2f0a399b8e8e87394ed8b03c7dee8dc1f4ac675b",
+      "current_sha256": "d77bdf41fbe51edf6b650192d0d40e56c04c22186166a5dffc5a021f90650654"
+    },
+    "verify138.py": {
+      "source": "verify137.py",
+      "original_sha256": "3442024f3b8f0ec676e0033947f54f578052cd4d3e98a6505980ee6d7a8a5375",
+      "current_sha256": "591b16662219ae8898987879fa34e1bad7a76031408b1363bb1df06e7473d30a"
+    },
+    "paper/build_pdf.py": {
+      "source": "paper/build_pdf.py",
+      "original_sha256": "106e49eec608df3c38f307f44f45515ae5a52c7fda1ce1bab4bcd7d2f5f6d9bd",
+      "current_sha256": "a067ab14c4eb7162c16cc9fbf8f0b90ba3e0a55f9fca658547c21ebb9c06dd09"
+    },
+    "RANK88.md": {
+      "source": "RANK87.md",
+      "original_sha256": "357a649cc94a37b8dbe40719e556c944d07750a140c584783a8a60f9a7d5b559",
+      "current_sha256": "4d446b43d5ea9870d073f1b0d8d171e8631af3fcbe6a05debe870c1a7a4004de"
+    },
+    "TIMING211.md": {
+      "source": "TIMING209.md",
+      "original_sha256": "aa1eaa69df7088ab9cf290e433543a93cd0a219b9034573e38ec655865b6fa41",
+      "current_sha256": "0712f8905505697294b7a80e930d410f4b90318afd2e1afa8495540b183ff033"
+    },
+    "boundary138.py": {
+      "source": "rank87.py",
+      "original_sha256": "f52f312225e41848130aa5e4d525dd71bbdca0993149419b998240a5549de235",
+      "current_sha256": "6b03615562ff4f0898bcf97783e5ed238c60008d7e64742d7c6f5c5e6f219e93"
+    }
+  },
+  "review_revision": "v2138a",
+  "initial_study": {
+    "file": "GST_v2.138_initial_study.zip",
+    "bytes": 155500,
+    "sha256": "d79fe3938be03bac84aab957d660f2ddcd4c39db2881ba803c51a721ac6b188e"
+  },
+  "initial_unchanged": {
+    "boundary138.py": "6b03615562ff4f0898bcf97783e5ed238c60008d7e64742d7c6f5c5e6f219e93",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "check138.py": "e96455a81223351e74aff1c101b5dee50d1c6aa669371b030cd6352c87d5c89a",
+    "checks/boundary138.log": "da982ab79153b39713a09c7467975aa624f1a253095b2e889beb8738b4d72a70",
+    "checks/check138.log": "ca4d15a1be4b4333b1a7ef5d93aba3fdd36487542911974d5eee9235b7ff541c",
+    "checks/count138.log": "d2cd3710aa97ca7af3fc29287298444d6ec36c233b5f6ff4ce60dfea5adc1a8c",
+    "checks/local138.log": "5fd23342bc0c1be8d538895ece8519ecbd8f618c3633f4358a70706c9b151b09",
+    "checks/solve138.log": "76a575fe15d2f36729346316f5b53015254f01c4f84e99598667af63b2951752",
+    "checks/types138.log": "d4ec353b5ababb327dd53770cf978a988dd0aa0ac14c22deea9a5836dccd9438",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+    "count138.py": "a64d802620571104a7ef148873a14d284ed1cbc91097c60d6dd2bef63603afd5",
+    "data/bases138.csv": "7d124a5c94d85da0ab35092472180f7541eef540b6039af42ba74e58d4ee1d92",
+    "data/certificate138.json": "c11988f0c51c2abc5c5141511d5948da407fd347fc9f38535f82f7c71c1872e2",
+    "data/counts138.json": "ddb5790b00fc93b0b554b7cad0ee48f6dd03954b6eb2f5d1b210bbe224bc1b39",
+    "data/examples138.json": "998256035f5536c9fc848851916463d06022b5969f1edf809737ba2e5e21262f",
+    "data/hist138.json": "df3948109f4b7f1c1a0de5ae7213b9ff8dca8495319508748e8a52bfc74d22cd",
+    "data/labels138.csv": "30e3a0e06e977353eb9abb1e13cfbe5a9236b4105bd9934c8b3f75019d56be83",
+    "data/local138.json": "00ab2ef754d9aff118f66026d0000069809ef899e2e7bcfb7242dc951207185b",
+    "data/rank88.json": "a5a81ce73b24d29547bbcd3c3820ec4e9cca49d4b498e98e943a610071728ce4",
+    "data/second138.json": "11c3f2b71c6058afac359c28524629effbd30d47cd7a93612160a042dbd241b3",
+    "data/spans88.json": "e870151f0a0534f07c6f058bfbd47cd0628d12f492fef942ebc399106ea3ce1a",
+    "inherited/PROOF137_en.md": "79b0b14c7cd6e63d61762ccd0ba625c1e06db99859dd25ad0a8157fed28c284b",
+    "inherited/induction137.json": "cb673d2db580f6b8e3a5e0d2ddd249580cc7b632caf49f27c4cdb0bb1c0b61a6",
+    "inherited/raw136.py": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a",
+    "inherited/restart137.json": "457a1441dddfea68245384f7bc7a3e48f03aaa1db89965ad2839e4a7571ff231",
+    "inherited/tickets133.py": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc",
+    "local138.py": "69b98a2f93d3a59bdc3c8683494c85a5ebae812183e3446e518ae35203322657",
+    "query138.py": "ef55d329b237e05fa0cfefa03f7d2b589dd76085ae1ffa0f9c51708124c0f71c",
+    "solve138.py": "9613ff94b49c50916fe4ae2b607c205fb68f582eed967de668f58081bf8fcd4b",
+    "types138.py": "ff7160b40e5296074a2b9ff4bf75317228036dfc7c268e6960f20fc41c81ae9c"
+  }
+}

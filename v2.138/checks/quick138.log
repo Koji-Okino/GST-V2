@@ -1,0 +1,79 @@
+START types138.py : python -B -X utf8 types138.py
+PASS 1081 positive-residue type bases and the zero base, all shifts, -2 <= S_r <= 3
+PASS types138.py 0.075 seconds stdout_sha256 d4ec353b5ababb327dd53770cf978a988dd0aa0ac14c22deea9a5836dccd9438
+START solve138.py : python -B -X utf8 solve138.py
+generated through 0 states 1 labels 0
+generated through 66 states 13271 labels 11160
+generated through 132 states 72364 labels 25885
+generated through 198 states 211693 labels 28513
+generated through 264 states 465850 labels 28640
+generated through 330 states 869427 labels 28640
+Finished graph 1184105 401234 28640
+PASS local Bellman identities, through 363
+PASS solve138.py 10.164 seconds stdout_sha256 76a575fe15d2f36729346316f5b53015254f01c4f84e99598667af63b2951752
+START local138.py : python -B -X utf8 local138.py
+PASS second Bellman audit from raw bases and upward edges {'checked_nonempty': 1138057, 'checked_isolated': 810291, 'recurrences': 6828342, 'edges_through_364': 390550, 'signatures': 28640, 'profiles': [(0, 0), (0, 2), (0, 4), (1, 0), (1, 2), (2, 0), (3, 0), (4, 0)]}
+PASS local138.py 10.357 seconds stdout_sha256 5fd23342bc0c1be8d538895ece8519ecbd8f618c3633f4358a70706c9b151b09
+START check138.py : python -B -X utf8 check138.py
+PASS raw multiplicity enumeration and 137 fresh BFS runs: {'states': 72363, 'movable': 21124, 'save_0': 20320, 'monotone': 11920, 'save_2': 652, 'save_4': 152}
+PASS six shortest paths: [(7, 11, 17), (12, 13, 18), (13, 13, 19), (12, 14, 16), (13, 14, 15), (33, 33, 37)]
+PASS check138.py 8.768 seconds stdout_sha256 ca4d15a1be4b4333b1a7ef5d93aba3fdd36487542911974d5eee9235b7ff541c
+START count138.py : python -B -X utf8 count138.py
+PASS 15 blocks. Tradeoff residues [1, 4, 9, 10, 12, 13, 19, 22, 25, 27, 28]
+PASS counts, monotone law, sharp worst case, complete 33-multiple formula
+PASS count138.py 3.519 seconds stdout_sha256 d2cd3710aa97ca7af3fc29287298444d6ec36c233b5f6ff4ce60dfea5adc1a8c
+START cells138.py : python -B -X utf8 cells138.py
+PASS exact cell sums, joint counts, six translations and six paths. Exceptional layers: [1, 2, 4, 5, 7, 13]
+PASS cells138.py 1.208 seconds stdout_sha256 6275953e6fa6e1ed7e295dfb85e9b5a36f9a8444e0ba05cb6819c8487fb57ce8
+START query138.py : python -B -X utf8 query138.py
+PASS six witness paths and 33k-ticket checks up to k=10^9
+PASS query138.py 0.093 seconds stdout_sha256 3299981cd8f27851bdb0b38d46760023d6311c01453bbcc222aa19c836176859
+START witness138.py : python -B -X utf8 witness138.py
+PASS closed component, forced shape and five addition-budget lower bounds
+PASS witness138.py 0.037 seconds stdout_sha256 b37a3dd9a5bc9669edafedc61bb859a1e6f6649cd25382112abc6f03fdc36009
+START boundary138.py : python -B -X utf8 boundary138.py
+(3179, 88, 3088, 89, 88, 87) 3175
+(3181, 88, 3090, 89, 88, 87) 3177
+(3183, 88, 3092, 89, 88, 87) 3179
+(3185, 88, 3094, 88, 89, 88) 3181
+(3187, 88, 3096, 88, 89, 88) 3183
+(3189, 88, 3098, 88, 89, 88) 3185
+(3191, 88, 3100, 88, 89, 88) 3187
+spans 22267
+PASS boundary138.py 22.722 seconds stdout_sha256 da982ab79153b39713a09c7467975aa624f1a253095b2e889beb8738b4d72a70
+START pool211.mjs : node --max-old-space-size=4096 pool211.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 44099 833 245410935 239308579 6102356 4635645
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 211,
+  distinctInteriorWeights211: 207,
+  interiorArcs211: 21528
+}
+PASS pool211.mjs 39.493 seconds stdout_sha256 6feef687be1e70ce237aee817102043289b4d293d1d059e5a77144a8b7a0fe71
+START weights211.py : python -B -X utf8 weights211.py
+PASS: 4,635,645 timing integers, 44,099 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	418	209	22050	2304120
+forward	21736	208	120939104	21736
+interior	21528	207	117542880	2260440
+single	416	208	804440	1510600
+double	1	1	105	5460
+PASS weights211.py 5.102 seconds stdout_sha256 dd6b1233c4480eefe4e759a308d099e7f0b2e2765ac37a3050cc8282e8c2e3ec
+START rotation138.py : python -B -X utf8 rotation138.py
+PASS cyclic relabelling for 211 starts and 44099 arcs: 9304889 pairs
+PASS pool reader on eight starts including 209 and 210, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation138.py 4.674 seconds stdout_sha256 01aba72ba8dc3766be686da1c9c721ec41c7b94c80ad1648bd584d52a3e56f74
+START parity edges : node --max-old-space-size=4096 ray88.mjs --edge-only
+{"leastPositive":[87,88],"checkedThrough":89}
+PASS parity edges 0.546 seconds stdout_sha256 58f5c195df93d9bf2eeedd87bc89f07b07b3904f943fdb56513f40e1a61bfc00
+START documents and evidence : python -B -X utf8 evidence138.py
+PASS three BFS ceilings 366, 367 and 368, five-spare comparisons: 35567
+PASS 15 receipts, sources, rank signs, two complete timing reports, publication fields and archived PDF
+PASS documents and evidence 5.822 seconds stdout_sha256 c61614a675583e790137dcd1f95f7012d4206a13b559079e21e3c6753642d646
+START rejection controls : python -B -X utf8 controls138.py
+PASS altered receipts, rank signs, stream part, invalid inputs, ceilings and isolation
+PASS rejection controls 1.133 seconds stdout_sha256 a08638f23914838ad30a4e6fc00b91f775dd542a99f34653f83de93aa9b6f4e4
+PASS quick (large reruns omitted) 113.713 seconds
+Largest child peak RSS bytes 1626185728

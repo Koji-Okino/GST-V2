@@ -1,0 +1,5 @@
+1. Okino, K. (2026). Generative Structural Theory v2.137 — Serial Reachability of Optimal Coverage Lotteries, Exact Restart Capacities, Isolated Allocations, and Shortest-Chain Counts for Every 209-Arm Pool. Zenodo. DOI 10.5281/zenodo.24975268
+
+2. Okino, K. (2026). Generative Structural Theory v2.133 — Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938456
+
+3. Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

@@ -1,0 +1,16 @@
+{
+  "author_side_only": true,
+  "totals": {
+    "states": 72363,
+    "movable": 21124,
+    "save_0": 20320,
+    "monotone": 11920,
+    "save_2": 652,
+    "save_4": 152
+  },
+  "bounded_distances": 361815,
+  "sha256": "ff30f660b511619d1ce7e311aa9b84d30ee670f792ca29b61b66cd0471e2b9c6",
+  "raw_vertices": 79953,
+  "edges": 27280,
+  "labels_seen": 26526
+}

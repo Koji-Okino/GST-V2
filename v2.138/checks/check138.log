@@ -1,0 +1,2 @@
+PASS raw multiplicity enumeration and 137 fresh BFS runs: {'states': 72363, 'movable': 21124, 'save_0': 20320, 'monotone': 11920, 'save_2': 652, 'save_4': 152}
+PASS six shortest paths: [(7, 11, 17), (12, 13, 18), (13, 13, 19), (12, 14, 16), (13, 14, 15), (33, 33, 37)]

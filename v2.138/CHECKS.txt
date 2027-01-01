@@ -1,0 +1,17 @@
+GST v2.138 / v2138a / author-side verification
+
+The 15 generation stages below completed with exit status zero. Each log is paired with a JSON receipt giving the portable command, selected source digests, elapsed time, largest child peak RSS so far in that capture process, runtime versions and log digest. These source lists are snapshots, not dependency lists. The manifest covers the whole delivery except itself. The capture helper is for Linux generation in a working copy. The read-only PC driver runs sequentially within the 27,500,000,000-byte calculation limit. Several generation stages ran concurrently in the author environment.
+
+types138, solve138, local138, check138, count138, cells138, witness138, ceiling138
+boundary138, ray88
+pool211, weights211, rotation138, expanded211, decode211
+
+Candidate generation used layers 0 through 367. The independent code path for local equations used centers 1 through 363 and neighbors through 364. Its six headrooms give 6,828,342 equalities. A separate multiplicity enumeration checked 361,815 bounded distances by 137 fresh searches. The extra three searches for headroom five use the generator's layer enumerator with fresh BFS distances. All 35,567 distances at starts 361 through 363 agree. The supplementary search through 368 has 1,185,281 vertices and 403,538 edges.
+
+The rank run used ray88.mjs without --edge-only. The output matches data/ray88.json. All four Newton grids, small rows and adjacent comparisons were executed. Full formula expansion and separate decoding of all labelled bins produced identical JSON, including the header, all 24 part sizes and hashes and the full stream hash. The logical 90,260,361,457-byte stream was never stored. Its largest part is 3,914,078,840 bytes. No full-driver repeat of the three large stages is claimed.
+
+The quick rerun uses verify138.py --quick --skip-manifest before packaging. It includes the path query, rejection tests and parity edge check. The evidence stage repeats the supplementary searches at ceilings 366 through 368. The final manifest is verified after extraction. The saved standalone PDF was re-encoded during delivery. All nine pages matched the original in text and RGB samples at 144 dpi, with equal metadata. The archived PDF is the delivered byte sequence. The PDF audit reads both printed paths and checks them against the stored examples.
+
+The fixed-experiment endpoint results, general timing identities and empty-pool formula are inherited as identified in the paper. These checks are author-side. Independent external verification remains open.
+
+The first prepackaging quick run caught a stale reference to the initial CHECKS.txt in the provenance list after the review note was updated. Regenerating the list of identical members removed that entry. The numerical data were unaffected. The archived quick log is from the subsequent rerun.

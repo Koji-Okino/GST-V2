@@ -1,0 +1,8 @@
+generated through 0 states 1 labels 0
+generated through 66 states 13271 labels 11160
+generated through 132 states 72364 labels 25885
+generated through 198 states 211693 labels 28513
+generated through 264 states 465850 labels 28640
+generated through 330 states 869427 labels 28640
+Finished graph 1184105 401234 28640
+PASS local Bellman identities, through 363

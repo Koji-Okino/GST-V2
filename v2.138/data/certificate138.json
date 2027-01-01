@@ -1,0 +1,22 @@
+{
+  "base": 363,
+  "layers_built": 368,
+  "vertices_built": 1184105,
+  "edges_built": 401234,
+  "vertices_checked": 1138058,
+  "checks": 6828342,
+  "labels": 28640,
+  "small_labels": 3003,
+  "movable_labels": 7982,
+  "offsets": [
+    -4,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

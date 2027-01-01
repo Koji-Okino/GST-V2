@@ -1,0 +1,44 @@
+{
+  "pages": 9,
+  "moves": [
+    [
+      "+ACBD",
+      "+CABD",
+      "+ABCD",
+      "-ACBD",
+      "+CABD",
+      "+ACDB",
+      "-CADB",
+      "-ABCD",
+      "-CABD",
+      "-ACDB",
+      "-CBAD",
+      "-CABD",
+      "-ABCD",
+      "-CADB",
+      "-CBAD",
+      "-ABCD",
+      "-CADB"
+    ],
+    [
+      "+CABD",
+      "-ABCD",
+      "-CADB",
+      "-CBAD",
+      "-CADB",
+      "-ABCD",
+      "-CABD",
+      "-ADCB",
+      "-CABD",
+      "-CABD",
+      "-ABCD",
+      "-CADB",
+      "-CBAD",
+      "-ABCD",
+      "-CADB"
+    ]
+  ],
+  "sha256": "69e0050a5a965318c2c1d94637bed5b77ec4de755c58335aa7c5003fe8ddae87",
+  "source_sha256": "1d2ac41e3c2c35dea579dfee6937485f4814f0ceb647192c38ab169bfa955e29",
+  "pdf_title": "Generative Structural Theory v2.138 — Shortest Restarts of Optimal Coverage Lotteries with One Additional Spare, Exact Distance Profiles, and Shortest-Chain Counts for Every 211-Arm Pool"
+}
