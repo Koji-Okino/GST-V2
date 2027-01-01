@@ -1,0 +1,21 @@
+GST v2.137 / v2137b / author-side execution scope
+
+The eight Python receipts use python as the display name in argv[0]. Only this field was normalized after the original runs. The selected interpreter and its runtime version are unaffected. The revised capture helper keeps execution and display arguments separate. The evidence checker validates all eleven argument lists. No new numerical run is implied by the receipt changes. The earlier review's five open items remain open.
+
+Original execution history for v2137a follows. The archived logs refer to those runs. The original capture helper has since been revised as described above.
+
+The eleven numerical stages were executed individually in the author environment. Each stage has a log and a JSON receipt with the command, selected source hashes, stdout SHA-256, exit code, elapsed seconds and a process high-water measurement. The latter is the largest child RSS seen so far by the respective capture process, not an aggregate memory sample. Inputs in the receipts are a source snapshot, not a list of all data read. The delivery manifest covers all data as well. Numerical stages used the calculation cap. Some author-side stage processes ran concurrently. The PC driver runs sequentially.
+
+serial137, restart137, counts137, check_serial137
+rank87, ray87
+pool209, weights209, rotation137, expanded209, decode209
+
+ray87 was executed without --edge-only. Its complete output is data/ray87.json. Both expanded209 and decode209 were run to completion in generation mode. Their JSON reports compare equal including every part. The unsigned compressed profiles are checked through exact integer reconstruction, including signed base-36 differences. The two complete stream digests are also compared in evidence137.py.
+
+The quick rerun used verify137.py --quick --skip-manifest before packaging. It rechecked the serial and rank-window calculations, all profile integers, rotations, parity orders, stored evidence, printed moves, tables and negative controls. The three large runs are evidenced by their individual logs, not by a second default full-driver run. The final manifest is checked separately after extraction. The earlier version of capture137.py was used during generation on Linux. It writes evidence and should only be used on a working copy. The optional PDF audit reads all eight pages.
+
+During development the extended second checker needed a missing compositions import. A reporting variable was then corrected to keep the 14-vertex trap and its 15-vertex successor separate. The delivered second report and log were regenerated after both changes. The underlying initial tree, induction and trap files remain byte-identical. No earlier partial execution is represented by these receipts.
+
+Independent external verification has not been performed.
+
+The standalone delivery of the PDF changed its binary representation. The first quick run used the original rendered file. The archived PDF is the delivered standalone byte sequence. All eight pages matched in text and rendered pixels at 144 dpi. Metadata matched as well. See checks/pdf_delivery137.json. The PDF receipt, document checks, rejection controls and manifest were checked again after alignment. The Japanese parsing delimiters in evidence137.py were converted to equivalent Unicode escapes for the delivery.

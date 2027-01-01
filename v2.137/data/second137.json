@@ -1,0 +1,17 @@
+{
+  "exact_spare_classification": true,
+  "side_translations": 30,
+  "author_side_only": true,
+  "raw_layers": 137,
+  "matched_states_1_to_132": 72363,
+  "isolated_states_1_to_132": 51239,
+  "tree_edges": 7939,
+  "base_edges": 8969,
+  "trap_states": 14,
+  "trap_candidate_moves": 672,
+  "translated_trap_states": 15,
+  "affine_types": 1081,
+  "coefficient_residues": 33,
+  "imports_construction": false,
+  "minimum_height_histograms": 132
+}

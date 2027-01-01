@@ -1,0 +1,4 @@
+PASS root tree: 7940 vertices, 7939 edges; all 8969 base edges covered
+PASS 72363 states at N=1..132: every nonisolated state reaches zero with at most four extras
+PASS sharpness: closed 14-state component below eleven; escape path 17 operations
+PASS 1081 affine types; 33 quadratic count formulas, four isolated and six total exceptions; density 774/1081

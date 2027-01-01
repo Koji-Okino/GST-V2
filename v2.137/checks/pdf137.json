@@ -1,0 +1,25 @@
+{
+  "pages": 8,
+  "moves": [
+    "+ACBD",
+    "+CABD",
+    "+ABCD",
+    "-ACBD",
+    "+CABD",
+    "+ACDB",
+    "-CADB",
+    "-ABCD",
+    "-CABD",
+    "-ACDB",
+    "-CBAD",
+    "-CABD",
+    "-ABCD",
+    "-CADB",
+    "-CBAD",
+    "-ABCD",
+    "-CADB"
+  ],
+  "sha256": "99d7d23141c7dd2838da50b26acfbfdfc1c828704c165d68e5c09f3183c3bc31",
+  "source_sha256": "79b0b14c7cd6e63d61762ccd0ba625c1e06db99859dd25ad0a8157fed28c284b",
+  "pdf_title": "Generative Structural Theory v2.137 \u2014 Serial Reachability of Optimal Coverage Lotteries, Exact Restart Capacities, Isolated Allocations, and Shortest-Chain Counts for Every 209-Arm Pool"
+}

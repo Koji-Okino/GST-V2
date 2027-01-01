@@ -1,0 +1,165 @@
+{
+  "version": "v2.137",
+  "date": "2026-12-09",
+  "doi": "10.5281/zenodo.24975268",
+  "predecessor": {
+    "version": "v2136b",
+    "doi": "10.5281/zenodo.24938496",
+    "file": "GST_v2.136_distribution.zip",
+    "bytes": 8328871,
+    "sha256": "ea99ed2f08c38f2fd2a1ed38373cba35d90219d4226bd8972f92e6a6679f7b8f",
+    "md5": "ea5cae4ec115e87a00ba8c1f98694abc"
+  },
+  "inherited_files": [
+    {
+      "destination": "inherited/tickets133.py",
+      "source": "inherited/tickets133.py",
+      "bytes": 8752,
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    },
+    {
+      "destination": "inherited/raw136.py",
+      "source": "check_reconfigure136.py",
+      "bytes": 9999,
+      "sha256": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a"
+    },
+    {
+      "destination": "inherited/PROOF136_en.md",
+      "source": "PROOF_en.md",
+      "bytes": 30038,
+      "sha256": "19e477a1891c4d4c76c70227d3a82a02a12f5ae4b57b43d6fda32c5a4bf785cc"
+    },
+    {
+      "destination": "budget.py",
+      "source": "budget.py",
+      "bytes": 482,
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    {
+      "destination": "continuation/pc_limit.py",
+      "source": "continuation/pc_limit.py",
+      "bytes": 1716,
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    },
+    {
+      "destination": "continuation/exact_rows.py",
+      "source": "continuation/exact_rows.py",
+      "bytes": 2425,
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    {
+      "destination": "continuation/direct_rows.py",
+      "source": "continuation/direct_rows.py",
+      "bytes": 1568,
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    {
+      "destination": "continuation/rank56.py",
+      "source": "continuation/rank56.py",
+      "bytes": 2286,
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    {
+      "destination": "continuation/timing.mjs",
+      "source": "continuation/timing.mjs",
+      "bytes": 7349,
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    {
+      "destination": "inherited/PROOF133_en.md",
+      "source": "inherited/PROOF133_en.md",
+      "sha256": "6e6e5dfccbab6525cb32e82780637acc79176f5e13cc5b80356fa9a93a8f04a7",
+      "bytes": 24937
+    }
+  ],
+  "notes": [
+    "Inherited files are byte-identical to v2136b. The fixed coverage endpoints and general timing identities are inherited.",
+    "Source changes are relative to v2136b or the initial study as indicated. New code is supplied in full."
+  ],
+  "review": "v2137b",
+  "initial": {
+    "file": "GST_v2.137_initial_study.zip",
+    "bytes": 111782,
+    "sha256": "7854068c606d418e0d3d033500bc510892f3395b8f8527ad9d6f1a00b603198e"
+  },
+  "adapted": [
+    {
+      "source": "v2136b/rank86.py",
+      "source_sha256": "a1509415b92c7fc48a4eca8e0a901cff3703008a015fd68551c96eeb994a364d",
+      "destination": "rank87.py",
+      "sha256": "f52f312225e41848130aa5e4d525dd71bbdca0993149419b998240a5549de235"
+    },
+    {
+      "source": "v2136b/ray86.mjs",
+      "source_sha256": "d96469f3493ac0cf721a942c5e52ca645efac8ace67b1815cbe42c1528ac7462",
+      "destination": "ray87.mjs",
+      "sha256": "11a5173252c9db6d0f17aecf2f0a399b8e8e87394ed8b03c7dee8dc1f4ac675b"
+    },
+    {
+      "source": "v2136b/weights207.py",
+      "source_sha256": "46a9bdbeee946aaf0e2cea08e172ebf93b9b5e3a6b006366c13e2c23b39d4cd6",
+      "destination": "weights209.py",
+      "sha256": "53d69efb3d18fe484b447a1ac5084f14f499bb409c295eec369ae8bca82926d4"
+    },
+    {
+      "source": "v2136b/rotation136.py",
+      "source_sha256": "4c904f4b4dbd65ed24b7601292f90e8ec06b76f0a588bdf767521efb8624951c",
+      "destination": "rotation137.py",
+      "sha256": "a372b9c5e2ed0a9d5fb0cf47d2d4ba17859cb953d13298aa20effd3f16da2f6f"
+    },
+    {
+      "source": "v2136b/pool207.mjs",
+      "source_sha256": "f351d7f1784a1c851f96582e17b855fde3c8836918471047215ca34c9ca657ad",
+      "destination": "pool209.mjs",
+      "sha256": "ffdcee1e386336b97ec319bcf518ae7d349025c8e495f03bec5a45444af1b7cc"
+    },
+    {
+      "source": "v2136b/decode207.py",
+      "source_sha256": "53e0704b0f5fe29d37793920d7722542f4bf4b7c8e405a9d8fb5a10412a242a8",
+      "destination": "decode209.py",
+      "sha256": "614951b7010d05720369ad972c75663ac3977ccc4e830cb242f736e0c838c38d"
+    },
+    {
+      "source": "v2136b/expanded207.mjs",
+      "source_sha256": "4f90f99e3055a42cbf1680d56632c1802f4516d0a64ed1b24ebc2cb2f1d7939d",
+      "destination": "expanded209.mjs",
+      "sha256": "86ee5f009f22d6e3a2ef6f5e8ff03ab68ca8e5a074d59fd434383995ed380dde"
+    },
+    {
+      "source": "v2136b/paper/build_pdf.py",
+      "source_sha256": "7474dd013f5dbbe3be417e3ac5d7f57a2a951139a2ac08e15a6c93349ac89093",
+      "destination": "paper/build_pdf.py",
+      "sha256": "106e49eec608df3c38f307f44f45515ae5a52c7fda1ce1bab4bcd7d2f5f6d9bd"
+    },
+    {
+      "source": "v2136b/verify136.py",
+      "source_sha256": "cb003cf9618a824e2c5bc7b689f62b1053847c279ad33fef9878b4eb9cd0d372",
+      "destination": "verify137.py",
+      "sha256": "3442024f3b8f0ec676e0033947f54f578052cd4d3e98a6505980ee6d7a8a5375"
+    },
+    {
+      "source": "initial/serial137.py",
+      "source_sha256": "7faebe12f79935ec11b0051911dccd14dba180df73762eeb8d534ca828166e91",
+      "destination": "serial137.py",
+      "sha256": "0c85f39cc266cd2164c72152355bdd1a112500488c09d7d97b5dc13eee76cfe8"
+    },
+    {
+      "source": "initial/check_serial137.py",
+      "source_sha256": "e63d572f3fd0866f018f34c37ab23f1028311e7902d015325eabdd178da26f75",
+      "destination": "check_serial137.py",
+      "sha256": "9f07f063cbafb6ca1885b5e44d9a1878233a6a734b704082afa3da67f1debde0"
+    },
+    {
+      "source": "v2136b/TIMING207.md",
+      "source_sha256": "13d8aca7ff2ae0ae7c08a7e637c8bac9367bfba3d1c4a488afecbe1b77a14988",
+      "destination": "TIMING209.md",
+      "sha256": "aa1eaa69df7088ab9cf290e433543a93cd0a219b9034573e38ec655865b6fa41"
+    },
+    {
+      "source": "v2136b/RANK86.md",
+      "source_sha256": "b51bf5c98499f2c799353dcc37fcadba67af148862f3197f32f203e2b25841cf",
+      "destination": "RANK87.md",
+      "sha256": "357a649cc94a37b8dbe40719e556c944d07750a140c584783a8a60f9a7d5b559"
+    }
+  ]
+}

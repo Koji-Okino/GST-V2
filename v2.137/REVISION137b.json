@@ -1,0 +1,91 @@
+{
+  "revision": "v2137b",
+  "previous_revision": "v2137a",
+  "previous_zip_sha256": "a870057f36bf3fc341f6559af7620857904a0bac1c12a93eec023555434ad525",
+  "normalized_receipts": [
+    "check_serial137",
+    "counts137",
+    "decode209",
+    "rank87",
+    "restart137",
+    "rotation137",
+    "serial137",
+    "weights209"
+  ],
+  "change": "Only argv[0] of the eight Python receipts was normalized to python. Command capture and verification now enforce portable display names.",
+  "changed_existing_members_excluding_manifest": {
+    "CHECKS.txt": {
+      "before": "171057fdea40a11488e0eeabb983a2775460005c07d9b4b3121946b7c4ac248f",
+      "after": "b52cecbdac615e8ffd4486c62ba1a895830bd7ab307d2360a77e1da59dd644f1"
+    },
+    "PROOF_ja.md": {
+      "before": "e16c832ded43f7bf7190e2fc0d75cdd2d53d16495e9762ebdd6b3a53317b2b1a",
+      "after": "7d5a9a39c2d961f8bdcfd9996d28192aa652ab1573abaa4401141334cf7dceda"
+    },
+    "README.md": {
+      "before": "e0c2e67c48bdaaa8ba6c830371f851b9f42d5052322c969a07c24aec5eea2598",
+      "after": "055ef82557e16a598667093b99d21845ac21de045fcc8fef3935199089b48888"
+    },
+    "REVIEW137.md": {
+      "before": "5d2bab50e38d67c88cdc7aad31e743b6bf3f885706ffccbf41e40b6b24c0d0bc",
+      "after": "0104931080472349229716ff5c281a41be8e2673309b46135ef9b9feb04a4fbf"
+    },
+    "SOURCE137.json": {
+      "before": "62f3d550cce8a4f3651fba328edc252141a7f7d9fcdbcb3a7bb71e25c92320b2",
+      "after": "9cb2118230bed55636af7d39a5d680c33ccf5599cc174b989a3ec7a8e10f4bea"
+    },
+    "capture137.py": {
+      "before": "1a16a75964c6a76708d893c708c47831c70aab77ebaf678e9290eca23f1c02a8",
+      "after": "3a69e01df2d5902a77579b91a89c24c7f5ac8fd6cf98c263dfe7bb69cf3e6f57"
+    },
+    "checks/check_serial137.json": {
+      "before": "391b95384c31c11990337cf5fa417a3d14075ae0ac8c87bf46b5bb0e6c9c72b3",
+      "after": "e1ecfba5fe29758d607ab1f7c189776a837f7bd1c67efdd48accbe6f8030caa0"
+    },
+    "checks/counts137.json": {
+      "before": "cc34e9d670e217b08fe93e563f8b9a842518738f851452536ab372ae513e6373",
+      "after": "0599a4de3a5b1e3c5fcb2b380d50c1f962cbe87b3e88065f6f601e3836541148"
+    },
+    "checks/decode209.json": {
+      "before": "92a6cfd83aa228c1d34f2af83956fcdaac77923659c39dea9dff008a855d2ac4",
+      "after": "e1394c99b647152c85f45e67304859f0fdcb8abd20635f528a98f27874de7846"
+    },
+    "checks/rank87.json": {
+      "before": "0f8720b150e5420569cd2b746e6d5b647783e4ffc3a3de1df70848c4876d0813",
+      "after": "93a5a30ec0a49c2c720cbf142cb35d26a7927b8de2bc0ec0c5c7db5e9bc13a5b"
+    },
+    "checks/restart137.json": {
+      "before": "9c08a9fc56a60f85f234526072b86e92d80339948a590eff04d056784b9b6cc7",
+      "after": "4e207a9f63ce35597a7a78ee6cc7ae451b5b360ec566caee0f64db179d44adac"
+    },
+    "checks/rotation137.json": {
+      "before": "4923725f7c704bd6cb493fc7fe60e9f571d413303c518d31c337e02055d671ba",
+      "after": "64ecefb1fe436abb215b06b1a9873c893b04f414f6a2c3893744ef07a1222ea5"
+    },
+    "checks/serial137.json": {
+      "before": "fd05eadb06d036c3cac5628be8b4085cff1df3a83318ba9cfab694a5b7f68bb6",
+      "after": "0575feca2381d7aaec66de00e6fff4b8f92b043dd851b68d68a05b425577e81e"
+    },
+    "checks/weights209.json": {
+      "before": "e8ebb7db33e3072b0ceee3bdffd032c62ac6564ae68e5496cbd2303ee5e72730",
+      "after": "254c3aa6f7cdc08db8f2123eb834c341d8295d82480c4c1fd256a22edf526fb7"
+    },
+    "controls137.py": {
+      "before": "707bf0d0d083cfcfdc6043d2aa0e9469fcf90c4d8741115a468d823c5647a1a3",
+      "after": "78643a2c198d48951bff88dd7c367f1e6807edcba4bce1ad17aca019b900abc8"
+    },
+    "evidence137.py": {
+      "before": "9db7893a806e15a4b4db33432de4c86f59865a7d9dc5c88f647b8c9b3047ec6a",
+      "after": "6354e62dff9c71b58c3fa0af43d7c65e4660a7463596e7b89e277649a9b3aca0"
+    },
+    "metadata137.json": {
+      "before": "d5d0410585c7e2e02e4e48245a04828094b4fce856c6cda65106fe7d431347ff",
+      "after": "0cd393f2182b711a1c1f28c178ede5ad3463680137e8fd13aecd1e6d645fbaf4"
+    }
+  },
+  "added": [
+    "REVISION137b.json"
+  ],
+  "removed": [],
+  "unchanged_pdf_sha256": "99d7d23141c7dd2838da50b26acfbfdfc1c828704c165d68e5c09f3183c3bc31"
+}

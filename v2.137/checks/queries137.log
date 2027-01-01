@@ -1,0 +1,9 @@
+up_only corrections [(1, 0), (4, 3), (7, 7)]
+PASS classifier on 75 translated cases through m=10^9
+7 {'zero': 24, 'one': 4, 'two': 0, 'three': 0, 'four': 3, 'isolated': 115}
+40 {'zero': 144, 'one': 20, 'two': 0, 'three': 0, 'four': 4, 'isolated': 617}
+73 {'zero': 360, 'one': 44, 'two': 0, 'three': 0, 'four': 4, 'isolated': 1514}
+106 {'zero': 672, 'one': 76, 'two': 0, 'three': 0, 'four': 4, 'isolated': 2815}
+139 {'zero': 1080, 'one': 116, 'two': 0, 'three': 0, 'four': 4, 'isolated': 4520}
+172 {'zero': 1584, 'one': 164, 'two': 0, 'three': 0, 'four': 4, 'isolated': 6629}
+175 {'zero': 503, 'one': 19, 'two': 0, 'three': 0, 'four': 0, 'isolated': 1401}

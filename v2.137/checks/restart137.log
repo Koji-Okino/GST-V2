@@ -1,0 +1,4 @@
+PASS exact base peaks for all 7940 movable states including zero
+PASS two connected closed components at ceilings 10 and 43, sizes 14 and 15
+PASS 30 side translations, spare counts {1: 8, 0: 22}
+PASS histograms through 132. Exactly four spares at 7, 40, 73, 106: [3, 4, 4, 4]

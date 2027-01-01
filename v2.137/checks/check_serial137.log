@@ -1,0 +1,6 @@
+PASS raw enumeration: 72363 states, 51239 isolated, exact minimum-height histograms at 1..132
+PASS 7939 root-tree edges, three root paths at ceiling 33, and 33 edge-cover induction bases
+PASS 14-state closed trap: all 672 signed candidate moves; path to zero at ceiling eleven
+PASS all 1081 type classifications; quadratic counts, four isolated and six total exceptions and cumulative density
+PASS exact spare classification for every state through 132 and 30 side translations
+PASS all six class polynomials, six corrected rows, leading sums [572, 42, 0, 0, 0, 1548]

@@ -1,0 +1,25 @@
+Title
+Generative Structural Theory v2.137 — Serial Reachability of Optimal Coverage Lotteries, Exact Restart Capacities, Isolated Allocations, and Shortest-Chain Counts for Every 209-Arm Pool
+
+Koji Okino · SD Lab LLC · ORCID 0009-0003-9273-9813
+Preprint · v2.137 · 2026-12-09 · CC BY 4.0
+DOI 10.5281/zenodo.24975268
+
+Description
+Can an optimal coverage lottery be reduced to the empty allocation one ticket at a time while remaining optimal at every intermediate count? We allow all 24 orders of four fixed maximal price families and permit the count to fall below its initial value.
+
+Every allocation with a legal first move belongs to the infinite component of the empty allocation. All other allocations are isolated. A movable N-ticket allocation can reach zero without exceeding N+4 tickets. Four spare tickets are necessary for exactly three allocations at N=7 and exactly four at each N=33m+7 with m at least one. No other allocation needs four. We give the minimum spare capacity for every movable allocation and count all six classes, including isolated allocations, at every positive ticket count.
+
+The counts are quadratic or lower in each residue modulo 33 from N=14 onward. Among all optimal allocations pooled over counts 1 through T, the isolated fraction tends to 774/1081. The proof combines a rooted tree, translations of whole edges and a family of closed components under restricted ceilings.
+
+We also prove K(87)=3,149 and give shortest-chain counts at length 105 for all 2^43263 optional-arc pools on 209 arms. Direct expansion and separate decoding agree on all 236,215,980 labelled timing bins, including zeros, in the whole-stream digest and all 24 part digests.
+
+Keywords
+optimal coverage lotteries, equal-ticket lotteries, reconfiguration graphs, serial reachability, isolated allocations, spare capacity, quasipolynomials, computational certificates, continued fractions, persistent rankings, minimal strong digraphs, shortest chains, optional-arc pools
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.136 — Reconfiguring Optimal Coverage Lotteries at Every Ticket Count: Sharp One- and Two-Ticket Rewrite Bounds, a 33-Residue Classification of Serial Buffers, and Shortest-Chain Counts for Every 207-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938496
+
+2. Okino, K. (2026). Generative Structural Theory v2.133 — Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938456
+
+3. Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

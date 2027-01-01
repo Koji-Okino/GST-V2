@@ -1,0 +1,14 @@
+{
+  "rendered": {
+    "bytes": 89379,
+    "sha256": "b8e58833239c44c50fc48cc5fc0921b2e4a281d41956d6437777c8da905ceef7"
+  },
+  "delivered": {
+    "bytes": 126328,
+    "sha256": "99d7d23141c7dd2838da50b26acfbfdfc1c828704c165d68e5c09f3183c3bc31"
+  },
+  "same_text": true,
+  "same_metadata": true,
+  "same_pixels_144dpi": true,
+  "pages": 8
+}

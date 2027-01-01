@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "rank87.py",
+    "--write"
+  ],
+  "inputs": {
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+    "inherited/raw136.py": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a",
+    "inherited/tickets133.py": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc",
+    "rank87.py": "f52f312225e41848130aa5e4d525dd71bbdca0993149419b998240a5549de235"
+  },
+  "exit_code": 0,
+  "elapsed": 24.458,
+  "max_child_rss_so_far_bytes": 32415744,
+  "stdout_sha256": "07307af69d78ca4094757d43c2814916b755c58f13fb3a1ff300ac71b3197ece",
+  "python": "3.12.16",
+  "node": "v24.22.3"
+}

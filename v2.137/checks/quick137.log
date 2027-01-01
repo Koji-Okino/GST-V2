@@ -1,0 +1,68 @@
+START serial137.py : python -B -X utf8 serial137.py
+PASS root tree: 7940 vertices, 7939 edges; all 8969 base edges covered
+PASS 72363 states at N=1..132: every nonisolated state reaches zero with at most four extras
+PASS sharpness: closed 14-state component below eleven; escape path 17 operations
+PASS 1081 affine types; 33 quadratic count formulas, four isolated and six total exceptions; density 774/1081
+PASS serial137.py 1.395 seconds stdout_sha256 24384ab4bfdcba1cbf83a213d5749a22c3aa42dddc0a3d066256fb74789fb9a7
+START restart137.py : python -B -X utf8 restart137.py
+PASS exact base peaks for all 7940 movable states including zero
+PASS two connected closed components at ceilings 10 and 43, sizes 14 and 15
+PASS 30 side translations, spare counts {1: 8, 0: 22}
+PASS histograms through 132. Exactly four spares at 7, 40, 73, 106: [3, 4, 4, 4]
+PASS restart137.py 2.657 seconds stdout_sha256 7304bcb9251cccdbcec377e29a00eca3f95d0135160354f83c690a2d93398d49
+START counts137.py : python -B -X utf8 counts137.py
+PASS exact class counts. Exceptions: [1, 2, 4, 5, 7, 13] leading sums: [572, 42, 0, 0, 0, 1548]
+PASS counts137.py 0.044 seconds stdout_sha256 418b050080c41d1e959ef57e9768a750115843721d50ac0ee951584946085b2d
+START check_serial137.py : python -B -X utf8 check_serial137.py
+PASS raw enumeration: 72363 states, 51239 isolated, exact minimum-height histograms at 1..132
+PASS 7939 root-tree edges, three root paths at ceiling 33, and 33 edge-cover induction bases
+PASS 14-state closed trap: all 672 signed candidate moves; path to zero at ceiling eleven
+PASS all 1081 type classifications; quadratic counts, four isolated and six total exceptions and cumulative density
+PASS exact spare classification for every state through 132 and 30 side translations
+PASS all six class polynomials, six corrected rows, leading sums [572, 42, 0, 0, 0, 1548]
+PASS check_serial137.py 9.05 seconds stdout_sha256 b73325f71bffb0cd1cc2a690cf9beacf3fcc4b8de4229420a96f620c44337f9a
+START rank87.py : python -B -X utf8 rank87.py
+(3143, 87, 3053, 88, 87, 86) 3139
+(3145, 87, 3055, 88, 87, 86) 3141
+(3147, 87, 3057, 88, 87, 86) 3143
+(3149, 87, 3059, 87, 88, 87) 3145
+(3151, 87, 3061, 87, 88, 87) 3147
+(3153, 87, 3063, 87, 88, 87) 3149
+(3155, 87, 3065, 87, 88, 87) 3151
+spans 22015
+PASS rank87.py 22.118 seconds stdout_sha256 07307af69d78ca4094757d43c2814916b755c58f13fb3a1ff300ac71b3197ece
+START pool209.mjs : node --max-old-space-size=4096 pool209.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 43263 825 236215980 230286991 5928989 4504500
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 209,
+  distinctInteriorWeights209: 205,
+  interiorArcs209: 21115
+}
+PASS pool209.mjs 37.85 seconds stdout_sha256 0a0f099567a5e5e1b1cfe01da5db1b294ba939e42f789c954da6751f8bcbe106
+START weights209.py : python -B -X utf8 weights209.py
+PASS: 4,504,500 timing integers, 43,263 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	414	207	21632	2238808
+forward	21321	206	116391339	21321
+interior	21115	205	113091940	2195960
+single	412	206	781976	1467544
+double	1	1	104	5356
+PASS weights209.py 4.526 seconds stdout_sha256 b52922f4be4c2bbfeb53889ded7e772f9a06ec5590474ce1af09e71e97c756f0
+START rotation137.py : python -B -X utf8 rotation137.py
+PASS cyclic relabelling for 209 starts and 43263 arcs: 9041967 pairs
+PASS pool reader on eight starts including 207 and 208, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation137.py 4.565 seconds stdout_sha256 224c2c432a1c4a2a4d6914037c128d3cf2ef704e274c99883eb044884ef15c66
+START parity edges : node --max-old-space-size=4096 ray87.mjs --edge-only
+{"leastPositive":[86,87],"checkedThrough":88}
+PASS parity edges 0.477 seconds stdout_sha256 61af8ab48470afb1cd5a645de2c98afa2c215818cb3727191e364ff1b437a6d1
+START documents and evidence : python -B -X utf8 evidence137.py
+PASS 11 stage records, ray, both streams, 24 parts, printed operations, count tables, PDF record and metadata
+PASS documents and evidence 0.029 seconds stdout_sha256 e7d6452cf608538e5947fc24e92a170c53c9cef534e0ed106c8e6a6df24ebb1a
+START rejection controls : python -B -X utf8 controls137.py
+PASS rejection of two changed moves, two changed coefficients, a part digest, a negative sign and 9 changed source digests
+PASS rejection controls 0.029 seconds stdout_sha256 8d5b6cb3eaff3f1f05d3162d3aa5e7d16c792cb3bdd480442bcdc2ba46e04dd7
+PASS quick (large reruns omitted) 82.741 seconds
+Largest child peak RSS bytes 1613934592
