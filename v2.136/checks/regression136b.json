@@ -1,0 +1,8 @@
+{
+  "rejected_original_manuscripts": [
+    "original English",
+    "original Japanese"
+  ],
+  "corrected_manuscripts_pass": true,
+  "data_csv_unchanged": true
+}

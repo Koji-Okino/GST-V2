@@ -1,0 +1,13 @@
+{
+  "raw_layers": 138,
+  "matched_layers": 132,
+  "matched_laws": 72363,
+  "rewrite_certificate_edges": 27870,
+  "serial_certificate_edges": 1914,
+  "abstract_edges": 472,
+  "affine_invariants": 13,
+  "induction_residues": 33,
+  "example_rows": 13,
+  "imports_construction_code": false,
+  "author_side_only": true
+}

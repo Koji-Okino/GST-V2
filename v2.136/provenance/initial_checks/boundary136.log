@@ -1,0 +1,9 @@
+PASS boundary (3107, 86, 3018, 87, 86, 85) 3103
+PASS boundary (3109, 86, 3020, 87, 86, 85) 3105
+PASS boundary (3111, 86, 3022, 87, 86, 85) 3107
+PASS boundary (3113, 86, 3024, 86, 87, 86) 3109
+PASS boundary (3115, 86, 3026, 86, 87, 86) 3111
+PASS boundary (3117, 86, 3028, 86, 87, 86) 3113
+PASS boundary (3119, 86, 3030, 86, 87, 86) 3115
+PASS 21763 direct/moment comparisons; candidate 3113; all-larger proof pending
+PASS timing summary 42435 817 227281860 221522923 5758937

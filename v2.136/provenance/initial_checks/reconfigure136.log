@@ -1,0 +1,4 @@
+PASS 132 layers, 72363 laws; rewrite and serial upper bounds
+PASS 33 induction rows, 22 rewrite obstructions, 19 dead ends and residue-23 trap
+PASS 13 periodic affine invariants for sharp serial lower bounds
+PASS certificate edges 27870 1914 example operations 12

@@ -1,0 +1,14 @@
+START weights207
+PASS weights207 4.264 seconds
+START edge86
+PASS edge86 0.497 seconds
+START ray86
+PASS ray86 426.544 seconds
+START expanded207
+PASS expanded207 188.281 seconds
+START decode207
+PASS decode207 115.555 seconds
+START rotation136
+PASS rotation136 4.117 seconds
+Largest child peak RSS bytes 2036961280
+PASS generation seconds 739.263

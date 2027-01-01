@@ -1,0 +1,12 @@
+PASS reconfiguration certificates 5.497 seconds
+PASS second enumeration and all affine edges 9.467 seconds
+PASS type totals and cover threshold 0.664 seconds
+PASS rank boundary 21.457 seconds
+PASS compressed timing 35.575 seconds
+PASS all profile integers 4.382 seconds
+PASS all rotations and pool input 4.407 seconds
+PASS parity edges 0.449 seconds
+PASS documents and recorded evidence 0.128 seconds
+PASS evidence rejection controls 1.041 seconds
+PASS quick (large reruns omitted) 83.069 seconds
+Largest child peak RSS bytes 1473916928

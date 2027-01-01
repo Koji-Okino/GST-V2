@@ -1,0 +1,8 @@
+{
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "calculation_limit_bytes": 27500000000,
+  "expanded_stream_saved": false,
+  "author_side_only": true
+}

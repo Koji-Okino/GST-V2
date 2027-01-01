@@ -1,0 +1,35 @@
+{
+  "revision": "v2136b",
+  "pages": 9,
+  "text_changed_pages": [
+    6
+  ],
+  "section7_operations": [
+    "+CABD",
+    "+ABCD",
+    "+CADB",
+    "+CBAD",
+    "+ACBD",
+    "+CADB",
+    "-ACDB",
+    "-CABD",
+    "-CBAD",
+    "-ABCD",
+    "-CADB",
+    "-CABD"
+  ],
+  "bytes": 135812,
+  "sha256": "6180bfc14d765583c2bda90811ec5384ba72cde71898b37c8a66c0adaf74d6ba",
+  "overfull_boxes": 0,
+  "missing_characters": 0,
+  "visual_review": "Corrected page 6 inspected; the other eight pages have identical extracted text to v2136a.",
+  "rendered_source_pdf": {
+    "bytes": 97582,
+    "sha256": "bccc4ed43cf9ba6c73a15e123c7a28b7f1d3dcb69a13c32f8609e15ddf42152b"
+  },
+  "delivery_normalization": {
+    "pages_compared": 9,
+    "text_identical": true,
+    "pixels_identical": true
+  }
+}

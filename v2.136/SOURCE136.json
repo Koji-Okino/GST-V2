@@ -1,0 +1,158 @@
+{
+  "version": "v2.136",
+  "revision": "v2136b",
+  "date": "2026-12-09",
+  "doi": "10.5281/zenodo.24938496",
+  "initial_study": {
+    "bytes": 214165,
+    "sha256": "3d0a3dc68cf3c21aba37d8758325925242444b7a7e7668679c50879cdb38ae8a",
+    "md5": "e536748deeb4f7612a590a9813461577"
+  },
+  "predecessor": {
+    "version": "v2.135 revision v2135b",
+    "doi": "10.5281/zenodo.24938466",
+    "file": "GST_v2.135_distribution.zip",
+    "bytes": 7926716,
+    "sha256": "00e5e42f28e04f603b53ac9448163739963db07eab3c3e8578f4ec7ee4885e0c",
+    "md5": "7716c4b27279a8ae1e71dcfba26a975d"
+  },
+  "unchanged_from_predecessor": [
+    {
+      "file": "budget.py",
+      "source": "budget.py",
+      "bytes": 482,
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    {
+      "file": "inherited/tickets133.py",
+      "source": "inherited/tickets133.py",
+      "bytes": 8752,
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    },
+    {
+      "file": "inherited/PROOF133_en.md",
+      "source": "inherited/PROOF133_en.md",
+      "bytes": 24937,
+      "sha256": "6e6e5dfccbab6525cb32e82780637acc79176f5e13cc5b80356fa9a93a8f04a7"
+    },
+    {
+      "file": "inherited/PROOF134_en.md",
+      "source": "inherited/PROOF134_en.md",
+      "bytes": 26256,
+      "sha256": "701af7912f670b3ae9ccb3135d7d7dc76667cc4bb36525b38bc13c6728efb2e6"
+    },
+    {
+      "file": "inherited/PROOF135_en.md",
+      "source": "PROOF_en.md",
+      "bytes": 25684,
+      "sha256": "2af017ccef6879d8e77ff8254972010ec1101dd2d7f5cc74da9ba80d7eb04cc1"
+    },
+    {
+      "file": "continuation/timing.mjs",
+      "source": "continuation/timing.mjs",
+      "bytes": 7349,
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    {
+      "file": "continuation/direct_rows.py",
+      "source": "continuation/direct_rows.py",
+      "bytes": 1568,
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    {
+      "file": "continuation/exact_rows.py",
+      "source": "continuation/exact_rows.py",
+      "bytes": 2425,
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    {
+      "file": "continuation/rank56.py",
+      "source": "continuation/rank56.py",
+      "bytes": 2286,
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    {
+      "file": "continuation/pc_limit.py",
+      "source": "continuation/pc_limit.py",
+      "bytes": 1716,
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    }
+  ],
+  "adapted_from_predecessor": [
+    {
+      "source": "rank85.py",
+      "file": "rank86.py",
+      "source_sha256": "b2468a572e533bd082a8e5614f0c94fd43c58dfcb4ef0ae1b163d65683fb8d1c",
+      "sha256": "a1509415b92c7fc48a4eca8e0a901cff3703008a015fd68551c96eeb994a364d"
+    },
+    {
+      "source": "ray85.mjs",
+      "file": "ray86.mjs",
+      "source_sha256": "8d55b892b1af90a44fb3303e6c6d74c9ee0823a9317f38fba45615ef4c9ec39f",
+      "sha256": "d96469f3493ac0cf721a942c5e52ca645efac8ace67b1815cbe42c1528ac7462"
+    },
+    {
+      "source": "expanded205.mjs",
+      "file": "expanded207.mjs",
+      "source_sha256": "a1af674e879929656747a141792473037bccff84c4c02ead80b8e6717951d500",
+      "sha256": "4f90f99e3055a42cbf1680d56632c1802f4516d0a64ed1b24ebc2cb2f1d7939d"
+    },
+    {
+      "source": "decode205.py",
+      "file": "decode207.py",
+      "source_sha256": "765de4b9891e06f0a176abdbe503356406d09b6798261cc2556bb75eb653a51d",
+      "sha256": "53e0704b0f5fe29d37793920d7722542f4bf4b7c8e405a9d8fb5a10412a242a8"
+    },
+    {
+      "source": "weights205.py",
+      "file": "weights207.py",
+      "source_sha256": "f4ccd2e8f97f6bef086c8c5f282464d8ba91a4cc70a92bd8c89a6ec420b49759",
+      "sha256": "46a9bdbeee946aaf0e2cea08e172ebf93b9b5e3a6b006366c13e2c23b39d4cd6"
+    },
+    {
+      "source": "pool205.mjs",
+      "file": "pool207.mjs",
+      "source_sha256": "f0a36488270c689b2a783d4d2050af4165ffcdec102de5348e8d152d5b43f05a",
+      "sha256": "f351d7f1784a1c851f96582e17b855fde3c8836918471047215ca34c9ca657ad"
+    },
+    {
+      "source": "rotation135.py",
+      "file": "rotation136.py",
+      "source_sha256": "604e96cc06a764d713ab5e83d3f60bff3e367914804d92df3f3c2bcce825a6b2",
+      "sha256": "4c904f4b4dbd65ed24b7601292f90e8ec06b76f0a588bdf767521efb8624951c"
+    },
+    {
+      "source": "paper/build_pdf.py",
+      "file": "paper/build_pdf.py",
+      "source_sha256": "bde0972e77834a101acf63317c6184a90dd9fece0f51b99359d7442b246c1e2b",
+      "sha256": "7474dd013f5dbbe3be417e3ac5d7f57a2a951139a2ac08e15a6c93349ac89093"
+    },
+    {
+      "source": "RANK85.md",
+      "file": "RANK86.md",
+      "source_sha256": "94df52153880056cd7fc41ea8201944c1103945a10c2a96311a86c1d890f59a3",
+      "sha256": "b51bf5c98499f2c799353dcc37fcadba67af148862f3197f32f203e2b25841cf"
+    },
+    {
+      "source": "TIMING205.md",
+      "file": "TIMING207.md",
+      "source_sha256": "b2061ccf54e236420849cf6a41b37daa2968721f8b39a82d94031be943f7d5bd",
+      "sha256": "13d8aca7ff2ae0ae7c08a7e637c8bac9367bfba3d1c4a488afecbe1b77a14988"
+    }
+  ],
+  "note": "New manuscript, complete rank-86 certificate, 207-arm full streams, type-count and sharp-threshold audit; author-side review revision.",
+  "initial_review_addressed": [
+    "exhaustive affine type and edge construction",
+    "six type totals",
+    "sharp cover threshold 83",
+    "distinct middle-slack notation",
+    "explicit lower-count barrier",
+    "continuation in title"
+  ],
+  "previous_review": {
+    "revision": "v2136a",
+    "bytes": 8298564,
+    "sha256": "4bc6781ca45df59167d0fd52173c2825f3d3509e5978034d3e532b8d895723c5",
+    "md5": "1305ce37f42791cb98f5c1b0d59eae4d"
+  }
+}

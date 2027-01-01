@@ -1,0 +1,1 @@
+PASS rejection controls 14 ["missing stream part", "wrong rank base", "negative Newton coefficient", "missing affine edge total", "wrong type count", "decoder digest mismatch", "wrong rotation count", "old English final removal", "old Japanese final removal", "wrong printed excess", "loop", "rim arc", "negative endpoint", "out-of-range endpoint"]

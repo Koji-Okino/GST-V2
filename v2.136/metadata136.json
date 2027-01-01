@@ -1,0 +1,40 @@
+{
+  "title": "Generative Structural Theory v2.136 — Reconfiguring Optimal Coverage Lotteries at Every Ticket Count: Sharp One- and Two-Ticket Rewrite Bounds, a 33-Residue Classification of Serial Buffers, and Shortest-Chain Counts for Every 207-Arm Pool",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-09",
+  "version": "v2.136",
+  "doi": "10.5281/zenodo.24938496",
+  "creators": [
+    {
+      "name": "Okino, Koji",
+      "affiliation": "SD Lab LLC",
+      "orcid": "0009-0003-9273-9813"
+    }
+  ],
+  "description": "At every positive ticket count, how can an optimal equal-ticket coverage lottery be reconfigured while keeping all intermediate lotteries optimal? We allow all 24 orders of four fixed maximal price families in the continued-fraction identification experiment with 70 compatible histories, 42 observational classes and 41 interval query types. The coverage target and separation distance are fixed independently of the draw.\n\nThe least batch rewrite capacity connecting all optimal allocations is zero at three and six tickets, one when the ticket count is congruent to one modulo three, and two otherwise. For serial additions and removals, the ticket count may never fall below its initial value. Apart from the two singleton exceptions, the exact minimum spare capacity is two in residues 0, 3, 12 and 21 modulo 33; three in residues 11, 17, 26 and 32; five in residues 6, 8, 15 and 30; and six in residue 14. The remaining twenty residues admit no finite capacity connecting all base allocations. Nineteen contain an allocation with no first addition, while residue 23 has a two-layer trap.\n\nFor every N=33m+14, an explicit pair at direct rewrite distance two requires six spare tickets and exactly twelve serial operations, even without a prescribed upper count. A three-translate cover, valid sharply from 83 tickets, lifts finite connectivity certificates to all counts. Exhaustive affine-type graphs and periodic integer potentials establish the lower bounds.\n\nThe continuation proves K(86)=3,113 and gives shortest-chain counts for every one of the 2^42435 optional-arc pools on 207 arms, at minimum length 104. The 817 timing profiles contain 4,375,852 integers; formula expansion and separate decoding agree on the complete 227,281,860-bin stream, including zeros, with whole-stream and 23-part SHA-256 checks.\n\nThe package includes the English paper, a Japanese proof note, exact computational certificates, construction and checking programs, source provenance, execution records and a per-file SHA-256 manifest.",
+  "keywords": [
+    "optimal coverage lotteries",
+    "equal-ticket lotteries",
+    "reconfiguration graphs",
+    "integer allocations",
+    "batch rewrites",
+    "serial buffers",
+    "periodic classification",
+    "affine invariants",
+    "computational certificates",
+    "continued fractions",
+    "persistent rankings",
+    "minimal strong digraphs",
+    "shortest chains",
+    "optional-arc pools"
+  ],
+  "license": "cc-by-4.0",
+  "references": [
+    "1. Okino, K. (2026). Generative Structural Theory v2.135 — Reconfiguring Optimal Coverage Lotteries at a Fixed Ticket Count: Two-Ticket Exchanges, Three-Ticket Minimum Cost, Serial Realization with Two Spares, and Shortest-Chain Counts for Every 205-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938466",
+    "2. Okino, K. (2026). Generative Structural Theory v2.134 — Growing Coverage Lotteries One Ticket at a Time: 768 Append-Only Blocks, Nine Rewrites, a Unique Set of Six Orders, and Shortest-Chain Counts for Every 203-Arm Pool. Zenodo. DOI 10.5281/zenodo.24981736",
+    "3. Okino, K. (2026). Generative Structural Theory v2.133 — Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938456",
+    "4. Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476"
+  ],
+  "review_revision": "v2136b"
+}

@@ -1,0 +1,5 @@
+PASS raw 24-column enumeration: 72363 identical laws at 1..132
+PASS rewrite and serial spanning certificates through N=82
+PASS independent affine templates, induction bounds and all impossibility witnesses
+PASS all 472 abstract edges and 13 serial lower-bound invariants
+PASS example and second calculation

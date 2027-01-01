@@ -1,0 +1,6 @@
+A preliminary packaging-language scan mistakenly included PROOF_ja.md.
+It stopped at an assertion before writing a manifest or archive.
+The corrected scan exempts PROOF_ja.md and passes for all other files.
+PASS Japanese text is confined to PROOF_ja.md.
+PASS continuation arithmetic and the 14-ticket example were recalculated.
+PASS full verification after the final checker assertions: exit 0.

@@ -1,0 +1,422 @@
+{
+  "type_totals": [
+    1,
+    4,
+    10,
+    28,
+    127,
+    341
+  ],
+  "residue_rows": [
+    {
+      "residue": 1,
+      "slacks": [
+        1,
+        1
+      ],
+      "types": 127
+    },
+    {
+      "residue": 2,
+      "slacks": [
+        0,
+        2
+      ],
+      "types": 10
+    },
+    {
+      "residue": 3,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 4,
+      "slacks": [
+        1,
+        0
+      ],
+      "types": 28
+    },
+    {
+      "residue": 5,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 6,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 7,
+      "slacks": [
+        1,
+        1
+      ],
+      "types": 127
+    },
+    {
+      "residue": 8,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 9,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 10,
+      "slacks": [
+        1,
+        0
+      ],
+      "types": 28
+    },
+    {
+      "residue": 11,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 12,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 13,
+      "slacks": [
+        1,
+        2
+      ],
+      "types": 341
+    },
+    {
+      "residue": 14,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 15,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 16,
+      "slacks": [
+        1,
+        1
+      ],
+      "types": 127
+    },
+    {
+      "residue": 17,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 18,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 19,
+      "slacks": [
+        1,
+        0
+      ],
+      "types": 28
+    },
+    {
+      "residue": 20,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 21,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 22,
+      "slacks": [
+        1,
+        0
+      ],
+      "types": 28
+    },
+    {
+      "residue": 23,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 24,
+      "slacks": [
+        0,
+        2
+      ],
+      "types": 10
+    },
+    {
+      "residue": 25,
+      "slacks": [
+        1,
+        0
+      ],
+      "types": 28
+    },
+    {
+      "residue": 26,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 27,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 28,
+      "slacks": [
+        1,
+        0
+      ],
+      "types": 28
+    },
+    {
+      "residue": 29,
+      "slacks": [
+        0,
+        1
+      ],
+      "types": 4
+    },
+    {
+      "residue": 30,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 31,
+      "slacks": [
+        1,
+        1
+      ],
+      "types": 127
+    },
+    {
+      "residue": 32,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    },
+    {
+      "residue": 33,
+      "slacks": [
+        0,
+        0
+      ],
+      "types": 1
+    }
+  ],
+  "sharp_threshold": 83,
+  "uncovered_at_82": [
+    [
+      23,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      17,
+      25,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      23,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      24,
+      12,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      23,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      17,
+      25,
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "induction_minima": [
+    21,
+    4,
+    11,
+    22,
+    9
+  ],
+  "singletons": {
+    "3": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "6": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}

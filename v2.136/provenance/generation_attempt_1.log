@@ -1,0 +1,17 @@
+START rank86
+PASS rank86 21.171 seconds
+START pool207
+PASS pool207 34.494 seconds
+START weights207
+Traceback (most recent call last):
+  File "<WORKDIR>/weights207.py", line 118, in <module>
+    else:make(args.write)
+         ^^^^^^^^^^^^^^^^
+  File "<WORKDIR>/weights207.py", line 72, in make
+    a=list(profile(row));assert len(a)==5356 and a==list(formula(*key)) and key not in values,key
+      ^^^^^^^^^^^^^^^^^^
+  File "<WORKDIR>/weights207.py", line 59, in profile
+    v+=change[j-3]+(i-2)*step[j-3]
+       ~~~~~~^^^^^
+IndexError: list index out of range
+

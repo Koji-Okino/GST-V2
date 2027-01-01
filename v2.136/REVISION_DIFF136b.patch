@@ -1,0 +1,405 @@
+--- v2136a/CHECKS.txt
++++ v2136b/CHECKS.txt
+@@ -1,4 +1,4 @@
+-GST v2.136 / review revision v2136a / 2026-12-09
++GST v2.136 / review revision v2136b / 2026-12-09
+ DOI 10.5281/zenodo.24938496
+ 
+ All checks are author-side. Independent external verification remains pending.
+@@ -25,21 +25,32 @@
+   SHA-256: 92f4dc1e2eba85aec5d8891809ecf94b5bfcd9117f872d237026f547b22da9b3
+   Largest logical part: 3606821425 bytes. No expanded text file is stored.
+ - Rotation: both endpoints checked in all 8784045 start-arc pairs.
++- Printed example: all twelve operations match all thirteen CSV states in
++  both manuscripts; the last removal is -CABD. The former -CADB variants are
++  rejected by regression controls.
+ - English PDF: nine pages; rendered for visual inspection; no overfull boxes
+   or missing characters. The external and archived PDF are identical.
+ - The delivered PDF was normalized after rendering. Its extracted text and
+   rendered pixels match the source on all nine pages. The final ZIP contains
+-  that exact delivered PDF; checks/pdf136.json records both byte hashes.
+-- Resource limit: 27500000000 bytes. Largest child peak RSS in the completed
++  that exact delivered PDF; checks/pdf136b.json records both byte hashes.
++- Resource limit: 27500000000 bytes. Largest child peak RSS in the v2136a
+   continuation generation: 2036961280 bytes.
+ 
+ Execution scope:
+-The large rank certificate and both whole streams were generated and checked
+-once in the continuation run. The final quick verifier reruns the reconfiguration,
+-second search, type audit, rank boundary, compressed timing, all profile integers,
+-rotation, parity edges and evidence/document checks. It intentionally does not
+-repeat the three large calculations. The supplied default verifier does repeat
+-them when run without --quick. Manifest-only is a byte check, not a proof check.
++Full v2136b verifier: exit 0; 821.148 seconds;
++peak child RSS 2041094144 bytes.
++Revision v2136b includes a default full run of python -B -X utf8 verify136.py,
++without --quick and without --skip-manifest. It reruns all numerical checks,
++the complete rank certificate and both full streams. It also checks the exact
++printed operation lists in both manuscripts against all thirteen CSV states.
++The complete output and snapshot identity are in checks/full136b.log and
++checks/full136b_receipt.json. This is author-side execution. A final document
++and manifest check covers delivery-only changes recorded in that receipt.
++
++Revision v2136a used stagewise generation plus a quick verifier, as its logs
++state. Its rank86.log and pool207.log came from successful stages before the
++first generation attempt failed at weights207.py. LOG_LINEAGE136.md records
++this provenance explicitly; these are not represented as a past default run.
+ 
+ A first specialization attempt raised an IndexError from an extra reconstructed
+ column in the profile iterator. The loop bound was corrected before the profile
+--- v2136a/LOG_LINEAGE136.md
++++ v2136b/LOG_LINEAGE136.md
+@@ -0,0 +1,24 @@
++# Execution-log lineage for v2.136
++
++All execution records are author-side. These records do not establish external
++review or execution in any other environment.
++
++| Record | Origin and scope |
++|---|---|
++| checks/rank86.log | Successful rank stage of the first v2136a generation attempt. The seven boundary sizes and 21,763 comparisons passed before the later failure. |
++| checks/pool207.log | Successful pool/profile stage of that same first attempt. |
++| provenance/generation_attempt_1.log | The first v2136a run: rank and pool stages passed, then weights207.py raised IndexError. It is not a complete successful run. |
++| checks/generation136_continued.log | The corrected v2136a continuation, starting at weights207. It includes ray86, both full stream expansions, and rotation. |
++| checks/quick136.log | The final v2136a quick verifier. It omits the large rank and stream reruns, as explicitly stated. |
++| checks/numerical136.json | The historical v2136a stagewise execution receipt and its code hashes. |
++| checks/manuscript136b.log | New direct comparison of the printed English/Japanese operations with all CSV states. |
++| checks/controls136b.log | Rejection controls, including the two former printed-operation errors. |
++| checks/full136b.log | Default v2136b verifier, without --quick or --skip-manifest: includes all rank and stream checks. Child commands, outputs and output digests are retained. |
++| checks/full136b_receipt.json | Exact full-run snapshot, code/data identities, exit status and delivery-only differences. |
++| checks/pdf136.json | Historical v2136a PDF build and delivery hashes. |
++| checks/pdf136b.json | Corrected PDF build and render/text checks; includes delivery normalization if applicable. |
++
++The serial CSV, all numerical data, and the mathematical continuation code are
++unchanged from v2136a. The default verification reruns them against those same
++saved results. The manuscript error was an incorrect final removal in the
++printed example, and is addressed by a dedicated manuscript-to-CSV check.
+--- v2136a/PROOF_en.md
++++ v2136b/PROOF_en.md
+@@ -262,7 +262,7 @@
+ | Operations | Excess after successive operations |
+ |:--|:--|
+ | +CABD, +ABCD, +CADB, +CBAD, +ACBD, +CADB | 1, 2, 3, 4, 5, 6 |
+-| -ACDB, -CABD, -CBAD, -ABCD, -CADB, -CADB | 5, 4, 3, 2, 1, 0 |
++| -ACDB, -CABD, -CBAD, -ABCD, -CADB, -CABD | 5, 4, 3, 2, 1, 0 |
+ 
+ All thirteen allocations, including the initial one, are in `data/serial_example136.csv`. Substituting their seven counts verifies the appropriate M(n) at each step. Adding \(m t_\ell\) to every allocation preserves every step and its validity, proving the upper bound for all m.
+ 
+--- v2136a/README.md
++++ v2136b/README.md
+@@ -1,4 +1,4 @@
+-# GST v2.136 - review distribution v2136a
++# GST v2.136 - review distribution v2136b
+ 
+ **Reconfiguring Optimal Coverage Lotteries at Every Ticket Count: Sharp One- and Two-Ticket Rewrite Bounds, a 33-Residue Classification of Serial Buffers, and Shortest-Chain Counts for Every 207-Arm Pool**
+ 
+@@ -6,6 +6,27 @@
+ December 9, 2026 · DOI 10.5281/zenodo.24938496 · CC BY 4.0
+ 
+ This is the completed author-side manuscript and reproducible review package. External review remains pending. The English paper is `GST_v2.136_EN.pdf`, with source `PROOF_en.md`; the sole Japanese document is `PROOF_ja.md`. No Japanese PDF is included. The standalone English PDF is byte-identical to the copy in the ZIP.
++
++## Revision v2136b
++
++The final removal in the twelve-operation example is -CABD. Revision v2136a
++printed -CADB in both manuscripts and on PDF page 6; the CSV certificate was
++already correct. The corrected operation sequence is now checked against all
++thirteen CSV states, and regression controls reject the former English and
++Japanese errors. The Japanese note also states that one spare is never the
++minimum. The mathematical data and continuation programs are unchanged.
++
++`checks/full136b.log` records the default full verifier without --quick or
++--skip-manifest. It includes the complete rank certificate and both complete
++stream expansions, commands, child outputs, output hashes and elapsed times.
++The snapshot and its relationship to the final delivery are recorded in
++`checks/full136b_receipt.json`. This is author-side execution, not external
++review or evidence of execution on a reviewer's PC.
++
++The earlier rank86.log and pool207.log are successful stages of the first
++v2136a generation attempt; that attempt subsequently failed in weights207.py.
++They are historical stage outputs. The full v2136b run recomputes both stages
++and all later stages. See LOG_LINEAGE136.md for the precise provenance.
+ 
+ ## Main results
+ 
+@@ -60,9 +81,9 @@
+ - `TIMING207.md`, `data/arcs.tsv`: exact bin formulas and weights for every labelled arc.
+ - `data/expanded207.json`, `data/decoded207.json`: whole-stream and 23 part digests.
+ - `SOURCE136.json`, `SOURCE_DIFF136.patch`: source provenance and specialization changes.
+-- `checks/`: current execution records; `provenance/`: explicitly historical initial records.
++- `checks/`: execution records identified by revision in LOG_LINEAGE136.md; `provenance/`: explicitly historical initial records.
+ - `ZENODO.txt`, `metadata136.json`, `REFERENCES.txt`: publication metadata.
+ 
+ The second implementation does not import the enumeration or graph construction modules. It is still an author-side calculation using the same mathematical specification. The inherited optimality criterion and graph/timing theory are not independently rederived in this package. The initial-study records under provenance retain their historical pending status and are superseded by the present certificate data.
+ 
+-Suggested review placement: a new `V2/v2.136/work/01/` directory. After review and version confirmation, copy the ZIP and English PDF to the PC `V2/v2.136/` directory and the corresponding Drive directory. Publication is performed by the author.
++Suggested review placement: a new `V2/v2.136/work/02/` directory. After review and version confirmation, copy the ZIP and English PDF to the PC `V2/v2.136/` directory and the corresponding Drive directory. Publication is performed by the author.
+--- v2136a/REVIEW136.md
++++ v2136b/REVIEW136.md
+@@ -1,49 +1,44 @@
+-# Review handoff: v2.136 revision v2136a
++# Review handoff: v2.136 revision v2136b
+ 
+ DOI 10.5281/zenodo.24938496. Date 2026-12-09.
+ 
+-The starting archive is the 214,165-byte initial study, SHA-256
+-3d0a3dc68cf3c21aba37d8758325925242444b7a7e7668679c50879cdb38ae8a.
+-The predecessor is the exact v2135b archive recorded there. No Zenodo upload
+-is performed by this package.
++## Correction
+ 
+-## Changes after the initial review
++The last removal in Section 7 is -CABD, not -CADB. This is corrected in the
++English manuscript, the Japanese proof note, and English PDF page 6.
++The final core vector is (4,1,0,0,1,5,3), exactly the stated y_0.
++The supplied CSV and Theorem 3's endpoints were already correct.
+ 
+-1. The English manuscript and PDF are complete. The title now includes the
+-   207-arm continuation. The Japanese proof note is updated; no Japanese PDF.
+-2. Section 3 explicitly enumerates every affine type: external multisets,
+-   stage losses and residual weak compositions. All six type counts are checked.
+-3. Section 6 explicitly enumerates every consecutive-layer type pair and all
+-   24 added orders, before imposing any potential. Nonnegativity is relaxed,
+-   and every real path maps to the enlarged graph. Component closure uses
+-   every edge, not only spanning edges. All 472 edges are reconstructed.
+-4. Side slack v and middle slack sigma are distinct from allocation coordinate w.
+-5. The lower-count barrier is explicit in both the definition and the infinite
+-   buffer obstructions. Residue 23 is distinguished from the nineteen dead ends.
+-6. N=82 has exactly three uncovered states; one is displayed in the proof.
+-   Thus 83 is the sharp uniform threshold for these three translations.
+-7. The global rank-86 proof, complete 207-arm stream comparison and publication
+-   metadata are included. Recorded results must be checked with their scripts.
++check_manuscript136.py reads the CSV differences, extracts both printed
++operation lists, checks every intermediate state and the printed excesses,
++and verifies the endpoint. The regression controls reject both former printed
++variants and an altered excess. No mathematical data file was modified.
+ 
+-## Priority review questions
++The Japanese Theorem 2 commentary now states that neither one nor four spare
++tickets is ever the minimum, agreeing with the English statement.
+ 
+-- Does the affine type construction cover all optimal allocations uniquely?
+-- Are the cover and pairwise-intersection bounds sufficient for both path models?
+-- Do the complete relaxed graphs and 33-period shifts justify every lower bound?
+-- Are both singleton exceptions correctly applied before the residue rule?
+-- Does the residue-14 invariant force height N+6 without an upper bound?
+-- Are the rank polynomial degree bound, support cover and parity witnesses valid?
+-- Are both endpoints rotated for every start, and do all 23 stream parts agree?
++## Execution records
+ 
+-## Verification status
++The author-side default full verifier has now been executed without --quick
++or --skip-manifest. Its full output, snapshot hashes and exit status are in
++checks/full136b.log and checks/full136b_receipt.json. LOG_LINEAGE136.md explains
++that the older rank86.log and pool207.log came from successful early stages
++of a generation attempt that later failed. These historical records are kept
++unchanged and are not described as a successful past default full run.
+ 
+-All supplied checks are author-side. A second implementation is not independent
+-external verification. Review of inherited theoretical foundations, external
+-review of the current proof and execution in a separate environment remain
+-outside the completed author-side work. Run the full verifier in a clean
+-extraction; quick mode intentionally omits the large rank/stream reruns.
++These new author-side records do not change the reviewer's five OPEN items
++into PASS. The inherited theory, all-count argument, Newton degree/sign
++certificate, full stream hashes, and author execution records remain subjects
++for external examination to the extent the reviewer has not verified them.
+ 
+-Use a new work/01 directory and preserve work/00. Compare received ZIP and PDF
+-sizes, SHA-256 and MD5, then verify the archive manifest. Keep the standalone
+-English PDF byte-identical to the archived PDF. Once the version is confirmed,
+-copy both deliverables to the final PC and Drive v2.136 directories.
++## Handoff
++
++Use a new work/02 directory; preserve work/00 and work/01. Confirm the ZIP and
++English PDF sizes and hashes, the manifest, and equality of the standalone
++and archived PDFs. Recheck the corrected printed sequence against the CSV.
++Continue the reviewer's existing separate-implementation workflow. No change
++to an agreement not to execute distributed programs is requested here.
++
++After review and version confirmation, copy the ZIP and English PDF to the
++final PC V2/v2.136 directory and its corresponding Drive directory. Publication
++is performed by the author.
+--- v2136a/SOURCE136.json
++++ v2136b/SOURCE136.json
+@@ -1,6 +1,6 @@
+ {
+   "version": "v2.136",
+-  "revision": "v2136a",
++  "revision": "v2136b",
+   "date": "2026-12-09",
+   "doi": "10.5281/zenodo.24938496",
+   "initial_study": {
+@@ -148,5 +148,11 @@
+     "distinct middle-slack notation",
+     "explicit lower-count barrier",
+     "continuation in title"
+-  ]
++  ],
++  "previous_review": {
++    "revision": "v2136a",
++    "bytes": 8298564,
++    "sha256": "4bc6781ca45df59167d0fd52173c2825f3d3509e5978034d3e532b8d895723c5",
++    "md5": "1305ce37f42791cb98f5c1b0d59eae4d"
++  }
+ }
+--- v2136a/check_manuscript136.py
++++ v2136b/check_manuscript136.py
+@@ -0,0 +1,75 @@
++"""Compare the manuscript's printed serial operations with every CSV state."""
++from budget import ROOT,cap
++from itertools import permutations
++import csv,io,json,re,sys
++
++ORDERS=[''.join(o) for o in permutations('ABCD')]
++CORE=['ABCD','ACBD','ACDB','ADCB','CABD','CADB','CBAD']
++
++def section(text,level):
++    a=re.search(r'^'+re.escape(level)+r' 7\. .*$',text,re.M)
++    b=re.search(r'^'+re.escape(level)+r' 8\. .*$',text,re.M)
++    assert a and b and a.end()<b.start(),'Missing serial-example section'
++    return text[a.end():b.start()]
++
++def read_states(raw):
++    reader=csv.DictReader(io.StringIO(raw))
++    assert reader.fieldnames==['step','tickets',*ORDERS]
++    rows=[{k:int(v) for k,v in r.items()} for r in reader]
++    assert len(rows)==13
++    for i,r in enumerate(rows):
++        x=[r[o] for o in ORDERS];n=r['tickets']
++        assert r['step']==i and min(x)>=0 and sum(x)==n and 14<=n<=20
++        a=2*n//3;b=max(j for j in range(n+1) if j+(j+1)//2+(j+2)//3<=n)
++        req=(a,(a+1)//2,b,(b+1)//2,(b+2)//3,a,(a+1)//2)
++        hits=[0]*7
++        for o,m in zip(ORDERS,x):
++            pair=set(o[:2]);triple=set(o[:3])
++            col=(o[0]=='C',o[0]=='A',pair==set('AC'),pair==set('AB'),
++                 pair in (set('AD'),set('BC')),triple==set('ABC'),triple==set('ACD'))
++            hits=[v+m*c for v,c in zip(hits,col)]
++        assert all(v>=t for v,t in zip(hits,req)),('Invalid CSV state',i)
++    assert [rows[0][o] for o in CORE]==[4,0,1,0,2,4,3]
++    assert [rows[-1][o] for o in CORE]==[4,1,0,0,1,5,3]
++    return rows
++
++def operations(rows):
++    out=[]
++    for a,b in zip(rows,rows[1:]):
++        delta=[(o,b[o]-a[o]) for o in ORDERS if b[o]!=a[o]]
++        assert len(delta)==1 and abs(delta[0][1])==1
++        o,d=delta[0];out.append(('+' if d==1 else '-')+o)
++    return out
++
++def check_printed(block,expected,rows,name):
++    ops=re.findall(r'(?<![A-Z])[+-][ABCD]{4}(?![A-Z])',block)
++    assert ops==expected,(name,'Printed operations differ from CSV',ops)
++    state={o:rows[0][o] for o in ORDERS}
++    for step,op in enumerate(ops,1):
++        state[op[1:]]+=1 if op[0]=='+' else -1
++        assert all(state[o]==rows[step][o] for o in ORDERS),(name,step)
++    return ops
++
++def validate(en,ja,raw):
++    rows=read_states(raw);expected=operations(rows)
++    assert len(expected)==12 and sum(op[0]=='+' for op in expected)==6
++    assert sum(op[0]=='-' for op in expected)==6
++    english=section(en,'##');japanese=section(ja,'###')
++    check_printed(english,expected,rows,'English')
++    check_printed(japanese,expected,rows,'Japanese')
++    table=[l for l in english.splitlines() if re.match(r'^\|\s*[+-][ABCD]{4}',l)]
++    assert len(table)==2
++    excess=[int(x) for line in table for x in re.findall(r'\d+',line.split('|')[2])]
++    assert excess==[r['tickets']-14 for r in rows[1:]]
++    return dict(csv_states=13,printed_operations=expected,manuscripts_checked=2,
++                intermediate_states_matched=24,additions=6,removals=6,peak_tickets=20,
++                final_core=[rows[-1][o] for o in CORE],excess=excess)
++
++def main():
++    cap();assert not sys.argv[1:]
++    result=validate((ROOT/'PROOF_en.md').read_text(),(ROOT/'PROOF_ja.md').read_text(),
++                    (ROOT/'data/serial_example136.csv').read_text())
++    print('PASS printed serial operations and all intermediate states',json.dumps(result))
++if __name__=='__main__':
++    if not __debug__:raise RuntimeError('Enable assertions')
++    main()
+--- v2136a/controls136.py
++++ v2136b/controls136.py
+@@ -2,6 +2,7 @@
+ from budget import ROOT,cap
+ from evidence136 import collect,validate
+ from weights207 import query
++from check_manuscript136 import validate as validate_manuscript
+ from copy import deepcopy
+ from tempfile import TemporaryDirectory
+ from pathlib import Path
+@@ -21,6 +22,18 @@
+         try:validate(e)
+         except AssertionError:rejected.append(name)
+         else:raise AssertionError('Accepted altered evidence: '+name)
++    en=(ROOT/'PROOF_en.md').read_text();ja=(ROOT/'PROOF_ja.md').read_text()
++    raw=(ROOT/'data/serial_example136.csv').read_text();validate_manuscript(en,ja,raw)
++    old_en='-ACDB, -CABD, -CBAD, -ABCD, -CADB, -CABD'
++    old_ja='-ACDB,-CABD,-CBAD,-ABCD,-CADB,-CABD'
++    altered=[('old English final removal',en.replace(old_en,old_en[:-4]+'CADB'),ja),
++             ('old Japanese final removal',en,ja.replace(old_ja,old_ja[:-4]+'CADB')),
++             ('wrong printed excess',en.replace('| 5, 4, 3, 2, 1, 0 |','| 5, 4, 3, 2, 1, 1 |'),ja)]
++    for name,ee,jj in altered:
++        assert (ee,jj)!=(en,ja)
++        try:validate_manuscript(ee,jj,raw)
++        except AssertionError:rejected.append(name)
++        else:raise AssertionError('Accepted corrupted manuscript: '+name)
+     with TemporaryDirectory() as tmp:
+         p=Path(tmp)/'pool.tsv'
+         for name,edge in [('loop',(1,1)),('rim arc',(206,0)),('negative endpoint',(-1,1)),('out-of-range endpoint',(0,207))]:
+--- v2136a/document136.py
++++ v2136b/document136.py
+@@ -1,6 +1,7 @@
+ """Check publication text against recorded exact evidence and source lineage."""
+ from budget import ROOT,cap
+ from evidence136 import collect,validate
++from check_manuscript136 import validate as validate_manuscript
+ from hashlib import sha256
+ from pathlib import Path
+ import json,re,sys
+@@ -11,6 +12,7 @@
+     for a,b in zip(initial['windows'],e['spans86']['rows']):
+         assert a['signed_digest']==b['direct_sha256'] and a['spans']==b['spans']
+     meta=json.loads((ROOT/'metadata136.json').read_bytes());en=(ROOT/'PROOF_en.md').read_text();ja=(ROOT/'PROOF_ja.md').read_text()
++    validate_manuscript(en,ja,(ROOT/'data/serial_example136.csv').read_text())
+     assert meta['title']=='Generative Structural Theory v2.136 \u2014 '+en.splitlines()[2][3:]
+     assert meta['doi']=='10.5281/zenodo.24938496' and meta['publication_date']=='2026-12-09'
+     assert meta['creators']==[dict(name='Okino, Koji',affiliation='SD Lab LLC',orcid='0009-0003-9273-9813')]
+--- v2136a/metadata136.json
++++ v2136b/metadata136.json
+@@ -36,5 +36,5 @@
+     "3. Okino, K. (2026). Generative Structural Theory v2.133 — Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938456",
+     "4. Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476"
+   ],
+-  "review_revision": "v2136a"
++  "review_revision": "v2136b"
+ }
+--- v2136a/verify136.py
++++ v2136b/verify136.py
+@@ -19,11 +19,15 @@
+ def run(name,args,expected_json=None):
+     start=time.monotonic()
+     cmd=([sys.executable,'-B','-X','utf8'] if args[0].endswith('.py') else ['node'])+args
++    shown=(['python','-B','-X','utf8'] if args[0].endswith('.py') else ['node'])+args
++    print('START',name,':',' '.join(shown),flush=True)
+     out=subprocess.run(cmd,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+     if out.returncode:
+         print(out.stdout.decode(errors='replace'));raise RuntimeError(name)
+     if expected_json:assert json.loads(out.stdout)==json.loads((ROOT/expected_json).read_bytes()),name
+-    print('PASS',name,round(time.monotonic()-start,3),'seconds',flush=True)
++    print(out.stdout.decode('utf-8'),end='' if out.stdout.endswith(b'\n') else '\n',flush=True)
++    print('PASS',name,round(time.monotonic()-start,3),'seconds',
++          'stdout_sha256',sha256(out.stdout).hexdigest(),flush=True)
+ 
+ def main():
+     cap();ap=argparse.ArgumentParser()
+@@ -35,6 +39,7 @@
+     for name,args in [('reconfiguration certificates',['reconfigure136.py']),
+                       ('second enumeration and all affine edges',['check_reconfigure136.py']),
+                       ('type totals and cover threshold',['check_structure136.py']),
++                      ('printed manuscript operations',['check_manuscript136.py']),
+                       ('rank boundary',['rank86.py']),('compressed timing',['pool207.mjs']),
+                       ('all profile integers',['weights207.py']),('all rotations and pool input',['rotation136.py'])]:
+         run(name,args)

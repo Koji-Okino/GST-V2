@@ -1,0 +1,63 @@
+GST v2.136 / review revision v2136b / 2026-12-09
+DOI 10.5281/zenodo.24938496
+
+All checks are author-side. Independent external verification remains pending.
+
+Completed numerical work:
+- Initial archive: 214165 bytes; SHA-256 and MD5 match the received values.
+- Exact predecessor: v2135b, 7926716 bytes; source archive hash matches.
+- All 72363 optimal allocations at N=1..132 match a raw 24-column search.
+- All 27870 batch spanning edges and 1914 serial certificate edges pass.
+- All 33 induction rows, 22 batch obstructions, 19 dead-end families and the
+  residue-23 trap pass. All 13 periodic potentials and 472 complete affine
+  graph edges are rebuilt and checked by the second implementation.
+- Six affine type totals: 1,4,10,28,127,341. All 33 shifts are verified.
+- Cover threshold: N=83 works by induction; exactly three states fail at 82.
+- Rank boundary: 21763 direct-sum/moment comparisons agree, including signed
+  fraction digests at seven odd arm counts from 3107 through 3119.
+- Global rank: q=85, base m=1556, degree bound 182, bivariate degree 552.
+  All 612724 Newton coefficients are nonnegative. All 4788 signed rows pass;
+  1467 are translated. All 85 adjacent differences are strictly positive.
+- Profile reconstruction: 4375852 integers, 817 profiles, 42435 arc weights.
+- Complete streams: 227281860 bins; 221522923 positive and 5758937 zero.
+  Formula expansion equals separate decoding in whole and 23-part digests.
+  Size including header: 81574149755 bytes.
+  SHA-256: 92f4dc1e2eba85aec5d8891809ecf94b5bfcd9117f872d237026f547b22da9b3
+  Largest logical part: 3606821425 bytes. No expanded text file is stored.
+- Rotation: both endpoints checked in all 8784045 start-arc pairs.
+- Printed example: all twelve operations match all thirteen CSV states in
+  both manuscripts; the last removal is -CABD. The former -CADB variants are
+  rejected by regression controls.
+- English PDF: nine pages; rendered for visual inspection; no overfull boxes
+  or missing characters. The external and archived PDF are identical.
+- The delivered PDF was normalized after rendering. Its extracted text and
+  rendered pixels match the source on all nine pages. The final ZIP contains
+  that exact delivered PDF; checks/pdf136b.json records both byte hashes.
+- Resource limit: 27500000000 bytes. Largest child peak RSS in the v2136a
+  continuation generation: 2036961280 bytes.
+
+Execution scope:
+Full v2136b verifier: exit 0; 821.148 seconds;
+peak child RSS 2041094144 bytes.
+Revision v2136b includes a default full run of python -B -X utf8 verify136.py,
+without --quick and without --skip-manifest. It reruns all numerical checks,
+the complete rank certificate and both full streams. It also checks the exact
+printed operation lists in both manuscripts against all thirteen CSV states.
+The complete output and snapshot identity are in checks/full136b.log and
+checks/full136b_receipt.json. This is author-side execution. A final document
+and manifest check covers delivery-only changes recorded in that receipt.
+
+Revision v2136a used stagewise generation plus a quick verifier, as its logs
+state. Its rank86.log and pool207.log came from successful stages before the
+first generation attempt failed at weights207.py. LOG_LINEAGE136.md records
+this provenance explicitly; these are not represented as a past default run.
+
+A first specialization attempt raised an IndexError from an extra reconstructed
+column in the profile iterator. The loop bound was corrected before the profile
+comparison, full streams and final verification passed. The failed attempt is
+retained in provenance/generation_attempt_1.log, not treated as passing evidence.
+
+Open review scope:
+- External examination of the present proofs and computational certificates.
+- Separate-environment reproduction of the completed review revision.
+- Independent rederivation of inherited optimality and graph/timing theory.

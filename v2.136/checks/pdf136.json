@@ -1,0 +1,20 @@
+{
+  "pages": 9,
+  "bytes": 135813,
+  "sha256": "556e82f521ff74c19a7c736e9a12ff5ef28e8f50282d13517794f84621c19078",
+  "text_checks": true,
+  "overfull_boxes": 0,
+  "missing_characters": 0,
+  "metadata_author": "Koji Okino",
+  "metadata_title": "Generative Structural Theory v2.136 \u2014 Reconfiguring Optimal Coverage Lotteries at Every Ticket Count: Sharp One- and Two-Ticket Rewrite Bounds, a 33-Residue Classification of Serial Buffers, and Shortest-Chain Counts for Every 207-Arm Pool",
+  "visual_review": "All nine rendered pages inspected after the final rebuild; no visible layout defect.",
+  "rendered_source_pdf": {
+    "bytes": 97584,
+    "sha256": "465988544500506ed87ace321f9d31a56ea6637e1d98aeaf6199894c91d33101"
+  },
+  "delivery_normalization": {
+    "pages_compared": 9,
+    "extracted_text_identical": true,
+    "rendered_pixels_identical": true
+  }
+}

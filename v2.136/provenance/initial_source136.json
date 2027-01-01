@@ -1,0 +1,82 @@
+{
+  "version": "v2.136 initial study",
+  "doi": "10.5281/zenodo.24938496",
+  "date": "2026-12-09",
+  "predecessor": {
+    "version": "v2.135 revision v2135b",
+    "doi": "10.5281/zenodo.24938466",
+    "file": "GST_v2.135_distribution.zip",
+    "bytes": 7926716,
+    "sha256": "00e5e42f28e04f603b53ac9448163739963db07eab3c3e8578f4ec7ee4885e0c",
+    "md5": "7716c4b27279a8ae1e71dcfba26a975d"
+  },
+  "inherited_files": [
+    {
+      "file": "budget.py",
+      "source": "budget.py",
+      "bytes": 482,
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    {
+      "file": "inherited/tickets133.py",
+      "source": "inherited/tickets133.py",
+      "bytes": 8752,
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    },
+    {
+      "file": "inherited/PROOF133_en.md",
+      "source": "inherited/PROOF133_en.md",
+      "bytes": 24937,
+      "sha256": "6e6e5dfccbab6525cb32e82780637acc79176f5e13cc5b80356fa9a93a8f04a7"
+    },
+    {
+      "file": "inherited/PROOF134_en.md",
+      "source": "inherited/PROOF134_en.md",
+      "bytes": 26256,
+      "sha256": "701af7912f670b3ae9ccb3135d7d7dc76667cc4bb36525b38bc13c6728efb2e6"
+    },
+    {
+      "file": "inherited/PROOF135_en.md",
+      "source": "PROOF_en.md",
+      "bytes": 25684,
+      "sha256": "2af017ccef6879d8e77ff8254972010ec1101dd2d7f5cc74da9ba80d7eb04cc1"
+    },
+    {
+      "file": "continuation/timing.mjs",
+      "source": "continuation/timing.mjs",
+      "bytes": 7349,
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    {
+      "file": "continuation/direct_rows.py",
+      "source": "continuation/direct_rows.py",
+      "bytes": 1568,
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    {
+      "file": "continuation/exact_rows.py",
+      "source": "continuation/exact_rows.py",
+      "bytes": 2425,
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    {
+      "file": "continuation/rank56.py",
+      "source": "continuation/rank56.py",
+      "bytes": 2286,
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    {
+      "file": "continuation/pc_limit.py",
+      "source": "continuation/pc_limit.py",
+      "bytes": 1716,
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    }
+  ],
+  "secondary_search_adapted_from": {
+    "version": "v2.134",
+    "doi": "10.5281/zenodo.24981736",
+    "file": "check_growth134.py",
+    "sha256": "5938df272102bac8171a1e75bf23c7d8e75ab6c87f0cdac0c9371494e248552a"
+  },
+  "status": "Initial study; author-side verification only; global rank certificate, full stream and final paper pending"
+}

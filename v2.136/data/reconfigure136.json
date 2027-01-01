@@ -1,0 +1,2205 @@
+{
+  "version": "v2.136",
+  "doi": "10.5281/zenodo.24938496",
+  "date": "2026-12-09",
+  "orders": [
+    "ABCD",
+    "ABDC",
+    "ACBD",
+    "ACDB",
+    "ADBC",
+    "ADCB",
+    "BACD",
+    "BADC",
+    "BCAD",
+    "BCDA",
+    "BDAC",
+    "BDCA",
+    "CABD",
+    "CADB",
+    "CBAD",
+    "CBDA",
+    "CDAB",
+    "CDBA",
+    "DABC",
+    "DACB",
+    "DBAC",
+    "DBCA",
+    "DCAB",
+    "DCBA"
+  ],
+  "finite_residues": {
+    "3": 2,
+    "6": 5,
+    "8": 5,
+    "11": 3,
+    "12": 2,
+    "14": 6,
+    "15": 5,
+    "17": 3,
+    "21": 2,
+    "26": 3,
+    "30": 5,
+    "32": 3,
+    "33": 2
+  },
+  "rows": [
+    {
+      "n": 1,
+      "states": 24,
+      "states_sha256": "56b25ea581b8735315eba6bb5208a0b5aba74e2ab83c8a5a6f75eec4fcd2beba",
+      "one_ticket_components": {
+        "24": 1
+      },
+      "two_ticket_components": {
+        "24": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 16,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 2,
+      "states": 8,
+      "states_sha256": "ee5503048dcede2c66e8e46a209725b74ad63ae5ee53b7545335fb9d74574b10",
+      "one_ticket_components": {
+        "4": 2
+      },
+      "two_ticket_components": {
+        "8": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 7,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 3,
+      "states": 1,
+      "states_sha256": "e4807d999701efc193779c803fb945c1c14af06ceaee01a4079f4df1ecfd0c2c",
+      "one_ticket_components": {
+        "1": 1
+      },
+      "two_ticket_components": {
+        "1": 1
+      },
+      "rewrite_bound": 0,
+      "serial_buffer": 0,
+      "dead_ends": 0,
+      "serial_tree_nodes": 1
+    },
+    {
+      "n": 4,
+      "states": 34,
+      "states_sha256": "1ebe2c70b68a2b4e1d5463cf20666543be01da4519aa93212a405631aa6609b4",
+      "one_ticket_components": {
+        "34": 1
+      },
+      "two_ticket_components": {
+        "34": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 27,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 5,
+      "states": 9,
+      "states_sha256": "c79798d2026cf02a376a82ecab70387aa16c407261170ce2f26238a700f3bd39",
+      "one_ticket_components": {
+        "3": 1,
+        "6": 1
+      },
+      "two_ticket_components": {
+        "9": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 8,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 6,
+      "states": 1,
+      "states_sha256": "916cb4c67495785bb0d4095c47256cbbd57005eb6820fa658711fcf7dc1f88dc",
+      "one_ticket_components": {
+        "1": 1
+      },
+      "two_ticket_components": {
+        "1": 1
+      },
+      "rewrite_bound": 0,
+      "serial_buffer": 0,
+      "dead_ends": 0,
+      "serial_tree_nodes": 1
+    },
+    {
+      "n": 7,
+      "states": 146,
+      "states_sha256": "11acf2c9eb569a156e3354914efba173f427bd50b406815d154924646f37a80a",
+      "one_ticket_components": {
+        "146": 1
+      },
+      "two_ticket_components": {
+        "146": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 135,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 8,
+      "states": 3,
+      "states_sha256": "b63d5805543ba56d766ff019584c6c90e5b591bcbfd057a7b51066d2bcf86c7e",
+      "one_ticket_components": {
+        "1": 3
+      },
+      "two_ticket_components": {
+        "3": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 16
+    },
+    {
+      "n": 9,
+      "states": 10,
+      "states_sha256": "437fe0cf20e4cc5f91689f90d118e00bff245151997c0cf3facd4adf9a3579d1",
+      "one_ticket_components": {
+        "4": 1,
+        "6": 1
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 6,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 10,
+      "states": 43,
+      "states_sha256": "b9396f75eac2ee7adbacb980804399d8730e271af8ab3405f30aa2f32bb6f1d3",
+      "one_ticket_components": {
+        "43": 1
+      },
+      "two_ticket_components": {
+        "43": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 35,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 11,
+      "states": 3,
+      "states_sha256": "0f59fe4f63f27a9c3834d09ebd47297198caf5b8ac4136d72d00369026e08643",
+      "one_ticket_components": {
+        "1": 3
+      },
+      "two_ticket_components": {
+        "3": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 12
+    },
+    {
+      "n": 12,
+      "states": 10,
+      "states_sha256": "0c465a761a835fe56da01269cab650c5ea7bc8ebfb921a7232d5c5e6e3dfa4d6",
+      "one_ticket_components": {
+        "4": 1,
+        "6": 1
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 21
+    },
+    {
+      "n": 13,
+      "states": 922,
+      "states_sha256": "05a49710a5c44ffbb60c1041d9ec9ba6b893f4af33acc44f56af71fa1dd48cb4",
+      "one_ticket_components": {
+        "922": 1
+      },
+      "two_ticket_components": {
+        "922": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 907,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 14,
+      "states": 3,
+      "states_sha256": "e4962a4e784fcd9cd57ff6ca7efd933af4c61d048094eb5d07408b2701112ff6",
+      "one_ticket_components": {
+        "1": 3
+      },
+      "two_ticket_components": {
+        "3": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 6,
+      "dead_ends": 0,
+      "serial_tree_nodes": 19
+    },
+    {
+      "n": 15,
+      "states": 3,
+      "states_sha256": "4a6c06cee9261014cac6280b0d7ed5c0636b7bd2408b5cdeda97de3b44acaa7a",
+      "one_ticket_components": {
+        "1": 3
+      },
+      "two_ticket_components": {
+        "3": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 16
+    },
+    {
+      "n": 16,
+      "states": 407,
+      "states_sha256": "a15c3d11ea98d6ad9386191499089546e38b19452a0f571fe433680176c5b011",
+      "one_ticket_components": {
+        "407": 1
+      },
+      "two_ticket_components": {
+        "407": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 396,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 17,
+      "states": 3,
+      "states_sha256": "2b77052fa08f66f37dcadbd98f9d0482e99304a72ae71f5fcec1bd799c3aedb6",
+      "one_ticket_components": {
+        "1": 3
+      },
+      "two_ticket_components": {
+        "3": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 10
+    },
+    {
+      "n": 18,
+      "states": 10,
+      "states_sha256": "00688bf23501f1f615f0b50ff0aca0f9e2617f68d3951345c30963584ebeb350",
+      "one_ticket_components": {
+        "4": 1,
+        "6": 1
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 4,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 19,
+      "states": 105,
+      "states_sha256": "9e0cb1de45c887fb7f2845858103d546123a60827a1ee142ed551ed6722c65cb",
+      "one_ticket_components": {
+        "105": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 87,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 20,
+      "states": 21,
+      "states_sha256": "6371f58ab80d63e44e69ecbb01205927a58ca20b4cb36adefb383e1660c53c67",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "9": 1
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 18,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 21,
+      "states": 3,
+      "states_sha256": "288af2f065e57ef745d06acdf74223d6285e964305f8e9703169baf8578d7f4f",
+      "one_ticket_components": {
+        "1": 3
+      },
+      "two_ticket_components": {
+        "3": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 11
+    },
+    {
+      "n": 22,
+      "states": 105,
+      "states_sha256": "60f0579294e03e35534a99193ff93bc842ce7edeea65548b1b915a1dfb35ea46",
+      "one_ticket_components": {
+        "105": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 87,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 23,
+      "states": 21,
+      "states_sha256": "a3afda50eed2ed6432d9175996655870d358061fa89efb3e372509cbc44971f5",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "9": 1
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 0,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 24,
+      "states": 46,
+      "states_sha256": "c8d46f9d06ffba75ff5d51e3a3ed03f48f3546c750e39583c3e7647183519dd2",
+      "one_ticket_components": {
+        "10": 1,
+        "18": 2
+      },
+      "two_ticket_components": {
+        "46": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 34,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 25,
+      "states": 105,
+      "states_sha256": "6d98073527f6e0312bc9741ed53667db07b2e22c277b2461327932eaa03e8e1d",
+      "one_ticket_components": {
+        "105": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 87,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 26,
+      "states": 6,
+      "states_sha256": "92494d0f4e3872b64305cd8db4ec850d1ef6716dce0667af247a8ec8cb648130",
+      "one_ticket_components": {
+        "1": 6
+      },
+      "two_ticket_components": {
+        "6": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 34
+    },
+    {
+      "n": 27,
+      "states": 21,
+      "states_sha256": "59634e600911a3c0b6d98fb22710ce308188e9e90d759dc0f5ed2c31849374f4",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "9": 1
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 12,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 28,
+      "states": 105,
+      "states_sha256": "22d0d65cf7e4c0f94262fa53d8565b5e2e54a0a9f4b7b801285ee804950a5913",
+      "one_ticket_components": {
+        "105": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 87,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 29,
+      "states": 21,
+      "states_sha256": "2bd4a3867733db90533c6774d7a30d1a4fc22ea49853552e0145974ad8b3cd06",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "9": 1
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 9,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 30,
+      "states": 6,
+      "states_sha256": "378a4fe26596116d3931965ad35aaa84520c45bdf4c3f02b9e4c362e5fe10e7c",
+      "one_ticket_components": {
+        "1": 6
+      },
+      "two_ticket_components": {
+        "6": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 43
+    },
+    {
+      "n": 31,
+      "states": 785,
+      "states_sha256": "4706b4977a4bd9b8d2776d0984cf8a8f3e8c955d7733f722dfcb2f464f05c84f",
+      "one_ticket_components": {
+        "785": 1
+      },
+      "two_ticket_components": {
+        "785": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 761,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 32,
+      "states": 6,
+      "states_sha256": "6309a10e3188ab05a448b21e723a5bf9b7888d22d2e1a15c6a67f2419a6b5e4f",
+      "one_ticket_components": {
+        "1": 6
+      },
+      "two_ticket_components": {
+        "6": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 31
+    },
+    {
+      "n": 33,
+      "states": 6,
+      "states_sha256": "74d2346293c1a2f17a5c675a2292de99b1553a04f6ddbee7b880772cd13b961d",
+      "one_ticket_components": {
+        "1": 6
+      },
+      "two_ticket_components": {
+        "6": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 25
+    },
+    {
+      "n": 34,
+      "states": 785,
+      "states_sha256": "9876be7ca6bb7f1f2be9fd5e360cdc673a40f7f528b0ba1aadfe13df2214c38c",
+      "one_ticket_components": {
+        "785": 1
+      },
+      "two_ticket_components": {
+        "785": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 671,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 35,
+      "states": 81,
+      "states_sha256": "580103d111f49d33fb341836cfb6884b103bdf8f639ee6ef23ddaf16573125f4",
+      "one_ticket_components": {
+        "10": 1,
+        "20": 1,
+        "24": 1,
+        "27": 1
+      },
+      "two_ticket_components": {
+        "81": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 69,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 36,
+      "states": 6,
+      "states_sha256": "c98236a86bf9d3874fa00030deb0687ddc77051efebd0f77ee5214e6bd2c0c51",
+      "one_ticket_components": {
+        "1": 6
+      },
+      "two_ticket_components": {
+        "6": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 25
+    },
+    {
+      "n": 37,
+      "states": 195,
+      "states_sha256": "0bdc4d88ee39e72a329410c89eadc85fe8fc7e20c4a379e861e529b5ae5b6ed7",
+      "one_ticket_components": {
+        "195": 1
+      },
+      "two_ticket_components": {
+        "195": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 163,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 38,
+      "states": 36,
+      "states_sha256": "8835768731a24924d07101775c52ce309f4a37b99c527dd6444ef94f2d6dd453",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 2
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 30,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 39,
+      "states": 6,
+      "states_sha256": "220ba4788c62440662088ba151a36b6b840a666ca1f558d00db03d52ea826ca8",
+      "one_ticket_components": {
+        "1": 6
+      },
+      "two_ticket_components": {
+        "6": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 37
+    },
+    {
+      "n": 40,
+      "states": 785,
+      "states_sha256": "9a28313067fb46e761423a9f3340dbf8840eeae0d4bf81d98cfba1a21d06b3b5",
+      "one_ticket_components": {
+        "785": 1
+      },
+      "two_ticket_components": {
+        "785": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 737,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 41,
+      "states": 10,
+      "states_sha256": "d0936268a373fa5e0b36d9f7956e11282356ec559a2d12cb8089b85858c9b535",
+      "one_ticket_components": {
+        "1": 10
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 69
+    },
+    {
+      "n": 42,
+      "states": 36,
+      "states_sha256": "aa05f05b64bb9a2674c66ef31b3879dd270c8863a9e8196c92420c6ea1a0b51e",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 2
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 20,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 43,
+      "states": 195,
+      "states_sha256": "6c4f5dc59f943fb22aa3bbe6427bc03de78da6f48413c69bbd29008c13ae816d",
+      "one_ticket_components": {
+        "195": 1
+      },
+      "two_ticket_components": {
+        "195": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 163,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 44,
+      "states": 10,
+      "states_sha256": "c15c5c670b2398b8a8e9aff21872fe3c916aba642d7b25ca1e1a9d05a77f12ef",
+      "one_ticket_components": {
+        "1": 10
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 46
+    },
+    {
+      "n": 45,
+      "states": 36,
+      "states_sha256": "9b4e4f65bc92a35b7aad68edd30fa8f493edf32136a4f91a8c7b23b91888a65e",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 2
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 83
+    },
+    {
+      "n": 46,
+      "states": 3141,
+      "states_sha256": "7b70a5b5e39abac928255dc84ec1ec83c3017363230bd7833815c7acf37556a0",
+      "one_ticket_components": {
+        "3141": 1
+      },
+      "two_ticket_components": {
+        "3141": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 3083,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 47,
+      "states": 10,
+      "states_sha256": "6b568159ac42b8f947b3ada57b4faa61f5d56315a47273816140eebb89440f58",
+      "one_ticket_components": {
+        "1": 10
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 6,
+      "dead_ends": 0,
+      "serial_tree_nodes": 70
+    },
+    {
+      "n": 48,
+      "states": 10,
+      "states_sha256": "3b0111072c91f540a6a99436f1162de4c13893303100da438bfb07f2bcb754d7",
+      "one_ticket_components": {
+        "1": 10
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 60
+    },
+    {
+      "n": 49,
+      "states": 1290,
+      "states_sha256": "5897c482ebb6eb7bb7047ecd2e899e8d7cbd3b1f47c9f9caf9a30799158bd865",
+      "one_ticket_components": {
+        "1290": 1
+      },
+      "two_ticket_components": {
+        "1290": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 1248,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 50,
+      "states": 10,
+      "states_sha256": "d329c4ce7ed581d6458e682afdc5ca0367e559136c27915da3a0518e06de50c3",
+      "one_ticket_components": {
+        "1": 10
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 40
+    },
+    {
+      "n": 51,
+      "states": 36,
+      "states_sha256": "0628f527c197eaaf04ca6669859d27c57a39e502c5427e2f65b0eaf495517f4a",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 2
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 16,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 52,
+      "states": 313,
+      "states_sha256": "ed66d6f97a105fc3e88aa3981927bd221036ea27d3f04a8469ac797453a130b2",
+      "one_ticket_components": {
+        "313": 1
+      },
+      "two_ticket_components": {
+        "313": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 263,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 53,
+      "states": 55,
+      "states_sha256": "4c4503d397b839979934f9d91c26d690a762d0b68992319db9d5356346b311bd",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "15": 1,
+        "16": 1
+      },
+      "two_ticket_components": {
+        "55": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 45,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 54,
+      "states": 10,
+      "states_sha256": "252de13331511552388f143c15647db5942798f5e2f26f088046904c9dd0a9f4",
+      "one_ticket_components": {
+        "1": 10
+      },
+      "two_ticket_components": {
+        "10": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 43
+    },
+    {
+      "n": 55,
+      "states": 313,
+      "states_sha256": "26907233ff5c790e84f2a885bad90702dc9fa1b8c1c1eabe4dc1faca31061175",
+      "one_ticket_components": {
+        "313": 1
+      },
+      "two_ticket_components": {
+        "313": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 263,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 56,
+      "states": 55,
+      "states_sha256": "6779eed7b0de1b0e800b4382a02635da9417192b52b562f65f1befd7cf6873b0",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "15": 1,
+        "16": 1
+      },
+      "two_ticket_components": {
+        "55": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 0,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 57,
+      "states": 126,
+      "states_sha256": "5d6c49f7cfe19df2ecda0ce4ec51d8078d38e44e71b1813327840a87a9b9f576",
+      "one_ticket_components": {
+        "10": 1,
+        "20": 1,
+        "30": 2,
+        "36": 1
+      },
+      "two_ticket_components": {
+        "126": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 91,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 58,
+      "states": 313,
+      "states_sha256": "37114da13325ecd0863bdfae9525c1133cbe8569a16f0aaccf7bc6cb22417ff4",
+      "one_ticket_components": {
+        "313": 1
+      },
+      "two_ticket_components": {
+        "313": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 263,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 59,
+      "states": 15,
+      "states_sha256": "bfe7536141e1ece23f3a5a8b036abcea9a406017dc2a5b1f6f7c76c5d0184a66",
+      "one_ticket_components": {
+        "1": 15
+      },
+      "two_ticket_components": {
+        "15": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 93
+    },
+    {
+      "n": 60,
+      "states": 55,
+      "states_sha256": "944bf0591ead2e1d6ffab1ae4896f6a95a7002fdfd4693c8163aaeeec6c9f062",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "15": 1,
+        "16": 1
+      },
+      "two_ticket_components": {
+        "55": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 30,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 61,
+      "states": 313,
+      "states_sha256": "9e9027167da6c14d21d539bf3e42b3e5ac1b717d213b9e2220c305f69a36cfbc",
+      "one_ticket_components": {
+        "313": 1
+      },
+      "two_ticket_components": {
+        "313": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 263,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 62,
+      "states": 55,
+      "states_sha256": "8f128c3701c7f6327b05313de32acecefa9c26bb9f7fa35c925a40563c76ef12",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "15": 1,
+        "16": 1
+      },
+      "two_ticket_components": {
+        "55": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 25,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 63,
+      "states": 15,
+      "states_sha256": "b8f16e3674fb780a1dcc6c3b62f582f122361c537229eb6f7f2330ab280afa0a",
+      "one_ticket_components": {
+        "1": 15
+      },
+      "two_ticket_components": {
+        "15": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 110
+    },
+    {
+      "n": 64,
+      "states": 1922,
+      "states_sha256": "a54f200964dd774c92a6f378114eb5f55445d36dfa12b836025c856201118f20",
+      "one_ticket_components": {
+        "1922": 1
+      },
+      "two_ticket_components": {
+        "1922": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 1857,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 65,
+      "states": 15,
+      "states_sha256": "c92a7487f99f712859783ad06a13fc769283ca12922a43cdf7c8bc64cea636ec",
+      "one_ticket_components": {
+        "1": 15
+      },
+      "two_ticket_components": {
+        "15": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 80
+    },
+    {
+      "n": 66,
+      "states": 15,
+      "states_sha256": "8b9ae1b7d189f384554cded64da4fc6adf4158ae4f7dd26cc19d8ec83e8211c9",
+      "one_ticket_components": {
+        "1": 15
+      },
+      "two_ticket_components": {
+        "15": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 65
+    },
+    {
+      "n": 67,
+      "states": 1922,
+      "states_sha256": "7c543667ccaf75e61b7485992090b6a120f9d20250bde554a8cd3ccaabe4983d",
+      "one_ticket_components": {
+        "1922": 1
+      },
+      "two_ticket_components": {
+        "1922": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 1656,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 68,
+      "states": 181,
+      "states_sha256": "77c503b485f4d475ceaa5878507ffc3507c2b9d9a60d2652c06b09e83d199608",
+      "one_ticket_components": {
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "36": 1,
+        "40": 1,
+        "45": 1
+      },
+      "two_ticket_components": {
+        "181": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 151,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 69,
+      "states": 15,
+      "states_sha256": "b89c7e691576d7c589c56f35749384b8b96d1f8dda688e07732eb173da0436e7",
+      "one_ticket_components": {
+        "1": 15
+      },
+      "two_ticket_components": {
+        "15": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 65
+    },
+    {
+      "n": 70,
+      "states": 459,
+      "states_sha256": "64eb5e6ba742f4f905733a9daf252be1b7cb2b74d88596ee5c5a02009be28e13",
+      "one_ticket_components": {
+        "459": 1
+      },
+      "two_ticket_components": {
+        "459": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 387,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 71,
+      "states": 78,
+      "states_sha256": "763e99d17c1bdf9274003e99c41f50d4cb9b8bdc5d45d05557d421cb3e4ec156",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "18": 1,
+        "20": 1
+      },
+      "two_ticket_components": {
+        "78": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 63,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 72,
+      "states": 15,
+      "states_sha256": "41d974da80347d8f2c3b55afddac1a94d748a4a35206a89817209cacde056172",
+      "one_ticket_components": {
+        "1": 15
+      },
+      "two_ticket_components": {
+        "15": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 105
+    },
+    {
+      "n": 73,
+      "states": 1922,
+      "states_sha256": "e1d4ccd99e6b03868497c71a8037b7199acef6405bd0b019e4e22441d55751ef",
+      "one_ticket_components": {
+        "1922": 1
+      },
+      "two_ticket_components": {
+        "1922": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 1814,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 74,
+      "states": 21,
+      "states_sha256": "f47522eb783720f45103e2af9b58f06425f30fe152be19821804d41d90a76725",
+      "one_ticket_components": {
+        "1": 21
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 158
+    },
+    {
+      "n": 75,
+      "states": 78,
+      "states_sha256": "b79e194e99170581480c4b694ee7ae8e625079f2458a1cd2ec698022406f9d4c",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "18": 1,
+        "20": 1
+      },
+      "two_ticket_components": {
+        "78": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 42,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 76,
+      "states": 459,
+      "states_sha256": "3118d744825b71effbd436ca5de73b762b87cadd1655f30988fbb19ee5c667a1",
+      "one_ticket_components": {
+        "459": 1
+      },
+      "two_ticket_components": {
+        "459": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 387,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 77,
+      "states": 21,
+      "states_sha256": "7314a3239a0329ad42814b72af2343d297e35bfa797d60d7b4a3295e58206f57",
+      "one_ticket_components": {
+        "1": 21
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 96
+    },
+    {
+      "n": 78,
+      "states": 78,
+      "states_sha256": "fe7c49ac678e5fdd7609ef64bfd322f264e9ff69ef53f7c6d3bbd232ec913993",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "18": 1,
+        "20": 1
+      },
+      "two_ticket_components": {
+        "78": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 185
+    },
+    {
+      "n": 79,
+      "states": 6710,
+      "states_sha256": "e2cc03b8ba62290e3ddd09eb606d7ec7264856840438e7683c23aa2fd1fb3a71",
+      "one_ticket_components": {
+        "6710": 1
+      },
+      "two_ticket_components": {
+        "6710": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 6581,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 80,
+      "states": 21,
+      "states_sha256": "fdde3df7fb6a123a662e13bb463ff763a672aa23017fb016c7c3d4b4ffe3d94e",
+      "one_ticket_components": {
+        "1": 21
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 6,
+      "dead_ends": 0,
+      "serial_tree_nodes": 149
+    },
+    {
+      "n": 81,
+      "states": 21,
+      "states_sha256": "64fd8e2100a8ad7cf3c24b4f44da00639b3fb5a4e774fe7ee54c29de391e80d8",
+      "one_ticket_components": {
+        "1": 21
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 128
+    },
+    {
+      "n": 82,
+      "states": 2681,
+      "states_sha256": "eda8ffd174843767a3d97f1773299a6638976172a98c698952154109a5c29ba2",
+      "one_ticket_components": {
+        "2681": 1
+      },
+      "two_ticket_components": {
+        "2681": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 2588,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 83,
+      "states": 21,
+      "states_sha256": "1d1e3dce2d2b6b2da5771e0e415cf4c8214af734cbb5a5a00324a1615dc48583",
+      "one_ticket_components": {
+        "1": 21
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 86
+    },
+    {
+      "n": 84,
+      "states": 78,
+      "states_sha256": "07e45e2d2f26b013e9b651d4b21dc89928dcb80b4441e375365106d2c1874292",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "18": 1,
+        "20": 1
+      },
+      "two_ticket_components": {
+        "78": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 36,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 85,
+      "states": 633,
+      "states_sha256": "ad7d0161363423c71fbc3267d3026ebd1ca1da198a30f180ba0844d26f04f43e",
+      "one_ticket_components": {
+        "633": 1
+      },
+      "two_ticket_components": {
+        "633": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 535,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 86,
+      "states": 105,
+      "states_sha256": "b300327b076354aa8ef58795a0f830cdec1f9b786fb5df13831651d0a4009756",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "21": 1,
+        "24": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 84,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 87,
+      "states": 21,
+      "states_sha256": "da7c7c3f43b25f69e321acf38f576bf636c6e3bd5b2ccfc76b4dc9cbfc1c6fa3",
+      "one_ticket_components": {
+        "1": 21
+      },
+      "two_ticket_components": {
+        "21": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 91
+    },
+    {
+      "n": 88,
+      "states": 633,
+      "states_sha256": "f4fc8b8e1e329eb32b3d2163784afd393f3c5d88fd4bff2cb56474c5dea874ff",
+      "one_ticket_components": {
+        "633": 1
+      },
+      "two_ticket_components": {
+        "633": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 535,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 89,
+      "states": 105,
+      "states_sha256": "34425b556418aca18509732a88c27a2db5b3538ea3fa0c5e988d3366a26600c8",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "21": 1,
+        "24": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 0,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 90,
+      "states": 246,
+      "states_sha256": "baa042bf7e6b9773475c8c517300077ea0e1002a6e76a5a551976a11b4278d3d",
+      "one_ticket_components": {
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "40": 1,
+        "42": 1,
+        "50": 1,
+        "54": 1
+      },
+      "two_ticket_components": {
+        "246": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 176,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 91,
+      "states": 633,
+      "states_sha256": "af9c8abe8afbe2ada197f47f7ac81723f3bc057b1a5d3727dd970ed6f6374b63",
+      "one_ticket_components": {
+        "633": 1
+      },
+      "two_ticket_components": {
+        "633": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 535,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 92,
+      "states": 28,
+      "states_sha256": "b90f98db837b6ccc9fcbccac37d8b6d2eebedf6f175d2aced82fd377d67a21fd",
+      "one_ticket_components": {
+        "1": 28
+      },
+      "two_ticket_components": {
+        "28": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 180
+    },
+    {
+      "n": 93,
+      "states": 105,
+      "states_sha256": "70510b83ad43ac93121b29b009b9362268716935219e902439cb05e46c117129",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "21": 1,
+        "24": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 56,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 94,
+      "states": 633,
+      "states_sha256": "bb63f8bb8ff71cec4e26937e40d64fb7adce66536ad9f0b0cfc164a452dea8da",
+      "one_ticket_components": {
+        "633": 1
+      },
+      "two_ticket_components": {
+        "633": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 535,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 95,
+      "states": 105,
+      "states_sha256": "60c5ac09d993c014d4efc97ebcea85ccbf5a9094dc4e38af8acd4b77a9074311",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "21": 1,
+        "24": 1
+      },
+      "two_ticket_components": {
+        "105": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 49,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 96,
+      "states": 28,
+      "states_sha256": "4db82ce32ace0c84f63b8ed09fb656da4b0268b06ad66eee2ea7cd9d9ba31827",
+      "one_ticket_components": {
+        "1": 28
+      },
+      "two_ticket_components": {
+        "28": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 205
+    },
+    {
+      "n": 97,
+      "states": 3567,
+      "states_sha256": "2c0c946cd8d99d5bd74e10a9a04630a4bb2413422f32755c7475c3767e3dd2c5",
+      "one_ticket_components": {
+        "3567": 1
+      },
+      "two_ticket_components": {
+        "3567": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 3441,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 98,
+      "states": 28,
+      "states_sha256": "5553bc270d9a8eca38cb743f773941f39fd85cbaaf49ed9125423411ee0956cc",
+      "one_ticket_components": {
+        "1": 28
+      },
+      "two_ticket_components": {
+        "28": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 149
+    },
+    {
+      "n": 99,
+      "states": 28,
+      "states_sha256": "1593244ad113cd6e10e43f45e140c5145d43cd49d325e48ba88451c5aebc1008",
+      "one_ticket_components": {
+        "1": 28
+      },
+      "two_ticket_components": {
+        "28": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 121
+    },
+    {
+      "n": 100,
+      "states": 3567,
+      "states_sha256": "e30981f473d070a61924244db9dfd70b6866ee1e44d81bee957d3478248fd446",
+      "one_ticket_components": {
+        "3567": 1
+      },
+      "two_ticket_components": {
+        "3567": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 3085,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 101,
+      "states": 321,
+      "states_sha256": "33a09c015a41f0b3e457d6170ec418fbee1eee89c3fc0dafc7827aca1848690a",
+      "one_ticket_components": {
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "40": 1,
+        "48": 1,
+        "50": 1,
+        "60": 1,
+        "63": 1
+      },
+      "two_ticket_components": {
+        "321": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 265,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 102,
+      "states": 28,
+      "states_sha256": "8584a3c59003b355f3f7acab101e2fbd24d0191384c2e622b2486b498cec92ee",
+      "one_ticket_components": {
+        "1": 28
+      },
+      "two_ticket_components": {
+        "28": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 121
+    },
+    {
+      "n": 103,
+      "states": 835,
+      "states_sha256": "0019337b2ecadc1fceaa4766260036f13ddadb3892faaae225673a8278621ebd",
+      "one_ticket_components": {
+        "835": 1
+      },
+      "two_ticket_components": {
+        "835": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 707,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 104,
+      "states": 136,
+      "states_sha256": "895c5f442d4941c543f25ecbb8de044e02909f5e8305aef86ee18fd5ca7d74b1",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 2,
+        "28": 1
+      },
+      "two_ticket_components": {
+        "136": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 108,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 105,
+      "states": 28,
+      "states_sha256": "2af7c1eafb1906332db91fc3e730be1d1b7fcf17dcbd3fc58d4dbf3027bec780",
+      "one_ticket_components": {
+        "1": 28
+      },
+      "two_ticket_components": {
+        "28": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 205
+    },
+    {
+      "n": 106,
+      "states": 3567,
+      "states_sha256": "6931105b9630b15aa3772ffd19f4195ea9065a9fcce360750592adb8557bb03f",
+      "one_ticket_components": {
+        "3567": 1
+      },
+      "two_ticket_components": {
+        "3567": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 3375,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 107,
+      "states": 36,
+      "states_sha256": "51bbd2be333bb5616593e744eb90ebdb324f531a532f35a53ea06091397f1d62",
+      "one_ticket_components": {
+        "1": 36
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 283
+    },
+    {
+      "n": 108,
+      "states": 136,
+      "states_sha256": "15dc83345f6b66e1b3a2169b7287b92f69e174ba403debd42e2bea404c2487e3",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 2,
+        "28": 1
+      },
+      "two_ticket_components": {
+        "136": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 72,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 109,
+      "states": 835,
+      "states_sha256": "ea58bc74341f25162a68a621cac14b1507b2713f7c386789857468c32cae135a",
+      "one_ticket_components": {
+        "835": 1
+      },
+      "two_ticket_components": {
+        "835": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 707,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 110,
+      "states": 36,
+      "states_sha256": "d357951483ef216e2c6aa241691fea1a605a930654a0c392a928b29109ed3360",
+      "one_ticket_components": {
+        "1": 36
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 162
+    },
+    {
+      "n": 111,
+      "states": 136,
+      "states_sha256": "2a1664f2ca93a9b57020260387f9c9b9b535525caf290a388413d92eba8e484f",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 2,
+        "28": 1
+      },
+      "two_ticket_components": {
+        "136": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 327
+    },
+    {
+      "n": 112,
+      "states": 11643,
+      "states_sha256": "bef00de4a4dd73615e8798d3f32db65fdbc5109a8aec785a91be601c3b267c0d",
+      "one_ticket_components": {
+        "11643": 1
+      },
+      "two_ticket_components": {
+        "11643": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 11415,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 113,
+      "states": 36,
+      "states_sha256": "c58f278073ae07105547de2fb5542da6c0c7c7e9e0439fc0e36a0021712431cf",
+      "one_ticket_components": {
+        "1": 36
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 6,
+      "dead_ends": 0,
+      "serial_tree_nodes": 256
+    },
+    {
+      "n": 114,
+      "states": 36,
+      "states_sha256": "4598aaf04e69cd418fa699d846dcee75b5c0ccd3150a857b6dd17be1dc7b4e99",
+      "one_ticket_components": {
+        "1": 36
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 220
+    },
+    {
+      "n": 115,
+      "states": 4580,
+      "states_sha256": "9a1f1df3d7f2812643e1de90d88f215a7d7f07b98c0fd6966ed0d6a4554df1fb",
+      "one_ticket_components": {
+        "4580": 1
+      },
+      "two_ticket_components": {
+        "4580": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 4416,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 116,
+      "states": 36,
+      "states_sha256": "4dcea34825a8a49873c0591212f0476ccdece210de8b609d60c861c98a5bdf87",
+      "one_ticket_components": {
+        "1": 36
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 148
+    },
+    {
+      "n": 117,
+      "states": 136,
+      "states_sha256": "af983f9e6787d22aadc96fff317e186fcf63782d5a91b490cc1f9138b5dbca56",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 2,
+        "28": 1
+      },
+      "two_ticket_components": {
+        "136": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 64,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 118,
+      "states": 1065,
+      "states_sha256": "75cd1e0f8e218636891ed7ee51a152ca24398e0e88cda048f8221e46d89ed355",
+      "one_ticket_components": {
+        "1065": 1
+      },
+      "two_ticket_components": {
+        "1065": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 903,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 119,
+      "states": 171,
+      "states_sha256": "bf28cb8a257dd03929d9054c93e233751ccd467058a7e341a00f6a6b3a31d5be",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 1,
+        "27": 1,
+        "28": 1,
+        "32": 1
+      },
+      "two_ticket_components": {
+        "171": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 135,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 120,
+      "states": 36,
+      "states_sha256": "6c335427e7a58eaa4ee7b805a84557a824640b8977b504e9b95e8f2f54d613db",
+      "one_ticket_components": {
+        "1": 36
+      },
+      "two_ticket_components": {
+        "36": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 155
+    },
+    {
+      "n": 121,
+      "states": 1065,
+      "states_sha256": "6696518e6ada8258ef8678b556cac2d63aa577d75946cafe3291350ccd8138a6",
+      "one_ticket_components": {
+        "1065": 1
+      },
+      "two_ticket_components": {
+        "1065": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 903,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 122,
+      "states": 171,
+      "states_sha256": "82e58f915358efa45599c18f4f6a26e538d02c56501ec3f1599426e77df03f6c",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 1,
+        "27": 1,
+        "28": 1,
+        "32": 1
+      },
+      "two_ticket_components": {
+        "171": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 0,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 123,
+      "states": 406,
+      "states_sha256": "2a65e12cb1b417ec7a9e5d6e115abb8b05d3dd0ae46b8294e0c3e8317e3a0409",
+      "one_ticket_components": {
+        "10": 1,
+        "20": 1,
+        "30": 1,
+        "40": 1,
+        "50": 1,
+        "54": 1,
+        "60": 1,
+        "70": 1,
+        "72": 1
+      },
+      "two_ticket_components": {
+        "406": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 289,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 124,
+      "states": 1065,
+      "states_sha256": "061aedd10032ea6bc011d650aa86bf063a9c73213295200d2fedd41fa2bbc1b7",
+      "one_ticket_components": {
+        "1065": 1
+      },
+      "two_ticket_components": {
+        "1065": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 903,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 125,
+      "states": 45,
+      "states_sha256": "df6b05001f384de49006440cd2cd66518fa6dbf53b565827d39febe1f65f8267",
+      "one_ticket_components": {
+        "1": 45
+      },
+      "two_ticket_components": {
+        "45": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 295
+    },
+    {
+      "n": 126,
+      "states": 171,
+      "states_sha256": "fb9387cc7432cf7ee827259ceb0ea86a57568ba6545d5da2a269d9c82c031842",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 1,
+        "27": 1,
+        "28": 1,
+        "32": 1
+      },
+      "two_ticket_components": {
+        "171": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 90,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 127,
+      "states": 1065,
+      "states_sha256": "2445b2bee7046bc0b6e3e9131deece89c758277e82f22bb906c191c49b3b971b",
+      "one_ticket_components": {
+        "1065": 1
+      },
+      "two_ticket_components": {
+        "1065": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 903,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 128,
+      "states": 171,
+      "states_sha256": "d7820f009ebf49ec179bba2055e12e54c60834116b4dad80e866e17a70fe2296",
+      "one_ticket_components": {
+        "4": 1,
+        "8": 1,
+        "12": 1,
+        "16": 1,
+        "20": 1,
+        "24": 1,
+        "27": 1,
+        "28": 1,
+        "32": 1
+      },
+      "two_ticket_components": {
+        "171": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": null,
+      "dead_ends": 81,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 129,
+      "states": 45,
+      "states_sha256": "7ccc6fbd425e269702a996157713795beed8aa655aacb627c0148f6c2d784dcf",
+      "one_ticket_components": {
+        "1": 45
+      },
+      "two_ticket_components": {
+        "45": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 5,
+      "dead_ends": 0,
+      "serial_tree_nodes": 328
+    },
+    {
+      "n": 130,
+      "states": 5720,
+      "states_sha256": "5b33177f35854655084ac7bbc18c1017bcc40fcad5c0578f97b7c54f13d1c6ce",
+      "one_ticket_components": {
+        "5720": 1
+      },
+      "two_ticket_components": {
+        "5720": 1
+      },
+      "rewrite_bound": 1,
+      "serial_buffer": null,
+      "dead_ends": 5513,
+      "serial_tree_nodes": null
+    },
+    {
+      "n": 131,
+      "states": 45,
+      "states_sha256": "c690f0003c164ae5497f5a80752a72e1068e444a70e3a872206e564a899602bd",
+      "one_ticket_components": {
+        "1": 45
+      },
+      "two_ticket_components": {
+        "45": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 3,
+      "dead_ends": 0,
+      "serial_tree_nodes": 238
+    },
+    {
+      "n": 132,
+      "states": 45,
+      "states_sha256": "e5b7f24e3a267583d5672988c6b258d70bf7dfb42565295e98201efcf38beb21",
+      "one_ticket_components": {
+        "1": 45
+      },
+      "two_ticket_components": {
+        "45": 1
+      },
+      "rewrite_bound": 2,
+      "serial_buffer": 2,
+      "dead_ends": 0,
+      "serial_tree_nodes": 193
+    }
+  ],
+  "rewrite_certificate_edges": 27870,
+  "serial_certificate_edges": 1914,
+  "example14": {
+    "operations": 12,
+    "direct_rewrites": 2,
+    "peak": 20
+  },
+  "author_side_only": true
+}
