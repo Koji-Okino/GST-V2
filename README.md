@@ -23,7 +23,15 @@ ORCID: https://orcid.org/0009-0003-9273-9813
 ## Latest Registered Paper
 
 <!-- GST-LATEST-START -->
-No version directory has been indexed yet.
+**GST v2.150**
+
+Generative Structural Theory v2.150 — Prime-Power Exponent Lattices, Exact Precision for Coefficient Windows, and Shortest-Chain Counts for Every 235-Arm Pool
+
+Publication date: 2026-12-11
+
+https://doi.org/10.5281/zenodo.25003650
+
+[Research materials and reproducibility resources](./v2.150/)
 <!-- GST-LATEST-END -->
 
 ## Research Materials
