@@ -1,0 +1,86 @@
+GST v2.145 / v2145c formatting revision checks
+Original v2145a generation records retained below
+2026-12-10 / DOI 10.5281/zenodo.25003449
+
+TEN INDIVIDUAL GENERATION STAGES
+Stage                 elapsed seconds    child peak RSS so far (bytes)
+algebra145                  0.961              11,141,120
+rounding145               251.986             224,038,912
+recheck145                 40.059              11,788,288
+boundary145                30.917              36,474,880
+ray95                     570.089           1,493,729,280
+pool225                    52.902           1,645,387,776
+weights225                  6.694              99,827,712
+rotation145                 7.191             107,237,376
+expanded225               295.377           3,378,577,408
+decode225                 187.806           3,378,577,408
+
+All ten stages exited with code 0. Python 3.12.16; Node.js v24.22.3.
+The RSS field is the largest child peak observed by that recorder so far,
+not a per-stage incremental or simultaneous aggregate peak. Generation
+pipelines overlapped; no serial full-driver elapsed time is claimed.
+All calculations used the supplied 27,500,000,000-byte cap. The full
+verification driver has not been rerun end to end. A fresh staged archive
+is tested in quick mode; its log and exact inventory are saved separately.
+Final packaging and readback checks are described in PACKAGING145.txt.
+
+MAIN RESULTS
+Four rational endpoint identities: 81 unisolvent grid points.
+Original-definition endpoint audit: 231 pairs, 924 coefficients.
+Period examples c=3..8: 904 phases, periods 4,12,100,196,108,484.
+Complete c=3 range n=9..512: 504 pairs; ten one-block-early predictions.
+The last discrepancy in that range is n=41. Sufficiency of 42 is not proved.
+Seven larger c=3 cases agree: n=513,514,515,516,1000,1024,2000.
+Twenty extra c=4..8 cases all still differ, with actual minus predicted
+return between -44 and -1. No result is removed for disagreeing.
+Reduced-polynomial certificates: 531 pairs, two reversals each, no integer ties.
+Separate original-definition values: 531 pairs, 3,233 values; all signs match.
+No explicit sufficient onset for the rounding theorem is asserted.
+
+CONTINUATION
+K(95)=3441; 24,059 signed fractions; no disagreement.
+Four Newton tables: 738,112 entries; positive 616,302; zero 121,810; negative 0.
+Small rows: 4,788 signed rows, 1,623 translated, no failure.
+225 arms; every pool shortest 113; 50,175 arcs; 889 profiles.
+5,625,592 profile entries; 11,289,375 rotation pairs.
+Both streams: 317,507,400 data rows; 126,531,826,450 bytes.
+Full SHA-256 and all 25 contiguous part digests agree.
+
+EXPLORATION AND CORRECTIONS BEFORE FINAL RECORDS
+An exploratory symbolic script initially introduced binary floats through
+empty-product divisions. It was discarded and rerun with exact rational
+arithmetic. A missing-zero default in the exact series checker similarly
+introduced a float; this was corrected before the final PASS run. The
+unisolvent identity checks and all delivered computations use exact
+integers or fractions. No exploratory floating result is a certificate.
+The first 225-arm weight check failed because an inherited upper loop
+bound still stopped at the old last step. Both affected scripts were
+corrected, then weights, rotations and both full streams passed.
+The rank recorder initially retained the old output-name condition. The
+successful ray95 stdout was copied byte-for-byte to data/ray95.json; the
+recorder was corrected for future runs. Its original receipt retains the
+actual command, including the ignored --write argument. No rank result
+was recomputed or modified during that transfer.
+The c=3 candidate-boundary exploration scanned n=9..1024; its results
+motivated checking the complete lower range and seven explicit larger
+cases. Those finite choices do not establish the infinite onset.
+
+These are author-side checks. The local C3 estimate, real-root expansion
+and rounding proof require mathematical review. The separate evaluator
+shares the catalogue and definitions. External independent verification
+remains open.
+
+V2145B REVISION
+The original generation records above are retained unchanged. The revised
+staged quick run is recorded in checks/quick145b.log and quick145b.json;
+its exact inventory is checks/stage_inventory145b.json. The two proof
+clarifications, formatting changes and unchanged numerical scope are
+listed in REVISION145.md. No new full-driver run is claimed.
+
+V2145C FORMATTING REVISION
+Exactly four English-source lines gain inline math delimiters. Their
+contents and all numerical data and programs are unchanged. The current
+PDF is 11 pages, with changes only on pages 3, 4 and 5. The saved-evidence
+checker and final manifest checks were executed; no numerical quick/full
+run was performed. Historical generation and quick records keep their
+original scope. See REVISION145.md and PACKAGING145.txt.

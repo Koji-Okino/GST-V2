@@ -1,0 +1,433 @@
+--- v2145b/CHECKS.txt
++++ v2145c/CHECKS.txt
+@@ -1,4 +1,4 @@
+-GST v2.145 / v2145b computation checks
++GST v2.145 / v2145c formatting revision checks
+ Original v2145a generation records retained below
+ 2026-12-10 / DOI 10.5281/zenodo.25003449
+ 
+@@ -76,3 +76,11 @@
+ its exact inventory is checks/stage_inventory145b.json. The two proof
+ clarifications, formatting changes and unchanged numerical scope are
+ listed in REVISION145.md. No new full-driver run is claimed.
++
++V2145C FORMATTING REVISION
++Exactly four English-source lines gain inline math delimiters. Their
++contents and all numerical data and programs are unchanged. The current
++PDF is 11 pages, with changes only on pages 3, 4 and 5. The saved-evidence
++checker and final manifest checks were executed; no numerical quick/full
++run was performed. Historical generation and quick records keep their
++original scope. See REVISION145.md and PACKAGING145.txt.
+--- v2145b/PACKAGING145.txt
++++ v2145c/PACKAGING145.txt
+@@ -1,52 +1,51 @@
+-GST v2.145 / v2145b packaging record
++GST v2.145 / v2145c packaging record
+ 2026-12-10 / DOI 10.5281/zenodo.25003449
+ 
+-BASE AND SCOPE
+-The supplied v2145a archive was verified against its 82 manifest rows.
+-The revision is described in REVISION145.md. All 15 data files, 23 other
+-Python/Node programs and all inherited proofs retain their input bytes.
+-evidence145.py only replaces a literal heading with Unicode escapes;
+-its parsed Python syntax tree is unchanged. The ten original generation
+-receipts and logs are retained, not relabelled as new executions.
+-checks/packaging145a.txt preserves the original packaging description.
++BASE AND CHANGES
++The v2145b ZIP is 10,772,945 bytes, SHA-256
++ae0b3c3344bc2b7b19e360dca4b0e8a6d53972a43945a2432812cce36620d7e2.
++Its 92 members, 91 manifest rows and embedded-PDF equality were verified.
++Four lines of PROOF_en.md gain math delimiters; removing these delimiters
++gives identical text. No numerical data, code or mathematical claim changes.
++All 15 data files, all 24 programs including evidence145.py, all inherited
++proofs, all pre-existing checks/ files, PROOF_ja.md, ZENODO.md and
++SOURCE145.json retain their v2145b bytes.
+ 
+-REVISED STAGED QUICK EXECUTION
+-Stage members: 88; manifest rows: 87.
+-Stage ZIP size: 10764310 bytes.
+-Stage ZIP SHA-256: 29aa3bafedca5fea11883f56642d77bd85168b40139a1ac386b60cfd1b1ab09b
+-Stage manifest SHA-256: e0509e9c3b71132becddf701decf557083d0ad58c09b900643082283ea4c532e
+-The exact inventory is checks/stage_inventory145b.json.
+-A fresh extraction ran python -B -X utf8 verify145.py --quick with exit 0.
+-Outer elapsed seconds: 92.137
+-Largest child peak RSS bytes: 3079675904
+-The complete output and receipt are checks/quick145b.log and quick145b.json.
+-The five stages with retained comparison logs match them exactly.
+-The large certificate, full rank-grid and full-stream reruns are omitted
+-in quick mode. The full driver remains unrerun end to end.
++The previous REVISION145.md and PACKAGING145.txt are preserved under
++checks/ as revision145b.md and packaging145b.txt. Their relative paths
++are historical references within v2145b. The original quick logs retain
++their execution scope; no v2145c quick or full run is claimed.
+ 
+-An earlier scratch-only quick trial also passed before the final E_94
+-subscript correction. The enclosed quick record is the later run on
+-the complete corrected PDF and source, not that earlier trial.
++CURRENT VALIDATION
++checks/revision145c.json records the unchanged-file hashes and exactly
++four changed English-source lines: 84, 115, 144 and 165. The scan outside
++math and inline code finds no remaining bare subscript identifiers.
++checks/diff145c.patch records changed existing text files, excluding the
++regenerated manifest. Added records and the PDF are covered by the manifest.
++The saved-evidence checker exited with code 0; its selected input hashes
++and complete stdout are in checks/evidence145c.json and evidence145c.log.
++It checks saved evidence and does not regenerate numerical computations.
+ 
+-FINAL ARCHIVE
+-After the tested stage, exactly four files were added: this note,
+-checks/quick145b.log, checks/quick145b.json and checks/stage_inventory145b.json.
+-SHA256SUMS.txt was regenerated. Every other staged member retains its bytes.
+-The final ZIP contains 92 files and its manifest has 91 rows. Before
+-delivery it is checked for CRC errors, exact membership, every SHA-256,
+-the exact stage-to-final difference and equality with the standalone PDF.
+-Manifest-only and saved-evidence checks are run on a fresh extraction of
+-the final ZIP. These do not constitute a full or quick rerun of that final ZIP.
+-The saved final ZIP is read back and compared by size, SHA-256 and MD5;
+-the delivery message reports these final values.
++The final archive contains 100 files, with 99 SHA256SUMS.txt rows.
++Relative to v2145b: 8 added, 0 removed, 8 modified, 84 byte-identical.
++The final ZIP is checked for CRC, exact membership and every manifest
++hash. A fresh extraction runs verify145.py --manifest-only and
++evidence145.py. The latter stdout equals checks/evidence145c.log.
++These targeted checks are not a new quick or full numerical run.
+ 
+-PDF AND SIZE LIMITS
+-The current PDF records have a 145b suffix. The older 145 records describe
+-v2145a only. The revised English PDF has 11 pages and embedded fonts.
+-After saving and reading it back, all page text, link targets and rendered
+-pixels at 108 dpi match the typeset PDF. The saved standalone PDF bytes
+-are embedded exactly in the ZIP. There is no Japanese PDF, no file over
+-400 MB and no saved 126,531,826,450-byte expanded stream.
++PDF AND DELIVERY
++The English PDF remains 11 pages, with all fonts embedded. Only pages
++3, 4 and 5 differ from v2145b in text or rendered pixels. The other eight
++pages have identical pixels at 108 dpi, and all link targets are unchanged.
++The changed pages were rendered and visually inspected. Current PDF
++records are checks/pdf_layout145c.json and checks/pdf_delivery145c.json.
++The saved standalone PDF was read back; all page text, pixels at 108 dpi
++and link targets match the typeset PDF. Its exact saved bytes are included
++in the ZIP. The saved ZIP is read back and compared byte-for-byte with the
++local archive. The delivery message reports final sizes and hashes.
+ 
+-The revision remains a review draft. No explicit sufficient onset is
+-asserted and no external independent audit is claimed for this revision.
++There is one English PDF, no Japanese PDF, no file over 400 MB, and no
++saved full expanded stream. The calculation cap remains 27,500,000,000
++bytes. This formatting revision does not close any OPEN item and does
++not establish a sufficient onset. Final designation and Zenodo upload
++remain with the author.
+--- v2145b/PROOF_en.md
++++ v2145c/PROOF_en.md
+@@ -81,7 +81,7 @@
+ \[
+  R_m(x,y)=2^x\binom mx[L^y](1+L)^m(1+3L)^{m-x}.
+ \]
+-Define v,t_0,z,w by
++Define \(v,t_0,z,w\) by
+ \[
+  (1-\alpha)\rho=v+(1-\alpha\rho)\frac{3v}{1+2v},\quad
+  t_0=\frac{v}{1-v},\quad h=\frac{1-\alpha}{\alpha},\quad
+@@ -112,7 +112,7 @@
+  \phi=-\frac12 V\theta^2+O(|\theta|^3),\qquad
+  V=\frac{v(1-v)+(1-\alpha\rho)w(1-w)}{\rho}.
+ \]
+-V is smooth and uniformly positive. Each of the first r rho-derivatives of phi is \(O(\theta^2)\), uniformly. For a small fixed central arc, \(\Re\phi\le-a_0\theta^2\) with a_0>0. After u=\(\sqrt j\theta\), the differentiated integrands are bounded by
++V is smooth and uniformly positive. Each of the first r rho-derivatives of phi is \(O(\theta^2)\), uniformly. For a small fixed central arc, \(\Re\phi\le-a_0\theta^2\) with \(a_0>0\). After u=\(\sqrt j\theta\), the differentiated integrands are bounded by
+ \[
+  C_r(1+|u|^{2r})e^{-a_0u^2}.
+ \]
+@@ -141,7 +141,7 @@
+  F_*(\rho)=-\frac\rho6-\frac{\rho^2}{36}
+                  +\frac{17\rho^3}{216}+O(\rho^4).
+ \]
+-In particular the derivative is strictly negative on a sufficiently small interval. Since \(F_j\)(0)>0 for c≥3, the tail zero is unique and simple for all sufficiently large j. All ratios here are the actual real polynomial ratios; R_m is positive for real m>j.
++In particular the derivative is strictly negative on a sufficiently small interval. Since \(F_j\)(0)>0 for c≥3, the tail zero is unique and simple for all sufficiently large j. All ratios here are the actual real polynomial ratios; \(R_m\) is positive for real m>j.
+ 
+ \newpage
+ 
+@@ -162,7 +162,7 @@
+ 
+ ### A finite algebraic derivation
+ 
+-Let \((a)_k\) be falling and \(a^{\overline k}\) rising factorials. Normalize R_m by its leading coefficient \(2^x4^y/(x!y!)\). The top four coefficients are obtained by multiplying the first four coefficients of \((m)_x/m^x\) by the following loss-k expression, for 0≤k≤3:
++Let \((a)_k\) be falling and \(a^{\overline k}\) rising factorials. Normalize \(R_m\) by its leading coefficient \(2^x4^y/(x!y!)\). The top four coefficients are obtained by multiplying the first four coefficients of \((m)_x/m^x\) by the following loss-k expression, for 0≤k≤3:
+ \[
+  \sum_{\ell+n_2+2n_3+3n_4=k}
+  \frac{(y)_{\ell+2n_2+3n_3+4n_4}}{4^{\ell+2n_2+3n_3+4n_4}}
+--- v2145b/README.md
++++ v2145c/README.md
+@@ -1,4 +1,4 @@
+-# Generative Structural Theory v2.145 — v2145b revised review draft
++# Generative Structural Theory v2.145 — v2145c formatting revision draft
+ 
+ **Eventually Exact Quadratic Return Blocks, Sharp Periods of the Rounding
+ Corrections, and Shortest-Chain Counts for Every 225-Arm Pool**
+@@ -40,11 +40,12 @@
+ archive. Earlier proofs and the exact reduction retain their old names
+ under inherited/. They are inputs, not new v2.145 results.
+ 
+-The endpoint formulas and all exact certificates are under data/. The
+-checks/ directory retains the v2145a generation and packaging evidence.
+-Files with a 145b suffix record this revision. REVISION145.md describes
+-the response to the supplied review. CHECKS.txt and PACKAGING145.txt
+-distinguish original generation, revised staged verification and packaging.
++The endpoint formulas and all exact certificates are under data/. All
++pre-existing checks/ files are retained unchanged. New 145c records apply
++to the current formatting revision. REVISION145.md describes its four
++source edits; checks/revision145b.md and checks/packaging145b.txt preserve
++the preceding revision and packaging notes. PACKAGING145.txt describes
++the current package.
+ 
+ ## Reproduction
+ 
+@@ -72,33 +73,31 @@
+ ray95.mjs prints its complete JSON report to stdout. Changing generation
+ outputs requires new receipts and a new manifest.
+ 
+-Ten generation stages passed individually. The full verification driver
+-has not been rerun end to end. A fresh extraction of a staged archive is
+-tested in quick mode; its exact inventory and log are retained. The final
+-archive adds those records and packaging notes and regenerates the
+-manifest. The final-archive checks do not turn the enclosed staged log
+-into a log of that same final archive.
++Ten generation stages passed individually during v2145a preparation.
++The retained v2145b staged quick run passed. The current v2145c revision
++changes only four math-delimiter locations in the English source, its PDF
++and accompanying revision records. It reruns the saved-evidence checker
++and final manifest checks, but no numerical quick or full computation.
++The historical quick logs are not relabelled as v2145c executions.
+ 
+ ## Scope of mathematical review
+ 
+-The local C3 coefficient estimate, endpoint expansion, inversion, rational
+-phase gap and minimal-period proof are analytic/algebraic arguments. The
+-finite checks are not substitutes for those arguments. The new checks here are
+-author-side. A user-supplied review of v2145a reports no errors and
+-recommends the clarifications recorded in REVISION145.md. Its underlying
+-review files are not part of this archive. This revision awaits review of
+-the changes; independent external verification remains open.
++The supplied record 02 reports that the two proof clarifications are
++correct, with PASS 20, FAIL 0 and OPEN 3. It describes author-side review
++without executing the distribution programs. Its original records are
++not included or independently inspected here. This formatting revision
++does not close an OPEN item or provide independent external verification.
+ 
+ ## PDF and handoff
+ 
+ build_pdf.py uses Pandoc and pdfLaTeX with standard TeX packages. The
+ English PDF is checked visually. The saved standalone PDF is read back,
+ compared with the typeset PDF and embedded byte-for-byte in the ZIP.
+-The current PDF checks are in checks/pdf_layout145b.json and
+-checks/pdf_delivery145b.json. The similarly named 145 files describe
+-the earlier v2145a PDF only.
++The current PDF checks are in checks/pdf_layout145c.json and
++checks/pdf_delivery145c.json. The similarly named 145 and 145b files
++describe the earlier PDFs only.
+ 
+-Place the two draft files in V2\v2.145\work\02\. After final designation,
++Place the two draft files in V2\v2.145\work\03\. After final designation,
+ copy the ZIP and English PDF to L:\…\V2\v2.145\ and
+ G:\マイドライブ\AI\V2\v2.145\, then read back size, SHA-256 and MD5.
+ The author performs the Zenodo upload.
+--- v2145b/REVIEW145.md
++++ v2145c/REVIEW145.md
+@@ -1,54 +1,25 @@
+-# v2145b — revised review request
++# v2145c - formatting revision review request
+ 
+ 2026-12-10. DOI 10.5281/zenodo.25003449.
+-The user-supplied v2145a review reports PASS 48, FAIL 0 and OPEN 4,
+-with the mathematical reading finding no error. Its original records are
+-not included or independently inspected here. REVISION145.md lists the
+-clarifications; please check the revised Sections 3–4 and the package
+-difference. The new computations here remain author-side checks.
+ 
+-1. Local C3 estimate (Sections 3–4). Check that a fixed small rho interval
+-   allows the actual real-exponent Cauchy integrals, with t_0<1/3 and
+-   v,w<1/4. Check uniform parameter derivatives, the Gaussian majorant,
+-   exponential tails, positive denominator and the rho=0 extension.
+-   No arbitrary interpolation is used for the real return root.
+-2. Endpoint algebra. Check the loss-k recipe through k=3, its polynomial
+-   degree bound after clearing (y+1)(y+2), the 9 by 9 identity grid and
+-   the distinction from the 231-pair original-definition audit. Check
+-   all displayed coefficients, especially 215c/72−881/96 and 17/216.
+-3. Third root coefficient and inversion. Check C_c, the uniform Taylor
+-   remainder at rho_j=O(1/j), the derivative lower bound, and the resulting
+-   constant −P_4(c)/(144(2c−5)^3). The remainder is o(1) for the real root.
+-4. Exact rounding. Verify the odd numerator, the fixed positive distance
+-   from integers and m_+=floor(mu_j)+1. At c=3 check the −13/16 constant
+-   and the exact eventual formula n²+floor(3n/4). No explicit onset is
+-   claimed from the asymptotic proof.
+-5. Least period. Check the coefficients 1/t and −U/(4t²), the condition
+-   4t|Us, gcd(U,t)=gcd(3,t), and why this also proves the least eventual
+-   quasipolynomial period. There are 904 exact phase examples for c=3..8.
+-6. Finite scope. Recompute n=9..512, the ten one-block discrepancies,
+-   n=41 as the last in that range, seven larger c=3 cases and all twenty
+-   c=4..8 cases. The latter all still disagree and are not filtered out.
+-   Check all 531 root certificates, absence of integer ties and 3,233
+-   separate original-definition values. A sufficient onset of 42 and
+-   the earlier fixed-interval onset are not established.
+-7. Rank 95. Check K(95)=3441, the last failure at 3439, seven windows,
+-   24,059 fractions, four Newton tables, 738,112 entries and parity edges.
+-   Check the degree-606 bound, small-row coverage and strict positivity.
+-8. 225-arm pools and package. Check all five timing families, 889 profiles,
+-   50,175 arcs, shortest length 113, both whole streams and all 25 parts.
+-   Check provenance, ten generation receipts, staged quick scope, final
+-   manifest and equality of the embedded and standalone English PDFs.
++The supplied record 02 reports PASS 20, FAIL 0 and OPEN 3, and accepts
++the two proof clarifications in v2145b. It is author-side review without
++executing the distribution programs. Its original records were not
++independently inspected here, and no OPEN item is closed by this revision.
+ 
+-## Execution and placement
++Please check the four math-delimiter corrections in PROOF_en.md at lines
++84, 115, 144 and 165, and their rendering on PDF pages 3, 4 and 5.
++REVISION145.md, checks/revision145c.json and checks/diff145c.patch record
++the changes. After removing the added inline math delimiters, the English
++source is identical to v2145b. PROOF_ja.md, ZENODO.md, all data, all
++programs and all pre-existing checks/ files retain their previous bytes.
+ 
+-Use python -B -X utf8 verify145.py --quick or omit --quick for full
+-verification. Run within the supplied 27,500,000,000-byte limit. No large
+-expanded stream is stored. The full verification driver was not rerun
+-end to end during preparation; all ten generation stages were run.
++The current execution is limited to PDF generation and saved-evidence
++and manifest checks. There is no new quick or full numerical run.
++The retained quick145b log keeps its v2145b scope.
+ 
+-Place the two files in V2\v2.145\work\02\, using the canonical names
+-GST_v2.145_distribution.zip and GST_v2.145_EN.pdf. Keep review records
+-separately. After the author's final designation, copy both files to
++Place the two files in V2\v2.145\work\03\, using the canonical names
++GST_v2.145_distribution.zip and GST_v2.145_EN.pdf. Keep the review records
++separate. After the author's final designation, copy both files to
+ L:\…\V2\v2.145\ and G:\マイドライブ\AI\V2\v2.145\, then read back size,
+ SHA-256 and MD5. There is no Japanese PDF. The author uploads to Zenodo.
+--- v2145b/REVISION145.md
++++ v2145c/REVISION145.md
+@@ -1,71 +1,66 @@
+-# v2145b revision record
++# v2145c revision record
+ 
+ Date: 2026-12-10. DOI 10.5281/zenodo.25003449.
+-This is a revised review draft of v2.145, not a new version or a final designation.
++This is a formatting-only revision of the v2145b review draft.
+ 
+-## Input and review scope
++## Base and reported review
+ 
+-The supplied v2145a ZIP is 10,748,355 bytes, SHA-256
+-02e8762e2a50206a3bdcc4c85fa3854828a378b99ec451c0177613f14b280384,
+-MD5 dc3b84d74552cf7e24b6a8c84a2a8616. Its 83 members and 82 manifest
+-rows were verified. The supplied English PDF is 245,920 bytes, SHA-256
+-743eeb6d6ef649083bc5d772dfe6ac922a8a481d107f07e56a1620f4fccb29b3,
+-MD5 d4af2b953a986fea32c9e22066505cfc. It matches the embedded PDF.
++The input ZIP is 10,772,945 bytes, SHA-256
++ae0b3c3344bc2b7b19e360dca4b0e8a6d53972a43945a2432812cce36620d7e2,
++MD5 afb7b8a04dab4cb0923f7e209b885d2a. The input English PDF is
++248,738 bytes, SHA-256
++a5ec0eea49496d88ec67a28bd3f9266c7be055fd680b46898773f71e27dd6213,
++MD5 c819124ee12426eafe6f8c0c0ecd7617. The input ZIP's 92 members,
++91 manifest rows and embedded-PDF equality were verified.
+ 
+-The user supplied a review reporting PASS 48, FAIL 0 and OPEN 4, together
+-with a mathematical reading of Sections 3-6 and recomputation of 531
+-certificates and 3,233 original-definition values. The review's underlying
+-programs and records are not attached to this revision and were not
+-independently inspected here. That reported scope is not enlarged by
+-this revision. The four OPEN items remain unresolved by that report.
++The user-supplied record 02 reports PASS 20, FAIL 0 and OPEN 3. It reports
++that both proof clarifications are correct and resolve the two previously
++identified explanatory gaps. That review was on the author's side, did
++not execute the distribution programs and is not independent verification.
++Its 52 original record files are not included or independently inspected
++here. The report also discloses a corrected search-term typo in its own
++checker; no change to a distribution program follows from that issue.
+ 
+-## Changes
++## Exactly four source changes
+ 
+-1. Section 3 now explicitly extends uniform convergence of derivatives
+-   from (0, delta] to rho=0. The actual rational function is analytic at
+-   zero after cancellation; continuity of its derivatives and those of
+-   the limit transfers the same uniform bounds to the endpoint.
+-2. Section 4 now lists the possible b=d+kappa values for both codes:
+-   {0,-1,-2} for 10420 at d=0, and {1,2} for 10120 at d=2. Thus b<=2.
+-   Clearing (y+1)(y+2) gives a leading-factor degree i+2; loss k then
+-   has degree at most (i+2)+2(k-i)<=2k+2. It also explicitly identifies
+-   the stored rational formulas as coefficients of m^(-k), before
+-   substituting m=j/rho. The Japanese proof has the same additions.
+-3. Q_3(3n) in Section 5 is inside the math delimiters in the English PDF.
+-   The two-digit subscript in E_{94} in Section 8 is grouped correctly.
+-4. Verification and limits is Section 10 in both language versions.
+-5. Section 7 states that the fixed-c convergence gives no bound or
+-   onset uniform in c. The twenty discrepancies are retained, and no
+-   numerical error estimate or sufficient onset is added.
+-6. The four Japanese characters in evidence145.py are represented by
+-   Unicode escapes. Its parsed Python syntax tree is unchanged.
++In PROOF_en.md, math delimiters are added on four existing lines:
+ 
+-All data/ files, the mathematical generation and verification algorithms,
+-the inherited proofs, title, DOI, date, keywords and references retain
+-their v2145a bytes. In particular, ZENODO.md is unchanged. No new theorem,
+-numerical certificate, sufficient onset, or full-driver run is claimed.
++- Line 84: v,t_0,z,w.
++- Line 115: a_0>0.
++- Line 144: R_m.
++- Line 165: R_m.
+ 
+-## Checks and retained records
++Removing inline math delimiters from both source versions gives identical
++text. A scan after excluding math and inline code finds no remaining bare
++subscript identifiers. The English PDF remains 11 pages; only pages 3, 4
++and 5 change in text or rendered pixels. All link targets are unchanged.
++Those three pages were visually inspected; the other eight pages have
++pixels identical to the reviewed v2145b PDF at 108 dpi.
+ 
+-checks/revision145b.json records the base-file comparison, catalogue
+-shifts and syntax-tree equality. checks/diff145b.patch gives the text
+-changes relative to v2145a. The original ten stage receipts and their
+-logs are retained unchanged. The original staged quick log and PDF
+-records have names containing 145 without the b suffix and refer only
+-to v2145a. checks/packaging145a.txt preserves its packaging explanation.
++PROOF_ja.md, ZENODO.md, all 15 data files, all 24 Python/Node programs
++(including evidence145.py), the inherited proofs and all pre-existing
++checks/ files retain their v2145b bytes. The title, date, DOI, keywords,
++references, mathematical statements and numerical results are unchanged.
+ 
+-The revised PDF records are checks/pdf_layout145b.json and
+-checks/pdf_delivery145b.json. The saved PDF was read back: all 11 pages
+-have identical text, rendered pixels at 108 dpi and link targets to the
+-typeset copy. The saved standalone bytes are embedded in the ZIP.
++## Execution scope
+ 
+-The revised staged quick execution is recorded in checks/quick145b.log,
+-checks/quick145b.json and checks/stage_inventory145b.json. PACKAGING145.txt
+-defines the difference between that tested stage and the final archive.
+-Quick mode does not regenerate the 531 large polynomial certificates,
+-3,233 original-definition values, full rank grids or two full streams;
+-it checks their retained evidence. The full driver remains unrerun.
++The PDF was rebuilt. The cross-file saved-evidence checker evidence145.py
++was executed, with its selected input hashes and stdout recorded in
++checks/evidence145c.json and checks/evidence145c.log. Manifest-only and
++saved-evidence checks were then run on a fresh extraction of the final ZIP.
++There is no new quick or full numerical run. All quick logs with suffix
++145 or 145b retain their original scope. No OPEN item is closed here.
++The numerical claims still do not prove a sufficient onset of 42.
+ 
+-The reviewed finite results still do not prove that n=42 is sufficient.
+-This revision awaits review of the changes. The author performs final
+-designation and the Zenodo upload.
++checks/revision145c.json records the source and byte comparisons.
++checks/diff145c.patch gives the changed existing text files relative to
++v2145b, excluding the regenerated manifest. The binary PDF and added
++records are covered by the manifest and the package comparison. The previous revision and packaging notes are preserved as
++checks/revision145b.md and checks/packaging145b.txt; their relative paths
++describe the historical v2145b archive. PACKAGING145.txt describes the
++current archive. The PDF checks have suffix 145c.
++
++The saved PDF was read back and its page text, pixels and links were
++compared with the typeset copy. The saved standalone bytes are embedded
++exactly in the ZIP. This remains a review draft; the author performs
++final designation and the Zenodo upload.

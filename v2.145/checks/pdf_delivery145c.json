@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "revision": "v2145c",
+  "pages": 11,
+  "typeset": {
+    "bytes": 206610,
+    "sha256": "84883ed98046bb46f241a82ad56df79f0055aa346b1fa600f891407c39252171",
+    "md5": "c04b5ac2a88c8a0dfcf81ab0297bdd91"
+  },
+  "delivered": {
+    "bytes": 248768,
+    "sha256": "ea9b936238345d410507f2aab2e6bca9e8a7ef4c3d883ee9bb1998380f23c04d",
+    "md5": "ca3c5f68c2a1d80647a8450ca54bd477"
+  },
+  "page_text_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_pixels_equal_at_108dpi": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_link_targets_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "note": "Saving adds delivery metadata. The saved readback has identical text, rendered pixels and links. These exact saved bytes are embedded in the ZIP."
+}

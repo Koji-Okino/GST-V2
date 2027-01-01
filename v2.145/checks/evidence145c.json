@@ -1,0 +1,23 @@
+{
+  "revision": "v2145c",
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "evidence145.py"
+  ],
+  "inputs": {
+    "evidence145.py": "d5a2a184602fec6652b82d7ac2d5ca39b40a69c481976e5e6fddfcf2898b222b",
+    "PROOF_en.md": "19351dc8baf4063e092bd1efd60d242964b56f0872d0f27faf8fb2838c0125c7",
+    "PROOF_ja.md": "b663c20169f7ccd994a6e1b86588265b25bd7150eef5592c41e8bf4a4b0e8837",
+    "ZENODO.md": "30144d1cac99949d665a384a9482b25e36169a6e074dc65b33ddfea5324a6534",
+    "SOURCE145.json": "aa9f9743dd950bcb3b06c0d8d7d091887e094563bee7180a3c65dfd6e61fb6fe"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.066,
+  "max_child_rss_bytes": 53608448,
+  "stdout_sha256": "ec8919cbd72cde2546a9a329db0e97ed2f2566628a02ea8f5632b60f6e17d5c9",
+  "python": "3.12.16",
+  "scope": "Cross-file and saved-receipt audit in the generation copy; no manifest or numerical regeneration in this command."
+}

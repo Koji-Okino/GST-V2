@@ -1,0 +1,52 @@
+GST v2.145 / v2145b packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003449
+
+BASE AND SCOPE
+The supplied v2145a archive was verified against its 82 manifest rows.
+The revision is described in REVISION145.md. All 15 data files, 23 other
+Python/Node programs and all inherited proofs retain their input bytes.
+evidence145.py only replaces a literal heading with Unicode escapes;
+its parsed Python syntax tree is unchanged. The ten original generation
+receipts and logs are retained, not relabelled as new executions.
+checks/packaging145a.txt preserves the original packaging description.
+
+REVISED STAGED QUICK EXECUTION
+Stage members: 88; manifest rows: 87.
+Stage ZIP size: 10764310 bytes.
+Stage ZIP SHA-256: 29aa3bafedca5fea11883f56642d77bd85168b40139a1ac386b60cfd1b1ab09b
+Stage manifest SHA-256: e0509e9c3b71132becddf701decf557083d0ad58c09b900643082283ea4c532e
+The exact inventory is checks/stage_inventory145b.json.
+A fresh extraction ran python -B -X utf8 verify145.py --quick with exit 0.
+Outer elapsed seconds: 92.137
+Largest child peak RSS bytes: 3079675904
+The complete output and receipt are checks/quick145b.log and quick145b.json.
+The five stages with retained comparison logs match them exactly.
+The large certificate, full rank-grid and full-stream reruns are omitted
+in quick mode. The full driver remains unrerun end to end.
+
+An earlier scratch-only quick trial also passed before the final E_94
+subscript correction. The enclosed quick record is the later run on
+the complete corrected PDF and source, not that earlier trial.
+
+FINAL ARCHIVE
+After the tested stage, exactly four files were added: this note,
+checks/quick145b.log, checks/quick145b.json and checks/stage_inventory145b.json.
+SHA256SUMS.txt was regenerated. Every other staged member retains its bytes.
+The final ZIP contains 92 files and its manifest has 91 rows. Before
+delivery it is checked for CRC errors, exact membership, every SHA-256,
+the exact stage-to-final difference and equality with the standalone PDF.
+Manifest-only and saved-evidence checks are run on a fresh extraction of
+the final ZIP. These do not constitute a full or quick rerun of that final ZIP.
+The saved final ZIP is read back and compared by size, SHA-256 and MD5;
+the delivery message reports these final values.
+
+PDF AND SIZE LIMITS
+The current PDF records have a 145b suffix. The older 145 records describe
+v2145a only. The revised English PDF has 11 pages and embedded fonts.
+After saving and reading it back, all page text, link targets and rendered
+pixels at 108 dpi match the typeset PDF. The saved standalone PDF bytes
+are embedded exactly in the ZIP. There is no Japanese PDF, no file over
+400 MB and no saved 126,531,826,450-byte expanded stream.
+
+The revision remains a review draft. No explicit sufficient onset is
+asserted and no external independent audit is claimed for this revision.

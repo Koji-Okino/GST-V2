@@ -1,0 +1,34 @@
+GST v2.145 / v2145a packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003449
+
+The staged ZIP contained 79 files, including a manifest
+with 78 rows. Its size was 10,741,106 bytes.
+Stage SHA-256: e694fbdfcc4b3444ab2194f90550d4261101293382ce8d9c772df6539cbaec9a
+Stage manifest SHA-256: f2fd33ddfabd5e5bd1b63121584e1f72c0744de24407e385375642f2960e6e90
+The exact staged member inventory is in checks/stage_inventory145.json.
+
+A fresh extraction ran python -B -X utf8 verify145.py --quick with exit 0.
+Outer elapsed seconds: 91.854
+Largest child peak RSS bytes: 1,660,755,968
+The complete stdout and receipt are checks/quick145.log and quick145.json.
+The driver's own elapsed time is printed in that log.
+
+After the staged run, exactly four files were added: this packaging note,
+checks/quick145.log, checks/quick145.json, and checks/stage_inventory145.json.
+SHA256SUMS.txt was regenerated. All other files retain their staged bytes.
+The final archive has 83 files and its manifest has 82 rows. The final
+archive is checked for CRC errors, exact manifest membership and hashes,
+the staged-to-final difference, and byte equality of its English PDF with
+the saved standalone PDF. The saved final ZIP is then read back and checked
+against the local ZIP. These final readback results are reported with the
+delivery; they are not represented as a quick rerun of that same final ZIP.
+
+checks/pdf_layout145.json records the 11-page typeset PDF. Saving the
+standalone PDF adds delivery provenance metadata. checks/pdf_delivery145.json
+records the readback comparison: all 11 pages have identical text, rendered
+pixels at 108 dpi, and link targets. The ZIP embeds the saved standalone
+PDF bytes. No Japanese PDF and no file over 400 MB are included.
+
+All ten computation stages passed individually. The full driver was not
+rerun end to end. These are author-side checks; external independent
+verification and mathematical review remain open.

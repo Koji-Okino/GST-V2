@@ -1,0 +1,5 @@
+PASS source provenance, 10 generation receipts and 70 selected input hashes
+PASS algebra, 904 phases, 531 finite certificates and 3233 original-definition values
+PASS threshold 3441, 24059 spans and 738112 Newton entries
+PASS 225 arms, 889 profiles, whole stream and 25 parts
+PASS title, references, DOI and principal totals

@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "pages": 11,
+  "typeset": {
+    "bytes": 203797,
+    "sha256": "908bec5c50eb1ac481e825e7cb1ab1718ab1e27e5e01748dd34b86c1faa03b33",
+    "md5": "31398926b1cb9949ea5c1e8c7dbf1cd5"
+  },
+  "delivered": {
+    "bytes": 245920,
+    "sha256": "743eeb6d6ef649083bc5d772dfe6ac922a8a481d107f07e56a1620f4fccb29b3",
+    "md5": "d4af2b953a986fea32c9e22066505cfc"
+  },
+  "page_text_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_pixels_equal_at_108dpi": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_link_targets_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "note": "Delivery provenance adds PDF bytes; page text, rendered pixels and link targets are unchanged. Exact saved standalone bytes are embedded in the distribution."
+}

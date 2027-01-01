@@ -1,0 +1,54 @@
+{
+  "revision": "v2145c",
+  "pages": 11,
+  "size_bytes": 206610,
+  "sha256": "84883ed98046bb46f241a82ad56df79f0055aa346b1fa600f891407c39252171",
+  "all_fonts_embedded": true,
+  "typesetting_log": "Output written on paper.pdf (11 pages, 206610 bytes).",
+  "compared_to": "v2145b",
+  "changed_pages": [
+    3,
+    4,
+    5
+  ],
+  "page_text_equal_to_v2145b": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_pixels_equal_to_v2145b_at_108dpi": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_link_targets_equal_to_v2145b": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "visual_review": "PASS: pages 3, 4 and 5 rendered at 108 dpi and inspected; corrected subscripts, formulas and text are legible with no overlap or clipping. The other eight pages have pixels identical to the reviewed v2145b PDF."
+}

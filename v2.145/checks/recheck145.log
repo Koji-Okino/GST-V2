@@ -1,0 +1,5 @@
+original-definition pairs 128 evaluations 778
+original-definition pairs 256 evaluations 1546
+original-definition pairs 384 evaluations 2314
+original-definition pairs 512 evaluations 3084
+{'pairs': 531, 'evaluations': 3233, 'values_sha256': '7ebd665be0beb5429a77faefa04b2621c890f542bf2adc563a9b6f65944a6807', 'all_signs_match': True}

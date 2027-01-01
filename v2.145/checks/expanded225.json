@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "node",
+    "--max-old-space-size=4096",
+    "expanded225.mjs",
+    "--write"
+  ],
+  "inputs": {
+    "expanded225.mjs": "a195341fb16bd98eeb839f8a0a64f0a7202a16e6f9e7b6ec420da3526d811061",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+  },
+  "exit_code": 0,
+  "elapsed": 295.377,
+  "max_child_rss_so_far_bytes": 3378577408,
+  "stdout_sha256": "bbb231d4d308821332ed1b12fe4fc7ceff6d0336d25f27a2ccc84eca05ba2372",
+  "python": "3.12.16",
+  "node": "v24.22.3"
+}

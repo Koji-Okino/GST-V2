@@ -1,0 +1,18 @@
+{
+  "revision": "v2145b",
+  "argv": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify145.py",
+    "--quick"
+  ],
+  "exit_code": 0,
+  "outer_elapsed_seconds": 92.137,
+  "largest_child_peak_rss_bytes": 3079675904,
+  "stdout_sha256": "bd235d686445e51f8162ae689cbf3956c68bb41c367e098e4b97affbcd8cbe58",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "stage_inventory_sha256": "715240e6797fde7c41f30806355750caa1bdfc58c8627c0747fdd3aa6c1fda2f"
+}

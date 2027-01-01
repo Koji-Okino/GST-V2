@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "revision": "v2145b",
+  "pages": 11,
+  "typeset": {
+    "bytes": 206572,
+    "sha256": "2b2b417141708ee1153c9266659fd2a61d0c81db612a4f1acf3bb4da38d50d4d",
+    "md5": "6a0d7b6333f88aa4b210b0db0328d83c"
+  },
+  "delivered": {
+    "bytes": 248738,
+    "sha256": "a5ec0eea49496d88ec67a28bd3f9266c7be055fd680b46898773f71e27dd6213",
+    "md5": "c819124ee12426eafe6f8c0c0ecd7617"
+  },
+  "page_text_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_pixels_equal_at_108dpi": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "page_link_targets_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "note": "The saved standalone PDF adds delivery metadata. Its readback has identical page text, rendered pixels and link targets; these exact readback bytes are embedded in the distribution."
+}

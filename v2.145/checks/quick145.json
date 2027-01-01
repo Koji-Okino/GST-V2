@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify145.py",
+    "--quick"
+  ],
+  "exit_code": 0,
+  "outer_elapsed_seconds": 91.854,
+  "max_child_rss_bytes": 1660755968,
+  "stdout_sha256": "b363d4df15ca6c22619de6e45c97b5de8b180441c8dbf765b131be580fee31b4",
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "stage_archive_sha256": "e694fbdfcc4b3444ab2194f90550d4261101293382ce8d9c772df6539cbaec9a"
+}

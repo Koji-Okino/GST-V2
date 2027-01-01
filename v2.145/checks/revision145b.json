@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "revision": "v2145b",
+  "base_archive_sha256": "02e8762e2a50206a3bdcc4c85fa3854828a378b99ec451c0177613f14b280384",
+  "base_manifest_verified_rows": 82,
+  "input_pdf_equal_embedded": true,
+  "unchanged_data": [
+    {
+      "path": "data/algebra145.json",
+      "sha256": "be6160d4345741f02fc47feb9b9616d85c8b2aa7a4281e520d24eddb7e400e11"
+    },
+    {
+      "path": "data/arcs.tsv",
+      "sha256": "9c930da7229889a7cdea546c9e519a52aad0632fa5267950568b913e89323b73"
+    },
+    {
+      "path": "data/catalog141.json",
+      "sha256": "b660a1a9b663c9db5bf95ce2ad303acac42c9cb3b0d8e680a91ccc3e88cd1f51"
+    },
+    {
+      "path": "data/decoded225.json",
+      "sha256": "4f38cd16d447cd8d72e3ac0a5ecede1d89594f1335316ada132b997583ed1a75"
+    },
+    {
+      "path": "data/endpoint_formulas145.json",
+      "sha256": "8b81a8d223c17cf978f94b8317b3c4611d42ce9f666399d21842eb48233922d9"
+    },
+    {
+      "path": "data/expanded225.json",
+      "sha256": "4f38cd16d447cd8d72e3ac0a5ecede1d89594f1335316ada132b997583ed1a75"
+    },
+    {
+      "path": "data/families.tsv",
+      "sha256": "80565aac00585af2d16b8822d426e2038c5489d88be914fc0242f8e2850ae3f4"
+    },
+    {
+      "path": "data/pool225.json",
+      "sha256": "c7994728b9bd322a45a59eb5b120a5a6454880c2ef31c7a084b765701c5f3a87"
+    },
+    {
+      "path": "data/rank95.json",
+      "sha256": "3dff08a2e82e92a8709d67a12a0cb3ec4d26b34af51804226dd1e3e61211cb92"
+    },
+    {
+      "path": "data/ray95.json",
+      "sha256": "5a1d023823ee3e283b0bd8d809bd8aaa936f2b769a1f6ea872305ae98d36ca9e"
+    },
+    {
+      "path": "data/recheck145.json",
+      "sha256": "179f0e5b7435b9dc8a2f795d9fbb8387380f724d8aef106f66a27cfc34d4eed2"
+    },
+    {
+      "path": "data/rotation145.json",
+      "sha256": "50ad302bed521fc374416dbc3cabf9dd5e69b7433865a462da8fe0d49e6125b2"
+    },
+    {
+      "path": "data/rounding145.json",
+      "sha256": "213b0d48907230f0946e15e7dec754e75a773e353a95fba7710420f3e707ff6e"
+    },
+    {
+      "path": "data/spans95.json",
+      "sha256": "8c01c954dd01c0303b088a32d592111765a056a3b839880a39b7a38a5626ed91"
+    },
+    {
+      "path": "data/timing225_profiles.tsv",
+      "sha256": "1da111e069a885113b5bf516b2a492bb5d641ad0bd5e1181a4c18a9eceb7c49f"
+    }
+  ],
+  "unchanged_programs": [
+    "algebra145.py",
+    "boundary145.py",
+    "budget.py",
+    "build_pdf.py",
+    "capture145.py",
+    "continuation/direct_rows.py",
+    "continuation/exact_rows.py",
+    "continuation/pc_limit.py",
+    "continuation/rank56.py",
+    "continuation/timing.mjs",
+    "decode225.py",
+    "expanded225.mjs",
+    "inherited/critical144.py",
+    "inherited/raw136.py",
+    "inherited/tickets133.py",
+    "original145.py",
+    "pool225.mjs",
+    "ray95.mjs",
+    "recheck145.py",
+    "rotation145.py",
+    "rounding145.py",
+    "verify145.py",
+    "weights225.py"
+  ],
+  "evidence_python_AST_equal": true,
+  "evidence_literal_CJK_characters": 0,
+  "catalogue_shifts": [
+    {
+      "code": "10420",
+      "d": 0,
+      "i": 0,
+      "kappa": 0,
+      "weight": 1,
+      "b": 0,
+      "a": 0
+    },
+    {
+      "code": "10420",
+      "d": 0,
+      "i": 1,
+      "kappa": -1,
+      "weight": 4,
+      "b": -1,
+      "a": 0
+    },
+    {
+      "code": "10420",
+      "d": 0,
+      "i": 1,
+      "kappa": 0,
+      "weight": 2,
+      "b": 0,
+      "a": 1
+    },
+    {
+      "code": "10420",
+      "d": 0,
+      "i": 2,
+      "kappa": -2,
+      "weight": 3,
+      "b": -2,
+      "a": 0
+    },
+    {
+      "code": "10420",
+      "d": 0,
+      "i": 2,
+      "kappa": -1,
+      "weight": 2,
+      "b": -1,
+      "a": 1
+    },
+    {
+      "code": "10120",
+      "d": 2,
+      "i": 0,
+      "kappa": 0,
+      "weight": 1,
+      "b": 2,
+      "a": 2
+    },
+    {
+      "code": "10120",
+      "d": 2,
+      "i": 1,
+      "kappa": -1,
+      "weight": 1,
+      "b": 1,
+      "a": 2
+    },
+    {
+      "code": "10120",
+      "d": 2,
+      "i": 1,
+      "kappa": 0,
+      "weight": 2,
+      "b": 2,
+      "a": 3
+    },
+    {
+      "code": "10120",
+      "d": 2,
+      "i": 2,
+      "kappa": -1,
+      "weight": 2,
+      "b": 1,
+      "a": 3
+    }
+  ],
+  "all_shift_b_at_most_2": true,
+  "zenodo_metadata_unchanged": true,
+  "english_and_japanese_section_10_present": true,
+  "scope": "Author-side revision checks; not a new independent mathematical audit or regeneration of all retained evidence."
+}

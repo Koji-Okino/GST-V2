@@ -1,0 +1,42 @@
+{
+  "pages": 11,
+  "size_bytes": 203797,
+  "sha256": "908bec5c50eb1ac481e825e7cb1ab1718ab1e27e5e01748dd34b86c1faa03b33",
+  "page_text_lengths": [
+    2097,
+    1509,
+    1978,
+    1821,
+    1637,
+    1654,
+    1650,
+    2132,
+    1654,
+    2277,
+    1896
+  ],
+  "links": [
+    "https://orcid.org/0009-0003-9273-9813",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.25003345",
+    "https://doi.org/10.5281/zenodo.25003345",
+    "https://doi.org/10.5281/zenodo.24975451",
+    "https://doi.org/10.5281/zenodo.24575476",
+    "https://doi.org/10.5281/zenodo.25003449"
+  ],
+  "all_fonts_embedded": true,
+  "typesetting_log": "Output written on paper.pdf (11 pages, 203797 bytes).\n",
+  "visual_review": "PASS: all 11 final rendered pages inspected; formulas, tables, references and margins readable without overlap or clipping."
+}

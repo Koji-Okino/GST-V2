@@ -1,0 +1,68 @@
+{
+  "q": 94,
+  "base": 1720,
+  "adjacentPairs": 94,
+  "degreeBound": 200,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 130813,
+          "zero": 53715,
+          "first": null,
+          "edgeMin": 94,
+          "edgeMax": 602
+        },
+        {
+          "neg": 0,
+          "pos": 130302,
+          "zero": 54226,
+          "first": null,
+          "edgeMin": 95,
+          "edgeMax": 602
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -200
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 177641,
+          "zero": 6887,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 177546,
+          "zero": 6982,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 1623,
+    "zeroBase": [
+      0,
+      0
+    ],
+    "posBase": [
+      2394,
+      2394
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 0,
+    "minLinearOK": 0
+  }
+}

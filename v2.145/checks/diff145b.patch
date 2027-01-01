@@ -1,0 +1,202 @@
+--- v2145a/CHECKS.txt
++++ v2145b/CHECKS.txt
+@@ -1,4 +1,5 @@
+-GST v2.145 / v2145a computation checks
++GST v2.145 / v2145b computation checks
++Original v2145a generation records retained below
+ 2026-12-10 / DOI 10.5281/zenodo.25003449
+ 
+ TEN INDIVIDUAL GENERATION STAGES
+@@ -68,3 +69,10 @@
+ and rounding proof require mathematical review. The separate evaluator
+ shares the catalogue and definitions. External independent verification
+ remains open.
++
++V2145B REVISION
++The original generation records above are retained unchanged. The revised
++staged quick run is recorded in checks/quick145b.log and quick145b.json;
++its exact inventory is checks/stage_inventory145b.json. The two proof
++clarifications, formatting changes and unchanged numerical scope are
++listed in REVISION145.md. No new full-driver run is claimed.
+--- v2145a/PROOF_en.md
++++ v2145b/PROOF_en.md
+@@ -123,7 +123,7 @@
+  |b_v(\theta)|^2=1-4v(1-v)\sin^2(\theta/2).
+ \]
+ The full-circle logarithms and the positive limit of v/rho give a bound
+-\(C_r(1+j^r)e^{-a_1j}\) for the tails and their first r derivatives. Their contributions vanish uniformly. The denominator integral, after multiplication by \(\sqrt j\), stays away from zero. Taking the ratio proves the lemma. The smooth parameter formulas and compactness give continuity in alpha. At rho=0 the actual polynomial ratio has the removable value determined by its leading coefficients. \(\square\)
++\(C_r(1+j^r)e^{-a_1j}\) for the tails and their first r derivatives. Their contributions vanish uniformly. The denominator integral, after multiplication by \(\sqrt j\), stays away from zero. Taking the ratio proves convergence on \((0,\delta]\). At rho=0 the actual polynomial ratio is analytic after removing its singularity, since the normalized denominator has a nonzero constant term. Its derivatives and those of the limit are continuous there; taking \(\rho\downarrow0\) in the uniform derivative bounds extends the convergence to \([0,\delta]\). The smooth parameter formulas and compactness give continuity in alpha. \(\square\)
+ 
+ ### Applying the lemma to a moving position
+ 
+@@ -180,7 +180,11 @@
+ \]
+ where \(S_r=\sum_{a=0}^{x-1}a^r\). Apply the catalogue shifts and divide formal series to obtain the displayed coefficients.
+ 
+-The complete exact rational formulas in x,y are in `data/endpoint_formulas145.json`. After multiplying by (y+1)(y+2), the loss-k recipe has total degree at most 2k+2≤8. The supplied algebra program compares both expressions on a 9 by 9 integer grid, which determines these polynomial identities. It separately reconstructs the top four coefficients from original-definition values for 231 small-degree pairs. Neither finite calculation proves Lemma 1.
++The exact formulas in `data/endpoint_formulas145.json` are coefficients of \(m^{-k}\), before substituting \(m=j/\rho\). To justify their degree bound, denote the catalogue index by \(\kappa\) and put \(a=d+i+\kappa\), \(b=d+\kappa\). Code 10420 has \(d=0\), \(b\in\{0,-1,-2\}\); code 10120 at x−2 has \(d=2\), \(b\in\{1,2\}\). Thus \(b\le2\) in every term. Multiplying its leading-coefficient ratio by \((y+1)(y+2)\) gives a polynomial of degree \(i+2\). The normalized loss-h coefficients and their formal reciprocal have degree at most \(2h\). A term of degree deficit i therefore contributes at loss k≥i with degree at most
++\[
++ (i+2)+2(k-i)=2k+2-i\le2k+2\le8.
++\]
++The 9 by 9 integer grid determines these polynomial identities. Separately, original-definition values reconstruct the top four coefficients for 231 small-degree pairs. Neither finite check proves Lemma 1.
+ 
+ \newpage
+ 
+@@ -213,7 +217,7 @@
+ \]
+ As m increases through the simple tail root, D changes from negative to positive. The first positive integer block is therefore \(\lfloor\mu_j\rfloor+1=\lceil Q_c(j)\rceil\). The global two-reversal statement from [1] identifies this as \(m_+\). This proves Theorem 1.
+ 
+-For c=3, Q_3(3n)=\(n^2+3n/4-13/16\). Its fractional parts for n=0,1,2,3 modulo four are 3/16,15/16,11/16,7/16. Taking the ceiling gives Corollary 1. This argument proves eventual exactness; it does not produce a numerical sufficient onset.
++For c=3, \(Q_3(3n)=n^2+3n/4-13/16\). Its fractional parts for n=0,1,2,3 modulo four are 3/16,15/16,11/16,7/16. Taking the ceiling gives Corollary 1. This argument proves eventual exactness; it does not produce a numerical sufficient onset.
+ 
+ \newpage
+ 
+@@ -272,7 +276,7 @@
+ \]
+ It agrees at all other n in this range. In particular, any onset after which the formula always holds must be at least 42. We do not prove that 42 suffices. The separately listed n=513,514,515,516,1000,1024,2000 also agree.
+ 
+-Twenty additional pairs use c=4,5,6,7,8 and x=301,501,701,1001. All twenty still differ from the eventual formula, and none is excluded. The actual return minus the predicted return ranges from −44 to −1 blocks; at c=8,x=1001 the difference is −10. These finite examples do not determine an onset for general c. The exact lists and discrepancies are in `data/rounding145.json`.
++Twenty additional pairs use c=4,5,6,7,8 and x=301,501,701,1001. All twenty still differ from the eventual formula, and none is excluded. The actual return minus the predicted return ranges from −44 to −1 blocks; at c=8,x=1001 the difference is −10. The convergence is for each fixed c, with no error bound or onset uniform in c, so these discrepancies do not contradict eventual exactness. These finite examples do not determine an onset for general c. The exact lists and discrepancies are in `data/rounding145.json`.
+ 
+ The separate evaluator `original145.py` uses the original catalogue and the binomial convolution
+ \[
+@@ -317,7 +321,7 @@
+ 
+ Outside the two quadrants, s=a+2b≤2397. The small-row calculation covers this range. At larger s, the required horizontal orders for plus and minus are (94,96) at even s and (95,95) at odd s. Their vertical-order-zero coefficients in the first quadrant are positive. The orders have the parity of s and are at most p, with p>94 required for minus; consequently b≥600 and the contributing j is at most m.
+ 
+-Plus at p=q proves \(E_94\)>0. Both signs for p>q prove \(E_{94}>|E_p|\). Together with the adjacent comparisons and the failure at 3,439, this proves Theorem 3. The supplement derives the total-degree bound, small-row coverage and parity choices; the finite grid is used through that degree bound, not extrapolated numerically.
++Plus at p=q proves \(E_{94}\)>0. Both signs for p>q prove \(E_{94}>|E_p|\). Together with the adjacent comparisons and the failure at 3,439, this proves Theorem 3. The supplement derives the total-degree bound, small-row coverage and parity choices; the finite grid is used through that degree bound, not extrapolated numerically.
+ 
+ ## 9. Shortest chains for every 225-arm pool
+ 
+@@ -334,7 +338,7 @@
+ 
+ \newpage
+ 
+-### Verification and limits
++## 10. Verification and limits
+ 
+ Run `python -B -X utf8 verify145.py --quick` on a fresh extraction for the algebra, endpoint audits, phase table, seven rank windows, parity edges, profiles, weights, rotations and saved-evidence checks. The full mode additionally regenerates the reduced-polynomial certificates, original-definition boundary values, all four rank grids and both complete streams. Computation uses a 27,500,000,000-byte limit.
+ 
+--- v2145a/PROOF_ja.md
++++ v2145b/PROOF_ja.md
+@@ -93,7 +93,7 @@
+ \]
+ である。Vは滑らかで一様に正であり、φのρに関する r 階までの各微分は一様に O(θ²)。u=√j θ で拡大すると、微分した積分核は C_r(1+|u|^{2r})exp(−a_0u²) に支配される。テイラー展開と優収束により、√jを掛けた両積分は r 階まで共通の √(2π/V) へ収束する。
+ 
+-中心弧の外では |b_v|²=1−4v(1−v)sin²(θ/2) を用いる。円全体の対数と v/ρ の正の極限から、尾部と r 階までの微分は C_r(1+j^r)exp(−a_1j) で抑えられる。分母の極限は正なので比を取れ、補題を得る。パラメータの滑らかさとコンパクト性が α に関する連続性を与える。ρ=0での値は多項式の最高次係数で決まる。
++中心弧の外では |b_v|²=1−4v(1−v)sin²(θ/2) を用いる。円全体の対数と v/ρ の正の極限から、尾部と r 階までの微分は C_r(1+j^r)exp(−a_1j) で抑えられる。分母の極限は正なので比を取り、(0,δ]での収束を得る。ρ=0では正規化した分母の定数項が非零なので、元の多項式比は特異点を除去して解析的になる。その導関数と極限の導関数は端点でも連続であり、一様な導関数の評価でρ↓0とすれば、収束は閉区間[0,δ]まで延びる。パラメータの滑らかさとコンパクト性が α に関する連続性を与える。
+ 
+ F_j(ρ)=D/R_m とする。α_j=x/j→1/3 について、補題とパラメータ連続性を C³ の三角不等式で合わせると F_j→F_* を C³[0,δ] で得る。[1] の極限式は
+ \[
+@@ -127,7 +127,11 @@
+ \]
+ の畳込みによる（0≤k≤3）。これは (1+3L)^{−x} exp(m[4L−5L²+(28/3)L³−(41/2)L⁴+…]) の展開である。下降階乗側の4項は 1, −S_1, (S_1²−S_2)/2, (−S_1³+3S_1S_2−2S_3)/6 で、S_r=Σ_{a=0}^{x−1}a^r。符号のシフトを施し形式級数で割ると上の式を得る。
+ 
+-x,yの完全な有理式は data/endpoint_formulas145.json に収録した。(y+1)(y+2)を掛けると損失 k の式は全次数2k+2≤8の多項式になる。9×9整数格子での厳密な一致が恒等式を決定する。別に、231組の小次数で元の定義から4係数を復元し照合する。これらは補題1の解析的証明の代替ではない。
++data/endpoint_formulas145.json の厳密式は、m=j/ρを代入する前の m^{−k} の係数である。次数上界を示すため、分類の添字をκと書き、a=d+i+κ、b=d+κと置く。10420ではd=0、b∈{0,−1,−2}、位置x−2の10120ではd=2、b∈{1,2}である。従って各項でb≤2。最高次係数の比に(y+1)(y+2)を掛けると次数i+2の多項式になる。正規化した損失hの係数と形式的な逆数の係数はともに次数2h以下なので、次数の欠損iを持つ項が損失k≥iに寄与する次数は
++\[
++ (i+2)+2(k-i)=2k+2-i\le2k+2\le8
++\]
++以下である。9×9整数格子での厳密な一致がこれらの多項式恒等式を決定する。別に、231組の小次数で元の定義から4係数を復元し照合する。これらは補題1の解析的証明の代替ではない。
+ 
+ ## 5．実零点から整数ブロックへ
+ 
+@@ -184,7 +188,7 @@
+ 
+ c=3の n=9〜512 を選別せず全数確認した504対では、予測 n²+⌊3n/4⌋ が1ブロック早いのは n=9,10,13,17,21,25,29,33,37,41 の10件だけである。この範囲の他のすべてでは一致する。従って一律に式が成立する開始点は少なくとも42であるが、42で十分とは証明していない。別途 n=513,514,515,516,1000,1024,2000 でも一致した。
+ 
+-さらに c=4,5,6,7,8 と x=301,501,701,1001 の20対を含め、20対すべてで漸近的な式とはまだ一致せず、実際の復帰から予測値を引いた差は−44〜−1ブロックである。c=8、x=1001でも差は−10。不一致を除外せず報告する。合計531対。完全な一覧はdata/rounding145.jsonにある。有限例は一般cの十分開始点を決定しない。
++さらに c=4,5,6,7,8 と x=301,501,701,1001 の20対を含め、20対すべてで漸近的な式とはまだ一致せず、実際の復帰から予測値を引いた差は−44〜−1ブロックである。c=8、x=1001でも差は−10。不一致を除外せず報告する。収束は各固定cについてのもので、cに関して一様な誤差上界や開始点を与えていないため、これらの不一致は十分先での厳密な一致と矛盾しない。合計531対。完全な一覧はdata/rounding145.jsonにある。有限例は一般cの十分開始点を決定しない。
+ 
+ 別実装は元の分類と
+ \[
+--- v2145a/README.md
++++ v2145b/README.md
+@@ -1,4 +1,4 @@
+-# Generative Structural Theory v2.145 — v2145a review draft
++# Generative Structural Theory v2.145 — v2145b revised review draft
+ 
+ **Eventually Exact Quadratic Return Blocks, Sharp Periods of the Rounding
+ Corrections, and Shortest-Chain Counts for Every 225-Arm Pool**
+@@ -41,9 +41,10 @@
+ under inherited/. They are inputs, not new v2.145 results.
+ 
+ The endpoint formulas and all exact certificates are under data/. The
+-checks/ directory contains generation logs, receipts, PDF checks and the
+-staged quick-run records. CHECKS.txt and PACKAGING145.txt distinguish
+-individual generation runs, staged verification and final packaging.
++checks/ directory retains the v2145a generation and packaging evidence.
++Files with a 145b suffix record this revision. REVISION145.md describes
++the response to the supplied review. CHECKS.txt and PACKAGING145.txt
++distinguish original generation, revised staged verification and packaging.
+ 
+ ## Reproduction
+ 
+@@ -82,20 +83,22 @@
+ 
+ The local C3 coefficient estimate, endpoint expansion, inversion, rational
+ phase gap and minimal-period proof are analytic/algebraic arguments. The
+-finite checks are not substitutes for those arguments. All work here is
+-author-side; external independent verification remains open. In particular,
+-the next review should assess the actual real polynomial ratio in the
+-local C3 lemma and the exact rounding passage in Sections 3–6.
++finite checks are not substitutes for those arguments. The new checks here are
++author-side. A user-supplied review of v2145a reports no errors and
++recommends the clarifications recorded in REVISION145.md. Its underlying
++review files are not part of this archive. This revision awaits review of
++the changes; independent external verification remains open.
+ 
+ ## PDF and handoff
+ 
+ build_pdf.py uses Pandoc and pdfLaTeX with standard TeX packages. The
+ English PDF is checked visually. The saved standalone PDF is read back,
+ compared with the typeset PDF and embedded byte-for-byte in the ZIP.
+-Delivery provenance metadata may change the saved PDF's bytes; the
+-comparison is documented in checks/pdf_delivery145.json.
++The current PDF checks are in checks/pdf_layout145b.json and
++checks/pdf_delivery145b.json. The similarly named 145 files describe
++the earlier v2145a PDF only.
+ 
+-Place the two draft files in V2\v2.145\work\01\. After final designation,
++Place the two draft files in V2\v2.145\work\02\. After final designation,
+ copy the ZIP and English PDF to L:\…\V2\v2.145\ and
+ G:\マイドライブ\AI\V2\v2.145\, then read back size, SHA-256 and MD5.
+ The author performs the Zenodo upload.
+--- v2145a/REVIEW145.md
++++ v2145b/REVIEW145.md
+@@ -1,8 +1,11 @@
+-# v2145a — review request
++# v2145b — revised review request
+ 
+ 2026-12-10. DOI 10.5281/zenodo.25003449.
+-These are author-side computations. No independent external verification
+-or completed mathematical review is claimed.
++The user-supplied v2145a review reports PASS 48, FAIL 0 and OPEN 4,
++with the mathematical reading finding no error. Its original records are
++not included or independently inspected here. REVISION145.md lists the
++clarifications; please check the revised Sections 3–4 and the package
++difference. The new computations here remain author-side checks.
+ 
+ 1. Local C3 estimate (Sections 3–4). Check that a fixed small rho interval
+    allows the actual real-exponent Cauchy integrals, with t_0<1/3 and
+@@ -44,7 +47,7 @@
+ expanded stream is stored. The full verification driver was not rerun
+ end to end during preparation; all ten generation stages were run.
+ 
+-Place the two files in V2\v2.145\work\01\, using the canonical names
++Place the two files in V2\v2.145\work\02\, using the canonical names
+ GST_v2.145_distribution.zip and GST_v2.145_EN.pdf. Keep review records
+ separately. After the author's final designation, copy both files to
+ L:\…\V2\v2.145\ and G:\マイドライブ\AI\V2\v2.145\, then read back size,
+--- v2145a/evidence145.py
++++ v2145b/evidence145.py
+@@ -55,7 +55,7 @@
+  zen=(ROOT/'ZENODO.md').read_text();en=(ROOT/'PROOF_en.md').read_text();ja=(ROOT/'PROOF_ja.md').read_text()
+  assert zen.splitlines()[2]=='Generative Structural Theory v2.145 — '+en.splitlines()[2][3:]
+  refs=en.split('### References\n\n')[1].strip()
+- assert refs==ja.split('## 参考文献\n\n')[1].strip()==zen.split('# References\n\n')[1].split('# Record details')[0].strip()
++ assert refs==ja.split('## \u53c2\u8003\u6587\u732e\n\n')[1].strip()==zen.split('# References\n\n')[1].split('# Record details')[0].strip()
+  for proof in [en,ja]:
+   for value in ['10.5281/zenodo.25003449','3,441','616,302','121,810','126,531,826,450','3,233']:assert value in proof,value
+  print('PASS title, references, DOI and principal totals')

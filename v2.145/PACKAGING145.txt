@@ -1,0 +1,51 @@
+GST v2.145 / v2145c packaging record
+2026-12-10 / DOI 10.5281/zenodo.25003449
+
+BASE AND CHANGES
+The v2145b ZIP is 10,772,945 bytes, SHA-256
+ae0b3c3344bc2b7b19e360dca4b0e8a6d53972a43945a2432812cce36620d7e2.
+Its 92 members, 91 manifest rows and embedded-PDF equality were verified.
+Four lines of PROOF_en.md gain math delimiters; removing these delimiters
+gives identical text. No numerical data, code or mathematical claim changes.
+All 15 data files, all 24 programs including evidence145.py, all inherited
+proofs, all pre-existing checks/ files, PROOF_ja.md, ZENODO.md and
+SOURCE145.json retain their v2145b bytes.
+
+The previous REVISION145.md and PACKAGING145.txt are preserved under
+checks/ as revision145b.md and packaging145b.txt. Their relative paths
+are historical references within v2145b. The original quick logs retain
+their execution scope; no v2145c quick or full run is claimed.
+
+CURRENT VALIDATION
+checks/revision145c.json records the unchanged-file hashes and exactly
+four changed English-source lines: 84, 115, 144 and 165. The scan outside
+math and inline code finds no remaining bare subscript identifiers.
+checks/diff145c.patch records changed existing text files, excluding the
+regenerated manifest. Added records and the PDF are covered by the manifest.
+The saved-evidence checker exited with code 0; its selected input hashes
+and complete stdout are in checks/evidence145c.json and evidence145c.log.
+It checks saved evidence and does not regenerate numerical computations.
+
+The final archive contains 100 files, with 99 SHA256SUMS.txt rows.
+Relative to v2145b: 8 added, 0 removed, 8 modified, 84 byte-identical.
+The final ZIP is checked for CRC, exact membership and every manifest
+hash. A fresh extraction runs verify145.py --manifest-only and
+evidence145.py. The latter stdout equals checks/evidence145c.log.
+These targeted checks are not a new quick or full numerical run.
+
+PDF AND DELIVERY
+The English PDF remains 11 pages, with all fonts embedded. Only pages
+3, 4 and 5 differ from v2145b in text or rendered pixels. The other eight
+pages have identical pixels at 108 dpi, and all link targets are unchanged.
+The changed pages were rendered and visually inspected. Current PDF
+records are checks/pdf_layout145c.json and checks/pdf_delivery145c.json.
+The saved standalone PDF was read back; all page text, pixels at 108 dpi
+and link targets match the typeset PDF. Its exact saved bytes are included
+in the ZIP. The saved ZIP is read back and compared byte-for-byte with the
+local archive. The delivery message reports final sizes and hashes.
+
+There is one English PDF, no Japanese PDF, no file over 400 MB, and no
+saved full expanded stream. The calculation cap remains 27,500,000,000
+bytes. This formatting revision does not close any OPEN item and does
+not establish a sufficient onset. Final designation and Zenodo upload
+remain with the author.
