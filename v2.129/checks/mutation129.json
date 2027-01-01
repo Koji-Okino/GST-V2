@@ -1,0 +1,47 @@
+{
+  "scope": "Six data mutations; not a completeness proof for the checker",
+  "results": [
+    {
+      "case": "unchanged",
+      "exit_code": 0,
+      "seconds": 6.615,
+      "detected": false
+    },
+    {
+      "case": "guarantee",
+      "exit_code": 1,
+      "seconds": 6.756,
+      "detected": true
+    },
+    {
+      "case": "newton",
+      "exit_code": 1,
+      "seconds": 6.669,
+      "detected": true
+    },
+    {
+      "case": "finite_gap",
+      "exit_code": 1,
+      "seconds": 6.434,
+      "detected": true
+    },
+    {
+      "case": "union",
+      "exit_code": 1,
+      "seconds": 6.09,
+      "detected": true
+    },
+    {
+      "case": "price",
+      "exit_code": 1,
+      "seconds": 6.106,
+      "detected": true
+    },
+    {
+      "case": "worst",
+      "exit_code": 1,
+      "seconds": 6.948,
+      "detected": true
+    }
+  ]
+}

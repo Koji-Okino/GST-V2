@@ -1,0 +1,17 @@
+GST v2.129 author-side execution record
+
+The initial numerical generation completed successfully using python -B -X utf8 v2129/generate129.py. Its stage logs are in checks/ and exact reports in data/. Total 589.203 seconds, largest child peak RSS 1,874,636,800 bytes. All 19,957 direct and moment span values agree. The rank ray has 523,264 nonnegative large-domain entries and 4,788 successful signed rows. Direct and decoded timing reports agree on 171,634,128 bins and a 56,438,278,366-byte logical stream; the stream was never saved as one file.
+
+The new formula generator passed. The separate checker tested 2,699,698 local candidate vectors, 355,178 local price vectors and 3,000 unions. The quick verification completed in 13.572 seconds, largest child peak RSS 72,593,408 bytes. Six data mutations were detected and the unchanged control passed. See checks/mutation129.json for actual exit codes and timings. The quick run does not regenerate the large rank tables or full streams.
+
+The paired proof texts have 19 matching displayed equations. The English PDF has six pages and eleven bookmarks, with zero URI links. XeLaTeX reported no overfull boxes or missing characters in the final pass. Rendered pages were inspected. The host needed local XeLaTeX format initialization; build_pdf.py now supports that case.
+
+During drafting, the finite single-setting fraction list was corrected against the exact generated ratios before PDF delivery. Page margins were adjusted to prevent a reference entry from spilling onto a seventh page. No earlier draft or failed PDF build is a released result.
+
+The source lineage retains 19 unchanged and 8 specialized mathematical files from revised v2128b. General constructions and the 70-history input remain inherited review dependencies. No independent verification, user-PC execution, final copying or Zenodo upload is claimed. The supplied review summary now states that v2.128 OPEN 4 was supplemented at stage v2128e, with OPEN 1-3 retained; see REVIEW129.md.
+
+Post-delivery checks are recorded separately in the readback-evidence ZIP, after the main archive is sealed. They must not be confused with pre-delivery logs inside this archive.
+
+The saved standalone PDF is 118,519 bytes, SHA-256 d299aa2888cc0ec94e5f6c444dbe069631543ab8a8ab096ae67598687dee7cce. Delivery rewrote its PDF bytes from the 85,540-byte build output. Text and rendered pixels match on all six pages, and the saved bytes were installed in the archive before sealing. No mathematical or layout change occurred.
+
+Finalization v2129b: the supplied review result is PASS 55 / FAIL 2 / OPEN 5 for the original proposal. The two editorial findings are corrected in REVIEW129.md and the associated status notes are updated. The original 62-item checker and 65 matching records were not available here, so no new total for that checker is claimed. The five OPEN items remain. All mathematical source files, data, proof texts, publication fields and English PDF are byte-identical to the reviewed proposal. The new quick and document runs are recorded with a 129b suffix; previous logs remain historical records. Large Newton tables and complete streams are not repeated for this editorial finalization.

@@ -1,0 +1,16 @@
+RUN python3 -B rank79.py --write
+PASS rank79 16.166
+RUN node pool193.mjs --write
+PASS pool193 26.007
+RUN python3 -B weights193.py --write
+PASS weights193 3.254
+RUN node ray79.mjs --edge-only
+PASS edge79 0.356
+RUN node ray79.mjs
+PASS ray79 341.119
+RUN node expanded193.mjs --write
+PASS expanded193 124.773
+RUN python3 -B decode193.py --write
+PASS decode193 77.527
+Largest child peak RSS bytes 1874636800
+PASS numerical generation seconds 589.203

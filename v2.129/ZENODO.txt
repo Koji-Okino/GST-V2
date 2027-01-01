@@ -1,0 +1,43 @@
+Title
+Generative Structural Theory v2.129 — Budget-Oblivious Price Settings: Sharp Uniform Coverage Guarantees, Unique Optimal Families, and Shortest-Chain Counts for Every 193-Arm Pool
+
+DOI
+10.5281/zenodo.24891520
+
+Version
+v2.129
+
+Date
+2026-12-08
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English
+
+License
+CC BY 4.0
+
+Description
+Three price settings fixed before the error budget is known guarantee at least 2,464,793/2,512,451 (approximately 98.1031%) of the maximum coverage achievable by three settings chosen after learning that budget. The guarantee is sharp, and equality occurs only at distance 26.
+
+The experiment has 70 compatible continued-fraction histories in 42 observational classes at denominator 1,003,944, conditional on a trusted indexed increment tail. An admissible-interval reading returns both endpoints as one symbol, giving 41 labelled query types. At most e substitutions and u marked erasures require distance k = 2e + u + 1. A fixed design records multiplicities, with repetitions allowed and reading order ignored. Coverage counts the union of all minimum-cost designs, including ties, under the chosen positive price vectors.
+
+For one, two, three and four settings fixed independently of k, the optimal uniform ratios to the corresponding distance-aware maxima are 35/54, 7/8, 2,464,793/2,512,451 and one. The first three worst distances are uniquely 3, 1 and 26. The optimal collections of induced families are unique and nested: {10}, {00,10}, {00,01,10}, and {00,01,10,11}. All admit prices one and two. With binary prices the numbers of unordered realizing price collections are 2^17, 2^39, 2^63 and 2^82; formulas are given for every positive integer price bound. A degree-ten Newton certificate proves the three-setting bound for all remaining distances.
+
+A separate continuation establishes K(79) = 2,857 and gives shortest length 97 and exact affine shortest-chain counts for each of the 2^36863 fixed optional-arc pools on 193 arms. The distribution includes proofs, exact data and executable checks. The results concern the stated fixed experiment; they do not assert independent validation or generalization to other repertoires or denominators.
+
+Keywords
+fixed experimental design; budget uncertainty; uniform coverage guarantee; positive costs; interval observations; error correction; integer price vectors; Newton expansion; continued fractions; shortest chains
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.128 — Maximum Coverage of Irredundant Interval Designs by One to Four Price Vectors, Uniqueness from Distance Two, and Shortest-Chain Counts for Every 191-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891476
+2. Okino, K. (2026). Generative Structural Theory v2.127 — All Irredundant Fixed Interval Designs, Exact Counts by Length, a Sharp Cover by Four Binary Price Vectors, and Shortest-Chain Counts for Every 189-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891458
+3. Okino, K. (2026). Generative Structural Theory v2.126 — All Positive-Cost Optimal Fixed Interval Designs, a Sharp Three-Price Realization Theorem, and Shortest-Chain Counts for Every 187-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891431
+4. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

@@ -1,0 +1,74 @@
+{
+  "source_archive_sha256": "2e9de44c57e3eb6dd82ef51e5705acc259dd0484f8a9ff7254aadc2e83f27248",
+  "unchanged": {
+    "rectangles.py": "f691fd7c284f28e05a32b398166c237ef43923685046a65fdc0ddc488fb57707",
+    "baseline107/scripts/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+    "baseline107/scripts/records.py": "481496f50008c0da9867e68ad6f3df74773511b9e952d25294450e3ebd7a22ea",
+    "baseline107/baseline106/scripts/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "baseline107/baseline106/scripts/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "baseline107/baseline106/scripts/support.py": "4c9d359c4b5b6332f1962ac164e464ce9df9cc0d3a523eae39858b2a34415109",
+    "baseline107/baseline106/scripts/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "baseline107/baseline106/scripts/extrema.py": "d2c24de4f409919efa877678c30ab979c89c166d0c1dcfe607345abce209267f",
+    "baseline107/baseline106/scripts/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "mix116.py": "2d354aae8b60503e77d41e689d3872674655e82aab9ff0b50fc8ec3fffa08feb",
+    "collision113.py": "d03f83c416d5326d50fc5f067af8177a3ac833c7955cd5392a663307677269cf",
+    "periods113.py": "ea09023e58203670bdfaa27ae1375cee336b6db2aaa7db9895020075fd30ca57",
+    "cutoff112.py": "12725f1bb08ff8f1491392da2ad7a8af961b527426f4c84ecc9dc8e40644153e",
+    "two_digits.py": "f79906265639059a815019d81b8323d5eb40d306c2477341d7307bb73e67386d",
+    "count_code.py": "47ffce784ad6afe7fdd4d0435d19e5dad608b106d48bc5cd8bd4def3dc9abad8",
+    "phase.py": "3ec6714ff27468dea45caa71cb2e649b3bec3d54e332aa419e5a0fada2a3b090",
+    "digits.py": "46abc76c5a3be923d02f921677f348305a6bd723123168b9111537528e04f063",
+    "data/design115.json": "5453f110d82d1bdd3a48f049557ec4a11bcefbaf069216a8a1c7a62acbb39bb7",
+    "data/changes115.json": "59bd5dd1e1e01ed47274b2e96f7342667aeda62ccbe6e1919ab93bfc3d951e0a"
+  },
+  "specializations": [
+    {
+      "from": "pool191.mjs",
+      "to": "pool193.mjs",
+      "source_sha256": "bccc1d704521d52685995a393f3e9e80cd2a5fc33ff92d7dab43589b6dcb62a0",
+      "new_sha256": "a14d021ca9921fbbefa67ea80e9391587cda6c5f5ea5f8dd194bd5d42d482ae8"
+    },
+    {
+      "from": "weights191.py",
+      "to": "weights193.py",
+      "source_sha256": "b159543384df0b32e36c56c1420a0430e9aadd80be771f495b659e9debd38788",
+      "new_sha256": "64d01b41ab0de08354096dcb243403103f6d26e539fa4a78d4bccd6ec5fb109c"
+    },
+    {
+      "from": "expanded191.mjs",
+      "to": "expanded193.mjs",
+      "source_sha256": "90cc32f6617db8ba2f4edcc4999ac1fbd77054ce97517639c975207b3d520884",
+      "new_sha256": "e4d6dbebeed60c7c6037e9c28c6b043740f27513dce24d90f77a1e04a35d5baf"
+    },
+    {
+      "from": "decode191.py",
+      "to": "decode193.py",
+      "source_sha256": "594452ba05cc758969ac2b4b80b9f065aacbeda9fd8fb20ac44a41f357841d6f",
+      "new_sha256": "2a1973e9ad6a6f8a8049ab76af0d3d4106662eb08b1bcc073d6f94ae4b082b86"
+    },
+    {
+      "from": "rotation128.py",
+      "to": "rotation129.py",
+      "source_sha256": "4a40ef708042e9e2f1f5cd75426af4b805938877950f7911080e8093abb218a3",
+      "new_sha256": "3f467820dc4045b6ad495847e85d65e9826a0f2c9f9cfd7387dce2a53668a55d"
+    },
+    {
+      "from": "rank78.py",
+      "to": "rank79.py",
+      "source_sha256": "c7135c7d7424a3e369d9fe18fbdce4d0044ab4d2b5989a85515ba208c172ecf2",
+      "new_sha256": "8a8c3c07bc3869b3a56211f62e62a43648111261c59db3c7d4290df3d5828b11"
+    },
+    {
+      "from": "ray78.mjs",
+      "to": "ray79.mjs",
+      "source_sha256": "28a8869e6ba62223e6a26643fe872b70db1c69ce125498221b7f693b75ac6c17",
+      "new_sha256": "c0fc7fdba32e40d92aab6cd2ed771edd6f6dbc76754bb4609aa86aa6e28db21a"
+    },
+    {
+      "from": "generate128.py",
+      "to": "generate129.py",
+      "source_sha256": "7b1ba73e43e0847295c63a8e069e71da0457ec209fea35ab201bc2474f625dd7",
+      "new_sha256": "f75703108c51ddd8d08437083722e4426a3ba5f9775c7814c299e899b9171f83"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "candidate_local_vectors": 2699698,
+  "price_vectors": 355178,
+  "distances": 200,
+  "unions": 3000,
+  "rows": 22,
+  "status": "PASS",
+  "scope": "author-side separate checker; inherited 70-history inputs"
+}
