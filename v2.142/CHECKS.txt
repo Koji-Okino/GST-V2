@@ -1,0 +1,67 @@
+GST v2.142 / v2142a
+Koji Okino, SD Lab LLC
+2026-12-10 / DOI 10.5281/zenodo.24975488
+
+Generation record
+
+All ten stages were executed on the author side, with Python 3.12.16 and
+Node.js v24.22.3. Each has an exit status of zero. The generation runs
+were captured by stage. There is no single timed full-driver run in this
+record. Generation used separate workers. For reproduction use the
+sequential verification driver in README.md.
+
+  stage             seconds     RSS (bytes)  recorded command
+  cubic142            0.054     11,010,048  python -B -X utf8 cubic142.py --write
+  order142          277.182     77,856,768  python -B -X utf8 order142.py --write
+  direct142          14.604     49,217,536  python -B -X utf8 direct142.py --write
+  boundary142        28.851     34,897,920  python -B -X utf8 boundary142.py --write
+  ray92             554.064  1,444,024,320  node --max-old-space-size=4096 ray92.mjs
+  pool219            49.821  2,752,585,728  node --max-old-space-size=4096 pool219.mjs --write
+  weights219          6.019  2,752,585,728  python -B -X utf8 weights219.py --write
+  rotation142         5.285  2,752,585,728  python -B -X utf8 rotation142.py --write
+  expanded219       269.021  3,272,740,864  node --max-old-space-size=4096 expanded219.mjs --write
+  decode219         168.121  2,167,664,640  python -B -X utf8 decode219.py --write
+
+Each checks/<stage>.json records the portable command, the hash of the
+entry point, eight shared files, the exit code, elapsed time, Linux child
+RSS high-water mark, tool versions and the SHA-256 of checks/<stage>.log.
+Those nine file hashes are a fixed selection. They do not enumerate all
+imports or tables. SHA256SUMS.txt covers the whole package except itself.
+The RSS figure is cumulative across completed children of the same capture
+process. Repeated values may reflect an earlier child. The largest recorded
+figure is 3,272,740,864 bytes. It is a single-child high-water mark.
+The verification driver uses a 27,500,000,000-byte Windows job limit or a
+Linux per-process address-space limit. The Node old-space option is 4096 MiB.
+
+Repeated checks
+
+  python -B -X utf8 verify142.py --quick --skip-manifest
+  python -B -X utf8 evidence142.py
+
+The saved checks/quick142.log predates the inventory and the evidence audit.
+Six stages reproduce the earlier stdout hashes. The seventh checks the
+parity edges through 93, with first positive orders 91 and 92. Total time
+100.388 seconds. Largest recorded child peak RSS 1,644,019,712 bytes.
+checks/evidence142.log records the separate audit of the two proof tables,
+receipts, hashes and numerical reports. A normal --quick run checks the
+inventory and also runs this audit. It omits the exhaustive pair search,
+the four full rank grids and both full streams. The full driver repeats
+all these computations. Speed and RSS vary by environment.
+
+Numerical scope
+
+The pair census used 37,884 polynomials and 14,733,894 within-degree
+pairs. The recurrence check shares the regional source data and checks
+all order thresholds. The tie search through degree 64 uses convolution.
+The all-n result is for the two stated addresses only. The degree-64
+cutoff does not limit the cubic theorem. The rank results compare 23,289
+spans and use 695,020 grid entries for the two signs and two quadrants.
+The complete logical TSV streams were hashed using bounded buffers.
+Each has 284,900,385 data rows plus a header and 109,740,608,337 bytes.
+The whole digest and all 25 part digests agree. The first part includes
+the header. The maximum part size is 4,582,459,662 bytes. Tails 216 to
+218 form the last part. The expanded stream is not stored.
+
+  SHA-256 a9f49e5fdbd8a3ad0842991c5641c2090cbc46fe7ad01b6a07cadc2a554238cd
+
+The package records author-side evidence. External verification is open.

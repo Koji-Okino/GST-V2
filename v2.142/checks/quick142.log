@@ -1,0 +1,48 @@
+START cubic142.py : python -B -X utf8 cubic142.py
+PASS strict reversals n=1..31, exceptional n=21 after 29030
+PASS positive Newton certificates from n=32; degrees 12 12
+PASS period 24 residues; minimum 1
+PASS cubic142.py 0.067 seconds stdout_sha256 0c6366e9c91ab73e7153da707f09e70f54f8ccaf799a40dd3115c12ab9a58b1e
+START direct142.py : python -B -X utf8 direct142.py
+PASS second construction, all 37884 polynomials, and all adjacent translated differences
+PASS same-size, same-distance witnesses on both sides, n=1..100
+PASS direct142.py 13.603 seconds stdout_sha256 7af01239f71efbae067a7c572f94fa01367cdaf05ebc7d8f5dea4816bff8628a
+START boundary142.py : python -B -X utf8 boundary142.py
+(3325, 92, 3230, 93, 92, 91) 3321
+(3327, 92, 3232, 93, 92, 91) 3323
+(3329, 92, 3234, 93, 92, 91) 3325
+(3331, 92, 3236, 92, 93, 92) 3327
+(3333, 92, 3238, 92, 93, 92) 3329
+(3335, 92, 3240, 92, 93, 92) 3331
+(3337, 92, 3242, 92, 93, 92) 3333
+spans 23289
+PASS boundary142.py 26.285 seconds stdout_sha256 2eb5c7e4c7ccc38d646712e10404515049b452c3d2598d304e16e6f6fef7965f
+START pool219.mjs : node --max-old-space-size=4096 pool219.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 47523 865 284900385 278070771 6829614 5185675
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 219,
+  distinctInteriorWeights219: 215,
+  interiorArcs219: 23220
+}
+PASS pool219.mjs 48.301 seconds stdout_sha256 b5a8f6a2034ad2a738fa5c403d7ce8a902427a3b3c9b8a20315cdef12392f878
+START weights219.py : python -B -X utf8 weights219.py
+PASS: 5,185,675 timing integers, 47,523 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	434	217	23762	2578068
+forward	23436	216	140475384	23436
+interior	23220	215	136672920	2530980
+single	432	216	898596	1691244
+double	1	1	109	5886
+PASS weights219.py 5.823 seconds stdout_sha256 d3a99b8f21154388936e6a563cf27a87310b19a9b9bfae5385b25962ae1c7a63
+START rotation142.py : python -B -X utf8 rotation142.py
+PASS cyclic relabelling for 219 starts and 47523 arcs: 10407537 pairs
+PASS pool reader on eight starts including 217 and 218, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation142.py 5.63 seconds stdout_sha256 e9fd1c1d4ca78d943fa0fa0fd812c20cd4fc34a0bfdb8ceb0e98a0b2669fc1ce
+START parity edges : node --max-old-space-size=4096 ray92.mjs --edge-only
+{"leastPositive":[91,92],"checkedThrough":93}
+PASS parity edges 0.678 seconds stdout_sha256 df17912d3bc30d3c106de64d65559bd45f7ef79f618366a6fa3a0519e298787f
+PASS quick (large reruns omitted) 100.388 seconds
+Largest child peak RSS bytes 1644019712

@@ -1,0 +1,189 @@
+{
+  "version": "v2142a",
+  "date": "2026-12-10",
+  "doi": "10.5281/zenodo.24975488",
+  "source": {
+    "version": "v2141a",
+    "doi": "10.5281/zenodo.24975451",
+    "archive": "GST_v2.141_distribution.zip",
+    "bytes": 9707371,
+    "sha256": "f74a959421d2b0539c75b771834fdfa81ba93005db8eacc8c0f5661df2f5f577",
+    "md5": "c4114c1b4909941c4a9d8757410b911b"
+  },
+  "inherited": [
+    {
+      "previous": "audit141.py",
+      "path": "audit141.py",
+      "sha256": "a87d3acd27f92ad2d3356e337f1960dfd38939dc803e2638591fa91805c6aec8"
+    },
+    {
+      "previous": "budget.py",
+      "path": "budget.py",
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    {
+      "previous": "continuation/direct_rows.py",
+      "path": "continuation/direct_rows.py",
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    {
+      "previous": "continuation/exact_rows.py",
+      "path": "continuation/exact_rows.py",
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    {
+      "previous": "continuation/pc_limit.py",
+      "path": "continuation/pc_limit.py",
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    },
+    {
+      "previous": "continuation/rank56.py",
+      "path": "continuation/rank56.py",
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    {
+      "previous": "continuation/timing.mjs",
+      "path": "continuation/timing.mjs",
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    {
+      "previous": "data/addresses141.json",
+      "path": "data/addresses141.json",
+      "sha256": "c317e988fdf9a080287c655f99696c8d1fe21cddcb1b8b21e9bbd21fe25d1f33"
+    },
+    {
+      "previous": "data/audit141.json",
+      "path": "data/audit141.json",
+      "sha256": "551aad03e106045a856a2a8155109a0141f4bae4318a711e94d8b93b08de7bfa"
+    },
+    {
+      "previous": "data/bases138.csv",
+      "path": "data/bases138.csv",
+      "sha256": "7d124a5c94d85da0ab35092472180f7541eef540b6039af42ba74e58d4ee1d92"
+    },
+    {
+      "previous": "data/catalog141.json",
+      "path": "data/catalog141.json",
+      "sha256": "b660a1a9b663c9db5bf95ce2ad303acac42c9cb3b0d8e680a91ccc3e88cd1f51"
+    },
+    {
+      "previous": "data/census141.json",
+      "path": "data/census141.json",
+      "sha256": "8b5b35a03a029e48fb543c26f071b71012d771da621dfd2eac7578c4a2521f1d"
+    },
+    {
+      "previous": "data/labels138.csv",
+      "path": "data/labels138.csv",
+      "sha256": "30e3a0e06e977353eb9abb1e13cfbe5a9236b4105bd9934c8b3f75019d56be83"
+    },
+    {
+      "previous": "data/templates140.json",
+      "path": "data/templates140.json",
+      "sha256": "b35f6957a0cb3dbbe98551db905dd1719d31bf41b2082f0bf4c20243d37d988b"
+    },
+    {
+      "previous": "inherited/PROOF138_en.md",
+      "path": "inherited/PROOF138_en.md",
+      "sha256": "1d2ac41e3c2c35dea579dfee6937485f4814f0ceb647192c38ab169bfa955e29"
+    },
+    {
+      "previous": "inherited/PROOF139_en.md",
+      "path": "inherited/PROOF139_en.md",
+      "sha256": "2c097e0077b49cb6b4e5f9634524efd4203ed6d23ea234f1a27f0f875ec2aeb9"
+    },
+    {
+      "previous": "inherited/PROOF140_en.md",
+      "path": "inherited/PROOF140_en.md",
+      "sha256": "e2927cfbd59103a20ad4b3b491acf85efeafefe28c267403f2779f317309a305"
+    },
+    {
+      "previous": "PROOF_en.md",
+      "path": "inherited/PROOF141_en.md",
+      "sha256": "1500a26a077fc0b13c5e2a6c94ecf56822e25bbbc9a13710e3df2ee23238a05d"
+    },
+    {
+      "previous": "inherited/raw136.py",
+      "path": "inherited/raw136.py",
+      "sha256": "222c5cd7bea35437ba68064f025af999567a8d869285c6d09e80ef24c030730a"
+    },
+    {
+      "previous": "inherited/tickets133.py",
+      "path": "inherited/tickets133.py",
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    }
+  ],
+  "adapted": [
+    {
+      "previous": "boundary141.py",
+      "path": "boundary142.py",
+      "previous_sha256": "d850a94b830cf360192c54c8db99518c347d146143e7fb178000fba00ad87c5b",
+      "sha256": "b733423dd150a9bf3d1f45e9afc5702d1bd780636484d72c27ef6cb358ce8daf"
+    },
+    {
+      "previous": "capture141.py",
+      "path": "capture142.py",
+      "previous_sha256": "8093313813eb8a7f2fcf7473e43f74d10e48dadd47d2a8aa1630c95f684dcf25",
+      "sha256": "fa3023b1bdf790076b8dcced43360f041f7a844673bdac23b31a9f61bc0e3c8d"
+    },
+    {
+      "previous": "ray91.mjs",
+      "path": "ray92.mjs",
+      "previous_sha256": "736b762394187b23abaab13b2749dade2b4b6152eb0cbd1c85bf9eae04007f18",
+      "sha256": "99a755934039c8f7329eb8dcff0032b82416764fc8f79f26b4348c30fd995710"
+    },
+    {
+      "previous": "RANK91.md",
+      "path": "RANK92.md",
+      "previous_sha256": "adca17e0d3558d6746743880bde71830325064587fb4b16e8b2e145f425a744d",
+      "sha256": "f8fbac168df5cd4bf36c0bc87255283a561600cb87f5ac82ac1f8fe6388f1162"
+    },
+    {
+      "previous": "rotation141.py",
+      "path": "rotation142.py",
+      "previous_sha256": "f56d78a951648f21c910efb539014f6e6e7493ec881413b514177e09e59f2a20",
+      "sha256": "542717b290923e0fd4443ba9a5c74c331460430c6e3a37b9c8565ab31aea843d"
+    },
+    {
+      "previous": "pool217.mjs",
+      "path": "pool219.mjs",
+      "previous_sha256": "a96a7abc6e61460857339be139ca8a56ffc51b30b77e01b06ace2dc186c32352",
+      "sha256": "af8225f682ff7e0d7b72e315f8dc1faa464beb062f9475f4e2d24de204e6e3fa"
+    },
+    {
+      "previous": "TIMING217.md",
+      "path": "TIMING219.md",
+      "previous_sha256": "6d7037300f2d773c180a237c184f218e6d352c64343b1daf95c3f9b4e5554630",
+      "sha256": "21921066218a021d746cae9671a173c7a07c663ad59b96142fda82adb2f39b47"
+    },
+    {
+      "previous": "expanded217.mjs",
+      "path": "expanded219.mjs",
+      "previous_sha256": "102b4dbb13e0145207e2caba2284dcb8b607af36a039a73f4958657c887b374e",
+      "sha256": "155dbe402c00b44f60e632c5ecc0db4528342d39dd677ff1d48d927f4c1916c5"
+    },
+    {
+      "previous": "decode217.py",
+      "path": "decode219.py",
+      "previous_sha256": "30346b53f18fb56ee010177e92c3dc98c355045e135cf55e59dbfcf4e733388b",
+      "sha256": "0ea29f61fe9f19e456495c07a04e81477ee276bc189b814f3a97a13a34cc44f3"
+    },
+    {
+      "previous": "weights217.py",
+      "path": "weights219.py",
+      "previous_sha256": "4485f241ce85aaed89e88e0048b0cc3314eaefe8bbc3807c4597eab49f9ced35",
+      "sha256": "f56d8b80a6797861bbb9ae6e33426031def0cfea0973b2b0c847ce7459ac5b41"
+    },
+    {
+      "previous": "verify141.py",
+      "path": "verify142.py",
+      "previous_sha256": "c91d186b71ea635312c2b8af52858c1bbce5166eea373a83d61262f1401222ae",
+      "sha256": "ffb482a5c04c0585eedb0aae3978e134e2b8678bd6ee1df7e19fda864f542d63"
+    },
+    {
+      "previous": "build_pdf.py",
+      "path": "build_pdf.py",
+      "previous_sha256": "ed3f164e2d56ad7fa8e94bf63ae61c8a234d504baf3ea11518efa6357a7bec0c",
+      "sha256": "dff8c5141417837db37c9e02694a1e9c5f46a9fc14fce8cd9fe7ff0701ed2455"
+    }
+  ]
+}

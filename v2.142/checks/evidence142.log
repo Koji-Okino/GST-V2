@@ -1,0 +1,4 @@
+PASS 20 inherited and 12 adapted members, 10 receipts, 90 input digests, 7 quick hashes
+PASS cubic records, 64 order thresholds in both proofs, 14733894 pairs, 652 tie instances
+PASS 23289 span comparisons, rank boundary 3331, four lattice summaries
+PASS 219 arms, 865 profiles, two stream reports, 25 parts and whole SHA-256
