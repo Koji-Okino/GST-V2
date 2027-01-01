@@ -1,0 +1,8 @@
+{
+  "command": "node --max-old-space-size=4096 expanded215.mjs",
+  "exit_code": 0,
+  "elapsed": 242.665,
+  "max_child_rss_so_far_bytes": 2927058944,
+  "stdout_sha256": "05ae21ec90c4731c3896bdcc31fd009e4492732a2252e6043e7dd5e5ac666451",
+  "stdout_matches_generation": true
+}

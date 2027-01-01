@@ -1,0 +1,1 @@
+PASS all truncated maxima, addresses, distances and signed moves {'all': 1135055, 'low': 66525, 'high': 260350, 'isolated': 808180, 'edges': 382935, 'interior_equations': 325660, 'low_moves': 76945}

@@ -1,0 +1,13450 @@
+[
+  {
+    "r": 1,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 50,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 50,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+CABD",
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 50,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 50,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 51,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 6,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 51,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 4,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 51,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 51,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 53,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+ACDB",
+      "+ADCB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 53,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+ACDB",
+      "+ADCB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 53,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 53,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 1,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ABCD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ABCD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ABCD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ABCD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB",
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB",
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-ACDB",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADCB",
+      "-CBAD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADCB",
+      "-CBAD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "-CABD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 6,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 4,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 2,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 3,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 3,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 3,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 3,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 4,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-ACDB",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 5,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 6,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 6,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 6,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 6,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 7,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 8,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 8,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB",
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 8,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 8,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB",
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 9,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 10,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 11,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 11,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 11,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 11,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 12,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD",
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD",
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 14,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 14,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 14,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 14,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 15,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 15,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 15,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 15,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 19,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 19,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 19,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 19,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 20,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 20,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 20,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 20,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 21,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 21,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 21,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 21,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ADCB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 22,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 22,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 22,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 22,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 23,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 23,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 23,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 23,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 25,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 25,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 25,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 25,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 26,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 26,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 26,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 26,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 28,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 28,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 28,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 28,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 36,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 36,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 36,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 36,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 37,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 37,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 37,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 37,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 51,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 51,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 51,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 51,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 53,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 53,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 53,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 53,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 57,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 57,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 57,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 57,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 61,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 61,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 61,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 61,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 62,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 62,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 62,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 62,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 64,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 64,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 64,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 64,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 73,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 73,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 73,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 73,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 78,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 78,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 78,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 78,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 79,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 79,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 79,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 79,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 81,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 81,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 81,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 81,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 84,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 84,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 84,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 84,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 85,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 85,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 85,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 85,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 86,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 86,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 86,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 86,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 87,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 87,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 87,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 87,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 88,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 88,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 88,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 88,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 89,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 89,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 89,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 89,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 96,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 96,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 96,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 96,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 97,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 97,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 97,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 97,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 99,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 99,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 99,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 99,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 102,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 102,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 102,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 102,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 105,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 105,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 105,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 105,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 106,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 106,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 107,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 107,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 108,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 108,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 108,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 108,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 109,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 109,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 109,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 109,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 110,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 110,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 110,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 110,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 112,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 112,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 112,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 112,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 113,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 113,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 113,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 113,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 117,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 117,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 117,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 117,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 118,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 118,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 118,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 118,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 119,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 119,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 119,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 119,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 120,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 120,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 120,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 120,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 121,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 121,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 121,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 121,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 123,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 123,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 123,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 123,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 126,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 126,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 126,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 126,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 128,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 128,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 128,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 128,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 132,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 132,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 132,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 132,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 138,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 138,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 138,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 138,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 139,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 139,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 139,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 139,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 140,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 140,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 140,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 140,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 141,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 141,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 141,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 141,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 142,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 142,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 142,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 142,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 143,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 143,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 143,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 143,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 144,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 144,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 144,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 144,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 146,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 146,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 146,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 146,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 148,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 148,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 148,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 148,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 150,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 150,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 150,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 150,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 151,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 151,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 151,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 151,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 152,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 152,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 152,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 152,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 166,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 166,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 166,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 166,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 192,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 192,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 192,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 192,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 216,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 216,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 216,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 216,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 223,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 223,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 223,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 223,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 232,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 232,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 232,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 232,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 240,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 240,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 240,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 240,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 243,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 243,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 243,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 243,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 244,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 244,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 244,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 244,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 248,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 248,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 248,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 248,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 262,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 262,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 262,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 262,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 265,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 265,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 265,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 265,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 266,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 266,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 266,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 266,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 269,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 269,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 269,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 269,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 275,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 275,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 275,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 275,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 276,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 276,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 276,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 276,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 277,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 277,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 277,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 277,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 279,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 279,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 279,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 13,
+    "t": 279,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 14,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 14,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 14,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 14,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 15,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 15,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 15,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 15,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 16,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 17,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 17,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 17,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 17,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 18,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 12,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 12,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 12,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 12,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 15,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 15,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 15,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 15,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 16,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 16,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 16,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 16,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 17,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 17,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 17,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 19,
+    "t": 17,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-ACDB",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 20,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 21,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 21,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 21,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 21,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "+CBAD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "+CADB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 22,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CBAD",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-ACDB",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 23,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 5,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 4,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 2,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 24,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 6,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 6,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 12,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 12,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 12,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 12,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 15,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 15,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 15,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 15,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 16,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 16,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 16,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 16,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 17,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 17,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 17,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 25,
+    "t": 17,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 26,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 26,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACDB",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 26,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 26,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ACBD",
+      "-ACDB",
+      "-CABD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 27,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB",
+      "-CABD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 28,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+CABD",
+      "-ADCB",
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 1,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 1,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 29,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 30,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 30,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 30,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 30,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADCB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 2,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 2,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 2,
+    "moves": [
+      "+CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 3,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 3,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 4,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 4,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACDB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 5,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": -1,
+    "excess": 0,
+    "moves": [
+      "-ACBD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 7,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 7,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 8,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 8,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACBD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 9,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 9,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 1,
+    "excess": 2,
+    "moves": [
+      "+ACDB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 10,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 10,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CADB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 11,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 11,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CABD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 13,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 13,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABDC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 18,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 18,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ADBC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 27,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 27,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BACD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 31,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 31,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BADC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 34,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 34,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCAD"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 39,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 39,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BCDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 42,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 42,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 43,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 43,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-BDCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 47,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 47,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CBDA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 52,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 52,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 55,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 55,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-CDBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 56,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 56,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DABC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 59,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 59,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DACB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 65,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 65,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBAC"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 66,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 66,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DBCA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 67,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 67,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCAB"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 69,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 31,
+    "t": 69,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-DCBA"
+    ]
+  },
+  {
+    "r": 32,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 32,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 32,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 32,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": [
+      "-ABCD",
+      "-CADB"
+    ]
+  },
+  {
+    "r": 33,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": []
+  },
+  {
+    "r": 33,
+    "t": 0,
+    "p_positive": 0,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": []
+  },
+  {
+    "r": 33,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 0,
+    "h": 0,
+    "excess": 0,
+    "moves": []
+  },
+  {
+    "r": 33,
+    "t": 0,
+    "p_positive": 1,
+    "l_positive": 1,
+    "h": 0,
+    "excess": 0,
+    "moves": []
+  }
+]

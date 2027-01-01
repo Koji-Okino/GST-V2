@@ -1,0 +1,175 @@
+{
+  "0": {
+    "N": 1,
+    "start": {
+      "DCBA": 1
+    },
+    "distance": 1,
+    "paths_by_peak": [
+      1
+    ],
+    "R": 0,
+    "G": 0
+  },
+  "1": {
+    "N": 4,
+    "start": {
+      "ABCD": 1,
+      "ADCB": 1,
+      "CABD": 1,
+      "CADB": 1
+    },
+    "distance": 6,
+    "paths_by_peak": [
+      0,
+      2
+    ],
+    "R": 1,
+    "G": 0
+  },
+  "4": {
+    "N": 7,
+    "start": {
+      "ABCD": 2,
+      "CADB": 3,
+      "CBAD": 2
+    },
+    "distance": 17,
+    "paths_by_peak": [
+      0,
+      0,
+      0,
+      0,
+      8
+    ],
+    "R": 4,
+    "G": 0
+  },
+  "3": {
+    "N": 8,
+    "start": {
+      "ABCD": 2,
+      "ACBD": 1,
+      "CADB": 3,
+      "CBAD": 2
+    },
+    "distance": 16,
+    "paths_by_peak": [
+      0,
+      0,
+      0,
+      8
+    ],
+    "R": 3,
+    "G": 0
+  },
+  "2": {
+    "N": 9,
+    "start": {
+      "ABCD": 2,
+      "ACBD": 1,
+      "CADB": 3,
+      "CBAD": 3
+    },
+    "distance": 17,
+    "paths_by_peak": [
+      0,
+      0,
+      8
+    ],
+    "R": 2,
+    "G": 0
+  },
+  "01": {
+    "N": 13,
+    "start": {
+      "ABCD": 4,
+      "ACBD": 1,
+      "CABD": 2,
+      "CADB": 4,
+      "CBAD": 2
+    },
+    "distance": 17,
+    "paths_by_peak": [
+      16,
+      32
+    ],
+    "R": 0,
+    "G": 0
+  },
+  "02": {
+    "N": 18,
+    "start": {
+      "ABCD": 5,
+      "ACBD": 1,
+      "CABD": 2,
+      "CADB": 6,
+      "CBAD": 4
+    },
+    "distance": 22,
+    "paths_by_peak": [
+      64,
+      0,
+      64
+    ],
+    "R": 0,
+    "G": 0
+  },
+  "12": {
+    "N": 22,
+    "start": {
+      "ABCD": 6,
+      "ADCB": 2,
+      "CABD": 7,
+      "CADB": 5,
+      "CBAD": 2
+    },
+    "distance": 26,
+    "paths_by_peak": [
+      0,
+      16,
+      16
+    ],
+    "R": 1,
+    "G": 0
+  },
+  "124": {
+    "N": 34,
+    "start": {
+      "ABCD": 9,
+      "ACBD": 2,
+      "CABD": 4,
+      "CADB": 12,
+      "CBAD": 7
+    },
+    "distance": 42,
+    "paths_by_peak": [
+      0,
+      12288,
+      6144,
+      0,
+      1024
+    ],
+    "R": 1,
+    "G": 0
+  },
+  "013": {
+    "N": 35,
+    "start": {
+      "ABCD": 10,
+      "ACBD": 2,
+      "CABD": 4,
+      "CADB": 12,
+      "CBAD": 7
+    },
+    "distance": 41,
+    "paths_by_peak": [
+      6144,
+      6144,
+      0,
+      1024
+    ],
+    "R": 0,
+    "G": 0
+  }
+}

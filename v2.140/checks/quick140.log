@@ -1,0 +1,70 @@
+START exits140.py : python -B -X utf8 exits140.py
+PASS 1208 templates, 307 types, 327766 starts, 3000 minimum starts, digest a9748dbf4e7ce67f67b6f03ca146464ff3d65a5eb164c5c7f0da1f47b410079b
+maximum excess 6 maximum fanout 4
+minimum starts in m=0,1 by (excess,spares) [[((0, 0), 341), ((2, 0), 48), ((2, 1), 9), ((4, 0), 1), ((4, 1), 1)], [((0, 0), 222), ((2, 0), 29), ((2, 1), 6), ((4, 0), 2), ((4, 1), 1)]]
+[((0, 0, 0), 255), ((0, 0, 1), 42), ((0, 1, -1), 22), ((0, 1, 0), 237), ((0, 1, 1), 42), ((1, 0, -1), 23), ((1, 0, 0), 238), ((1, 0, 1), 42), ((1, 1, -1), 31), ((1, 1, 0), 234), ((1, 1, 1), 42)]
+PASS exits140.py 5.7 seconds stdout_sha256 12ffc98a60dfe9d3d6cb6d05fe1ad3e51a31a36e5da0ac12160ea1ee5f34505b
+START local140.py : python -B -X utf8 local140.py
+PASS all truncated maxima, addresses, distances and signed moves {'all': 1135055, 'low': 66525, 'high': 260350, 'isolated': 808180, 'edges': 382935, 'interior_equations': 325660, 'low_moves': 76945}
+PASS local140.py 4.071 seconds stdout_sha256 c904b7faf50fa96ac6913b998baf7ee934338e8f8ff17b21ec284a1fad8efd1a
+START polynomial140.py : python -B -X utf8 polynomial140.py
+PASS levels 0..10 [{'j': 0, 'starts': 300, 'polynomials': 4, 'minimum_multiplicity': 260}, {'j': 1, 'starts': 593, 'polynomials': 21, 'minimum_multiplicity': 227}, {'j': 2, 'starts': 900, 'polynomials': 43, 'minimum_multiplicity': 227}, {'j': 3, 'starts': 1207, 'polynomials': 61, 'minimum_multiplicity': 227}, {'j': 4, 'starts': 1514, 'polynomials': 79, 'minimum_multiplicity': 227}, {'j': 5, 'starts': 1821, 'polynomials': 97, 'minimum_multiplicity': 227}, {'j': 6, 'starts': 2128, 'polynomials': 115, 'minimum_multiplicity': 227}, {'j': 7, 'starts': 2435, 'polynomials': 133, 'minimum_multiplicity': 227}, {'j': 8, 'starts': 2742, 'polynomials': 151, 'minimum_multiplicity': 227}, {'j': 9, 'starts': 3049, 'polynomials': 169, 'minimum_multiplicity': 227}, {'j': 10, 'starts': 3356, 'polynomials': 187, 'minimum_multiplicity': 227}]
+PASS equality lists 1..43, linear formulas [[0, 2, 227], [2, 2, 47], [3, 2, 1], [0, 4, 84], [1, 4, 138], [2, 4, 6], [4, 4, 48], [0, 6, 2], [1, 6, 3], [2, 6, 1], [6, 6, 2], [8, 6, 1], [0, 8, 10], [2, 8, 13], [4, 8, 1], [8, 8, 2], [2, 10, 2], [0, 12, 1], [2, 12, 2], [4, 12, 1], [2, 16, 1]]
+PASS billion-block query {'block': 1000000000, 'r': 3, 'type': 0, 'p': 5, 'ell': 0, 'degree': 5, 'N': 33000000003, 'distance': 33000000003, 'start': {'ABCD': 9000000001, 'ACBD': 5, 'ADCB': 1999999995, 'CABD': 8999999990, 'CADB': 9000000006, 'CBAD': 4000000006}, 'B_exponent': 6000000001, 'quotient': 266666664000000009333333320000000006400000000, 'by_exact_spares_divided_by_B': {0: 266666664000000009333333320000000006400000000}, 'terms': [(0, 5, 0, 0, 1)], 'newton': [0, 0, 0, 0, 0, 32]}
+PASS polynomial140.py 0.926 seconds stdout_sha256 e06054e83f4d2ea05af6bfa87a028775b9388a00b55b7daf19c4a5b4ba2551c4
+START tail140.py : python -B -X utf8 tail140.py
+PASS all 10 blocks, two extremal endpoint tables, 325660 interior centers [['A', 302, 227, -1, 2, 1, 128], ['B', 332, 233, -1, 2, 1, 128]]
+PASS tail140.py 4.996 seconds stdout_sha256 516e307a45defda4a2a1c75109218a3d8e33c37a9e97fff51010b21c943ad818
+START gaps140.py : python -B -X utf8 gaps140.py
+PASS block minima and gaps, 331..363 through 180 [[1, 260], [2, 37], [3, 1], [4, 2], [20, 227], [22, 47], [23, 1], [40, 84], [41, 138], [42, 6], [44, 48], [60, 2], [61, 3], [62, 1], [66, 2], [68, 1], [80, 10], [82, 13], [84, 1], [88, 2], [102, 2], [120, 1], [122, 2], [124, 1], [162, 1], [180, 227]]
+PASS single layers [{'N': 36, 'movable': 6, 'first_four': [(1, 1), (2, 2), (3, 1), (4, 1)]}, {'N': 69, 'movable': 15, 'first_four': [(1, 1), (4, 3), (8, 2), (9, 1)]}, {'N': 102, 'movable': 28, 'first_four': [(1, 1), (6, 1), (8, 2), (12, 2)]}, {'N': 135, 'movable': 45, 'first_four': [(1, 1), (8, 1), (16, 3), (24, 1)]}, {'N': 168, 'movable': 66, 'first_four': [(1, 1), (10, 1), (20, 1), (32, 2)]}, {'N': 201, 'movable': 91, 'first_four': [(1, 1), (12, 1), (24, 1), (60, 1)]}, {'N': 234, 'movable': 120, 'first_four': [(1, 1), (14, 1), (28, 1), (84, 1)]}, {'N': 267, 'movable': 153, 'first_four': [(1, 1), (16, 1), (32, 1), (112, 1)]}, {'N': 300, 'movable': 190, 'first_four': [(1, 1), (18, 1), (36, 1), (144, 1)]}, {'N': 333, 'movable': 231, 'first_four': [(1, 1), (20, 1), (40, 1), (180, 1)]}]
+PASS 333-ticket witnesses [{'p': 0, 'ell': 0, 'start': {'ABCD': 91, 'ADCB': 20, 'CABD': 90, 'CADB': 91, 'CBAD': 41}, 'D': 333, 'B_exponent': 61, 'Q': 1, 'counts': [2305843009213693952]}, {'p': 1, 'ell': 0, 'start': {'ABCD': 91, 'ACBD': 1, 'ADCB': 19, 'CABD': 88, 'CADB': 92, 'CBAD': 42}, 'D': 333, 'B_exponent': 61, 'Q': 20, 'counts': [46116860184273879040]}, {'p': 0, 'ell': 1, 'start': {'ABCD': 91, 'ACDB': 1, 'ADCB': 19, 'CABD': 89, 'CADB': 91, 'CBAD': 42}, 'D': 333, 'B_exponent': 61, 'Q': 40, 'counts': [92233720368547758080]}, {'p': 2, 'ell': 0, 'start': {'ABCD': 91, 'ACBD': 2, 'ADCB': 18, 'CABD': 86, 'CADB': 93, 'CBAD': 43}, 'D': 333, 'B_exponent': 61, 'Q': 180, 'counts': [415051741658464911360]}]
+PASS gaps140.py 4.535 seconds stdout_sha256 e35d80df53e10f4928dead43326f28eb101c1d7abf4036f7300b3629bdc47e0c
+START compare140.py : python -B -X utf8 compare140.py
+PASS distance graph {'by_peak': 66525, 'high_lower_bound': 260350, 'high_equalities': [460, 460, 460, 460, 460, 460, 460, 460, 460, 460], 'digest': 'f72cdef34079f3da9bf20508bc50ef46a4f7c4aa4d64512ab4b5c4c8253271d1'}
+PASS raw BFS {'graph_states': 79953, 'edges': 27280, 'starts': 72363, 'movable': [891, 3016, 6335, 10882], 'unreachable': 51239, 'minima': [400, 260, 260, 260], 'by_peak': 2986, 'digest': '5b90ba7e26237a3572169d66012390c9f84acdb495e70b9456b4d921768cb5f7'}
+PASS compare140.py 13.737 seconds stdout_sha256 05135e729c018f639879cd4ce428025ab1a5f35749afa8eb17cf3892fdad246d
+START boundary140.py : python -B -X utf8 boundary140.py
+(3253, 90, 3160, 91, 90, 89) 3249
+(3255, 90, 3162, 91, 90, 89) 3251
+(3257, 90, 3164, 91, 90, 89) 3253
+(3259, 90, 3166, 90, 91, 90) 3255
+(3261, 90, 3168, 90, 91, 90) 3257
+(3263, 90, 3170, 90, 91, 90) 3259
+(3265, 90, 3172, 90, 91, 90) 3261
+spans 22785
+PASS boundary140.py 26.991 seconds stdout_sha256 0f47f824ee6a739644b4351bc92ce79564519e2e292a39b47857851d5a6cc4f0
+START pool215.mjs : node --max-old-space-size=4096 pool215.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 45795 849 264603510 258144347 6459163 4905522
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 215,
+  distinctInteriorWeights215: 211,
+  interiorArcs215: 22366
+}
+PASS pool215.mjs 42.953 seconds stdout_sha256 4335fbcde65cef6fc62b478c3fd0da85910bfcb1e1a4d8c8241cd9ca7246e113
+START weights215.py : python -B -X utf8 weights215.py
+PASS: 4,905,522 timing integers, 45,795 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	426	213	22898	2438530
+forward	22578	212	130433106	22578
+interior	22366	211	126837586	2393162
+single	424	212	850650	1599222
+double	1	1	107	5671
+PASS weights215.py 5.214 seconds stdout_sha256 10379e0bd4be3174968d624ad377e247979a589aee2ca5e6a8b533370e7dc17d
+START rotation140.py : python -B -X utf8 rotation140.py
+PASS cyclic relabelling for 215 starts and 45795 arcs: 9845925 pairs
+PASS pool reader on eight starts including 213 and 214, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation140.py 4.873 seconds stdout_sha256 3e589475d7565635501d260d6d4d8b3846e002e0a4146d3cc0155c4f75cace21
+START parity edges : node --max-old-space-size=4096 ray90.mjs --edge-only
+{"leastPositive":[89,90],"checkedThrough":91}
+PASS parity edges 0.683 seconds stdout_sha256 bdf1a60c0e28f4b4c400bc7ce15c5f3ce44fe632751b5010014416cded93732c
+START documents and evidence : python -B -X utf8 evidence140.py
+PASS 43 quadratic forms, maximum 22m + 64 C(m,2), sharp transition at 27
+PASS 13 receipts, 22 inherited members, 11 adaptations, sharp lists and streams
+Newton signs 556992 110020 0 small translated 1537
+PASS documents and evidence 0.059 seconds stdout_sha256 e35585f96388a623284baa39892e891faebf416ef6dc1a5624500fa4a10878cd
+PASS quick (large reruns omitted) 114.737 seconds
+Largest child peak RSS bytes 1563197440

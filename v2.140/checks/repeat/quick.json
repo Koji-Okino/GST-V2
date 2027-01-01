@@ -1,0 +1,12 @@
+{
+  "command": "python -B -X utf8 verify140.py --quick --skip-manifest",
+  "exit_code": 0,
+  "elapsed": 129.671,
+  "max_child_rss_so_far_bytes": 2574258176,
+  "stdout_sha256": "42d02e608aa4aea2688b66d4b84d84ae0f13217507dcd069f88b5c2b81f1857e",
+  "matched_prior_stage_digests": 12,
+  "additional_tests": [
+    "reduce140.py",
+    "shift140.py"
+  ]
+}

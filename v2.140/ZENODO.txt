@@ -1,0 +1,41 @@
+Title
+Generative Structural Theory v2.140 — Counting Shortest Restarts of Optimal Coverage Lotteries, 260 Minimizing Allocations per Stable Block, Widening Gaps, Sharp Bounds at Every Degree, and Shortest-Chain Counts for Every 215-Arm Pool
+
+Creator
+Okino, Koji
+SD Lab LLC
+ORCID 0009-0003-9273-9813
+
+Version
+v2.140
+
+Date
+2026-12-09
+
+DOI
+10.5281/zenodo.24975418
+
+Resource type
+Preprint
+
+License
+CC BY 4.0
+
+Description
+How often does an optimal coverage lottery attain the minimum number of shortest paths to the empty allocation? Each move adds or removes one ticket while preserving optimality at every size. We allow all 24 orders of four fixed price families.
+
+Divide each path count by the minimum at its own starting size. Across sizes 33m+1 through 33m+33, exactly 260 allocations attain the minimum for every m ≥ 1. A fixed 33-ticket translation generates them all from the first 260 seeds. For m ≥ 3 the five smallest distinct quotients are 1, 2, 3, 4 and 2m, with multiplicities 260, 37, 1, 2 and 227. At 333 tickets alone the first four quotients are 1, 20, 40 and 180, each attained once.
+
+The first block boundary reached along shortest paths defines a class J. The sharp lower bound for the quotient is 2^J times the binomial coefficient C(m,J). Equality holds for 260 allocations at J = 0, 227 in each intermediate class and 460 at J = m. Below the top class, each fixed family has a polynomial of degree J with nonnegative integer coefficients in the binomial basis. The first three strict separations begin at m = 3, 10 and 27. Any fixed number of widening gaps occur together in all sufficiently large blocks.
+
+We also establish K(90) = 3,259 and count shortest chains for every optional-arc pool on 215 arms. The shortest length is 108. Direct expansion and separate decoding agree on 264,603,510 labelled timing bins by whole-stream and 24 part digests.
+
+Keywords
+Optimal coverage lotteries, shortest path counting, combinatorial reconfiguration, generating functions, binomial basis, sharp lower bounds, rank persistence, minimally strongly connected digraphs
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.139 — Counting Shortest Restarts of Optimal Coverage Lotteries, a Sharp Factor of 64 Every 33 Tickets, Ten Patterns of Spare Use, and Shortest-Chain Counts for Every 213-Arm Pool. Zenodo. DOI 10.5281/zenodo.24975370
+
+2. Okino, K. (2026). Generative Structural Theory v2.138 — Shortest Restarts of Optimal Coverage Lotteries with One Additional Spare, Exact Distance Profiles, and Shortest-Chain Counts for Every 211-Arm Pool. Zenodo. DOI 10.5281/zenodo.24975330
+
+3. Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

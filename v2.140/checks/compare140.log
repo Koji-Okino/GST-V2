@@ -1,0 +1,2 @@
+PASS distance graph {'by_peak': 66525, 'high_lower_bound': 260350, 'high_equalities': [460, 460, 460, 460, 460, 460, 460, 460, 460, 460], 'digest': 'f72cdef34079f3da9bf20508bc50ef46a4f7c4aa4d64512ab4b5c4c8253271d1'}
+PASS raw BFS {'graph_states': 79953, 'edges': 27280, 'starts': 72363, 'movable': [891, 3016, 6335, 10882], 'unreachable': 51239, 'minima': [400, 260, 260, 260], 'by_peak': 2986, 'digest': '5b90ba7e26237a3572169d66012390c9f84acdb495e70b9456b4d921768cb5f7'}

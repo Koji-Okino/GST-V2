@@ -1,0 +1,8 @@
+{
+  "command": "node --max-old-space-size=4096 ray90.mjs",
+  "exit_code": 0,
+  "elapsed": 508.298,
+  "max_child_rss_so_far_bytes": 1388756992,
+  "stdout_sha256": "e5391ffc5b559c16cd95fbba6265eb6977fd9a400005e8ea399532a5753edd74",
+  "stdout_matches_generation": true
+}

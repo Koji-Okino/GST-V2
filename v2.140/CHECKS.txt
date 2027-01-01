@@ -1,0 +1,105 @@
+GST v2.140 (v2140a) • 2026-12-09 • DOI 10.5281/zenodo.24975418
+
+These are author-side calculations. Independent external verification is open.
+Generation ran on Linux with Python 3.12.16 and Node.js v24.22.3.
+The numerical stages were run as individual generation commands. The
+checks directory contains one JSON receipt and one stdout log per stage.
+The receipt gives a portable command, selected source hashes, elapsed
+seconds, exit status, child RSS high-water mark and SHA-256 of the log.
+The inputs field covers the entry file, budget.py, continuation files
+and inherited Python modules. It is a selected list. The full inventory,
+including all data and the other imported modules, is in SHA256SUMS.txt.
+
+Stage               Main object checked
+exits140            First boundary, 327766 movable starts, templates, minima
+local140            1135055 allocations, 325660 local maximum equations
+polynomial140       Full degrees 0..10 and equality candidates through 43
+tail140             Separate first-hit counts at the two extremal endpoints
+gaps140             First block values and single layers 33m+3, m = 1..10
+compare140          Peak counts and separate raw 24-order breadth-first search
+boundary140         Direct and moment rows at seven sizes, 22785 spans
+ray90               Adjacent signs, all four Newton tables and small rows
+pool215             Construction of compressed timing profiles
+weights215          All 4905522 profile integers and 45795 arc weights
+rotation140         9845925 labelled start-arc pairs and pool queries
+expanded215         Full stream from the timing formulas
+decode215           Full stream by separate profile decoding
+
+All 13 receipts have exit status zero. The largest recorded value of
+max_child_rss_so_far_bytes was 2922061824. It is a cumulative high-water
+mark for children of the corresponding capture process, not aggregate
+machine usage. Some generation processes overlapped. For reproduction
+verify140.py runs sequentially. The Windows job uses 27500000000 bytes.
+On Linux the driver sets RLIMIT_AS at or below that value per process.
+Node commands also pass --max-old-space-size=4096.
+
+The initial quick run used the following command before the manifest
+was finalized. The log is checks/quick140.log.
+
+    python -B -X utf8 verify140.py --quick --skip-manifest
+
+It passed in 114.737 seconds. The ten repeated stage stdout digests
+matched their generation logs. The quick run also tested both parity
+edges through order 91 and ran evidence140.py. It omitted the complete
+ray90, expanded215 and decode215 reruns. Each of those three ran in full
+during generation. The full driver can regenerate them. Use --quick
+without --skip-manifest on a clean extraction to check the final files.
+The manifest excludes itself. The inventory check ignores __pycache__.
+
+Digest conventions
+------------------
+All three lottery digests use decimal comma-separated fields, LF after
+each row, and no header. Within each size the graph checks sort the
+24-coordinate allocations lexicographically. The raw BFS uses the order
+of inherited.raw136.layer. Orders are lexicographic permutations of ABCD.
+
+exits140.json        m,r,type,p,ell,unclipped exit maximum,Q
+compare140.json      distance_graph uses m,r,type,p,ell,D-N,Q_0,...,Q_b
+                     raw uses N,24 counts,D,F_0,...,F_b
+Here b is the largest spare use, with intervening zeros retained. Q_i is
+F_i divided by the minimum B(N). The first digest covers all movable
+starts at 1..363, the second lower classes in blocks 1..10 and the last
+all reachable positive starts at 1..132 with absolute ceiling 136.
+
+The two stream reports agree on 264603510 rows plus one header and on
+99663002160 bytes. The 24 contiguous parts are indexed by arc tail.
+The largest part is 4240194759 bytes. Neither the full stream nor the
+individual expanded parts are stored. The whole-stream SHA-256 is
+3c6011dda630bd94e625385c1b205d9dc7ee5ae88833a338d4bfa6acdf892398
+
+Distribution reruns, December 9, 2026
+-------------------------------------
+The four commands in checks/repeat/ repeated all 13 numerical stages
+and added two checks. Each has a stdout log and a JSON receipt.
+The input study and the v2139a archive were compared by SHA-256.
+All 22 inherited members and all 11 adaptation sources matched.
+The verification driver changed after the initial run. Its study and
+distribution hashes are both given in SOURCE140.json. The two PDF build
+files are tracked separately. All original datasets and generation logs
+are unchanged.
+
+The distribution quick run reported 129.627 seconds internally. It ran
+before the final inventory, using --skip-manifest. The ten repeated stages,
+the parity edges and the evidence audit reproduced all 12 prior output
+hashes. The new reduce140.py check matched 91141 interior centers and
+208051 incident steps from block 11 to block 10 under all five rules.
+The new shift140.py check at degrees 43, 44, 1000 and 1000000000 gave
+the same 227 equality offsets each time. It used 1213 candidate addresses,
+1657 states and 1957 descending edges at each degree. See README.md for
+the scope of these tests.
+
+Complete reruns of the three large jobs reproduced their original stdout
+byte for byte, including the rank report and both 24-part stream reports.
+Wall seconds measured by the wrappers:
+  quick            129.671
+  ray90            508.298
+  expanded215      242.665
+  decode215        145.664
+
+The largest recorded child high-water mark was 2927058944 bytes.
+The two stream jobs ran in sequence under a shared capture process.
+The decoder receipt retains that process's cumulative child maximum.
+The rank and quick runs overlapped other work on a host with less than
+11 GB of physical RAM. Individual child peaks do not measure the aggregate.
+The reproduction driver runs sequentially. No expanded stream was saved.
+All checks here are author-side. External verification remains open.

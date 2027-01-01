@@ -1,0 +1,1012 @@
+{
+  "layers": [
+    {
+      "j": 0,
+      "starts": 300,
+      "polynomials": 4,
+      "minimum_multiplicity": 260
+    },
+    {
+      "j": 1,
+      "starts": 593,
+      "polynomials": 21,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 2,
+      "starts": 900,
+      "polynomials": 43,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 3,
+      "starts": 1207,
+      "polynomials": 61,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 4,
+      "starts": 1514,
+      "polynomials": 79,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 5,
+      "starts": 1821,
+      "polynomials": 97,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 6,
+      "starts": 2128,
+      "polynomials": 115,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 7,
+      "starts": 2435,
+      "polynomials": 133,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 8,
+      "starts": 2742,
+      "polynomials": 151,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 9,
+      "starts": 3049,
+      "polynomials": 169,
+      "minimum_multiplicity": 227
+    },
+    {
+      "j": 10,
+      "starts": 3356,
+      "polynomials": 187,
+      "minimum_multiplicity": 227
+    }
+  ],
+  "linear": [
+    [
+      0,
+      2,
+      227
+    ],
+    [
+      2,
+      2,
+      47
+    ],
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      0,
+      4,
+      84
+    ],
+    [
+      1,
+      4,
+      138
+    ],
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      4,
+      4,
+      48
+    ],
+    [
+      0,
+      6,
+      2
+    ],
+    [
+      1,
+      6,
+      3
+    ],
+    [
+      2,
+      6,
+      1
+    ],
+    [
+      6,
+      6,
+      2
+    ],
+    [
+      8,
+      6,
+      1
+    ],
+    [
+      0,
+      8,
+      10
+    ],
+    [
+      2,
+      8,
+      13
+    ],
+    [
+      4,
+      8,
+      1
+    ],
+    [
+      8,
+      8,
+      2
+    ],
+    [
+      2,
+      10,
+      2
+    ],
+    [
+      0,
+      12,
+      1
+    ],
+    [
+      2,
+      12,
+      2
+    ],
+    [
+      4,
+      12,
+      1
+    ],
+    [
+      2,
+      16,
+      1
+    ]
+  ],
+  "first_examples": [
+    {
+      "r": 1,
+      "type": 0,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        0,
+        4
+      ],
+      "by_exact_spares": {
+        "0": [
+          0,
+          4
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 1,
+      "type": 0,
+      "p": 1,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        0,
+        2
+      ],
+      "by_exact_spares": {
+        "0": [
+          0,
+          2
+        ]
+      },
+      "terms": [
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 1,
+      "type": 1,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        2,
+        8
+      ],
+      "by_exact_spares": {
+        "1": [
+          2,
+          8
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "r": 1,
+      "type": 2,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        0,
+        8
+      ],
+      "by_exact_spares": {
+        "1": [
+          0,
+          8
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "r": 1,
+      "type": 4,
+      "p": 1,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        2,
+        4
+      ],
+      "by_exact_spares": {
+        "1": [
+          2,
+          4
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "r": 1,
+      "type": 50,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 4,
+      "newton": [
+        4,
+        8
+      ],
+      "by_exact_spares": {
+        "1": [
+          4,
+          8
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "r": 1,
+      "type": 53,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 4,
+      "newton": [
+        2,
+        16
+      ],
+      "by_exact_spares": {
+        "1": [
+          2,
+          16
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "r": 2,
+      "type": 1,
+      "p": 0,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        2,
+        6
+      ],
+      "by_exact_spares": {
+        "0": [
+          1,
+          6
+        ],
+        "1": [
+          1,
+          0
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 2,
+      "type": 3,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        1,
+        4
+      ],
+      "by_exact_spares": {
+        "0": [
+          1,
+          4
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 2,
+      "type": 5,
+      "p": 1,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        0,
+        6
+      ],
+      "by_exact_spares": {
+        "0": [
+          0,
+          6
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 2,
+      "type": 6,
+      "p": 1,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        1,
+        6
+      ],
+      "by_exact_spares": {
+        "0": [
+          1,
+          6
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 4,
+      "type": 0,
+      "p": 1,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        2,
+        2
+      ],
+      "by_exact_spares": {
+        "1": [
+          2,
+          2
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 5,
+      "type": 2,
+      "p": 1,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        0,
+        12
+      ],
+      "by_exact_spares": {
+        "0": [
+          0,
+          12
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "r": 13,
+      "type": 8,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        2,
+        10
+      ],
+      "by_exact_spares": {
+        "0": [
+          0,
+          2
+        ],
+        "1": [
+          2,
+          8
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 19,
+      "type": 1,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        4,
+        4
+      ],
+      "by_exact_spares": {
+        "1": [
+          4,
+          4
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 20,
+      "type": 0,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        4,
+        12
+      ],
+      "by_exact_spares": {
+        "0": [
+          4,
+          12
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "r": 23,
+      "type": 2,
+      "p": 1,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        2,
+        12
+      ],
+      "by_exact_spares": {
+        "0": [
+          2,
+          12
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "r": 25,
+      "type": 1,
+      "p": 1,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 0,
+      "newton": [
+        3,
+        2
+      ],
+      "by_exact_spares": {
+        "0": [
+          3,
+          2
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 28,
+      "type": 0,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        6,
+        6
+      ],
+      "by_exact_spares": {
+        "0": [
+          2,
+          2
+        ],
+        "1": [
+          4,
+          4
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 29,
+      "type": 0,
+      "p": 0,
+      "ell": 0,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        8,
+        6
+      ],
+      "by_exact_spares": {
+        "0": [
+          7,
+          6
+        ],
+        "1": [
+          1,
+          0
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "r": 31,
+      "type": 2,
+      "p": 0,
+      "ell": 1,
+      "degree": 1,
+      "from_block": 2,
+      "extra_moves": 2,
+      "newton": [
+        8,
+        8
+      ],
+      "by_exact_spares": {
+        "1": [
+          8,
+          8
+        ]
+      },
+      "terms": [
+        [
+          0,
+          0,
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      ]
+    }
+  ],
+  "billion": {
+    "block": 1000000000,
+    "r": 3,
+    "type": 0,
+    "p": 5,
+    "ell": 0,
+    "degree": 5,
+    "N": 33000000003,
+    "distance": 33000000003,
+    "start": {
+      "ABCD": 9000000001,
+      "ACBD": 5,
+      "ADCB": 1999999995,
+      "CABD": 8999999990,
+      "CADB": 9000000006,
+      "CBAD": 4000000006
+    },
+    "B_exponent": 6000000001,
+    "quotient": 266666664000000009333333320000000006400000000,
+    "by_exact_spares_divided_by_B": {
+      "0": 266666664000000009333333320000000006400000000
+    },
+    "terms": [
+      [
+        0,
+        5,
+        0,
+        0,
+        1
+      ]
+    ],
+    "newton": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      32
+    ]
+  }
+}
