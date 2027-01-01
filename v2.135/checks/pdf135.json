@@ -1,0 +1,14 @@
+{
+  "revision": "v2135b",
+  "pages": 8,
+  "bytes": 129229,
+  "sha256": "1ce5a5207e6fd51c78d18e7cf3c2203c31b1d488d584744bb44fc2a2aa0b9fd8",
+  "md5": "8ca64a80a886f2d45418064ad2d9bada",
+  "title": "Generative Structural Theory v2.135 — Reconfiguring Optimal Coverage Lotteries at a Fixed Ticket Count: Two-Ticket Exchanges, Three-Ticket Minimum Cost, Serial Realization with Two Spares, and Shortest-Chain Counts for Every 205-Arm Pool",
+  "author": "Koji Okino",
+  "subject": "DOI 10.5281/zenodo.24938466",
+  "all_eight_pages_rendered": true,
+  "seven_pages_pixel_identical_to_reviewed_v2135a": true,
+  "corrected_page7_visually_reviewed": true,
+  "delivery_comparison_report": "checks/pdf_delivery135.json"
+}

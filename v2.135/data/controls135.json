@@ -1,0 +1,76 @@
+{
+  "positive_baselines": 2,
+  "negative_controls": [
+    {
+      "control": "English old rotation total",
+      "expected_rejection": "English rotation count equals derived product",
+      "rejected": true
+    },
+    {
+      "control": "Japanese old rotation total",
+      "expected_rejection": "Japanese rotation count equals derived product",
+      "rejected": true
+    },
+    {
+      "control": "CHECKS old rotation total",
+      "expected_rejection": "CHECKS rotation count equals derived product",
+      "rejected": true
+    },
+    {
+      "control": "log old rotation total",
+      "expected_rejection": "rotation log equals derived product",
+      "rejected": true
+    },
+    {
+      "control": "report old rotation total",
+      "expected_rejection": "rotation report equals derived product",
+      "rejected": true
+    },
+    {
+      "control": "shared old rotation total",
+      "expected_rejection": "rotation report equals derived product",
+      "rejected": true
+    },
+    {
+      "control": "wrong DOI",
+      "expected_rejection": "title and DOI metadata",
+      "rejected": true
+    },
+    {
+      "control": "wrong rank base",
+      "expected_rejection": "global rank parameters",
+      "rejected": true
+    },
+    {
+      "control": "negative Newton coefficient",
+      "expected_rejection": "599512 nonnegative Newton coefficients",
+      "rejected": true
+    },
+    {
+      "control": "wrong first-success rank",
+      "expected_rejection": "last failure and first success ranks",
+      "rejected": true
+    },
+    {
+      "control": "changed decoded stream",
+      "expected_rejection": "whole labelled-stream agreement",
+      "rejected": true
+    },
+    {
+      "control": "missing matching part",
+      "expected_rejection": "23 contiguous stream parts",
+      "rejected": true
+    },
+    {
+      "control": "changed serial total",
+      "expected_rejection": "full24 serial graph results",
+      "rejected": true
+    },
+    {
+      "control": "changed inherited source",
+      "expected_rejection": "unchanged continuation/direct_rows.py",
+      "rejected": true
+    }
+  ],
+  "scope": "release-evidence validation only; not an additional mathematical proof"
+}

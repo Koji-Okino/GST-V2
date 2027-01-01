@@ -1,0 +1,14 @@
+RUN python3 -B weights205.py --write
+PASS weights205 4.086
+RUN node ray85.mjs --edge-only
+PASS edge85 0.475
+RUN node ray85.mjs
+PASS ray85 411.195
+RUN node expanded205.mjs --write
+PASS expanded205 175.681
+RUN python3 -B decode205.py --write
+PASS decode205 108.188
+RUN python3 -B rotation135.py
+PASS rotation135 4.152
+Largest child peak RSS bytes 2007453696
+PASS numerical generation seconds 703.78

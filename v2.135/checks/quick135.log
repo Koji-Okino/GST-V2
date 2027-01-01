@@ -1,0 +1,12 @@
+PASS ticket formulas 0.377 seconds
+PASS exchange graph 3.574 seconds
+PASS serial graph 1.052 seconds
+PASS boundary rank 20.393 seconds
+PASS compressed timing 34.081 seconds
+PASS timing integers 4.105 seconds
+PASS rotation and pool input 4.044 seconds
+PASS parity edges 0.461 seconds
+PASS documents and recorded evidence 0.418 seconds
+PASS evidence rejection controls 3.821 seconds
+PASS quick (large reruns omitted) 72.327 seconds
+Largest child peak RSS bytes 1458741248

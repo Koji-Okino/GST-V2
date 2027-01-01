@@ -1,0 +1,267 @@
+--- v2135a/PROOF_en.md
++++ v2135b/PROOF_en.md
+@@ -266,7 +266,7 @@
+ 
+ The formulas and compressed-profile reconstruction agree entry by entry on 4,249,677 profile integers. The formula expansion and a separate decoder produce identical byte counts, whole-stream SHA-256 and all 23 part SHA-256 values for the 218,603,595 labelled bins, including zeros. The logical text stream has 77,556,493,733 bytes including its header. It is hashed incrementally and is never retained as one file. Parts cover nine consecutive tails, with the last part covering tails 198 through 204. Each part is below 27,500,000,000 bytes.
+ 
+-The rotation check covers both endpoints in all 8,530,075 start-arc pairs. The pool reader treats repeated arcs as one set member and rejects invalid optional arcs. It evaluates the sum without enumerating the power set.
++The rotation check covers both endpoints in all 8,531,075 start-arc pairs. The pool reader treats repeated arcs as one set member and rejects invalid optional arcs. It evaluates the sum without enumerating the power set.
+ 
+ ## 9. Reproduction, provenance and scope
+ 
+--- v2135a/document135.py
++++ v2135b/document135.py
+@@ -2,7 +2,7 @@
+ from budget import ROOT,cap
+ from hashlib import sha256
+ from pypdf import PdfReader
+-import json,re
++import csv,json,re
+ 
+ def read(name):return (ROOT/name).read_text(encoding='utf-8')
+ def obj(name):return json.loads(read(name))
+@@ -27,7 +27,7 @@
+     ok('@@' not in en+ja+read('ZENODO.txt'),'no unresolved document placeholders')
+     ok(en.split('### References\n\n')[1].strip()==read('REFERENCES.txt').strip()==ja.split('## \u53c2\u8003\u6587\u732e\n\n')[1].strip(),'three matching reference lists')
+     ok(all(' — ' in x and 'DOI 10.5281/zenodo.' in x for x in read('REFERENCES.txt').splitlines() if x),'reference title and DOI style')
+-    for word in ('3,077','21,511','41,615','218,603,595','213,011,427','5,592,168','599,512','4,249,677','8,530,075'):
++    for word in ('3,077','21,511','41,615','218,603,595','213,011,427','5,592,168','599,512','4,249,677'):
+         ok(word in en and word in ja,'bilingual numerical statement '+word)
+     ok('m\\ge2' in en and '(2,6)' in en and 'm≥2' in ja,'support theorem scope and exception')
+     ok('minimum-length path need not have minimum cost' in en,'path-count objective distinguished')
+@@ -63,6 +63,29 @@
+     ok(ray['small']['signRows']==4788 and ray['small']['fail']==[] and ray['small']['neg']==0 and ray['small']['zeroBase']==[0,0] and ray['small']['posBase']==[2394,2394],'small-range translated coefficients')
+     pool=obj('data/pool205.json');summary=pool['summary']
+     ok((summary['nArcs'],summary['profiles'],summary['nBins'],summary['nonzero'],pool['zero'],pool['integerEntries'])==(41615,809,218603595,213011427,5592168,4249677),'205-arm totals')
++    # Derive the expected rotation total from actual arc labels, not prose.
++    rows=list(csv.DictReader(read('data/arcs.tsv').splitlines(),delimiter='\t'))
++    edges={(int(row['tail']),int(row['head'])) for row in rows}
++    n=1+max(max(edge) for edge in edges)
++    allowed={(u,v) for u in range(n) for v in range(n) if v not in (u,(u+1)%n)}
++    ok(n==summary['k']==205 and edges==allowed and len(rows)==len(edges)==summary['nArcs']==n*(n-2),'rotation input cardinalities')
++    expected=(n,len(edges),n*len(edges))
++    rotation=obj('data/rotation135.json')
++    ok(tuple(rotation[key] for key in ('arms','optional_arcs','start_arc_pairs'))==expected,'rotation report equals derived product')
++    line=re.findall(r'^PASS cyclic relabelling for (\d+) starts and (\d+) arcs: (\d+) pairs$',read('checks/rotation135.log'),re.M)
++    ok(len(line)==1 and tuple(map(int,line[0]))==expected,'rotation log equals derived product')
++    def counts(pattern,text):
++        return [tuple(int(re.sub(r'[,\s]','',part)) for part in match)
++                for match in re.findall(pattern,text)]
++    pattern=r'The rotation check covers both endpoints in all ([\d,]+) start-arc pairs'
++    # A one-capture expression is wrapped to retain the same tuple convention.
++    def single(pattern,text):
++        return [int(re.sub(r'[,\s]','',part)) for part in re.findall(pattern,text,re.M)]
++    ok(single(pattern,en)==[expected[2]],'English rotation count equals derived product')
++    ja_pattern=r'\u958b\u59cb\u8449([\d,]+)\u901a\u308a\u30fb\u4efb\u610f\u5f27([\d,]+)\u672c\u306e([\d,]+)\u7d44'
++    ok(counts(ja_pattern,ja)==[expected],'Japanese rotation count equals derived product')
++    ok(single(r'^PASS Rotation: ([\d,]+) start-arc pairs',read('CHECKS.txt'))==[expected[2]],'CHECKS rotation count equals derived product')
++    ok(single(pattern,re.sub(r'\s+',' ',pdftext))==[expected[2]],'PDF rotation count equals derived product')
+     ok(sha256((ROOT/'data/timing205_profiles.tsv').read_bytes()).hexdigest()==pool['compressed_sha256'],'compressed table digest')
+     direct=obj('data/expanded205.json');decoded=obj('data/decoded205.json')
+     ok(direct==decoded and direct['lines_excluding_header']==218603595,'whole labelled-stream agreement')
+--- v2135a/rotation135.py
++++ v2135b/rotation135.py
+@@ -3,6 +3,7 @@
+ from tempfile import TemporaryDirectory
+ import csv
+ import math
++import json,sys
+ from budget import cap
+ from weights205 import query
+ 
+@@ -13,6 +14,7 @@
+     if not __debug__:
+         raise RuntimeError("Enable assertions")
+     cap()
++    assert sys.argv[1:] in ([], ['--write'])
+     n = 205
+     with (ROOT / 'data/arcs.tsv').open(encoding='ascii', newline='') as table:
+         arcs = {(int(row['tail']), int(row['head'])): int(row['weight'])
+@@ -29,6 +31,12 @@
+             edge = rank[u], rank[v]
+             assert edge == ((u - b) % n, (v - b) % n) and edge in arcs
+             count += 1
++    assert count == n * len(arcs)
++    report = dict(arms=n, optional_arcs=len(arcs), start_arc_pairs=count)
++    data = (json.dumps(report,indent=2)+'\n').encode('ascii')
++    target = ROOT/'data/rotation135.json'
++    if sys.argv[1:]:target.write_bytes(data)
++    else:assert target.read_bytes() == data
+     print('PASS cyclic relabelling for', n, 'starts and', len(arcs), 'arcs:', count, 'pairs')
+     # A fixed singleton crosses the seam for some b. Include a duplicate
+     # in the file to exercise the set convention in the actual pool reader.
+--- v2135a/controls135.py
++++ v2135b/controls135.py
+@@ -8,7 +8,20 @@
+     cap();assert sys.argv[1:] in ([],['--write'])
+     def mutate_json(root,name,fn):
+         p=root/name;x=json.loads(p.read_bytes());fn(x);p.write_text(json.dumps(x)+'\n')
++    def replace_text(root,name,old,new):
++        p=root/name;s=p.read_text();assert old in s;p.write_text(s.replace(old,new))
++    def shared_typo(root):
++        for name in ('PROOF_en.md','PROOF_ja.md','CHECKS.txt'):
++            replace_text(root,name,'8,531,075','8,530,075')
++        replace_text(root,'checks/rotation135.log','8531075','8530075')
++        mutate_json(root,'data/rotation135.json',lambda x:x.update(start_arc_pairs=8530075))
+     cases=[
++      ('English old rotation total','English rotation count equals derived product',lambda r:replace_text(r,'PROOF_en.md','8,531,075','8,530,075')),
++      ('Japanese old rotation total','Japanese rotation count equals derived product',lambda r:replace_text(r,'PROOF_ja.md','8,531,075','8,530,075')),
++      ('CHECKS old rotation total','CHECKS rotation count equals derived product',lambda r:replace_text(r,'CHECKS.txt','8,531,075','8,530,075')),
++      ('log old rotation total','rotation log equals derived product',lambda r:replace_text(r,'checks/rotation135.log','8531075','8530075')),
++      ('report old rotation total','rotation report equals derived product',lambda r:mutate_json(r,'data/rotation135.json',lambda x:x.update(start_arc_pairs=8530075))),
++      ('shared old rotation total','rotation report equals derived product',shared_typo),
+       ('wrong DOI','title and DOI metadata',lambda r:mutate_json(r,'metadata135.json',lambda x:x.update(doi='10.5281/zenodo.0'))),
+       ('wrong rank base','global rank parameters',lambda r:mutate_json(r,'data/ray85.json',lambda x:x.update(base=1537))),
+       ('negative Newton coefficient','599512 nonnegative Newton coefficients',lambda r:mutate_json(r,'data/ray85.json',lambda x:x['quadrants'][0]['signs'][0].update(neg=1))),
+@@ -38,7 +51,7 @@
+     raw=(json.dumps(report,indent=2)+'\n').encode('ascii');p=ROOT/'data/controls135.json'
+     if sys.argv[1:]:p.write_bytes(raw)
+     else:assert p.read_bytes()==raw
+-    print('PASS eight negative controls and two positive baselines')
++    print('PASS',len(cases),'negative controls and two positive baselines')
+ 
+ if __name__=='__main__':
+     if not __debug__:raise RuntimeError('Enable assertions')
+--- v2135a/CHECKS.txt
++++ v2135b/CHECKS.txt
+@@ -1,4 +1,4 @@
+-GST v2.135 review revision v2135a, dated 2026-12-09
++GST v2.135 review revision v2135b, dated 2026-12-09
+ DOI 10.5281/zenodo.24938466
+ 
+ PASS Receipt: initial 27 files, 26 manifest rows; nine reused v2134c members.
+@@ -15,16 +15,18 @@
+ PASS Optional arc weights: 41,615; timing profiles: 809.
+ PASS Labelled bins: 218,603,595 = 213,011,427 positive + 5,592,168 zero.
+ PASS Two complete stream expansions: byte count, full digest and all 23 parts.
+-PASS Rotation: 8,530,075 start-arc pairs; singleton and multiple-arc pool input.
+-PASS Document, source, PDF and recorded-evidence checks: 70.
+-PASS Eight deliberately altered evidence cases rejected; two positive baselines.
++PASS Rotation: 8,531,075 start-arc pairs; singleton and multiple-arc pool input.
++PASS Document, source, PDF and recorded-evidence checks: 76.
++PASS Fourteen deliberately altered evidence cases rejected; two positive baselines.
+ PASS Final English PDF: eight pages, rendered and visually reviewed.
+ 
+ The first generation attempt rejected an unadapted exclusive loop endpoint.
+ The corrected continuation completed all remaining stages. Read both generation
+ logs together. The current data and source hashes refer to the corrected code.
+-The quick verification repeats the lighter numerical checks and evidence
+-validation; it does not claim a second global-rank or full-stream computation.
++The historical quick record repeats only the lighter checks.
++The default verify135.py run is recorded separately in checks/full135b.log,
++including the global rank certificate and both full stream expansions.
++Its log is added after execution and the final manifest is checked again.
+ 
+ All calculations and comparisons are author-side. Independent verification is
+ pending. Review on the receiving PC, final placement and author upload to Zenodo
+@@ -40,4 +42,4 @@
+ 
+ PASS Delivery comparison: all eight pages have identical extracted text and
+      rendered pixels before and after delivery. The packaged PDF is the
+-     delivered 129,223-byte version; see checks/pdf_delivery135.json.
++     delivered version identified by size and digest in checks/pdf_delivery135.json.
+--- v2135a/REVIEW135.md
++++ v2135b/REVIEW135.md
+@@ -1,6 +1,6 @@
+-# Review handoff: v2135a
++# Review handoff: v2135b
+ 
+-This is the first manuscript package following the supplied initial study.
++This revision corrects the rotation-count transcription found in the v2135a review.
+ All execution records here are author-side. No external reviewer result is
+ created or implied by this package.
+ 
+@@ -46,13 +46,18 @@
+ one inherited exclusive loop endpoint was still 103 instead of 104. The
+ comparison rejected it at incident span two before any weight table was
+ accepted. Both affected Python ranges were corrected. The continued generation
+-log records the successful recomputation. The failed initial attempt is kept
+-as execution history and is not counted as a successful full run.
++log records the successful recomputation. A labelled derivative of the failed initial attempt is retained as execution
++history. Two working-directory prefixes are replaced by <WORKDIR>/; the original
++archive and both log hashes are recorded in provenance/log_changes135b.json.
++It is not counted as a successful full run.
+ 
+ Read checks/generation135.log together with checks/generation135_continued.log.
+ The latter begins with corrected weights and proceeds through the entire
+-global certificate and both streams. The quick verification record checks the
+-completed package again. A quick PASS does not claim a second large rerun.
++global certificate and both streams. The historical quick record does not claim
++a second large rerun. The new checks/full135b.log records the default verify135.py
++run, including the global rank certificate and both complete stream expansions.
++Its output is captured outside the checked tree and then added as evidence; the
++manifest is refreshed and checked afterward.
+ 
+ ## Tasks remaining after this package
+ 
+@@ -60,11 +65,23 @@
+ - Independent mathematical and computational verification, not claimed here.
+ - After confirmation, final project placement and author upload to Zenodo.
+ 
+-## Delivered PDF identity
++## Correction and stronger validation
+ 
+-The delivered PDF has 129,223 bytes, compared with 91,667 bytes at generation.
+-All eight pages have identical extracted text and identical rendered pixels
+-at scale 1.5. Metadata title, author, DOI and page count are preserved.
+-The package contains the delivered byte sequence. Its hashes and the comparison
+-are in checks/pdf_delivery135.json. A fresh typesetting build need not reproduce
+-that delivery serialization byte for byte.
++The correct number of start-arc pairs is 205 * 41,615 = 8,531,075.
++The previous text used 8,530,075. The actual rotation enumeration was correct.
++The English and Japanese proof, CHECKS.txt and PDF now use the derived product.
++The checker derives leaf and arc counts from the full labelled arc table,
++compares a machine-readable enumeration report and its log, and then checks
++all three documents and the PDF. Six new negative controls restore the old
++number individually or in all textual reports together. Shared agreement on
++the old number must fail against the derived product.
++
++The old checks/final_delivery135.log contains rejection-control output. It is
++renamed to checks/controls_delivery135a.log with its bytes preserved. Actual
++PDF delivery data are in checks/pdf_delivery135.json. The corrected PDF and
++its delivered copy must agree in all page text and rendered pixels.
++
++The receiving reviewer reported five open areas: the rank coefficient tables,
++full stream hashes, inherited results, all-m proof and author execution records.
++This revision does not represent those as closed by that reviewer. The full
++rerun supplied here remains author-side, not independent verification.
+--- v2135a/README.md
++++ v2135b/README.md
+@@ -1,6 +1,6 @@
+ # Generative Structural Theory v2.135
+ 
+-Revision v2135a. Review manuscript dated 2026-12-09.
++Revision v2135b. Review manuscript dated 2026-12-09.
+ DOI 10.5281/zenodo.24938466. Koji Okino, SD Lab LLC.
+ 
+ ## Results and scope
+@@ -33,7 +33,8 @@
+ - rotation135.py: cyclic relabelling and pool-reader checks.
+ - document135.py, controls135.py: evidence checks and eight rejection controls.
+ - data/: exact tables, paths and compact comparison reports.
+-- checks/: execution evidence and environment record.
++- checks/: execution evidence, the full default run in full135b.log, and environment record.
++- REVISION135b.json and REVISION_DIFF135b.patch: correction scope and source hashes.
+ - provenance/: supplied initial-study source record and boundary-only report.
+ - SOURCE135.json, SOURCE_DIFF135.patch: lineage and all adapted-source changes.
+ - REVIEW135.md: review checklist and disposition of initial-review comments.
+@@ -66,6 +67,10 @@
+ generated one arc at a time and hashed incrementally. Every one of its 23
+ parts is smaller than the limit.
+ 
++The rotation checker derives the total from the actual labelled arc table and
++compares the enumeration report, log, both proofs, CHECKS and PDF. Six new
++negative controls restore the old typo separately and jointly.
++
+ The graph comparison imports formulas and witness paths only as comparison
+ targets. Its law enumerator and the shared seven-count specification are
+ inherited. The separate serial search does not import the serial constructions.
+@@ -79,7 +84,7 @@
+ 
+ ## Placement and review
+ 
+-Stage this revision in a new work/01 directory of the v2.135 PC project.
++Stage this revision in a new work/02 directory of the v2.135 PC project.
+ Check receipt hashes, manifest, source reuse, proof scope, all numerical
+ evidence and the delivered English PDF. Record any findings before accepting
+ the revision. See REVIEW135.md for precise review targets.

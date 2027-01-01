@@ -1,0 +1,49 @@
+{
+  "version": "v2.135 initial study",
+  "doi": "10.5281/zenodo.24938466",
+  "date": "2026-12-09",
+  "source_archive": {
+    "revision": "v2134c",
+    "name": "GST_v2.134_distribution.zip",
+    "bytes": 7678943,
+    "sha256": "0935be8c81d355ddeb4adec30373f46857ab0251c7ff5dc823d87643ebb7a9f1"
+  },
+  "reused_files": {
+    "budget.py": {
+      "source_member": "budget.py",
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    "inherited/tickets133.py": {
+      "source_member": "inherited/tickets133.py",
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    },
+    "inherited/PROOF134_en.md": {
+      "source_member": "PROOF_en.md",
+      "sha256": "701af7912f670b3ae9ccb3135d7d7dc76667cc4bb36525b38bc13c6728efb2e6"
+    },
+    "inherited/PROOF133_en.md": {
+      "source_member": "inherited/PROOF133_en.md",
+      "sha256": "6e6e5dfccbab6525cb32e82780637acc79176f5e13cc5b80356fa9a93a8f04a7"
+    },
+    "continuation/pc_limit.py": {
+      "source_member": "continuation/pc_limit.py",
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    },
+    "continuation/direct_rows.py": {
+      "source_member": "continuation/direct_rows.py",
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    "continuation/exact_rows.py": {
+      "source_member": "continuation/exact_rows.py",
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    "continuation/rank56.py": {
+      "source_member": "continuation/rank56.py",
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    "continuation/timing.mjs": {
+      "source_member": "continuation/timing.mjs",
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    }
+  }
+}

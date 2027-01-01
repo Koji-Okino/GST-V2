@@ -1,0 +1,3 @@
+PASS triangular state counts, support counts and exchange edge counts for m=1..12
+PASS 10712 directed elementary exchanges serialized with two spare tickets
+PASS six complete minimum-cost serial examples; all intermediate lotteries optimal

@@ -1,0 +1,7 @@
+PASS serial full24 1 {'m': 1, 'layer_sizes': [6, 785, 81], 'edges': 372, 'ordered_endpoint_pairs': 36, 'max_operations': 12}
+PASS serial full24 2 {'m': 2, 'layer_sizes': [15, 1922, 181], 'edges': 892, 'ordered_endpoint_pairs': 225, 'max_operations': 24}
+PASS serial full24 3 {'m': 3, 'layer_sizes': [28, 3567, 321], 'edges': 1636, 'ordered_endpoint_pairs': 784, 'max_operations': 36}
+PASS serial full24 4 {'m': 4, 'layer_sizes': [45, 5720, 501], 'edges': 2604, 'ordered_endpoint_pairs': 2025, 'max_operations': 48}
+PASS serial full24 5 {'m': 5, 'layer_sizes': [66, 8381, 721], 'edges': 3796, 'ordered_endpoint_pairs': 4356, 'max_operations': 60}
+PASS serial full24 6 {'m': 6, 'layer_sizes': [91, 11550, 981], 'edges': 5212, 'ordered_endpoint_pairs': 8281, 'max_operations': 72}
+PASS 15707 ordered endpoint pairs in full24 serial graphs

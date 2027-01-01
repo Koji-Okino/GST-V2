@@ -1,0 +1,75 @@
+{
+  "rows": [
+    {
+      "m": 1,
+      "layer_sizes": [
+        6,
+        785,
+        81
+      ],
+      "edges": 372,
+      "ordered_endpoint_pairs": 36,
+      "max_operations": 12
+    },
+    {
+      "m": 2,
+      "layer_sizes": [
+        15,
+        1922,
+        181
+      ],
+      "edges": 892,
+      "ordered_endpoint_pairs": 225,
+      "max_operations": 24
+    },
+    {
+      "m": 3,
+      "layer_sizes": [
+        28,
+        3567,
+        321
+      ],
+      "edges": 1636,
+      "ordered_endpoint_pairs": 784,
+      "max_operations": 36
+    },
+    {
+      "m": 4,
+      "layer_sizes": [
+        45,
+        5720,
+        501
+      ],
+      "edges": 2604,
+      "ordered_endpoint_pairs": 2025,
+      "max_operations": 48
+    },
+    {
+      "m": 5,
+      "layer_sizes": [
+        66,
+        8381,
+        721
+      ],
+      "edges": 3796,
+      "ordered_endpoint_pairs": 4356,
+      "max_operations": 60
+    },
+    {
+      "m": 6,
+      "layer_sizes": [
+        91,
+        11550,
+        981
+      ],
+      "edges": 5212,
+      "ordered_endpoint_pairs": 8281,
+      "max_operations": 72
+    }
+  ],
+  "ordered_endpoint_pairs": 15707,
+  "buffer_one_no_nontrivial_reachability": true,
+  "buffer_two_distance_equals_twice_direct": true,
+  "imports_serial_templates": false,
+  "author_side_only": true
+}

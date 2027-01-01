@@ -1,0 +1,12 @@
+{
+  "initial_archive_bytes": 59514,
+  "initial_archive_sha256": "d76efb568480fb639ab457c79e46ddd81dacbc0127d049ed6ea16b4e8c730cab",
+  "initial_archive_md5": "88d1cced73b6fe7df9df988d44167194",
+  "initial_members": 27,
+  "initial_manifest_rows": 26,
+  "initial_manifest_matches": true,
+  "source_v2134c_bytes": 7678943,
+  "source_v2134c_sha256": "0935be8c81d355ddeb4adec30373f46857ab0251c7ff5dc823d87643ebb7a9f1",
+  "unchanged_source_members": 9,
+  "all_nine_match_both_archives": true
+}

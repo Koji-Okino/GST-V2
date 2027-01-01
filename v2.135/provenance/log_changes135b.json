@@ -1,0 +1,15 @@
+{
+  "source_revision": "v2135a",
+  "source_archive_sha256": "cacbe314aa6399639e761eba214e35f45179cd64c0f6bb150a64e55fe21db6ae",
+  "source_archive_bytes": 7913348,
+  "log": "checks/generation135.log",
+  "source_sha256": "8353d9a06fa707ead4bdf08aa07a00f98607822d5fc155a6c06f2f8647ce3eec",
+  "derivative_sha256": "8897890939a4e3ebbe3506128ac91e7b71906c6cae194d9577f30676ab525615",
+  "change": "Two absolute working-directory prefixes replaced by <WORKDIR>/. All other text preserved.",
+  "replacement_count": 2,
+  "renamed_log": {
+    "from": "checks/final_delivery135.log",
+    "to": "checks/controls_delivery135a.log",
+    "bytes_unchanged": true
+  }
+}

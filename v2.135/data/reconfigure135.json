@@ -1,0 +1,414 @@
+{
+  "version": "v2.135 review v2135a",
+  "doi": "10.5281/zenodo.24938466",
+  "date": "2026-12-09",
+  "core": [
+    "ABCD",
+    "ACBD",
+    "ACDB",
+    "ADCB",
+    "CABD",
+    "CADB",
+    "CBAD"
+  ],
+  "checked_m": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "checked_directed_serial_moves": 10712,
+  "serial_generators": [
+    {
+      "delta": [
+        1,
+        0
+      ],
+      "operations": [
+        2,
+        6,
+        -3,
+        -5
+      ]
+    },
+    {
+      "delta": [
+        0,
+        1
+      ],
+      "operations": [
+        4,
+        5,
+        -3,
+        -7
+      ]
+    },
+    {
+      "delta": [
+        1,
+        1
+      ],
+      "operations": [
+        2,
+        6,
+        -3,
+        4,
+        -3,
+        -7
+      ]
+    },
+    {
+      "delta": [
+        1,
+        -1
+      ],
+      "operations": [
+        2,
+        6,
+        -5,
+        7,
+        -5,
+        -4
+      ]
+    },
+    {
+      "delta": [
+        -1,
+        0
+      ],
+      "operations": [
+        5,
+        3,
+        -6,
+        -2
+      ]
+    },
+    {
+      "delta": [
+        0,
+        -1
+      ],
+      "operations": [
+        7,
+        3,
+        -5,
+        -4
+      ]
+    },
+    {
+      "delta": [
+        -1,
+        -1
+      ],
+      "operations": [
+        7,
+        3,
+        -4,
+        3,
+        -6,
+        -2
+      ]
+    },
+    {
+      "delta": [
+        -1,
+        1
+      ],
+      "operations": [
+        4,
+        5,
+        -7,
+        5,
+        -6,
+        -2
+      ]
+    }
+  ],
+  "summaries": [
+    {
+      "m": 1,
+      "tickets": 33,
+      "states": 6,
+      "support_counts": {
+        "5": 3,
+        "6": 3,
+        "7": 0
+      },
+      "edges": {
+        "2": 6,
+        "3": 10
+      },
+      "diameter_batches_2": 4,
+      "diameter_rewrites_2": 8,
+      "diameter_batches_3": 2,
+      "diameter_rewrites_3": 6,
+      "extreme_geodesics_2": 2,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 1,
+      "boundary_isolated_2": 0,
+      "boundary_main_size_2": 6
+    },
+    {
+      "m": 2,
+      "tickets": 66,
+      "states": 15,
+      "support_counts": {
+        "5": 3,
+        "6": 9,
+        "7": 3
+      },
+      "edges": {
+        "2": 20,
+        "3": 36
+      },
+      "diameter_batches_2": 8,
+      "diameter_rewrites_2": 16,
+      "diameter_batches_3": 4,
+      "diameter_rewrites_3": 12,
+      "extreme_geodesics_2": 14,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 2,
+      "boundary_isolated_2": 1,
+      "boundary_main_size_2": 11
+    },
+    {
+      "m": 3,
+      "tickets": 99,
+      "states": 28,
+      "support_counts": {
+        "5": 3,
+        "6": 15,
+        "7": 10
+      },
+      "edges": {
+        "2": 42,
+        "3": 78
+      },
+      "diameter_batches_2": 12,
+      "diameter_rewrites_2": 24,
+      "diameter_batches_3": 6,
+      "diameter_rewrites_3": 18,
+      "extreme_geodesics_2": 132,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 4,
+      "boundary_isolated_2": 3,
+      "boundary_main_size_2": 15
+    },
+    {
+      "m": 4,
+      "tickets": 132,
+      "states": 45,
+      "support_counts": {
+        "5": 3,
+        "6": 21,
+        "7": 21
+      },
+      "edges": {
+        "2": 72,
+        "3": 136
+      },
+      "diameter_batches_2": 16,
+      "diameter_rewrites_2": 32,
+      "diameter_batches_3": 8,
+      "diameter_rewrites_3": 24,
+      "extreme_geodesics_2": 1430,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 6,
+      "boundary_isolated_2": 5,
+      "boundary_main_size_2": 19
+    },
+    {
+      "m": 5,
+      "tickets": 165,
+      "states": 66,
+      "support_counts": {
+        "5": 3,
+        "6": 27,
+        "7": 36
+      },
+      "edges": {
+        "2": 110,
+        "3": 210
+      },
+      "diameter_batches_2": 20,
+      "diameter_rewrites_2": 40,
+      "diameter_batches_3": 10,
+      "diameter_rewrites_3": 30,
+      "extreme_geodesics_2": 16796,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 8,
+      "boundary_isolated_2": 7,
+      "boundary_main_size_2": 23
+    },
+    {
+      "m": 6,
+      "tickets": 198,
+      "states": 91,
+      "support_counts": {
+        "5": 3,
+        "6": 33,
+        "7": 55
+      },
+      "edges": {
+        "2": 156,
+        "3": 300
+      },
+      "diameter_batches_2": 24,
+      "diameter_rewrites_2": 48,
+      "diameter_batches_3": 12,
+      "diameter_rewrites_3": 36,
+      "extreme_geodesics_2": 208012,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 10,
+      "boundary_isolated_2": 9,
+      "boundary_main_size_2": 27
+    },
+    {
+      "m": 7,
+      "tickets": 231,
+      "states": 120,
+      "support_counts": {
+        "5": 3,
+        "6": 39,
+        "7": 78
+      },
+      "edges": {
+        "2": 210,
+        "3": 406
+      },
+      "diameter_batches_2": 28,
+      "diameter_rewrites_2": 56,
+      "diameter_batches_3": 14,
+      "diameter_rewrites_3": 42,
+      "extreme_geodesics_2": 2674440,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 12,
+      "boundary_isolated_2": 11,
+      "boundary_main_size_2": 31
+    },
+    {
+      "m": 8,
+      "tickets": 264,
+      "states": 153,
+      "support_counts": {
+        "5": 3,
+        "6": 45,
+        "7": 105
+      },
+      "edges": {
+        "2": 272,
+        "3": 528
+      },
+      "diameter_batches_2": 32,
+      "diameter_rewrites_2": 64,
+      "diameter_batches_3": 16,
+      "diameter_rewrites_3": 48,
+      "extreme_geodesics_2": 35357670,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 14,
+      "boundary_isolated_2": 13,
+      "boundary_main_size_2": 35
+    },
+    {
+      "m": 9,
+      "tickets": 297,
+      "states": 190,
+      "support_counts": {
+        "5": 3,
+        "6": 51,
+        "7": 136
+      },
+      "edges": {
+        "2": 342,
+        "3": 666
+      },
+      "diameter_batches_2": 36,
+      "diameter_rewrites_2": 72,
+      "diameter_batches_3": 18,
+      "diameter_rewrites_3": 54,
+      "extreme_geodesics_2": 477638700,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 16,
+      "boundary_isolated_2": 15,
+      "boundary_main_size_2": 39
+    },
+    {
+      "m": 10,
+      "tickets": 330,
+      "states": 231,
+      "support_counts": {
+        "5": 3,
+        "6": 57,
+        "7": 171
+      },
+      "edges": {
+        "2": 420,
+        "3": 820
+      },
+      "diameter_batches_2": 40,
+      "diameter_rewrites_2": 80,
+      "diameter_batches_3": 20,
+      "diameter_rewrites_3": 60,
+      "extreme_geodesics_2": 6564120420,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 18,
+      "boundary_isolated_2": 17,
+      "boundary_main_size_2": 43
+    },
+    {
+      "m": 11,
+      "tickets": 363,
+      "states": 276,
+      "support_counts": {
+        "5": 3,
+        "6": 63,
+        "7": 210
+      },
+      "edges": {
+        "2": 506,
+        "3": 990
+      },
+      "diameter_batches_2": 44,
+      "diameter_rewrites_2": 88,
+      "diameter_batches_3": 22,
+      "diameter_rewrites_3": 66,
+      "extreme_geodesics_2": 91482563640,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 20,
+      "boundary_isolated_2": 19,
+      "boundary_main_size_2": 47
+    },
+    {
+      "m": 12,
+      "tickets": 396,
+      "states": 325,
+      "support_counts": {
+        "5": 3,
+        "6": 69,
+        "7": 253
+      },
+      "edges": {
+        "2": 600,
+        "3": 1176
+      },
+      "diameter_batches_2": 48,
+      "diameter_rewrites_2": 96,
+      "diameter_batches_3": 24,
+      "diameter_rewrites_3": 72,
+      "extreme_geodesics_2": 1289904147324,
+      "extreme_geodesics_3": 1,
+      "boundary_components_2": 22,
+      "boundary_isolated_2": 21,
+      "boundary_main_size_2": 51
+    }
+  ],
+  "independent_verification": false
+}

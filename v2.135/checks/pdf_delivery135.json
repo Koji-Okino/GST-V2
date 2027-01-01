@@ -1,0 +1,30 @@
+{
+  "revision": "v2135b",
+  "generated_bytes": 91682,
+  "generated_sha256": "8ebfbd5cbc9ced3eae10046c15cb80321d0473354cc989d6d7f20f2eee6af764",
+  "delivered_bytes": 129229,
+  "delivered_sha256": "1ce5a5207e6fd51c78d18e7cf3c2203c31b1d488d584744bb44fc2a2aa0b9fd8",
+  "delivered_md5": "8ca64a80a886f2d45418064ad2d9bada",
+  "pages": 8,
+  "each_page_text_identical": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "each_page_render_pixels_identical": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "render_scale": 1.5
+}

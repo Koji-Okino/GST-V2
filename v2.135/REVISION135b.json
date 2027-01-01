@@ -1,0 +1,31 @@
+{
+  "revision": "v2135b",
+  "source_revision": "v2135a",
+  "source_archive_bytes": 7913348,
+  "source_archive_sha256": "cacbe314aa6399639e761eba214e35f45179cd64c0f6bb150a64e55fe21db6ae",
+  "old_rotation_text": 8530075,
+  "correct_rotation_total": 8531075,
+  "arms": 205,
+  "optional_arcs": 41615,
+  "unchanged_numerical_data": {
+    "arcs.tsv": "a2967bfcbafba3aed112f4c608953e09d097ad7f982c28ee82a9a120526c1559",
+    "families.tsv": "72a965e4b760f02d25be84704c4d14345966cd76f8aabcbfbffb058566e215fa",
+    "pool205.json": "e2d1d65d2ffc4bb5882f966912dcdb274fb7ec9fc0ba668e9846093d1f98bd12",
+    "timing205_profiles.tsv": "06d3fd918f431b8893d9b36d16c3ca85446cdb85fbfce8f50d1ef2f2f27b26cc",
+    "rank85.json": "ce6f48de22e477120fde264f5745f0ddda57a435c94448b7d8f1c2f1c3951679",
+    "ray85.json": "09f4d2792b62e347d818e0e4642d243766dbe99d0dec2587c41a28114a5cb829",
+    "spans85.json": "5e5965d09ea0987608d688f99a76d851e9081292772f40196e0810a6a89e27e8",
+    "expanded205.json": "d5533589e5e26afd39d2910299314dc9e5aaafc37dad2cf8de18d85903753987",
+    "decoded205.json": "d5533589e5e26afd39d2910299314dc9e5aaafc37dad2cf8de18d85903753987",
+    "reconfigure135.json": "cd97933c98a72f40937d201913e40bd9a245fecd4d0bd173b8f7b4dca5dd8d51",
+    "second135.json": "e5c9cb9a63d950a5fb13b2344ffdd057165805a2339df3c33c5186f78bce140c",
+    "serial135.csv": "8ac2eef3ed78cb12b6b02eb0fd7ddff0acde899c8a5f4bdbd9afcdbfe2322826",
+    "serial_search135.json": "c693e21b94d04f847a0dc27ca580bb626a40bf089f496331cc60fa910789e119"
+  },
+  "mathematical_results_changed": false,
+  "checks_strengthened": "Derived arc cardinalities, enumerated rotation report/log, both proof texts, CHECKS and PDF.",
+  "default_verification_log": "checks/full135b.log",
+  "log_changes": "provenance/log_changes135b.json",
+  "reviewer_open_items_closed_by_this_revision": false,
+  "author_side_only": true
+}

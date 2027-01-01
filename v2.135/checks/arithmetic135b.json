@@ -1,0 +1,81 @@
+{
+  "revision": "v2135b",
+  "scope": "Exact arithmetic cross-check of derived counts; author-side",
+  "checks": {
+    "rotation_pairs": {
+      "calculated": 8531075,
+      "stated": 8531075,
+      "match": true
+    },
+    "optional_arcs": {
+      "calculated": 41615,
+      "stated": 41615,
+      "match": true
+    },
+    "bins_per_arc": {
+      "calculated": 5253,
+      "stated": 5253,
+      "match": true
+    },
+    "all_bins": {
+      "calculated": 218603595,
+      "stated": 218603595,
+      "match": true
+    },
+    "profile_integers": {
+      "calculated": 4249677,
+      "stated": 4249677,
+      "match": true
+    },
+    "profiles": {
+      "calculated": 809,
+      "stated": 809,
+      "match": true
+    },
+    "positive_plus_zero": {
+      "calculated": 218603595,
+      "stated": 218603595,
+      "match": true
+    },
+    "rank_increment": {
+      "calculated": 38,
+      "stated": 38,
+      "match": true
+    },
+    "boundary_spans": {
+      "calculated": 21511,
+      "stated": 21511,
+      "match": true
+    },
+    "newton_per_table": {
+      "calculated": 149878,
+      "stated": 149878,
+      "match": true
+    },
+    "newton_all_tables": {
+      "calculated": 599512,
+      "stated": 599512,
+      "match": true
+    },
+    "small_signed_rows": {
+      "calculated": 4788,
+      "stated": 4788,
+      "match": true
+    },
+    "exchange_endpoint_pairs": {
+      "calculated": 324778,
+      "stated": 324778,
+      "match": true
+    },
+    "directed_serial_moves": {
+      "calculated": 10712,
+      "stated": 10712,
+      "match": true
+    },
+    "serial_endpoint_pairs": {
+      "calculated": 15707,
+      "stated": 15707,
+      "match": true
+    }
+  }
+}

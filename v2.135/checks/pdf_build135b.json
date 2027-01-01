@@ -1,0 +1,20 @@
+{
+  "revision": "v2135b",
+  "pages": 8,
+  "bytes": 91682,
+  "sha256": "8ebfbd5cbc9ced3eae10046c15cb80321d0473354cc989d6d7f20f2eee6af764",
+  "md5": "186ee9eb27cbc881423774d4c95308bc",
+  "only_text_change_from_a": "8,530,075 to 8,531,075 on page 7",
+  "page_pixels_equal_to_a": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+  ],
+  "overfull_boxes": 0,
+  "missing_glyph_warnings": 0
+}

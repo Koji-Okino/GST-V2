@@ -1,0 +1,15 @@
+PASS rejected: English old rotation total
+PASS rejected: Japanese old rotation total
+PASS rejected: CHECKS old rotation total
+PASS rejected: log old rotation total
+PASS rejected: report old rotation total
+PASS rejected: shared old rotation total
+PASS rejected: wrong DOI
+PASS rejected: wrong rank base
+PASS rejected: negative Newton coefficient
+PASS rejected: wrong first-success rank
+PASS rejected: changed decoded stream
+PASS rejected: missing matching part
+PASS rejected: changed serial total
+PASS rejected: changed inherited source
+PASS 14 negative controls and two positive baselines

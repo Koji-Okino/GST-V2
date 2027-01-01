@@ -1,0 +1,18 @@
+RUN python3 -B reconfigure135.py --write
+PASS reconfigure135 0.383
+RUN python3 -B check_reconfigure135.py --write
+PASS second135 3.458
+RUN python3 -B rank85.py --write
+PASS rank85 20.139
+RUN node pool205.mjs --write
+PASS pool205 33.351
+RUN python3 -B weights205.py --write
+Traceback (most recent call last):
+  File "<WORKDIR>/weights205.py", line 118, in <module>
+    else:make(args.write)
+         ^^^^^^^^^^^^^^^^
+  File "<WORKDIR>/weights205.py", line 72, in make
+    a=list(profile(row));assert len(a)==5253 and a==list(formula(*key)) and key not in values,key
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('incident', 2)
+

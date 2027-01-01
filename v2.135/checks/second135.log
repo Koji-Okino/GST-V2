@@ -1,0 +1,14 @@
+PASS m 1 states 6 ordered pairs 36
+PASS m 2 states 15 ordered pairs 225
+PASS m 3 states 28 ordered pairs 784
+PASS m 4 states 45 ordered pairs 2025
+PASS m 5 states 66 ordered pairs 4356
+PASS m 6 states 91 ordered pairs 8281
+PASS m 7 states 120 ordered pairs 14400
+PASS m 8 states 153 ordered pairs 23409
+PASS m 9 states 190 ordered pairs 36100
+PASS m 10 states 231 ordered pairs 53361
+PASS m 11 states 276 ordered pairs 76176
+PASS m 12 states 325 ordered pairs 105625
+PASS 324778 ordered pairs: two- and three-ticket distances, counts and witness lengths
+PASS boundary components, full 24-order laws and 104 serial schedule rows

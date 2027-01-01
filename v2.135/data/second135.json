@@ -1,0 +1,276 @@
+{
+  "checked_m": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "ordered_pairs": 324778,
+  "rows": [
+    {
+      "m": 1,
+      "states": 6,
+      "ordered_pairs": 36,
+      "boundary_components_2": [
+        6
+      ],
+      "boundary_components_3": [
+        6
+      ]
+    },
+    {
+      "m": 2,
+      "states": 15,
+      "ordered_pairs": 225,
+      "boundary_components_2": [
+        1,
+        11
+      ],
+      "boundary_components_3": [
+        12
+      ]
+    },
+    {
+      "m": 3,
+      "states": 28,
+      "ordered_pairs": 784,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        15
+      ],
+      "boundary_components_3": [
+        18
+      ]
+    },
+    {
+      "m": 4,
+      "states": 45,
+      "ordered_pairs": 2025,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        19
+      ],
+      "boundary_components_3": [
+        24
+      ]
+    },
+    {
+      "m": 5,
+      "states": 66,
+      "ordered_pairs": 4356,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        23
+      ],
+      "boundary_components_3": [
+        30
+      ]
+    },
+    {
+      "m": 6,
+      "states": 91,
+      "ordered_pairs": 8281,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        27
+      ],
+      "boundary_components_3": [
+        36
+      ]
+    },
+    {
+      "m": 7,
+      "states": 120,
+      "ordered_pairs": 14400,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        31
+      ],
+      "boundary_components_3": [
+        42
+      ]
+    },
+    {
+      "m": 8,
+      "states": 153,
+      "ordered_pairs": 23409,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        35
+      ],
+      "boundary_components_3": [
+        48
+      ]
+    },
+    {
+      "m": 9,
+      "states": 190,
+      "ordered_pairs": 36100,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        39
+      ],
+      "boundary_components_3": [
+        54
+      ]
+    },
+    {
+      "m": 10,
+      "states": 231,
+      "ordered_pairs": 53361,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        43
+      ],
+      "boundary_components_3": [
+        60
+      ]
+    },
+    {
+      "m": 11,
+      "states": 276,
+      "ordered_pairs": 76176,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        47
+      ],
+      "boundary_components_3": [
+        66
+      ]
+    },
+    {
+      "m": 12,
+      "states": 325,
+      "ordered_pairs": 105625,
+      "boundary_components_2": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        51
+      ],
+      "boundary_components_3": [
+        72
+      ]
+    }
+  ],
+  "schedule_rows": 104,
+  "full24_laws": true,
+  "all_distance_and_path_counts_match": true,
+  "author_side_only": true
+}

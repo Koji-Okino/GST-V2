@@ -1,0 +1,9 @@
+PASS rejected: wrong DOI
+PASS rejected: wrong rank base
+PASS rejected: negative Newton coefficient
+PASS rejected: wrong first-success rank
+PASS rejected: changed decoded stream
+PASS rejected: missing matching part
+PASS rejected: changed serial total
+PASS rejected: changed inherited source
+PASS eight negative controls and two positive baselines

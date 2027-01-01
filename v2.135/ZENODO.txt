@@ -1,0 +1,36 @@
+TITLE
+Generative Structural Theory v2.135 — Reconfiguring Optimal Coverage Lotteries at a Fixed Ticket Count: Two-Ticket Exchanges, Three-Ticket Minimum Cost, Serial Realization with Two Spares, and Shortest-Chain Counts for Every 205-Arm Pool
+
+DOI
+10.5281/zenodo.24938466
+
+DATE
+2026-12-09
+
+VERSION
+v2.135
+
+CREATOR
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+DESCRIPTION
+How can a completed optimal coverage lottery be changed into another while keeping every intermediate lottery optimal? For 33m equally likely tickets, we classify all changes among the (2m+1)(m+1) optimal allocations on the 24 orders of four maximal price families. The setting is a fixed interval-identification experiment with 70 compatible histories, 42 observational classes and 41 query types. Coverage targets and separation distances are independent of the realized draw.
+
+All optimal allocations form an integer triangle. A one-ticket rewrite cannot move between them. Two-ticket exchanges connect every pair; three-ticket exchanges attain the unrestricted minimum cumulative rewrite cost. If the endpoint coordinate differences have absolute values a and b, capacity two requires a+b batches and 2(a+b) rewrites, while capacity three requires max(a,b) batches and a+b+max(a,b) rewrites. We give exact path counts, including Catalan numbers between two extreme allocations.
+
+The same minimum cost has a serial realization without rewriting retained tickets. If D is the direct rewrite distance, exactly D single-ticket additions and D removals suffice, every intermediate allocation remains optimal at its current ticket count, and the count never leaves 33m, 33m+1 and 33m+2. A temporary excess of one ticket cannot realize any nontrivial change, so two spare tickets are necessary and sufficient.
+
+We also classify connectivity when at most six orders may be supported. For m at least two, the Pareto-minimal pairs of batch capacity and permitted intermediate support are (2,7) and (3,6); at m=1 the minimal pair is (2,6). This statement concerns connectivity, not universal attainment of the unconstrained minimum cost under a support bound.
+
+The continuation proves the persistent rank threshold K(85)=3,077 and gives shortest-chain counts for every fixed optional-arc pool on 205 arms. The shortest length is 103, with 41,615 optional arcs and 809 timing profiles. Exact comparisons cover 4,249,677 profile integers and both complete expansions of all 218,603,595 labelled timing bins. Explicit proofs and exact coefficient certificates support the infinite claims. Code, tables, source provenance, verification records and an English manuscript are included. The computations and comparisons are author-side; independent verification remains pending.
+
+KEYWORDS
+coverage lotteries; equal-ticket allocations; reconfiguration; bounded exchanges; minimum rewrite cost; serial additions and removals; spare tickets; support constraints; Catalan numbers; persistent rank; minimal strongly connected digraphs; shortest chains; exact computation
+
+REFERENCES
+1. Okino, K. (2026). Generative Structural Theory v2.134 — Growing Coverage Lotteries One Ticket at a Time: 768 Append-Only Blocks, Nine Rewrites, a Unique Set of Six Orders, and Shortest-Chain Counts for Every 203-Arm Pool. Zenodo. DOI 10.5281/zenodo.24981736
+2. Okino, K. (2026). Generative Structural Theory v2.133 — Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938456
+3. Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+

@@ -1,0 +1,27 @@
+{
+  "revision": "v2135b",
+  "command": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify135.py"
+  ],
+  "default_mode": true,
+  "manifest_skipped": false,
+  "input_manifest_sha256": "db23fd32ade7dcaeb70f4dd181b8fd756dfe90033ba67d2dab8d9df5d87171a6",
+  "input_manifest_rows": 81,
+  "started_utc": "2026-12-09T00:47:45.396072+00:00",
+  "finished_utc": "2026-12-09T01:00:40.086659+00:00",
+  "seconds": 774.691,
+  "exit_code": 0,
+  "log_sha256": "181baee13c1972da9ac56a59003c5771c7a19783a77468c1e76769a84a8f1e41",
+  "no_inputs_changed_during_run": true,
+  "log_added_after_run": true,
+  "record_files_added_after_run": [
+    "checks/full135b.log",
+    "checks/full135b_receipt.json",
+    "checks/arithmetic135b.json"
+  ],
+  "original_input_manifest_reconstructed_and_matches": true
+}

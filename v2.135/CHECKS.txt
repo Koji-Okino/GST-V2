@@ -1,0 +1,45 @@
+GST v2.135 review revision v2135b, dated 2026-12-09
+DOI 10.5281/zenodo.24938466
+
+PASS Receipt: initial 27 files, 26 manifest rows; nine reused v2134c members.
+PASS All optimal allocations and triangular model: m=1..12.
+PASS Exchange graph distances and path counts: 324,778 ordered endpoint pairs.
+PASS Directed serial templates: 10,712 elementary exchanges.
+PASS Serial example schedule: six paths, 104 rows including initial rows.
+PASS Full 24-order serial graph search: m=1..6, 15,707 ordered endpoint pairs.
+PASS Support-six components: all 12 checked layers, with the m=1 exception.
+PASS Rank boundary: 21,511 exact direct/moment comparisons at seven odd sizes.
+PASS Persistent rank: 84 adjacent inequalities; 599,512 nonnegative Newton
+     coefficients; 4,788 small signed rows, including 1,450 translated rows.
+PASS Timing formulas vs compressed reconstruction: 4,249,677 integers.
+PASS Optional arc weights: 41,615; timing profiles: 809.
+PASS Labelled bins: 218,603,595 = 213,011,427 positive + 5,592,168 zero.
+PASS Two complete stream expansions: byte count, full digest and all 23 parts.
+PASS Rotation: 8,531,075 start-arc pairs; singleton and multiple-arc pool input.
+PASS Document, source, PDF and recorded-evidence checks: 76.
+PASS Fourteen deliberately altered evidence cases rejected; two positive baselines.
+PASS Final English PDF: eight pages, rendered and visually reviewed.
+
+The first generation attempt rejected an unadapted exclusive loop endpoint.
+The corrected continuation completed all remaining stages. Read both generation
+logs together. The current data and source hashes refer to the corrected code.
+The historical quick record repeats only the lighter checks.
+The default verify135.py run is recorded separately in checks/full135b.log,
+including the global rank certificate and both full stream expansions.
+Its log is added after execution and the final manifest is checked again.
+
+All calculations and comparisons are author-side. Independent verification is
+pending. Review on the receiving PC, final placement and author upload to Zenodo
+remain outside the completed calculations recorded here.
+
+Calculation limit: 27,500,000,000 bytes.
+Largest observed child peak RSS in the continued numerical generation:
+2,007,453,696 bytes.
+No expanded logical stream file is retained.
+Logical stream bytes: 77556493733
+Largest part bytes: 3463137006
+Whole-stream SHA-256: d4de027cbde88c991de47b6e7f68ea81196c7f693dd132817011f79c8738db24
+
+PASS Delivery comparison: all eight pages have identical extracted text and
+     rendered pixels before and after delivery. The packaged PDF is the
+     delivered version identified by size and digest in checks/pdf_delivery135.json.

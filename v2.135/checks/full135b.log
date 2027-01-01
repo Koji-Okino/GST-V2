@@ -1,0 +1,16 @@
+PASS manifest 81 members
+PASS ticket formulas 0.398 seconds
+PASS exchange graph 3.644 seconds
+PASS serial graph 1.059 seconds
+PASS boundary rank 21.464 seconds
+PASS compressed timing 34.209 seconds
+PASS timing integers 4.215 seconds
+PASS rotation and pool input 4.227 seconds
+PASS parity edges 0.407 seconds
+PASS all-larger rank 412.343 seconds
+PASS formula stream 175.282 seconds
+PASS decoded stream 108.82 seconds
+PASS documents and recorded evidence 0.599 seconds
+PASS evidence rejection controls 7.918 seconds
+PASS full verification 774.643 seconds
+Largest child peak RSS bytes 2008162304
