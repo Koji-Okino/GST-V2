@@ -1,0 +1,75 @@
+PASS manifest 84 members
+START proof147.py : python -B -X utf8 proof147.py
+Z degrees 15 7 nonzero terms 72 sign 1
+G0 degrees 13 0 nonzero terms 14 sign 1
+H0 degrees 14 0 nonzero terms 15 sign 1
+G440 degrees 78 0 nonzero terms 79 sign -1
+H440 degrees 84 0 nonzero terms 85 sign -1
+G560 degrees 78 0 nonzero terms 79 sign 1
+H560 degrees 84 0 nonzero terms 85 sign 1
+PASS proof147.py 0.068 seconds stdout_sha256 62628981f9f8fd41fc252b855b869aaa114f2d1d4a17f10f56cf5f4e415c04ee
+START first147.py : python -B -X utf8 first147.py
+leftG degrees 13 11 nonzero terms 168 sign 1
+leftH degrees 14 12 nonzero terms 195 sign 1
+middleG degrees 17 8 nonzero terms 132 sign -1
+middleH degrees 18 9 nonzero terms 160 sign -1
+crossing degrees 10 6 nonzero terms 77 sign -1
+PASS 16 rational boxes, minimum lower endpoint times 10000 rounded down 30358
+PASS first147.py 0.071 seconds stdout_sha256 ebc9c59ed512712e3d989314e2f89a748b5fc5d2ba9b4969fcca9eecb98367bc
+START grid147.py : python -B -X utf8 grid147.py
+PASS 800 derivative values and 600 unit-vector values
+PASS 2080 first-crossing grid values
+PASS grid147.py 1.622 seconds stdout_sha256 7354397993f0d5137ef36afb85ce50c14c4f49f97ed4de30694a5b533bcbf9e3
+START finite147.py : python -B -X utf8 finite147.py
+PASS 14 Descartes certificates, 44 final unit intervals, 44 bisections, 12 strict decreases
+Failures for n>=4: [[4, 5, 6, 7, 9, 10, 13, 17, 21, 25, 29, 33, 37, 41], [4, 5, 7, 10, 41], [4, 5, 7], [4], [4]]
+1 {'start': 11, 'open_left': '41/16', 'left_n': 41, 'closed_right': '45/16', 'right_n': 45, 'preceding_window': ['25/8', '105/8']}
+2 {'start': 6, 'open_left': '315/32', 'left_n': 7, 'closed_right': '405/32', 'right_n': 45, 'preceding_window': ['445/32', '1245/32']}
+3 {'start': 4, 'open_left': '6465/64', 'left_n': 4, 'closed_right': '17235/128', 'right_n': 6, 'preceding_window': ['11403/256', '18315/256']}
+PASS finite147.py 0.099 seconds stdout_sha256 a723228c02ef1c55b2743885cc2d094f7f0989f0a2fbfc555db1dcd654cb29d5
+START boundary147.py : python -B -X utf8 boundary147.py
+(3507, 97, 3407, 98, 97, 96) 3503
+(3509, 97, 3409, 98, 97, 96) 3505
+(3511, 97, 3411, 98, 97, 96) 3507
+(3513, 97, 3413, 97, 98, 97) 3509
+(3515, 97, 3415, 97, 98, 97) 3511
+(3517, 97, 3417, 97, 98, 97) 3513
+(3519, 97, 3419, 97, 98, 97) 3515
+spans 24563
+PASS boundary147.py 31.199 seconds stdout_sha256 59a797237f3d15a8ee2437009c2a32a01a80b49bac9774cacf73dad164f3bb87
+START pool229.mjs : node --max-old-space-size=4096 pool229.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 51983 905 340748565 332931451 7817114 5932275
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 229,
+  distinctInteriorWeights229: 225,
+  interiorArcs229: 25425
+}
+PASS pool229.mjs 62.238 seconds stdout_sha256 6e666562c30a6d160089bc807887f51eaddffc3176b249e0a61a8c5a7291196c
+START weights229.py : python -B -X utf8 weights229.py
+PASS: 5,932,275 timing integers, 51,983 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	454	227	25992	2949978
+forward	25651	226	168116654	25651
+interior	25425	225	163762425	2898450
+single	452	226	1026266	1936594
+double	1	1	114	6441
+PASS weights229.py 6.69 seconds stdout_sha256 9d88286d5ec8882805da06aa2678c7785c22c7a459c49725899f4f95744f9ed5
+START rotation147.py : python -B -X utf8 rotation147.py
+PASS cyclic relabelling for 229 starts and 51983 arcs: 11904107 pairs
+PASS pool reader on eight starts including 227 and 228, with a duplicate arc
+PASS three multi-arc wraparound queries
+PASS rotation147.py 6.277 seconds stdout_sha256 45ff71c5618a9b742119a95c283d5e8ed76e00b1f7b94fd6ca50decd4b945a27
+START parity edges : node --max-old-space-size=4096 ray97.mjs --edge-only
+{"leastPositive":[96,97],"checkedThrough":98}
+PASS parity edges 0.719 seconds stdout_sha256 8a26e49adc9227601d414131962cb6305ec6afc668ec19ec460a82860badbf76
+START evidence : python -B -X utf8 evidence147.py
+PASS provenance, 12 receipts and 84 selected input hashes
+PASS polynomial tables, 16 boxes, 3480 checks, 44 enclosures and 511 previous blocks
+PASS threshold 3513, 24563 spans and 767560 Newton entries
+PASS 229 arms, 905 profiles, whole stream and 26 parts
+PASS title, references, DOI and principal totals
+PASS evidence 0.054 seconds stdout_sha256 5701651db655e341e48dbd14e53daa44b4e0579ffb385075ced28ba39710445d
+PASS quick (large reruns omitted) 109.123 seconds
+Largest child peak RSS bytes 3081084928

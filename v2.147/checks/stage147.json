@@ -1,0 +1,23 @@
+{
+  "archive_bytes": 11407968,
+  "archive_sha256": "d43a0a16d50c99187e326a9d1b5b37dd5c6d556b26de61f679c2dee302830714",
+  "stage_members": 85,
+  "manifest_sha256": "ff90044edc7c9915cde4f483eb86927274236f3a9d9884de0be694f0e4875faa",
+  "quick_log_sha256": "98be3698a2408ae86be0a4674f00be0919ae550ed49d898a34cbcc28a7fe810a",
+  "command": [
+    "python",
+    "-B",
+    "-X",
+    "utf8",
+    "verify147.py",
+    "--quick"
+  ],
+  "elapsed": 109.123,
+  "largest_child_peak_rss_bytes": 3081084928,
+  "omitted": [
+    "cross147",
+    "ray97 full grids and adjacent checks",
+    "expanded229",
+    "decode229"
+  ]
+}

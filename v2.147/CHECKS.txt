@@ -1,0 +1,86 @@
+GST v2.147 / v2147b review draft
+2026-12-11 / DOI 10.5281/zenodo.25003548
+
+GENERATION (v2147a, retained without changes in v2147b)
+Stage                Seconds   Largest child RSS so far in bytes   Result
+proof147               0.153            11010048                 PASS
+first147               0.063            11010048                 PASS
+grid147                1.966            11010048                 PASS
+finite147              0.114            11141120                 PASS
+cross147             319.962            14020608                 PASS
+boundary147           32.650            38117376                 PASS
+ray97                647.770          1577725952                 PASS
+pool229               63.747          3071987712                 PASS
+weights229             7.029          3071987712                 PASS
+rotation147            5.853          3071987712                 PASS
+expanded229          357.503          3434180608                 PASS
+decode229            212.115          3071987712                 PASS
+
+Each retained receipt covers the command, seven selected input hashes,
+stdout hash, exit code, versions, elapsed seconds and the cumulative
+child peak RSS for the recorder process. This last value may reflect
+an earlier child. It does not measure the sum of parallel memory use.
+Some generation runs overlapped. Calculation limit 27,500,000,000
+bytes. Python 3.12.16 and Node.js v24.22.3, 4096 MiB Node old space.
+The expanded stream is hashed in buffers. Its largest logical part
+contains 5,535,107,708 bytes. No complete stream file is written.
+
+DEVELOPMENT
+A preliminary finite-prefix check assumed that all three earlier-start
+obstructions would violate the upper bound. The third violates the
+lower bound. The condition was corrected and the full finite-prefix
+stage passed. A preliminary grid test covered 1,400 values. The retained
+expanded run also checks the first crossing for 3,480 values in total.
+The PDF build required local TeX format and font maps. A small line
+overflow was removed before staging. The retained build has 12 pages.
+
+REVISION v2147b
+The v2147a archive has SHA-256
+6beb4a47fb8fe06a0318f94e1805f205512da8436c738dcd065bb2c162cbec4c.
+The old estimates in Section 5 gave only (32/5)(43/10) = 688/25,
+which exceeds 26. The revised English and Japanese proofs substitute
+l-1 = 2n-10. Here a_(l-1) = 4m-11n+41, b(l-1) <= 12nm and
+r_(l-1) >= 5n. Thus the normalized upper estimate is
+(32/5)(43/10) - 11 + 41/16 = 7633/400 < 26.
+As a further check, for n=16+u and t=(4+43v/10)/(1+v) the margin
+(1+v)(26n - a_(l-1) - 12m/5) equals
+(237uv + 285u + 2767v + 3535)/25.
+All coefficients are positive. The coefficient of v covers t=43/10.
+The original interval [5,26] therefore remains valid.
+All data files, calculation programs and twelve generation receipts
+are unchanged from v2147a. The integer rule with coefficient 128
+also matched all 516 archived examples with n >= 4.
+
+SOURCE COMPARISON
+The PDF builder keeps each reference DOI together on a separate
+line. SOURCE147.json updates the target hash for build_pdf.py.
+The source archive is v2146b, SHA-256
+2fdfd30cc1743ffdfa0917c57d23217540611db9be672be3ba439768eff5e306.
+Its 94 manifest entries and all 35 source-to-target hash pairs
+were checked again (22 identical and 13 adapted).
+
+STAGED QUICK TEST (v2147b)
+A fresh extraction of 85 files (84 manifest records) passed
+verify147.py --quick in 109.123 seconds. The largest child peak RSS
+was 3,081,084,928 bytes. See checks/stage_inventory.txt, checks/quick147.log
+and checks/stage147.json. Eight stages were repeated, plus rank
+parity edges and the archived evidence checks. The full catalogue
+evaluation, full rank run and both stream passes are covered by
+the original generation records. These four were not repeated.
+
+DELIVERY (v2147b)
+The standalone PDF was read back after saving. Its internal encoding
+changed from 206,011 to 248,998 bytes. Text, page rectangles, bookmarks,
+ordered URI links and RGB rendering at 108 and 144 dpi agreed on all
+12 pages. Compared with v2147a, only pages 5 and 12 changed in the
+renderings. The link targets and bookmarks are unchanged.
+The read-back PDF is included verbatim. See checks/pdf_delivery147.json
+and checks/layout147.json.
+
+Compared with the v2147b stage, the PDF and manifest changed. The eight
+additional files are README.md, REVIEW147.md, CHECKS.txt and five records
+under checks/ named layout147.json, pdf_delivery147.json, quick147.log,
+stage147.json and stage_inventory.txt. The distribution has 93 files
+and 92 manifest entries.
+
+All evidence is author-side. Independent verification is outstanding.

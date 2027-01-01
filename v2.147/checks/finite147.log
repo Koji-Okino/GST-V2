@@ -1,0 +1,5 @@
+PASS 14 Descartes certificates, 44 final unit intervals, 44 bisections, 12 strict decreases
+Failures for n>=4: [[4, 5, 6, 7, 9, 10, 13, 17, 21, 25, 29, 33, 37, 41], [4, 5, 7, 10, 41], [4, 5, 7], [4], [4]]
+1 {'start': 11, 'open_left': '41/16', 'left_n': 41, 'closed_right': '45/16', 'right_n': 45, 'preceding_window': ['25/8', '105/8']}
+2 {'start': 6, 'open_left': '315/32', 'left_n': 7, 'closed_right': '405/32', 'right_n': 45, 'preceding_window': ['445/32', '1245/32']}
+3 {'start': 4, 'open_left': '6465/64', 'left_n': 4, 'closed_right': '17235/128', 'right_n': 6, 'preceding_window': ['11403/256', '18315/256']}

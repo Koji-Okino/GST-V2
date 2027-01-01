@@ -1,0 +1,20 @@
+{
+  "generator": 206011,
+  "delivery": 248998,
+  "generator_sha256": "7da726052a5e7ba87bbdf1d0f1ceba629d41f129fb94c86756e80d7ca86f2511",
+  "delivery_sha256": "24c88f79675e370f6c4512567b091965f6755e3025a8996902da310211a7fecc",
+  "identical_bookmarks": true,
+  "identical_text_rect_and_uris": true,
+  "different_pages_at_108dpi": [],
+  "different_pages_at_144dpi": [],
+  "v2147a_comparison": {
+    "changed_pages_at_both_resolutions": [
+      5,
+      12
+    ],
+    "page_5": "Proof of the initial upper bound",
+    "page_12": "Line breaks for five reference DOIs",
+    "identical_bookmarks": true,
+    "identical_uri_targets": true
+  }
+}

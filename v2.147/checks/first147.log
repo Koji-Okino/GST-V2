@@ -1,0 +1,6 @@
+leftG degrees 13 11 nonzero terms 168 sign 1
+leftH degrees 14 12 nonzero terms 195 sign 1
+middleG degrees 17 8 nonzero terms 132 sign -1
+middleH degrees 18 9 nonzero terms 160 sign -1
+crossing degrees 10 6 nonzero terms 77 sign -1
+PASS 16 rational boxes, minimum lower endpoint times 10000 rounded down 30358

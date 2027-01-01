@@ -1,0 +1,162 @@
+{
+  "title": "Generative Structural Theory v2.147 — Exactly Two Order Reversals, Sharp Return Thresholds at 42, 8 and 5, and Shortest-Chain Counts for Every 229-Arm Pool",
+  "pages": 12,
+  "pdf_bytes": 248998,
+  "sha256": "24c88f79675e370f6c4512567b091965f6755e3025a8996902da310211a7fecc",
+  "md5": "b34ec30ec1c3af0c5f4550d91903070a",
+  "links": [
+    "https://orcid.org/0009-0003-9273-9813",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003548",
+    "https://doi.org/10.5281/zenodo.25003469",
+    "https://doi.org/10.5281/zenodo.25003449",
+    "https://doi.org/10.5281/zenodo.25003361",
+    "https://doi.org/10.5281/zenodo.24975451",
+    "https://doi.org/10.5281/zenodo.24575476",
+    "https://doi.org/10.5281/zenodo.25003548"
+  ],
+  "render": [
+    {
+      "page": 1,
+      "text_bounds_pt": [
+        64.6,
+        65.1,
+        531.1,
+        549.4
+      ],
+      "words": 288,
+      "rgb_108dpi": "0294ae3ace9816795a831e1576c50729b99f4e2dc03c10344aa5a37833a3e636"
+    },
+    {
+      "page": 2,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        530.5,
+        513.0
+      ],
+      "words": 314,
+      "rgb_108dpi": "de4cdc79fa1bb0fabf58fe0c747f45406fae10c34afa466154c1340516cc7e1e"
+    },
+    {
+      "page": 3,
+      "text_bounds_pt": [
+        64.8,
+        67.3,
+        530.1,
+        487.3
+      ],
+      "words": 253,
+      "rgb_108dpi": "69fe459f5f131da5b05ce3bb24b0c7be20bff4594e720eee41efcea9c3074bdc"
+    },
+    {
+      "page": 4,
+      "text_bounds_pt": [
+        64.8,
+        67.3,
+        532.0,
+        482.4
+      ],
+      "words": 300,
+      "rgb_108dpi": "002041b8ed04b578f5b0de859a56dfd9c2af3fdd52625f31283837cb8e0cb1af"
+    },
+    {
+      "page": 5,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        532.1,
+        558.6
+      ],
+      "words": 365,
+      "rgb_108dpi": "0a005a58c3f59e88c6eb765bd144b942074bb666d9f951a92af23b5be90fc0c6"
+    },
+    {
+      "page": 6,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        530.3,
+        593.6
+      ],
+      "words": 322,
+      "rgb_108dpi": "cc2c076457a8569018700860608b8f8694c339f20cefb6b61b4a34c34849150b"
+    },
+    {
+      "page": 7,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        530.5,
+        554.3
+      ],
+      "words": 300,
+      "rgb_108dpi": "a5eda2f6afa5d641719187865f5e037923a74007d634b1991d7093d1435d39c3"
+    },
+    {
+      "page": 8,
+      "text_bounds_pt": [
+        64.6,
+        67.3,
+        530.3,
+        566.6
+      ],
+      "words": 298,
+      "rgb_108dpi": "7de0b73a2f3c99934325e558b5ffa09ca484ec4625e42fb12edeb7fe81077061"
+    },
+    {
+      "page": 9,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.1,
+        607.0
+      ],
+      "words": 295,
+      "rgb_108dpi": "2df70daab4cc9b3ff18a8311e35ab5aa763a5ea9fb1afc360f3982d892471517"
+    },
+    {
+      "page": 10,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.0,
+        556.3
+      ],
+      "words": 372,
+      "rgb_108dpi": "b00528aaf9fbf38330f641e9187a3d03e2214c8c426d162ea7fd5ccdc80fc0b1"
+    },
+    {
+      "page": 11,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.1,
+        558.7
+      ],
+      "words": 320,
+      "rgb_108dpi": "4f8c44fd1bdb408e961bb93374c915555444bd271032177608c47736ea8974fb"
+    },
+    {
+      "page": 12,
+      "text_bounds_pt": [
+        64.7,
+        67.3,
+        532.1,
+        649.0
+      ],
+      "words": 395,
+      "rgb_108dpi": "d8c9c756ac64a25a5f283ac15806c89a5d9a42daa636a6a1189792193e4dae94"
+    }
+  ]
+}
