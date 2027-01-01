@@ -1,0 +1,9 @@
+PASS source lineage 28 unchanged and 10 specializations
+PASS success131.py 0.732 seconds
+PASS check_success131.py 4.483 seconds
+PASS weights197.py 3.582 seconds
+PASS rotation131.py 3.865 seconds
+PASS ray81.mjs 0.401 seconds
+PASS stored stream-report agreement (not stream recomputation)
+PASS quick verification 13.069 seconds
+Largest child peak RSS bytes 75829248

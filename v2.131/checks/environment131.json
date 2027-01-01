@@ -1,0 +1,7 @@
+{
+  "python": "3.12.16",
+  "node": "v24.22.3",
+  "platform": "Linux",
+  "machine": "x86_64",
+  "pc_ceiling_bytes": 27500000000
+}

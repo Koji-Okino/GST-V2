@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "pages": 8,
+  "review": "all eight rendered pages inspected; math/table samples inspected at full size",
+  "issues_remaining": [],
+  "equations": "rendered from source with offline mathtext",
+  "container_delivery": "text, pixels, geometry, links and bookmarks compared"
+}

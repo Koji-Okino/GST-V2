@@ -1,0 +1,93 @@
+GST v2.131 finalized distribution - author-side execution record
+DOI 10.5281/zenodo.24938380
+Date: 2026-12-08
+Confirmation-draft review supplied: 56 items, PASS 49, FAIL 2, OPEN 5.
+Independent verification remains pending. See REVISION131b.md.
+
+SOURCE RECEIPT
+- v2.130 finalized ZIP: 6,908,420 bytes;
+  SHA-256 d2b51681f1eb2f49423ff2a1122d94e42dc38de9464b64878c0f6cb05d2554de.
+- v2.131 initial ZIP: 9,083 bytes;
+  SHA-256 b16286a3c20c87f2c069413fe284200a0fbbfcaf1de96dd432f2258513e516a9.
+- Both source ZIP CRC checks passed. The initial study and inherited proof
+  copies are provenance; their historical status statements are unchanged.
+
+NEW SUCCESS-PROBABILITY CALCULATIONS: PASS
+- Exact integer/rational calculations, distances 1 through 1000.
+- 15,000 nonempty maximal-family union counts and 20,000 success probabilities.
+- Twenty upper-certificate collection rows over four finite witness systems.
+- Fixed singleton/pair bounds and degree-ten triple certificate: eleven
+  exact Newton coefficients at 26, plus the finite distances 13 through 25.
+- Five nested laws; derived minimum supports 1,2,2,4,4.
+- Unique full-family order laws in intervals IV and V, from enumerated
+  support restrictions, a nonnegative identity and exact marginal equations.
+- Separate checker: no import of success131.py; 2,699,698 local candidate
+  vectors at k=1..4; actual proof price table read; membership-cell counts;
+  determinant and marginal checks; complete recorded data compared.
+- Fourteen selected single-field corruptions detected. Not exhaustive.
+
+RANK 81: PASS
+- Boundary K(81)=2931=K(80)+36; failure at 2929.
+- Direct/moment formulas match at all 20,475 spans across 2923..2935 odd arms.
+- q=80, base=1465, degree bound 172; polynomial table degree bound 522.
+- Four triangular tables, 548,104 entries: no negative coefficient.
+- 80 adjacent comparisons; 4,788 small signed rows, 1,381 translations;
+  all required base values positive. Parity edges 80/81, checked through 82.
+- Tables were recomputed in this version, not merely compared as stored data.
+
+197-ARM TIMING AND WEIGHTS: PASS
+- Shortest length 99; C=196!/2^98; w(0,2)=C/19110.
+- 38,415 optional arcs, 777 profiles, 4,851 timing pairs per profile.
+- 3,769,227 profile integers checked against separate formulas.
+- Five family subtotals, all weights and the reduced full-pool ratio agree.
+- All 197 starting leaves and 38,415 arcs: 7,567,755 endpoint rotations.
+- Duplicate pool entries and seam-crossing pool examples checked.
+- 186,351,165 labelled timing bins: 181,393,883 positive, 4,957,282 zero.
+- Direct formula and separate decoder recomputed complete logical streams.
+- Full and 22 partition hashes agree. Last partition has tails 189..196.
+- Logical size: 62,929,155,547 bytes. This is not a saved file.
+- Full logical SHA-256:
+  8ddca5ff27d3838ca75b25a9c512ebbdf4ef99a00e5825f8ee48c148a4e1be41
+- Sequential continuation generation: 667.557 seconds in this run;
+  largest child peak RSS: 1,919,057,920 bytes. Platform-dependent timings.
+- PC calculation ceiling: 27,500,000,000 bytes. No entire stream is saved.
+
+DOCUMENTS AND DELIVERY: PASS
+- Current English proof, Japanese proof and publication metadata agree on
+  numeric anchors and scope. Description in metadata and ZENODO.txt is exact.
+- English PDF: eight pages, twelve bookmarks; no out-of-page text bounds.
+- All rendered pages inspected, with full-size math/table sample review.
+- PDF typesetting uses the offline ReportLab/Matplotlib builder. No TeX
+  network fetch is required. The source retains every mathematical formula.
+- Delivery normalized the PDF container from 863,158 to 888,154 bytes.
+  All eight pages retain identical text, pixels at 108 dpi, geometry,
+  URI links and bookmarks. The delivered bytes are the PDF included here.
+- Canonical PDF SHA-256:
+  92ba9d700fbed9ef9e1e01865b948da5f94775674cfcd9426b5a330b58e2e0cd
+- No Japanese PDF. No supplied file is above 400 MB.
+
+REPRODUCTION SCOPE
+- Full continuation generation and both streams were executed.
+- The new producer, separate checker, fault trials and rotation checks were
+  executed. Quick verification then passed; its stream step compares saved
+  reports and must not be described as a second full-stream recomputation.
+- Document checks and the final SHA-256 manifest were verified.
+- Full-mode driver is provided for another complete rerun; no additional
+  full run is claimed beyond the recorded component executions.
+- Executable success does not close inherited mathematical dependencies,
+  formal proof, external reproduction or review. See REVIEW131.md.
+- Device placement and Zenodo upload have not been performed here.
+
+FINALIZATION v2131b
+- The supplied v2131a report is recorded without changing its 49/2/5 counts.
+- The publication-description sentence uses no apostrophe; ZENODO.txt and
+  metadata131.json agree exactly. No title, keyword or reference change.
+- Excluded literal names are removed from current records; the scanner uses
+  character codes and checks the description and all text archive members.
+- The Japanese proof corrects the positive-probability wording and includes
+  all three English witness-ratio tables verbatim apart from their headings.
+- The reviewed English proof and 888,154-byte PDF remain byte-identical.
+- Quick verification and document checks were rerun after these corrections.
+  No second large-rank-table or full-stream recomputation is claimed.
+- Reported PDF observations are retained in REVIEW131.md; they are not
+  presented as repaired. The final placement instruction remains pending.

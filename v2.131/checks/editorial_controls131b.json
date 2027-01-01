@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "author-side selected editorial-check controls; not exhaustive",
+  "controls": [
+    {
+      "case": "excluded_name",
+      "detected": true
+    },
+    {
+      "case": "typographic_apostrophe",
+      "detected": true
+    },
+    {
+      "case": "witness_fraction",
+      "detected": true
+    }
+  ],
+  "restored_positive_control": true
+}

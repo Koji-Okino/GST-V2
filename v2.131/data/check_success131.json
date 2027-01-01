@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "scope": "author-side separate checker; no success131 import",
+  "local_candidate_vectors": 2699698,
+  "distances": 1000,
+  "unions": 15000,
+  "success_probabilities": 20000,
+  "upper_witness_rows": 20,
+  "newton_coefficients": 11,
+  "nested_permutations": 24,
+  "unique_intervals": [
+    4,
+    5
+  ],
+  "minimum_order_counts": [
+    1,
+    2,
+    2,
+    4,
+    4
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "stage": "finalized distribution; author-side checks",
+  "supplied_review": {
+    "items": 56,
+    "PASS": 49,
+    "FAIL": 2,
+    "OPEN": 5,
+    "scope": "reported confirmation-draft result, preserved without relabelling"
+  },
+  "source_zip": {
+    "bytes": 7947285,
+    "sha256": "cf312b590a0bf832213b39095554332ffe219ced1a58159167cd1adeddd615da"
+  },
+  "diff_excludes": [
+    "SHA256SUMS.txt",
+    "checks/finalization131b.json"
+  ],
+  "changed": [
+    {
+      "name": "CHECKS.txt",
+      "before_sha256": "2c8b7d9fc0341db5da40ae9718cf209ba78f64b4e4a187bad99d4a03204424f1",
+      "after_sha256": "a430f485015794e11f90e2f0711ec305d7259a71f0eb9e9dfd2622e4490820cf"
+    },
+    {
+      "name": "PROOF_ja.md",
+      "before_sha256": "e2d8b81c836abc393a44af3514cd24601cc4b6bf6dee0c5ded377edb4b50e0e2",
+      "after_sha256": "8bee951e4b31413497d70f85574fe31c5984fccb141752c37cadf0d6b176b9fe"
+    },
+    {
+      "name": "README.md",
+      "before_sha256": "7b9d9a89adf3c9207357fe1389d300b7be4a65b9344c413629c61881c1cb3d1b",
+      "after_sha256": "61ed451094be49e520a3fe8d851dafe09f534484ad729ee54b6b876bc920d82f"
+    },
+    {
+      "name": "REVIEW131.md",
+      "before_sha256": "44a36b4ed723334587137595690938866be18bbfd8a6b0de7cc00df6dacdd057",
+      "after_sha256": "3b43cf5d32841fb93640878b8083fafe75d6aee1e169389e0242bf7933e29de8"
+    },
+    {
+      "name": "ZENODO.txt",
+      "before_sha256": "adc95f99e13ec87d38459a10012ed09e24edca1725d300edbd8e2fef137293fc",
+      "after_sha256": "e039a1bb0818ceab918584088d763564dfe2e5ca78d0d5f3318098f74705228b"
+    },
+    {
+      "name": "document131.py",
+      "before_sha256": "f05575efbeaff19d1f1f40bcbe7d953423d90c1d8d65f6464c3b63b7f05dc825",
+      "after_sha256": "5908104d84be4b1ba5c59edd018611231cdc231b9a605a94d5b86bd19ef9b004"
+    },
+    {
+      "name": "paper/metadata131.json",
+      "before_sha256": "43c61271fdad68b436c1ee8dc8e83d68649fb562ff03f87cda33b034564b744b",
+      "after_sha256": "8534b1a1b36711500521236be84bf0dafba53f90aa9538a2d4d636978ccbae16"
+    }
+  ],
+  "added": [
+    "REVISION131b.md",
+    "check_finalization131b.py",
+    "checks/document131b.log",
+    "checks/editorial_controls131b.json",
+    "checks/editorial_controls131b.log",
+    "checks/quick131b.log"
+  ],
+  "removed": [],
+  "unchanged_count": 77,
+  "final_delivery_change_counts": {
+    "added": 7,
+    "changed": 8,
+    "removed": 0,
+    "unchanged": 77
+  },
+  "final_archive_members": 92,
+  "unchanged_english_proof_sha256": "926fbfc8391c34968321e84897c6e60decb55b831ac91300b24933986955e704",
+  "unchanged_pdf": {
+    "bytes": 888154,
+    "sha256": "92ba9d700fbed9ef9e1e01865b948da5f94775674cfcd9426b5a330b58e2e0cd",
+    "md5": "c75788d80d6c444f6112b731f24a58c2"
+  },
+  "mathematical_programs_and_data_unchanged": true,
+  "description": "possessive-free sentence; no ASCII or typographic apostrophe",
+  "japanese_witness_tables": "exact English table match after heading translation",
+  "quick_verification": "PASS; stored stream reports compared, not recomputed",
+  "document_check": "PASS",
+  "editorial_negative_controls": 3,
+  "pdf_observations": {
+    "last_trailer_info_present": false,
+    "metadata_recoverable_via_previous_trailer": true,
+    "unused_unembedded_resource": "Helvetica",
+    "formula_images_retained": true,
+    "outline_root_count": 14,
+    "traversed_outline_entries": 12,
+    "bytes_preserved": true
+  },
+  "retained_open_items": 5,
+  "large_tables_and_streams_rerun_at_finalization": false,
+  "reviewer_checker_rerun": false,
+  "device_placement_performed": false,
+  "publication_performed": false
+}

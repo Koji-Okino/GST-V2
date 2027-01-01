@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "detected": 14,
+  "trials": [
+    {
+      "name": "threshold",
+      "detected": true
+    },
+    {
+      "name": "witness_ratio",
+      "detected": true
+    },
+    {
+      "name": "witness_mask",
+      "detected": true
+    },
+    {
+      "name": "upper_bound",
+      "detected": true
+    },
+    {
+      "name": "fixed_single",
+      "detected": true
+    },
+    {
+      "name": "newton",
+      "detected": true
+    },
+    {
+      "name": "union",
+      "detected": true
+    },
+    {
+      "name": "optimum",
+      "detected": true
+    },
+    {
+      "name": "success",
+      "detected": true
+    },
+    {
+      "name": "law_mass",
+      "detected": true
+    },
+    {
+      "name": "D_identity",
+      "detected": true
+    },
+    {
+      "name": "derived_minimum",
+      "detected": true
+    },
+    {
+      "name": "unique_matrix",
+      "detected": true
+    },
+    {
+      "name": "unique_mass",
+      "detected": true
+    }
+  ],
+  "scope": "selected one-field corruptions; not exhaustive"
+}
