@@ -1,0 +1,3 @@
+PASS all 627 catalogue-horizon costs agree between two calculations
+PASS all 152 costs at H=26..33: ACDB nine; each other addition eleven
+PASS counts six and eight force U; horizon 26 excludes every other catalogue forever

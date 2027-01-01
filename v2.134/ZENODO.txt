@@ -1,0 +1,47 @@
+Title
+Generative Structural Theory v2.134 — Growing Coverage Lotteries One Ticket at a Time: 768 Append-Only Blocks, Nine Rewrites, a Unique Set of Six Orders, and Shortest-Chain Counts for Every 203-Arm Pool
+
+Description
+An equally likely ticket specifies the order in which to add four price settings. We study growth from an empty lottery by adding one ticket at a time, while attaining all four sharp coverage factors at every ticket count. The experiment has 70 compatible continued-fraction histories, 42 observational classes and 41 interval query types. The coverage target and separation distance are fixed independently of the realized draw; the comparison benchmark knows the target alone.
+
+Every infinite optimal sequence with no changes to old tickets is a free concatenation of exactly 768 blocks of length 33. Thus there are 768^m such sequences through 33m tickets. Of the (2m+1)(m+1) optimal terminal allocations, exactly (m+1)(3m+2)/2 are append-only reachable, a limiting proportion of three quarters. If p is the terminal multiplicity of the order 00,10,01,11, the minimum cumulative rewrite cost is max(0,p-m).
+
+Requiring the smallest possible support at every count changes the problem. Nine rewrites suffice for infinite growth, with none needed after ticket 26. The unique six-order catalogue achieving this consists of 00,01,10,11; 00,10,01,11; 00,10,11,01; 10,00,01,11; 10,00,11,01; and 10,01,00,11. Among the 19 additions to the unique universal five-order catalogue of v2.133, only 00,10,11,01 attains nine rewrites at every horizon from 26 through 33; all others require eleven at each of those horizons.
+
+For every horizon of at least 26 tickets, and for infinite growth, the complete Pareto frontier of cumulative rewrites and the number of support-excess steps is (0,9), (1,7), (2,5), (3,3), (4,2), (6,1), (9,0). The same frontier holds for total support excess. A common six-order catalogue realizes all seven points with at most one rewrite and one unit of excess per step. The threshold 26 is sharp. We also give a path minimizing cumulative rewrites at every stopping count and exact counts of optimal allocation paths.
+
+The continuation results establish K(84)=3,039 by exact boundary comparisons and an all-larger-count polynomial certificate. For every fixed optional-arc pool on 203 arms, the shortest-chain length is 102. All 40,803 optional-arc weights are supplied, with 801 timing profiles and exact agreement of two expansions of all 210,176,253 labelled timing bins.
+
+The supplement contains English and Japanese proofs, an English PDF, explicit schedules, exact-arithmetic programs, execution records, provenance and file checksums. The computations are author-side checks; independent verification remains pending.
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.134
+
+Publication date
+2026-12-09
+
+DOI
+10.5281/zenodo.24981736
+
+Language
+English
+
+Resource type
+Publication / Preprint
+
+License
+Creative Commons Attribution 4.0 International
+
+Keywords
+generative structural theory; coverage lotteries; equal-ticket lotteries; append-only growth; rewrite cost; recourse; minimum support; Pareto frontier; exact enumeration; continued fractions; persistent ranks; strongly connected digraphs; shortest chains
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.133 - Equal-Ticket Coverage Lotteries, a Unique Set of Five Orders for Every Ticket Count, and Shortest-Chain Counts for Every 201-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938456
+2. Okino, K. (2026). Generative Structural Theory v2.132 - Target-Oblivious Coverage Lotteries, Sharp Guarantees with Five Nested Orders, and Shortest-Chain Counts for Every 199-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938398
+3. Okino, K. (2026). Generative Structural Theory v2.131 - Optimal Success Probabilities at Every Coverage Target, Minimum Nested Lotteries, and Shortest-Chain Counts for Every 197-Arm Pool. Zenodo. DOI 10.5281/zenodo.24938380
+4. Okino, K. (2026). Generative Structural Theory v2.37 - Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

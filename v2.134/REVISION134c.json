@@ -1,0 +1,173 @@
+{
+  "version": "v2.134",
+  "revision": "v2134c",
+  "release_status": "final distribution",
+  "date": "2026-12-09",
+  "source_archive": {
+    "name": "GST_v2.134_distribution.zip",
+    "bytes": 7669197,
+    "sha256": "aeaacc2e4ddd8083c5ad307bd4f267f7a109946b4ddee34079728bc3891c4306",
+    "md5": "e763865c0c6f85b70bb3bbf3d011f159"
+  },
+  "reported_review": {
+    "total": 84,
+    "PASS": 78,
+    "FAIL": 1,
+    "OPEN": 5
+  },
+  "review_checker_executed_here": false,
+  "heavy_computations_rerun": false,
+  "reused_files": {
+    "GST_v2.134_EN.pdf": "ff6fdf6dca99ab6f8247b3a7c2253f77a648406e5111812c0ec68e0b31fe9af9",
+    "PROOF_en.md": "701af7912f670b3ae9ccb3135d7d7dc76667cc4bb36525b38bc13c6728efb2e6",
+    "RANK84.md": "fb1dd887df6dd016b31769c53c9c353dd7cb164e3b098fb947a4a5e21592caa0",
+    "REFERENCES.txt": "622d12d7e06da60a665e80d390455da51334e01b3d912cde2db5571b7537042b",
+    "REVISION134b.json": "74217310a5c2eae53b3275d22ec44e1ec056756e043f5af1463823eced0ea65d",
+    "SOURCE134.json": "e336037861d58590aa83c0a6ec85ef855d09d06dae8dd3034467de7c16e54c65",
+    "TIMING203.md": "c0d2b44117b53a97db022a8c23cd8f90cbd9312d625e88c762015d4ee9ccf45c",
+    "ZENODO.txt": "31b1154bf8bdb473577f9500bf762c44a8b295e03d6dfab44a06ba7c9262b073",
+    "budget.py": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04",
+    "catalogues134.py": "f12a3c0ff3bfb0bae637974488338bd404220d740df0be6ca4038dbe8bf9e35e",
+    "check_extensions134.py": "0025b75af8ecbc4286fd95f3fd512a723d71da42f6bda470adc28ef85615e5df",
+    "check_growth134.py": "5938df272102bac8171a1e75bf23c7d8e75ab6c87f0cdac0c9371494e248552a",
+    "checks/catalogues134.log": "ed62a6e716cfe499338b5cc1b0075263a7d85f680c130f8032b61c28afe27523",
+    "checks/decode203.log": "7fa373104883d9aae462d765523112e94787825d00ad558185d7611ff6f1d188",
+    "checks/document134.log": "8088ce65595d311e089e31ccc156d5b6e4da5d6a0f8fc3a6972634ddf6577604",
+    "checks/document134b.log": "8088ce65595d311e089e31ccc156d5b6e4da5d6a0f8fc3a6972634ddf6577604",
+    "checks/edge84.log": "9f7ff32ccb7a967765a29a916429c29819cb9566b90c62d46e32c89a0b763cd2",
+    "checks/environment134.json": "0fa0bc52427e82322c5e95633cf9a871d42132440ca94105b528137786a29ab9",
+    "checks/expanded203.log": "62059799727be7a393c00c8d8f21d94e8436c6d001b0ae07ed2c337ead26bd9c",
+    "checks/extensions134.log": "0e0736532de69b8657d593f7ccddb53bc9c591727d84b3db8ec40d227fe55563",
+    "checks/finalization134b.log": "5e1ed04109a8cb86795fc822eb70bebce6b71a9fef35abf7870a37ed657b54dc",
+    "checks/generation134.log": "680db25bcf5d469a91db6ce119f57211392641a0cbd6fa3cc4b90d784cf153c9",
+    "checks/growth134.log": "bea8845ad51c199b9ee82c6b5843fc37d7a331e5034acabfc42bd7a1ae2c7bf9",
+    "checks/initial134.log": "0fabb9257a597648d0bfa5675f030fb69540ece6a154def9c73fb4240f663700",
+    "checks/pdf_delivery134.json": "028f2df2c618cf3f05014a6c6f5e5ad505f217a47e031386442f829f03a929a1",
+    "checks/pool203.log": "0cddf0c106d854bb495de0f17dcc675ebe1569424b21666eb015796ed8ca186c",
+    "checks/quick134.log": "522cd2c4b7f3af0cf9e8e6b08218e5c194ae19faafaa6c65aecaa3d65e4cc833",
+    "checks/quick134b.log": "6950d0d9c85c227ceabaec549a9104b36bb6c0aa8d97a39cdf991bd0ab4de94c",
+    "checks/rank84.log": "848c93f13e8fb7f5a151fa46b0b734d070c1a551300c67a0cc9183d8468184fb",
+    "checks/ray84.log": "9076cd9d5baf5f1425dbbff0ed72dd8632348e3a40720501042a75ac051cb807",
+    "checks/rotation134.log": "6589955a38d04a4bbca74d8fe504c7b7a34a73d0d790eba2d1d99c5d00790624",
+    "checks/schedules134.log": "d7b48425e8dcd8840958e39bb636f6ebaf8e9b6e92c987ccbcfb7894c80d75a8",
+    "checks/second134.log": "09bfd1d6c6f741891949430775040ee6dc6515ff5d7b0bd538806a76a2fd216c",
+    "checks/weights203.log": "8dd7346466db1de9ecc46cf9c406824cf7ebbfc09a7108f6a17c46cbef52d302",
+    "continuation/direct_rows.py": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55",
+    "continuation/exact_rows.py": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160",
+    "continuation/pc_limit.py": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff",
+    "continuation/rank56.py": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3",
+    "continuation/timing.mjs": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921",
+    "data/arcs.tsv": "53a21aa82966e66ca044130d12275879774fdc4a2a6db41424498d109b4a7a80",
+    "data/blocks134.txt": "ed657dda9b99326e9dd67f0d38b269e1b662789cf7c555d2d18a380a40ac2b59",
+    "data/catalogues134.csv": "75d5225b39f55affe0ed73d5904477e8929b0c21f5ab448e45424095f6f6545c",
+    "data/catalogues134.json": "903e09b452e7f69d0ee590eac94eec8e7fdbd7f176f244379c8cd91e91185516",
+    "data/decoded203.json": "e5ef2ee93c25ae5f3eac47c2aed7e88b52df37694e36832066abb5a2e87fcd99",
+    "data/expanded203.json": "e5ef2ee93c25ae5f3eac47c2aed7e88b52df37694e36832066abb5a2e87fcd99",
+    "data/extensions134.json": "31308552b20b164c0df85cfe80956b9657ab6f574e617b98230310b1f0179e05",
+    "data/families.tsv": "9d0502cdad0642f949ccf60580c00f08b1f788f012029d54915a42b3fa41f922",
+    "data/growth134.json": "e8c2bd4cbce8bd1af0611138b17de9ed6aec29a80f9a9953b9f43dc5daba995b",
+    "data/pool203.json": "91e5dfae8de28a095fd1ce2880363f77e17f4c5072623bf594c498fc0be57231",
+    "data/rank84.json": "549803de939b00a7310230b9fb62902bb4ef050c1326b5a75be02126619be75f",
+    "data/ray84.json": "9076cd9d5baf5f1425dbbff0ed72dd8632348e3a40720501042a75ac051cb807",
+    "data/schedules134.csv": "11d09638c5ae63f1ae6f98f674f787d5243a73b3944b9d9d74b17e4431ba61bc",
+    "data/second134.json": "69af5f53866073e348cab9ed54cf6a41f0cd9756eff0c54841f866a488a516e5",
+    "data/spans84.json": "da5f5ed4902449c44ee4c31a9c9809114ef4e4d8295fb9f3b2dbe088bed33a6c",
+    "data/timing203_profiles.tsv": "da0d4e4699e6b2801d29be28ff4205b99ae67b3b69878a7212829fa8f7bf5a64",
+    "decode203.py": "4019b7e5e3b9487929bd02999eb51ddd6192a162ea03d0651bd19a7aa8fe4d1c",
+    "expanded203.mjs": "b5262887653118d900831e8cc051f2af00b0a44d2e0efc7dfa99a583da680c09",
+    "generate134.py": "352a6e173f91de29e62691239a6d8338a2cf6da7f68a33778faaa1bc0db6255c",
+    "growth134.py": "743861e22c5faac61791fca6e13d2859921bfd7f62473ef02fc19aa97735bfa0",
+    "inherited/PROOF133_en.md": "6e6e5dfccbab6525cb32e82780637acc79176f5e13cc5b80356fa9a93a8f04a7",
+    "inherited/tickets133.py": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc",
+    "paper/build_pdf.py": "7f955b2b6424f3e90549bb7f1a26bd7bfd901a084ee4dc2d50c446297a3167e8",
+    "pool203.mjs": "eca11a10d85bf3d1926087a539a4bda2d43b22745400a3f6d36159e9edfa8d92",
+    "rank84.py": "5790470103b6066be8deb56f2ed61f46ab88aa401642db799fd1a66b31d25064",
+    "ray84.mjs": "6fe45166073454fcfd210c1844a47d55830a3189744300d2d416c91a33a355dc",
+    "rotation134.py": "2e7d28aeaa50c343589f0bd9d36ef8ee49f25ff85d276920c490f78a4f2cd179",
+    "schedules134.py": "09264a705602e90f47f0d7646d1f6644d8f6e85a4b18393431e9b7d55e02b88d",
+    "weights203.py": "d55440945234ad85606c6563033e239ca792b4da8fe2d0e16b502c7fa825ea49"
+  },
+  "changes": [
+    {
+      "path": "CHECKS.txt",
+      "old_sha256": "32e7e0460f45ab8ba3e3b6a9f828157ca0338e9f05fd23bb056e501ffd55615d",
+      "new_sha256": "08802a3ce5dcbadb714bc9e7c426931a96dc91070196a572b6079aefa087b259"
+    },
+    {
+      "path": "INHERITED134.json",
+      "old_sha256": "63f97345cc1d7e97c3bef1891e9e670bfe93a47d404555b8651369b5fd538f79",
+      "new_sha256": "50c34f4cbe5af3f2ffa56565f3376442f6487021eb089d8f3e1c387ae4663c27"
+    },
+    {
+      "path": "PROOF_ja.md",
+      "old_sha256": "f42bf5653323dc9de2bebd59dad90e1fe85e561e0acb6259c64e0d72085dfd87",
+      "new_sha256": "bce22cbcebce2751d4d00a7172e817e8e00419923b2c21397bff833c244abd9e"
+    },
+    {
+      "path": "README.md",
+      "old_sha256": "74d92aae9a9ec576f4bfeaebe1147d142d388213ced3c5662825ae4605ca1922",
+      "new_sha256": "79929d0caf11758da70e9eab160d19ca4f446a6b3ec92a368bcaa92f5d479c8b"
+    },
+    {
+      "path": "REVIEW134.md",
+      "old_sha256": "64988a7f387fbc5e2caa1ef078042e5183b70ebff4bd8ded92edced69097c362",
+      "new_sha256": "1e8f905b31d44627e822df0468ad1f2fd28a6a30c6270a7072bedf073338af0b"
+    },
+    {
+      "path": "SOURCE_DIFF134.patch",
+      "old_sha256": "b3bedf4b2abf8bb16ebec589075b19c521db8a4aff097d50f0b5309c0f90859d",
+      "new_sha256": "763fd2e5aa37cdf49543a18c68ce2733ec4f9896aaa7d59eb21202b6f22d5aaa"
+    },
+    {
+      "path": "check_finalization134b.py",
+      "old_sha256": "93ca274a3f2712a9bb868c83d40ef9a576d929a6f1aa1231c55d579675e6ebd0",
+      "new_sha256": "f51ee8d027790f1ff69d8ab2cac1870b11fbe3011af0c689efaf2b199abcd68f"
+    },
+    {
+      "path": "check_release134c.py",
+      "old_sha256": null,
+      "new_sha256": "6a1a0d85bdc22069737715332ab572512a0557a35eddf9d6d31e0e9306091319"
+    },
+    {
+      "path": "checks/document134c.log",
+      "old_sha256": null,
+      "new_sha256": "bf4b2705e383a3d6367ab350d801576e476a9ea680e8b20277a73dc3f11863af"
+    },
+    {
+      "path": "checks/finalization134c.log",
+      "old_sha256": null,
+      "new_sha256": "5e1ed04109a8cb86795fc822eb70bebce6b71a9fef35abf7870a37ed657b54dc"
+    },
+    {
+      "path": "checks/quick134c.log",
+      "old_sha256": null,
+      "new_sha256": "cf9930e2499d83c47b63c16df8514e10b88f45dab08bec30f948280101447a2e"
+    },
+    {
+      "path": "checks/release134c.log",
+      "old_sha256": null,
+      "new_sha256": "89bcc664cf0763bb70dd42cf4f8b3d440ae5c0cb25c62e31f80d2200d5ee09ce"
+    },
+    {
+      "path": "document134.py",
+      "old_sha256": "15523a5afb7ade37144c49eee38c8aa51bfab300715e9274e08569cd3610c7d9",
+      "new_sha256": "9f830f57f1df0e6611c6527c058beddbab6ab09b7c0bd6e2b4766e6ce9f01c19"
+    },
+    {
+      "path": "verify134.py",
+      "old_sha256": "55ca2648632c5c1f62f819c4e35e270110135b2b3ce2a8076f733121c1fde650",
+      "new_sha256": "d2d96f067e0c7c9f2bb29f87840ff9c991732a728eab6c738169703d77318141"
+    }
+  ],
+  "omitted_from_change_hashes": [
+    "SHA256SUMS.txt",
+    "REVISION134c.json"
+  ],
+  "removed_files": [],
+  "changes_summary": [
+    "Metadata exclusion terms constructed from integer character codes with four rejection controls.",
+    "Document checker logs its SHA-256 and the added metadata/numerical assertions.",
+    "Final distribution designation; all five reported OPEN items retained.",
+    "English manuscript, PDF, publication metadata, references and all mathematical data unchanged."
+  ]
+}

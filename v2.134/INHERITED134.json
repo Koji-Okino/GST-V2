@@ -1,0 +1,239 @@
+{
+  "version": "v2.134",
+  "review_revision": "v2134c",
+  "doi": "10.5281/zenodo.24981736",
+  "date": "2026-12-09",
+  "sources": {
+    "initial": {
+      "name": "GST_v2.134_initial_study.zip",
+      "bytes": 51889,
+      "sha256": "1fea3812560aba66ff1fe0c0fbe3d852c6ca33a811b04ede9176e4a56737a016",
+      "md5": "d57af65a30593031fc1bd89d616f93db"
+    },
+    "v2133b": {
+      "name": "GST_v2.133_distribution.zip",
+      "bytes": 7451017,
+      "sha256": "b30f101d457e87ceb882c0851a832d24b1048fbe1c1d29980395aa237bd217b3",
+      "doi": "10.5281/zenodo.24938456"
+    },
+    "v2134a": {
+      "name": "GST_v2.134_distribution.zip",
+      "bytes": 7656507,
+      "sha256": "0cd9f134daee6f0de88942861d164b4cb823a5f550482507185670e459b192bb"
+    },
+    "v2134b": {
+      "name": "GST_v2.134_distribution.zip",
+      "bytes": 7669197,
+      "sha256": "aeaacc2e4ddd8083c5ad307bd4f267f7a109946b4ddee34079728bc3891c4306",
+      "md5": "e763865c0c6f85b70bb3bbf3d011f159"
+    }
+  },
+  "unchanged": {
+    "budget.py": {
+      "source": "initial",
+      "source_member": "budget.py",
+      "sha256": "d21d681c30a2ec50b8841231677bc9ef5e5844777774f954d5adcc9566747e04"
+    },
+    "SOURCE134.json": {
+      "source": "initial",
+      "source_member": "SOURCE134.json",
+      "sha256": "e336037861d58590aa83c0a6ec85ef855d09d06dae8dd3034467de7c16e54c65"
+    },
+    "check_growth134.py": {
+      "source": "initial",
+      "source_member": "check_growth134.py",
+      "sha256": "5938df272102bac8171a1e75bf23c7d8e75ab6c87f0cdac0c9371494e248552a"
+    },
+    "schedules134.py": {
+      "source": "initial",
+      "source_member": "schedules134.py",
+      "sha256": "09264a705602e90f47f0d7646d1f6644d8f6e85a4b18393431e9b7d55e02b88d"
+    },
+    "continuation/pc_limit.py": {
+      "source": "initial",
+      "source_member": "continuation/pc_limit.py",
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    },
+    "continuation/exact_rows.py": {
+      "source": "initial",
+      "source_member": "continuation/exact_rows.py",
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    "continuation/direct_rows.py": {
+      "source": "initial",
+      "source_member": "continuation/direct_rows.py",
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    "continuation/rank56.py": {
+      "source": "initial",
+      "source_member": "continuation/rank56.py",
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    "continuation/timing.mjs": {
+      "source": "initial",
+      "source_member": "continuation/timing.mjs",
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    "inherited/tickets133.py": {
+      "source": "initial",
+      "source_member": "inherited/tickets133.py",
+      "sha256": "6244675b7adc658e9114eb4f670cbcb5a9d5cb2956a29b3ffd7bc80f87ba11dc"
+    },
+    "inherited/PROOF133_en.md": {
+      "source": "initial",
+      "source_member": "inherited/PROOF133_en.md",
+      "sha256": "6e6e5dfccbab6525cb32e82780637acc79176f5e13cc5b80356fa9a93a8f04a7"
+    },
+    "data/schedules134.csv": {
+      "source": "initial",
+      "source_member": "data/schedules134.csv",
+      "sha256": "11d09638c5ae63f1ae6f98f674f787d5243a73b3944b9d9d74b17e4431ba61bc"
+    },
+    "data/blocks134.txt": {
+      "source": "initial",
+      "source_member": "data/blocks134.txt",
+      "sha256": "ed657dda9b99326e9dd67f0d38b269e1b662789cf7c555d2d18a380a40ac2b59"
+    },
+    "data/second134.json": {
+      "source": "initial",
+      "source_member": "data/second134.json",
+      "sha256": "69af5f53866073e348cab9ed54cf6a41f0cd9756eff0c54841f866a488a516e5"
+    }
+  },
+  "specializations": [
+    {
+      "source": "initial",
+      "source_member": "PROOF_ja.md",
+      "target": "PROOF_ja.md",
+      "old_sha256": "28cbcaa369f3fae97aec9074c9e3491d63007134b9b7953e5a621a521b185277",
+      "new_sha256": "bce22cbcebce2751d4d00a7172e817e8e00419923b2c21397bff833c244abd9e"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "RANK83.md",
+      "target": "RANK84.md",
+      "old_sha256": "4e3eeced42a2cc3bafcad004cec85c1d8686ca267f528c79ff80b2e3ef3b27fa",
+      "new_sha256": "fb1dd887df6dd016b31769c53c9c353dd7cb164e3b098fb947a4a5e21592caa0"
+    },
+    {
+      "source": "initial",
+      "source_member": "README.md",
+      "target": "README.md",
+      "old_sha256": "1465aa020d45170b19e9057f478b32dbfeee037583a2f0d5170963ab6c1845dd",
+      "new_sha256": "79929d0caf11758da70e9eab160d19ca4f446a6b3ec92a368bcaa92f5d479c8b"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "TIMING201.md",
+      "target": "TIMING203.md",
+      "old_sha256": "3ebf50b21703e652d39956e48ea7ba37a3ec6b111ddf2158af0e7824c864273d",
+      "new_sha256": "c0d2b44117b53a97db022a8c23cd8f90cbd9312d625e88c762015d4ee9ccf45c"
+    },
+    {
+      "source": "initial",
+      "source_member": "data/growth134.json",
+      "target": "data/growth134.json",
+      "old_sha256": "affb203ffe695411849d83a0c44ead0d2662ec4e2fb1b49a2cc20f56721f5c4e",
+      "new_sha256": "e8c2bd4cbce8bd1af0611138b17de9ed6aec29a80f9a9953b9f43dc5daba995b"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "decode201.py",
+      "target": "decode203.py",
+      "old_sha256": "40142aeb97692fdc456f988aac3f25d25158d97f4363fc02b2b898aeac39603c",
+      "new_sha256": "4019b7e5e3b9487929bd02999eb51ddd6192a162ea03d0651bd19a7aa8fe4d1c"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "expanded201.mjs",
+      "target": "expanded203.mjs",
+      "old_sha256": "474d0b1b57465ed1a9e1d7da378b12b39e03b4650809458c353a38af0a9d6bfb",
+      "new_sha256": "b5262887653118d900831e8cc051f2af00b0a44d2e0efc7dfa99a583da680c09"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "generate133.py",
+      "target": "generate134.py",
+      "old_sha256": "81677756f9a15a8cd118da73117bbe51fe7a86b2fec7d574ab3344c240016c92",
+      "new_sha256": "352a6e173f91de29e62691239a6d8338a2cf6da7f68a33778faaa1bc0db6255c"
+    },
+    {
+      "source": "initial",
+      "source_member": "growth134.py",
+      "target": "growth134.py",
+      "old_sha256": "ad2771338df41c999313c463db95f03a206f1cd4385cf89f26432687bbe6a309",
+      "new_sha256": "743861e22c5faac61791fca6e13d2859921bfd7f62473ef02fc19aa97735bfa0"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "paper/build_pdf.py",
+      "target": "paper/build_pdf.py",
+      "old_sha256": "644f176311924b3363d839559ad741df7787f1e000c93516c0e9b3d5b4b44253",
+      "new_sha256": "7f955b2b6424f3e90549bb7f1a26bd7bfd901a084ee4dc2d50c446297a3167e8"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "pool201.mjs",
+      "target": "pool203.mjs",
+      "old_sha256": "3e44dd556b67826aa69e7be420b01259bbb1c4dd3245d5f00effe46b39d7d410",
+      "new_sha256": "eca11a10d85bf3d1926087a539a4bda2d43b22745400a3f6d36159e9edfa8d92"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "rank83.py",
+      "target": "rank84.py",
+      "old_sha256": "7f09232b236f6c023aa5756af9de92758977fba5d76e4f5bc8668d2dce2ffb05",
+      "new_sha256": "5790470103b6066be8deb56f2ed61f46ab88aa401642db799fd1a66b31d25064"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "ray83.mjs",
+      "target": "ray84.mjs",
+      "old_sha256": "94c2b17ccec926ddaeb47fff82bd635e236573ddc9273f142b388b44242080a0",
+      "new_sha256": "6fe45166073454fcfd210c1844a47d55830a3189744300d2d416c91a33a355dc"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "rotation133.py",
+      "target": "rotation134.py",
+      "old_sha256": "aaaf1c1d571a691de301b2e073daa1ac514016fd6005b25b34295be6c48dc5c8",
+      "new_sha256": "2e7d28aeaa50c343589f0bd9d36ef8ee49f25ff85d276920c490f78a4f2cd179"
+    },
+    {
+      "source": "initial",
+      "source_member": "verify134.py",
+      "target": "verify134.py",
+      "old_sha256": "7d4b06a8163b98c2f0e5192ebb8d1c908088833b926f0741f0aea2a6c4cf86ad",
+      "new_sha256": "d2d96f067e0c7c9f2bb29f87840ff9c991732a728eab6c738169703d77318141"
+    },
+    {
+      "source": "v2133b",
+      "source_member": "weights201.py",
+      "target": "weights203.py",
+      "old_sha256": "f73ef9302b9322e13ee0915d3ff6e7b4a05c345ef68973f1422405b0229a73db",
+      "new_sha256": "d55440945234ad85606c6563033e239ca792b4da8fe2d0e16b502c7fa825ea49"
+    }
+  ],
+  "patch_scope": {
+    "included_targets": [
+      "RANK84.md",
+      "README.md",
+      "TIMING203.md",
+      "data/growth134.json",
+      "decode203.py",
+      "expanded203.mjs",
+      "generate134.py",
+      "growth134.py",
+      "paper/build_pdf.py",
+      "pool203.mjs",
+      "rank84.py",
+      "ray84.mjs",
+      "rotation134.py",
+      "verify134.py",
+      "weights203.py"
+    ],
+    "excluded_targets": {
+      "PROOF_ja.md": "Japanese prose is confined to PROOF_ja.md; its exact old and new SHA-256 values are retained in the lineage and revision records."
+    }
+  }
+}

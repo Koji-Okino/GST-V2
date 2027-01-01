@@ -1,0 +1,7 @@
+RUN check_release134c.py SHA-256 6a1a0d85bdc22069737715332ab572512a0557a35eddf9d6d31e0e9306091319
+PASS metadata assertion: four rejection controls and four word-boundary controls
+PASS no literal exclusion term in distributed UTF-8 text
+PASS v2134b equality: English manuscript/PDF, metadata, references and all mathematical data
+PASS current revision hashes and historical v2134b provenance
+PASS document log identifies current source and the added assertions
+PASS final release designation; five reported OPEN items retained

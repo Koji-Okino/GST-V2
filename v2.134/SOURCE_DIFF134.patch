@@ -1,0 +1,885 @@
+--- v2133b/RANK83.md
++++ v2134c/RANK84.md
+@@ -1,7 +1,7 @@
+-# Rank 83 • definitions and certificate audit
++# Rank 84 • definitions and certificate audit
+ 
+ The error convention and two-quadrant construction are inherited from GST
+-v2.131, Section 5, and v2.130, Section 6. In this note \(r\) is a rank and
++v2.133, Section 7, and its rank supplement. In this note \(r\) is a rank and
+ has no connection to the number of prices. For \(2m+1\) arms use
+ \(1\le d\le 2m-3\), \(z=2m,\ s=d+3,\ p=z-s,\ w=2z-s\). The signed error is
+ 
+@@ -30,13 +30,13 @@
+ \]
+ 
+ The direct and moment implementations are in continuation/.
+-Each digest in data/spans83.json hashes all signed fractions in increasing
++Each digest in data/spans84.json hashes all signed fractions in increasing
+ span order. Each ASCII line is the decimal span, numerator and positive
+ denominator, separated by tabs and terminated with LF.
+ 
+ ## Reading the all-larger-count calculation
+ 
+-Write \((x)_t\) for the falling factorial. In ray83.mjs the common positive
++Write \((x)_t\) for the falling factorial. In ray84.mjs the common positive
+ denominator for one fixed p is \(4mL_p\), where
+ \(L_p=(2m+p)^4(2m)_{p+3}\). In the sum take \(j=m-i\).
+ For fixed p only \(0\le i\le\lfloor p/2\rfloor\) contribute and \(a=p-2i\).
+@@ -52,9 +52,9 @@
+ replaces coefficient \(d_j\) by \((Aj+C)d_j+Ajd_{j-1}\).
+ The routine rows uses this recurrence, the numerator above, and
+ \(\binom{2m}{s}=\sum_j\binom mj 2^{2j-s}\binom{j}{s-j}\).
+-It multiplies by \((2m-s)_{82}\), which is strictly positive in the
+-tested domain \(p\ge82\). The highest rightward shift is bounded by
+-\(\nu=176\), hence support requires \(a\ge0,\ b\ge-\nu\).
++It multiplies by \((2m-s)_{83}\), which is strictly positive in the
++tested domain \(p\ge83\). The highest rightward shift is bounded by
++\(\nu=178\), hence support requires \(a\ge0,\ b\ge-\nu\).
+ The normalized Newton degree bound and positive scaling used by quadrant
+ are the inherited construction described in the paper. Entries outside
+ the triangular grid are governed by the total-degree bound. The sign
+@@ -67,13 +67,13 @@
+ and removes the corresponding partial binomial sum. Rows nonnegative
+ before translation need only a positive contributing index at the base.
+ 
+-## Why the scaled row has total degree at most 534
++## Why the scaled row has total degree at most 540
+ 
+ Here is a direct justification for the inherited interpolation bound on both
+-quadrants. Use \(\nu=176\), and fix a sign. In the expression in Section 7,
++quadrants. Use \(\nu=178\), and fix a sign. In the expression in Section 7,
+ the multipliers of \(B_s\) and \(N_s\) are polynomials in \(m,s\) of total
+ degree at most \(\nu\) on these quadrants. Indeed, the three bounds are
+-\(82+90+4\), \(82+89+5\), and \(82+89+1+4\). All underlying values of s
++\(83+91+4\), \(83+90+5\), and \(83+90+1+4\). All underlying values of s
+ exceed eight. A term shifting the original binomial index from \(i=j-t\)
+ to j has a factor \((j)_t\) times a polynomial in \(j,s\) of degree at
+ most \(\nu-t\), by the multiplication recurrence. In particular \(0\le t\le\nu\).
+@@ -87,7 +87,7 @@
+               (4(B-2)-3)(B)_4\right].
+ \]
+ This follows by taking the three binomial ratios in the definition of
+-\(N_s\). All relevant i exceed four since \(j\ge600\) and \(t\le176\).
++\(N_s\). All relevant i exceed four since \(j\ge600\) and \(t\le178\).
+ 
+ The positive scale is
+ \(2^{2\nu}(b+\nu)!a!(j-1)_{\nu+3}/(2^a j!)\).
+@@ -100,6 +100,6 @@
+ every permitted t. The common factor has degree \(2\nu+t+3\).
+ The first row adds at most three degrees and the second adds at most
+ six minus three. Including the shift polynomial gives at most
+-\(2\nu+t+3+3+\nu-t=3\nu+6=534\). With \(j=a+b\) and \(s=a+2b\)
++\(2\nu+t+3+3+\nu-t=3\nu+6=540\). With \(j=a+b\) and \(s=a+2b\)
+ these are polynomial expressions in a and b. Thus the triangular grids
+ determine every coefficient of the translated bivariate Newton expansions.
+--- initial/README.md
++++ v2134c/README.md
+@@ -1,61 +1,107 @@
+-# Generative Structural Theory v2.134 · Initial study
++# Generative Structural Theory v2.134
+ 
+-**Growing Coverage Lotteries One Ticket at a Time: 768 Append-Only Blocks,
+-Nine Rewrites and a Unique Set of Six Orders**
++Growing Coverage Lotteries One Ticket at a Time: 768 Append-Only Blocks,
++Nine Rewrites, a Unique Set of Six Orders, and Shortest-Chain Counts for
++Every 203-Arm Pool
+ 
+ Koji Okino · SD Lab LLC · 2026-12-09 · DOI 10.5281/zenodo.24981736
+ 
+-Every ticket count must attain all four sharp factors of v2.133. New tickets
+-are free. Changing one old ticket costs one each time. The Japanese proof
+-note PROOF_ja.md states the model, conditional results and pending work.
+-No manuscript PDF or submission metadata is part of this study.
++Final distribution v2134c. Author-side exact calculations; independent review
++remains pending. The English manuscript is PROOF_en.md and its PDF is
++GST_v2.134_EN.pdf. PROOF_ja.md is the Japanese proof. No Japanese PDF is
++included. The publication metadata are in ZENODO.txt and REFERENCES.txt.
+ 
+-## Reading the schedules
++## Main results and files
+ 
+-The digits 1 through 7 denote ABCD, ACBD, ACDB, ADCB, CABD, CADB and CBAD,
+-where A=00, B=01, C=10, D=11. Every letter denotes a maximal family. A law
+-is a multiplicity vector on permutations. Distinguish a sequence of laws
+-from a sequence of physically numbered tickets.
++The labels A, B, C, D stand for the four maximal families 00, 01, 10, 11.
++Digits 1 through 7 denote ABCD, ACBD, ACDB, ADCB, CABD, CADB, CBAD.
++Every growth step must attain all four sharp factors of v2.133.
+ 
+-- data/blocks134.txt lists all 768 length-33 words with no rewrites and
+-  optimal guarantees at every prefix. Concatenate them freely when support
+-  is unrestricted. The two five-order alphabets allow 192 and 64 words.
+-- data/growth134.json contains the segments, histogram, domination map,
+-  finite frontiers, path counts and witness allocations. A frontier entry
+-  [e,d] gives rewrites and the number of times the support exceeds its minimum.
+-- data/schedules134.csv gives a step-by-step realization. The schedule label
+-  e,d is one of seven Pareto points. After 33, append the future_word from
+-  growth134.json repeatedly. The same continuation works for free_minimum,
+-  which minimizes cumulative rewrites at every stopping time under the
+-  minimum-support constraint. The schedule fixed_minimum uses the five
+-  universal orders of v2.133. Follow it by repeated fixed_success blocks.
+-  For the same five orders with unrestricted support, repeat fixed_success
+-  from the start. New-ticket and rewrite assignments are one realization.
+-- The first 33-ticket path counts in the JSON count allocation sequences
+-  with minimum support at every step. The three keys identify the support
+-  at 33. Cost is minimized separately for each terminal law.
+-- data/second134.json summarizes the 24-column search, which is separate
+-  from the generator. The two calculations share the problem and compare
+-  against the same output. The finite computations support the arguments
+-  extending the results to arbitrary ticket counts.
++- data/blocks134.txt lists the 768 complete append-only length-33 words.
++  These concatenate freely. Shorter feasible prefixes may be dead ends.
++- data/growth134.json records the domination map, all 33 frontiers, all
++  19 sixth-order candidates, terminal path counts and witness allocations.
++- data/schedules134.csv gives 10 realizations, each with 33 steps. A row's
++  new-ticket and rewrite assignments are one physical realization of its
++  allocation transition, not additional factors in path counts.
++- The schedule free_minimum minimizes cumulative rewrites at every stopping
++  count. Its rewrite steps are 7,10,12,16,18,19,24,25,26. The Pareto schedule
++  9,0 is a different, total-cost-optimal path and is not prefix-optimal.
++- For all seven Pareto schedules and free_minimum, append future_word from
++  growth134.json repeatedly after step 33. No further rewrites or support
++  excess occur. fixed_minimum instead continues with fixed_success blocks.
++  For factor optimality alone within the original five-order catalogue,
++  repeat fixed_success from the start, paying one rewrite at each 33t+8.
++- data/catalogues134.json records all 627 minimum costs for 19 additions
++  at horizons 1 through 33, compared by two calculations. The CSV displays
++  every horizon from 26 through 33: ACDB costs nine and every other addition
++  costs eleven at every one of these horizons.
++- data/second134.json reports the separate raw 24-column calculation.
++  data/extensions134.json adds the unrestricted append tree, (E,B)
++  frontiers, terminal costs through 66 and continuation path counts.
++- RANK84.md specifies the signed errors and all-larger-count certificate;
++  data/rank84.json, spans84.json and ray84.json give the computed summaries.
++- TIMING203.md specifies all timing formulas. data/timing203_profiles.tsv
++  compresses all 801 profiles; data/arcs.tsv lists every optional-arc weight
++  for start zero. data/families.tsv gives family subtotals.
++- data/expanded203.json and decoded203.json hash the same logical labelled
++  stream, including zeros, with 23 part hashes. The huge expanded text is
++  streamed into hashes and is not stored or included in this package.
+ 
+ ## Reproduction
+ 
+-Use Python 3.10 or later and Node.js 18 or later with assertions enabled.
+-Run from a clean extraction and keep new outputs outside the tree.
++Use Python 3.10 or later and Node.js 18 or later. Keep assertions enabled.
++From a clean extraction run:
+ 
+     python -B -X utf8 verify134.py
+     python -B -X utf8 verify134.py --quick
++    python -B -X utf8 verify134.py --manifest-only
+ 
+-Full mode reruns the boundary comparisons and timing summary. Quick mode
+-omits those two preliminary calculations. Both verify the manifest and
+-lineage, regenerate the finite ticket results and check the CSV. The
+-calculation ceiling is 27,500,000,000 bytes. Use the sequential driver.
++The full sequential driver regenerates all checks, including the two streams
++and rank certificate. Quick mode omits the large rank and stream reruns,
++but still compares every compressed profile entry with the timing formulas.
++No verification command changes packaged data. Capture logs outside the
++extracted tree. Generation switches --write are for a separate working copy.
+ 
+-SOURCE134.json identifies the v2133b source archive and the eight unchanged
+-members. The historical ticket module is used only for its imported
+-functions. SHA256SUMS.txt covers all other files.
++The computation budget is 27,500,000,000 bytes. The sequential driver caps
++its Windows job tree, and sets Linux address-space limits. Stream parts are
++also checked against this limit. Peak child resident memory and durations
++are recorded in checks/generation134.log. No expanded stream file is needed.
+ 
+-The rank-84 value is a boundary candidate. The 203-arm calculation is a
+-timing summary. The persistent-rank proof and full labelled stream comparison
+-remain open. These are author-side calculations pending review.
++To evaluate a fixed pool, supply a TSV with tail and head columns:
++
++    python -B -X utf8 weights203.py --pool pool.tsv --start 0
++
++Both arc endpoints rotate modulo 203 for a nonzero start. Duplicate arcs
++count once, invalid optional arcs are rejected. Use starts from 0 through 202.
++
++## Provenance and checks
++
++SOURCE134.json identifies the initial source archive's v2133b lineage.
++INHERITED134.json adds the received initial archive and all current unchanged
++files and specializations. SOURCE_DIFF134.patch records changes to the listed
++inherited scripts, documents and data. Its exact included targets and the
++intentional exclusion of PROOF_ja.md are recorded in INHERITED134.json under
++patch_scope. Japanese prose remains only in PROOF_ja.md; that file's changes
++are tracked by old and new SHA-256 values instead of duplicated patch text.
++REVISION134b.json preserves the historical v2134a-to-v2134b record.
++REVISION134c.json records the current v2134b-to-v2134c changes and unchanged
++files. The English manuscript, English PDF and mathematical data are unchanged
++from v2134b. The complete original English proof of v2.133 is included for the
++seven-count reduction and support formula. These inherited ingredients and
++the timing identities are not new independent proofs in this package.
++
++SHA256SUMS.txt lists every packaged file except itself. The manifest does
++include the lineage records and all unchanged inherited members.
++REVIEW134.md identifies the distinctions raised during initial review and
++the requested checks for this final distribution. CHECKS.txt records
++completed author-side checks and remaining external-review limitations.
++
++The v2134b review reported 78 PASS, one FAIL and five OPEN items out of 84.
++The reported failure concerned literal names in a metadata-check expression.
++The same check now constructs its terms from integer character codes.
++checks/document134c.log records the exact document checker hash and individual
++metadata/numerical assertions. Earlier logs remain as historical records.
++These are author-side results; the external review checker was not rerun here.
++The five OPEN items remain explicitly listed in REVIEW134.md. Final distribution
++is a release designation, not a claim of independent mathematical verification.
+--- v2133b/TIMING201.md
++++ v2134c/TIMING203.md
+@@ -1,23 +1,23 @@
+-# Exact timing formulas for 201 arms
++# Exact timing formulas for 203 arms
+ 
+-Let C=200!/2^100, h=101, and L_t=202−2t. Write f(n,r)=(n)_r for 0≤r≤n and zero otherwise. Empty sums vanish. A single optional arc is introduced at i and removed at j, with 1≤i<j≤101. Its contribution at these times is x_ij/2^100. Sum over times to obtain its weight. The code computes these integers without rounding.
++Let C=202!/2^101, h=102, and L_t=204−2t. Write f(n,r)=(n)_r for 0≤r≤n and zero otherwise. Empty sums vanish. A single optional arc is introduced at i and removed at j, with 1≤i<j≤102. Its contribution at these times is x_ij/2^101. Sum over times to obtain its weight. The code computes these integers without rounding.
+ 
+-Arcs incident with the starting leaf zero have span d=(v−u) mod 201. All others have d=|v−u|. A forward arc has u<v. A backward arc has one boundary contact for each true condition u=200, v=1.
++Arcs incident with the starting leaf zero have span d=(v−u) mod 203. All others have d=|v−u|. A forward arc has u<v. A backward arc has one boundary contact for each true condition u=202, v=1.
+ 
+ **Start-incident.** Only i=1 and k=2(j−2)≤d−2 contribute:
+ 
+ \[
+-x_{1j}=2(198-k)!f(d-2,k).
++x_{1j}=2(200-k)!f(d-2,k).
+ \]
+ 
+ **Forward.** In the first sum, 0≤t≤j−3 and 2t≤d−2:
+ 
+ \[
+-x_{1j}=4\sum_t f(d-2,2t)(197-2t)!,\qquad
+-x_{ij}=(16(101-i)-4)197!\quad(i>1).
++x_{1j}=4\sum_t f(d-2,2t)(199-2t)!,\qquad
++x_{ij}=(16(102-i)-4)199!\quad(i>1).
+ \]
+ 
+-**Both boundary contacts.** Only i=1 contributes, with x_1j=4·199!.
++**Both boundary contacts.** Only i=1 contributes, with x_1j=4·201!.
+ 
+ **One boundary contact.** Put
+ 
+@@ -29,11 +29,11 @@
+ Then
+ 
+ \[
+-x_{1j}=2d(198-d)![(199-d)U_j+2\sum_{t=2}^{j-1}V_t],
+-\qquad x_{ij}=4d(198-d)!U_j\quad(i>1).
++x_{1j}=2d(200-d)![(201-d)U_j+2\sum_{t=2}^{j-1}V_t],
++\qquad x_{ij}=4d(200-d)!U_j\quad(i>1).
+ \]
+ 
+-**Interior backward.** The first row vanishes. For i>1 put z=L_i−1, P=f(197,d),
++**Interior backward.** The first row vanishes. For i>1 put z=L_i−1, P=f(199,d),
+ 
+ \[
+ B_i=4(P-f(z,d))+8z(P-f(z-1,d)),\qquad
+@@ -43,13 +43,13 @@
+ The timing value is
+ 
+ \[
+-x_{ij}=(197-d)!\left[B_i+8d(198-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
++x_{ij}=(199-d)!\left[B_i+8d(200-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
+ \]
+ 
+-The optional-arc set has 201·199=39999 members. For a pool S and starting leaf b, use both residues modulo 201:
++The optional-arc set has 203·201=40803 members. For a pool S and starting leaf b, use both residues modulo 203:
+ 
+ \[
+-N_b(S)=3C+\sum_{(u,v)\in S}w((u-b)\bmod201,(v-b)\bmod201).
++N_b(S)=3C+\sum_{(u,v)\in S}w((u-b)\bmod203,(v-b)\bmod203).
+ \]
+ 
+-`weights201.py --pool pool.tsv --start b` evaluates a pool; the TSV needs `tail` and `head` columns. Duplicate input arcs are counted once. Invalid arcs are rejected. The table at `data/arcs.tsv` uses starting leaf zero.
++`weights203.py --pool pool.tsv --start b` evaluates a pool; the TSV needs `tail` and `head` columns. Duplicate input arcs are counted once. Invalid arcs are rejected. The table at `data/arcs.tsv` uses starting leaf zero.
+--- initial/data/growth134.json
++++ v2134c/data/growth134.json
+@@ -1,5 +1,5 @@
+ {
+-  "version": "v2.134 initial study",
++  "version": "v2.134 v2134a",
+   "doi": "10.5281/zenodo.24981736",
+   "date": "2026-12-09",
+   "core": [
+--- v2133b/decode201.py
++++ v2134c/decode203.py
+@@ -16,46 +16,46 @@
+ def main():
+     if not __debug__:raise RuntimeError('Enable assertions')
+     limit_pc();lookup={};d=ROOT/'data'
+-    inp=d/'timing201_profiles.tsv';obj=json.loads((d/'pool201.json').read_bytes())
++    inp=d/'timing203_profiles.tsv';obj=json.loads((d/'pool203.json').read_bytes())
+     assert sha256(inp.read_bytes()).hexdigest()==obj['compressed_sha256']
+     for r in csv.DictReader(inp.read_text(encoding='ascii').splitlines(),delimiter='\t'):
+         scale=int(r['gcd']);key=r['family'],int(r['span'])
+-        bins=vector(r['first_row'],100,scale);diag=vector(r['diagonal'],99,scale)
+-        slope=vector(r['slope_by_i'],98,scale);delta=vector(r['changes_at_i2'],98,scale)
+-        for i in range(2,101):
++        bins=vector(r['first_row'],101,scale);diag=vector(r['diagonal'],100,scale)
++        slope=vector(r['slope_by_i'],99,scale);delta=vector(r['changes_at_i2'],99,scale)
++        for i in range(2,102):
+             b=diag[i-2]
+-            for j in range(i+1,102):
++            for j in range(i+1,103):
+                 bins.append(b)
+-                if j<101:b+=delta[j-3]+(i-2)*slope[j-3]
+-        assert len(bins)==5050 and min(bins)>=0 and key not in lookup
++                if j<102:b+=delta[j-3]+(i-2)*slope[j-3]
++        assert len(bins)==5151 and min(bins)>=0 and key not in lookup
+         lookup[key]=bins
+-    assert len(lookup)==793
++    assert len(lookup)==801
+     print('Decoded',sum(map(len,lookup.values())),'integers',flush=True)
+-    pairs=[(i,j) for i in range(1,101) for j in range(i+1,102)]
++    pairs=[(i,j) for i in range(1,102) for j in range(i+1,103)]
+     suffix={k:[f'{i}\t{j}\t{x}\n'.encode('ascii') for (i,j),x in zip(pairs,bins)] for k,bins in lookup.items()}
+     totals={k:(sum(b),sum(x>0 for x in b)) for k,b in lookup.items()}
+     header=b'tail\thead\tintroduced\tremoved\tcount\n';h=sha256(header);size=len(header)
+-    C=factorial(200)//2**100;full=3*C;positive=0;lines=0;members=set()
++    C=factorial(202)//2**101;full=3*C;positive=0;lines=0;members=set()
+     parts=[];part=sha256(header);size0=0;start0=0
+-    for u in range(201):
+-        for v in range(201):
+-            if u==v or v==(u+1)%201:continue
+-            if u==0 or v==0:key=('incident',(v-u)%201)
++    for u in range(203):
++        for v in range(203):
++            if u==v or v==(u+1)%203:continue
++            if u==0 or v==0:key=('incident',(v-u)%203)
+             elif u<v:key=('forward',v-u)
+-            else:key=(('interior','single','double')[(u==200)+(v==1)],u-v)
++            else:key=(('interior','single','double')[(u==202)+(v==1)],u-v)
+             members.add(key)
+             prefix=f'{u}\t{v}\t'.encode('ascii');chunk=prefix+prefix.join(suffix[key])
+-            part.update(chunk);h.update(chunk);size+=len(chunk);lines+=5050
++            part.update(chunk);h.update(chunk);size+=len(chunk);lines+=5151
+             weight,nz=totals[key];full+=weight;positive+=nz
+-        if u%9==8 or u==200:
++        if u%9==8 or u==202:
+             assert size-size0<27500000000
+             parts.append([start0,u,size-size0,part.hexdigest()])
+             part=sha256();size0=size;start0=u+1
+     assert len(parts)==23
+     assert members==lookup.keys() and full==int(obj['summary']['full'])
+-    assert positive==int(obj["summary"]["nonzero"]) and lines-positive==int(obj["zero"]) and lines==201994950
++    assert positive==int(obj["summary"]["nonzero"]) and lines-positive==int(obj["zero"]) and lines==210176253
+     result=dict(lines_excluding_header=lines,size_bytes=size,sha256=h.hexdigest(),parts=parts)
+-    if sys.argv[1:]==['--write']:(d/'decoded201.json').write_bytes((json.dumps(result,indent=2)+'\n').encode('ascii'))
+-    else:assert result==json.loads((d/'decoded201.json').read_bytes())==json.loads((d/'expanded201.json').read_bytes())
++    if sys.argv[1:]==['--write']:(d/'decoded203.json').write_bytes((json.dumps(result,indent=2)+'\n').encode('ascii'))
++    else:assert result==json.loads((d/'decoded203.json').read_bytes())==json.loads((d/'expanded203.json').read_bytes())
+     print(result,flush=True)
+ if __name__=='__main__':main()
+--- v2133b/expanded201.mjs
++++ v2134c/expanded203.mjs
+@@ -4,12 +4,12 @@
+ import assert from 'node:assert/strict';
+ import { count } from './continuation/timing.mjs';
+ 
+-const profiles = count(201, true);
++const profiles = count(203, true);
+ const suffixes = new Map();
+ for (const [key, profile] of profiles) {
+   const suffix = [];
+-  for (let i = 1; i < 101; i++) {
+-    for (let j = i + 1; j <= 101; j++) {
++  for (let i = 1; i < 102; i++) {
++    for (let j = i + 1; j <= 102; j++) {
+       suffix.push(i+'\t'+j+'\t'+profile.bins[suffix.length]+'\n');
+     }
+   }
+@@ -28,18 +28,18 @@
+   size += ascii.length;
+ }
+ consume('tail\thead\tintroduced\tremoved\tcount\n');
+-for (let u = 0; u < 201; u++) {
+-  for (let v = 0; v < 201; v++) {
+-    if (v === u || v === (u + 1) % 201) continue;
++for (let u = 0; u < 203; u++) {
++  for (let v = 0; v < 203; v++) {
++    if (v === u || v === (u + 1) % 203) continue;
+     const family = !u || !v ? 'incident' : u < v ? 'forward' :
+-      (u === 200 && v === 1) ? 'double' : u === 200 || v === 1 ? 'single' : 'interior';
+-    const span = family === 'incident' ? (u === 0 ? v : 201-u) : Math.abs(v-u);
++      (u === 202 && v === 1) ? 'double' : u === 202 || v === 1 ? 'single' : 'interior';
++    const span = family === 'incident' ? (u === 0 ? v : 203-u) : Math.abs(v-u);
+     const records = suffixes.get(family+'_'+span);
+     const prefix = u+'\t'+v+'\t';
+     consume(prefix+records.join(prefix));
+     lines += records.length;
+   }
+-  if ((u+1)%9===0 || u===200){
++  if ((u+1)%9===0 || u===202){
+     assert.ok(bytes<27500000000);
+     parts.push([start0,u,bytes,part.digest('hex')]);
+     part=createHash('sha256');bytes=0;start0=u+1;
+@@ -47,8 +47,8 @@
+ }
+ assert.equal(parts.length,23);
+ const result = {lines_excluding_header: lines, size_bytes: size, sha256: hash.digest('hex'),parts};
+-assert.equal(lines, 201994950);
+-const file = new URL('./data/expanded201.json', import.meta.url);
++assert.equal(lines, 210176253);
++const file = new URL('./data/expanded203.json', import.meta.url);
+ if (process.argv.includes('--write')) writeFileSync(file, JSON.stringify(result,null,2)+'\n');
+ else assert.deepEqual(JSON.parse(readFileSync(file, 'utf8')),result);
+ console.log(result);
+--- v2133b/generate133.py
++++ v2134c/generate134.py
+@@ -1,4 +1,4 @@
+-"""Regenerate rank-83 and 201-arm numerical data sequentially in a working copy."""
++"""Regenerate rank-84 and 203-arm numerical data sequentially in a working copy."""
+ from pathlib import Path
+ import subprocess,sys,time,json,argparse
+ from budget import cap
+@@ -7,10 +7,10 @@
+ if __name__=='__main__':
+     if not __debug__:raise RuntimeError('Enable assertions')
+     cap();start=time.monotonic()
+-    stages=[('rank83',['rank83.py','--write']),('pool201',['pool201.mjs','--write']),
+-            ('weights201',['weights201.py','--write']),('edge83',['ray83.mjs','--edge-only']),
+-            ('ray83',['ray83.mjs']),('expanded201',['expanded201.mjs','--write']),
+-            ('decode201',['decode201.py','--write'])]
++    stages=[('rank84',['rank84.py','--write']),('pool203',['pool203.mjs','--write']),
++            ('weights203',['weights203.py','--write']),('edge84',['ray84.mjs','--edge-only']),
++            ('ray84',['ray84.mjs']),('expanded203',['expanded203.mjs','--write']),
++            ('decode203',['decode203.py','--write']),('rotation134',['rotation134.py'])]
+     parser=argparse.ArgumentParser();parser.add_argument('--from-stage',choices=[n for n,_ in stages]);options=parser.parse_args()
+     if options.from_stage:stages=stages[[n for n,_ in stages].index(options.from_stage):]
+     for name,args in stages:
+@@ -21,9 +21,9 @@
+         if result.returncode:
+             print(result.stdout.decode(errors='replace'),flush=True)
+             raise SystemExit(result.returncode)
+-        if name=='ray83':
++        if name=='ray84':
+             obj=json.loads(result.stdout)
+-            (ROOT/'data'/'ray83.json').write_text(json.dumps(obj,indent=2)+'\n')
++            (ROOT/'data'/'ray84.json').write_text(json.dumps(obj,indent=2)+'\n')
+         print('PASS',name,round(time.monotonic()-t,3),flush=True)
+     if sys.platform.startswith('linux'):
+         import resource
+--- initial/growth134.py
++++ v2134c/growth134.py
+@@ -124,7 +124,7 @@
+     print('PASS 24-order minimum support paths at 33:',C)
+     print('PASS all 19 additions to U, unique nine-rewrite addition ACDB')
+     print('PASS prefix-optimal schedules',J,J5,[8])
+-    report=dict(version='v2.134 initial study',doi='10.5281/zenodo.24981736',date='2026-12-09',
++    report=dict(version='v2.134 v2134a',doi='10.5281/zenodo.24981736',date='2026-12-09',
+        core=CORE,domination=dom,segments=seg,block_histogram=[[*k,v] for k,v in sorted(H.items())],
+        six_order_set=sorted(CORE[i] for i in SIX),future_word=Wv[0],frontiers_N1_to_33=free,
+        witness_paths={f'{e},{d}':p for (e,d),p in B[V].items()},prefix_paths=choices,
+--- v2133b/paper/build_pdf.py
++++ v2134c/paper/build_pdf.py
+@@ -6,11 +6,11 @@
+ ap.add_argument('--work-dir',type=Path)
+ ap.add_argument('--tex-only',action='store_true')
+ a=ap.parse_args()
+-work=(a.work_dir or Path(tempfile.mkdtemp(prefix='gst133_'))).resolve()
++work=(a.work_dir or Path(tempfile.mkdtemp(prefix='gst134_'))).resolve()
+ work.mkdir(parents=True,exist_ok=True)
+ src=(ROOT/'PROOF_en.md').read_text(encoding='utf-8')
+ preamble=r'''\documentclass[10pt,a4paper]{article}
+-\usepackage{fontspec,amsmath,unicode-math,booktabs,tabularx,geometry,fancyhdr,xcolor,hyperref}
++\usepackage{fontspec,amsmath,unicode-math,booktabs,tabularx,geometry,fancyhdr,xcolor,hyperref,needspace}
+ \geometry{top=22mm,bottom=22mm,left=22mm,right=22mm,headheight=21pt,headsep=13pt,footskip=26pt}
+ \setmainfont{Latin Modern Roman}
+ \setsansfont{Latin Modern Sans}
+@@ -20,18 +20,18 @@
+ \definecolor{sea}{HTML}{006960}
+ \definecolor{hint}{HTML}{496274}
+ \definecolor{rulegrey}{HTML}{9BB1B6}
+-\hypersetup{pdfauthor={Koji Okino},pdftitle={PAPERTITLE},pdfsubject={DOI 10.5281/zenodo.24938456},colorlinks=true,urlcolor=sea,linkcolor=ink}
++\hypersetup{pdfauthor={Koji Okino},pdftitle={PAPERTITLE},pdfsubject={DOI 10.5281/zenodo.24981736},colorlinks=true,urlcolor=sea,linkcolor=ink}
+ \pagestyle{fancy}\fancyhf{}
+-\fancyhead[L]{\sffamily\small\bfseries\color{sea}GST\quad / \quad v2.133}
++\fancyhead[L]{\sffamily\small\bfseries\color{sea}GST\quad / \quad v2.134}
+ \fancyhead[R]{\sffamily\small\color{hint}Koji Okino\quad · \quad SD Lab LLC}
+-\fancyfoot[L]{\sffamily\footnotesize\color{hint}10.5281/zenodo.24938456}
++\fancyfoot[L]{\sffamily\footnotesize\color{hint}10.5281/zenodo.24981736}
+ \fancyfoot[R]{\sffamily\small\bfseries\color{sea}\thepage}
+ \renewcommand{\headrule}{\hbox to\headwidth{\color{rulegrey}\leaders\hrule height .45pt\hfill}}
+ \setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt minus .8pt}
+ \setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+ \setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+ \setlength{\emergencystretch}{16pt}
+-\newcommand{\major}[1]{\phantomsection\pdfbookmark[1]{#1}{sect\thepage}{\sffamily\bfseries\color{ink}\fontsize{17}{20}\selectfont #1\par}\vspace{3pt}}
++\newcounter{sectionbookmark}\newcommand{\major}[1]{\stepcounter{sectionbookmark}\phantomsection\pdfbookmark[1]{#1}{sect\thesectionbookmark}{\sffamily\bfseries\color{ink}\fontsize{17}{20}\selectfont #1\par}\vspace{3pt}}
+ \newcommand{\minor}[1]{\par\vspace{5pt}{\sffamily\bfseries\color{sea}\fontsize{12.3}{14.5}\selectfont #1\par}\nopagebreak}
+ \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+ \begin{document}
+@@ -45,24 +45,24 @@
+         x=re.sub(r'\x60([^\x60]+)\x60',lambda m:r'\texttt{'+m[1].replace('--','-{}-')+'}',x)
+         chunks[j]=x
+     return ''.join(chunks)
+-specs=['l l Y','l l l l Y l','l '+r'>{\centering\arraybackslash}X '*11,'l Y r r r','l l l l l Y','Y c c c c c','l Y','Y r r r','Y r r r r']
++specs=['l l Y Y Y','l Y','l Y','Y r r','l Y','Y r r Y Y','Y r r r r']
+ title=src.splitlines()[2][3:]
+-out=[preamble.replace('PAPERTITLE','Generative Structural Theory v2.133 — '+title)]
++out=[preamble.replace('PAPERTITLE','Generative Structural Theory v2.134 — '+title)]
+ i=0;t=0;lines=src.splitlines()
+ math=False
+ while i<len(lines):
+     s=lines[i].strip();i+=1
+     if s.startswith('# '):
+-        out.append(r'\pdfbookmark[0]{Generative Structural Theory v2.133}{title}{\sffamily\bfseries\large\color{sea} '+s[2:]+r'\par}\vspace{5pt}')
++        out.append(r'\pdfbookmark[0]{Generative Structural Theory v2.134}{title}{\sffamily\bfseries\large\color{sea} '+s[2:]+r'\par}\vspace{5pt}')
+     elif s=='## '+title:
+         out.append(r'{\sffamily\bfseries\fontsize{20}{23}\selectfont\raggedright '+title+r'\par}\vspace{4pt}')
+         out.append(r'{\sffamily\fontsize{10.6}{13.5}\selectfont '+r'\\'.join(lines[j].strip() for j in [i+1,i+2,i+3])+r'\par}\vspace{4pt}{\color{sea}\hrule height 1pt}\vspace{3pt}')
+         i+=4
+     elif s.startswith('## '):
+-        out.append(r'\par\vspace{6pt}' if s.startswith('## 1.') else r'\clearpage')
++        out.append(r'\clearpage' if s.startswith(('## 8.', '## 9.')) else r'\par\vspace{9pt}\Needspace{6\baselineskip}')
+         out.append(r'\major{'+s[3:]+'}')
+         if s.startswith(('## 9.',)):out.append(r'\fontsize{10.1}{12.3}\selectfont\setlength{\parskip}{4pt}')
+-        elif s.startswith(('## 2.', '## 3.', '## 5.', '## 6.')):out.append(r'\fontsize{11.1}{14.2}\selectfont\setlength{\parskip}{5.1pt}')
++        elif s.startswith(('## 2.', '## 5.', '## 6.', '## 7.')):out.append(r'\fontsize{10.3}{12.8}\selectfont\setlength{\parskip}{4.5pt}')
+         else:out.append(r'\fontsize{10.8}{13.7}\selectfont\setlength{\parskip}{5pt}')
+     elif s.startswith('### '):out.append(r'\minor{'+s[4:]+'}')
+     elif s.startswith('|'):
+@@ -85,8 +85,8 @@
+     elif s:out.append(fmt(s))
+     else:out.append('')
+ out.append(r'\end{document}')
+-(work/'gst133.tex').write_text('\n'.join(out),encoding='utf-8')
++(work/'gst134.tex').write_text('\n'.join(out),encoding='utf-8')
+ if not a.tex_only:
+     for _ in range(2):
+-        subprocess.run(['xelatex','-halt-on-error','-interaction=nonstopmode','gst133.tex'],cwd=work,check=True)
+-    shutil.copyfile(work/'gst133.pdf',ROOT/'GST_v2.133_EN.pdf')
++        subprocess.run(['xelatex','-halt-on-error','-interaction=nonstopmode','gst134.tex'],cwd=work,check=True)
++    shutil.copyfile(work/'gst134.pdf',ROOT/'GST_v2.134_EN.pdf')
+--- v2133b/pool201.mjs
++++ v2134c/pool203.mjs
+@@ -2,24 +2,24 @@
+ import assert from 'node:assert/strict';
+ import {createHash} from 'node:crypto';
+ import {count,encodeTiming,timingChecks} from './continuation/timing.mjs';
+-const {weights,...summary}=count(201);
+-const checks=timingChecks(201);
+-const profiles=encodeTiming(201);
+-assert.equal(summary.nArcs,39999);
+-assert.equal(summary.profiles,793);
+-assert.equal(summary.nBins,39999*5050);
+-assert.equal(checks.checkedArms,201);
+-assert.equal(checks.distinctInteriorWeights201,197);
+-assert.equal(checks.interiorArcs201,19503);
+-const output={summary,checks,integerEntries:793*5050,zero:summary.nBins-summary.nonzero,
++const {weights,...summary}=count(203);
++const checks=timingChecks(203);
++const profiles=encodeTiming(203);
++assert.equal(summary.nArcs,40803);
++assert.equal(summary.profiles,801);
++assert.equal(summary.nBins,40803*5151);
++assert.equal(checks.checkedArms,203);
++assert.equal(checks.distinctInteriorWeights203,199);
++assert.equal(checks.interiorArcs203,19900);
++const output={summary,checks,integerEntries:801*5151,zero:summary.nBins-summary.nonzero,
+   compressed_sha256:createHash('sha256').update(profiles).digest('hex'),
+-  affine_reconstruction_checked:true,decoder_report:'decoded201.json',direct_stream_report:'expanded201.json'};
++  affine_reconstruction_checked:true,decoder_report:'decoded203.json',direct_stream_report:'expanded203.json'};
+ function put(name,x){
+  const u=new URL('./data/'+name,import.meta.url);
+  if(process.argv.includes('--write'))fs.writeFileSync(u,x);
+  else assert.ok(fs.readFileSync(u).equals(Buffer.from(x)),name);
+ }
+-put('pool201.json',JSON.stringify(output,(_,x)=>typeof x==='bigint'?x.toString():x,2)+'\n');
+-put('timing201_profiles.tsv',profiles);
++put('pool203.json',JSON.stringify(output,(_,x)=>typeof x==='bigint'?x.toString():x,2)+'\n');
++put('timing203_profiles.tsv',profiles);
+ console.log('Arcs, profiles, bins, positive, zero, profile entries:',summary.nArcs,summary.profiles,summary.nBins,summary.nonzero,output.zero,output.integerEntries);
+ console.log(checks);
+--- v2133b/rank83.py
++++ v2134c/rank84.py
+@@ -15,19 +15,19 @@
+     limit_pc()
+     assert sys.argv[1:] in ([],['--write'])
+     rows=[];check=[]
+-    for m in range(1498,1505):
++    for m in range(1516,1523):
+         d=list(direct(m));e=list(errors(m))
+         assert len(d)==2*m-3 and d==e
+-        z=window(m,83)
+-        assert z[3:6]==((84,83,82) if m<1501 else (83,84,83))
+-        assert (z[6]<0 if m<1501 else z[6]>0) and z[7]>0
++        z=window(m,84)
++        assert z[3:6]==((85,84,83) if m<1519 else (84,85,84))
++        assert (z[6]<0 if m<1519 else z[6]>0) and z[7]>0
+         rows.append(dict(zip(HEADER,z)))
+         check.append(dict(arms=2*m+1,spans=len(d),first_span=1,last_span=len(d),direct_sha256=digest(d),moments_sha256=digest(e)))
+         print(z[:6],len(d),flush=True)
+     total=sum(r['spans'] for r in check)
+-    assert total==20993
++    assert total==21245
+     print('spans',total)
+-    for name,obj in [('rank83',rows),('spans83',dict(total=total,mismatches=0,rows=check))]:
++    for name,obj in [('rank84',rows),('spans84',dict(total=total,mismatches=0,rows=check))]:
+         data=(json.dumps(obj,indent=2)+'\n').encode('ascii')
+         path=ROOT/'data'/(name+'.json')
+         if sys.argv[1:]==['--write']:path.write_bytes(data)
+--- v2133b/ray83.mjs
++++ v2134c/ray84.mjs
+@@ -1,6 +1,6 @@
+ // Quadrant certificate adapted from GST v2.90 and v2.88, CC BY 4.0, Koji Okino.
+ import assert from 'node:assert/strict';
+-const q=82, base=1501, degreeBound=2*q+12;
++const q=83, base=1519, degreeBound=2*q+12;
+ function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b){[a,b]=[b,a%b]}return a}
+ function rat(n,d=1n){if(d===0n)throw Error("zero denominator");let g=gcd(n,d)*(d<0n?-1n:1n);return [n/g,d/g]}
+ function add(a,b,sign=1n){let g=gcd(a[1],b[1]);return rat(a[0]*(b[1]/g)+sign*b[0]*(a[1]/g),a[1]*(b[1]/g))}
+--- v2133b/rotation133.py
++++ v2134c/rotation134.py
+@@ -1,10 +1,10 @@
+-"""Regression checks for the 201-arm rotation in Theorem 5 and TIMING201.md."""
++"""Regression checks for the 203-arm rotation in Theorem 5 and TIMING203.md."""
+ from pathlib import Path
+ from tempfile import TemporaryDirectory
+ import csv
+ import math
+ from budget import cap
+-from weights201 import query
++from weights203 import query
+ 
+ ROOT = Path(__file__).resolve().parent
+ 
+@@ -13,7 +13,7 @@
+     if not __debug__:
+         raise RuntimeError("Enable assertions")
+     cap()
+-    n = 201
++    n = 203
+     with (ROOT / 'data/arcs.tsv').open(encoding='ascii', newline='') as table:
+         arcs = {(int(row['tail']), int(row['head'])): int(row['weight'])
+                 for row in csv.DictReader(table, delimiter='\t')}
+@@ -32,18 +32,18 @@
+     print('PASS cyclic relabelling for', n, 'starts and', len(arcs), 'arcs:', count, 'pairs')
+     # A fixed singleton crosses the seam for some b. Include a duplicate
+     # in the file to exercise the set convention in the actual pool reader.
+-    base = 3 * (math.factorial(n - 1) // (1 << 100))
++    base = 3 * (math.factorial(n - 1) // (1 << 101))
+     with TemporaryDirectory() as tmp:
+         path = Path(tmp) / 'pool.tsv'
+         path.write_text('tail\thead\n0\t2\n0\t2\n', encoding='ascii')
+-        for b in (0, 1, 2, 3, 100, 198, 199, 200):
++        for b in (0, 1, 2, 3, 101, 200, 201, 202):
+             order = rim[b:] + rim[:b]
+             assert query(path, b) == base + arcs[order.index(0), order.index(2)]
+-        print('PASS pool reader on eight starts including 199 and 200, with a duplicate arc')
+-        path.write_text('tail\thead\n199\t0\n200\t1\n2\t200\n0\t199\n', encoding='ascii')
+-        for b in (1, 199, 200):
++        print('PASS pool reader on eight starts including 201 and 202, with a duplicate arc')
++        path.write_text('tail\thead\n201\t0\n202\t1\n2\t202\n0\t201\n', encoding='ascii')
++        for b in (1, 201, 202):
+             order = rim[b:] + rim[:b]
+-            rel = [(order.index(u), order.index(v)) for u, v in ((199,0),(200,1),(2,200),(0,199))]
++            rel = [(order.index(u), order.index(v)) for u, v in ((201,0),(202,1),(2,202),(0,201))]
+             assert query(path,b) == base + sum(arcs[e] for e in rel)
+         print('PASS three multi-arc wraparound queries')
+ 
+--- initial/verify134.py
++++ v2134c/verify134.py
+@@ -1,18 +1,50 @@
+-"""Sequential verifier for the v2.134 initial study."""
++"""Reproduce v2.134 sequentially; full by default, quick omits large reruns."""
+ from budget import cap,ROOT
+-import argparse,sys,subprocess,json,hashlib
+-def main():
+-    p=argparse.ArgumentParser();p.add_argument('--quick',action='store_true');a=p.parse_args()
++import argparse,hashlib,json,subprocess,sys,time
++
++def manifest():
+     lines=(ROOT/'SHA256SUMS.txt').read_text(encoding='ascii').splitlines()
+     expected={n:h for h,n in (s.split('  ',1) for s in lines)}
+-    actual={x.relative_to(ROOT).as_posix():hashlib.sha256(x.read_bytes()).hexdigest() for x in ROOT.rglob('*')
+-            if x.is_file() and x.name!='SHA256SUMS.txt' and '__pycache__' not in x.parts}
++    actual={x.relative_to(ROOT).as_posix():hashlib.sha256(x.read_bytes()).hexdigest()
++            for x in ROOT.rglob('*') if x.is_file() and x.name!='SHA256SUMS.txt'
++            and '__pycache__' not in x.parts}
+     assert len(lines)==len(expected) and actual==expected
+-    src=json.loads((ROOT/'SOURCE134.json').read_bytes())
+-    for n,r in src['unchanged_files'].items():assert actual[n]==r['sha256']
+-    print('PASS manifest',len(actual),'and source mappings',len(src['unchanged_files']),flush=True)
+-    for script in ['growth134.py','check_growth134.py','schedules134.py']+([] if a.quick else ['check_boundary134.py']):
+-        subprocess.run([sys.executable,'-B','-X','utf8',script],cwd=ROOT,check=True)
+-if __name__=='__main__':
++    print('PASS manifest',len(actual),'members',flush=True)
++
++def run(args):
++    cmd=([sys.executable,'-B','-X','utf8'] if args[0].endswith('.py') else ['node'])+args
++    t=time.monotonic();p=subprocess.run(cmd,cwd=ROOT,capture_output=True,text=True)
++    if p.returncode:
++        print(p.stdout);print(p.stderr);raise RuntimeError('Failed: '+args[0])
++    print('PASS',args[0],round(time.monotonic()-t,3),'seconds',flush=True)
++    return p.stdout
++
++def main():
+     if not __debug__:raise RuntimeError('Enable assertions')
+-    cap();main()
++    cap();p=argparse.ArgumentParser()
++    p.add_argument('--quick',action='store_true');p.add_argument('--manifest-only',action='store_true')
++    p.add_argument('--skip-manifest',action='store_true');a=p.parse_args();t=time.monotonic()
++    if not a.skip_manifest:manifest()
++    if a.manifest_only:return
++    lineage=json.loads((ROOT/'INHERITED134.json').read_bytes())
++    for n,v in lineage['unchanged'].items():
++        assert hashlib.sha256((ROOT/n).read_bytes()).hexdigest()==v['sha256'],n
++    for v in lineage['specializations']:
++        assert hashlib.sha256((ROOT/v['target']).read_bytes()).hexdigest()==v['new_sha256'],v['target']
++    print('PASS source lineage',flush=True)
++    for prog in ['growth134.py','check_growth134.py','schedules134.py','check_extensions134.py','catalogues134.py',
++                 'weights203.py','rotation134.py','document134.py','check_finalization134b.py','check_release134c.py']:
++        run([prog])
++    d=ROOT/'data'
++    assert json.loads(run(['ray84.mjs','--edge-only']))==json.loads((ROOT/'checks/edge84.log').read_bytes())
++    assert json.loads((d/'expanded203.json').read_bytes())==json.loads((d/'decoded203.json').read_bytes())
++    if not a.quick:
++        run(['rank84.py']);run(['pool203.mjs'])
++        assert json.loads(run(['ray84.mjs']))==json.loads((d/'ray84.json').read_bytes())
++        run(['expanded203.mjs']);run(['decode203.py'])
++    print('PASS',('quick' if a.quick else 'full'),'verification',round(time.monotonic()-t,3),'seconds',flush=True)
++    if sys.platform.startswith('linux'):
++        import resource
++        print('Largest child peak RSS bytes',resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss*1024,flush=True)
++
++if __name__=='__main__':main()
+--- v2133b/weights201.py
++++ v2134c/weights203.py
+@@ -1,6 +1,6 @@
+ """Recompute per-family counts and compare all profile entries with the timing formulas."""
+ from budget import ROOT,limit_pc
+-from decode201 import vector
++from decode203 import vector
+ from math import factorial
+ from fractions import Fraction
+ import csv,json,sys,argparse
+@@ -8,80 +8,80 @@
+ from functools import lru_cache
+ 
+ D=ROOT/'data'
+-fac=[factorial(i) for i in range(201)]
+-C=fac[200]>>100
++fac=[factorial(i) for i in range(203)]
++C=fac[202]>>101
+ @lru_cache(None)
+ def f(n,r):
+     return fac[n]//fac[n-r] if 0<=r<=n else 0
+ 
+ def formula(family,d):
+     # Undivided counts for a fixed i, in order of increasing j.
+-    def L(t):return 202-2*t
+-    for i in range(1,101):
++    def L(t):return 204-2*t
++    for i in range(1,102):
+         partial=0
+         if family=='interior' and i>1:
+             a=L(i)-1
+-            base=4*(f(197,d)-f(a,d))+8*a*(f(197,d)-f(a-1,d))
+-        for j in range(i+1,102):
++            base=4*(f(199,d)-f(a,d))+8*a*(f(199,d)-f(a-1,d))
++        for j in range(i+1,103):
+             x=0;t=j-1
+             if family=='incident':
+                 k=2*(j-2)
+-                if i==1 and k<=d-2:x=2*fac[198-k]*f(d-2,k)
++                if i==1 and k<=d-2:x=2*fac[200-k]*f(d-2,k)
+             elif family=='forward':
+                 k=2*(j-3)
+-                if i>1:x=(16*(101-i)-4)*fac[197]
++                if i>1:x=(16*(102-i)-4)*fac[199]
+                 else:
+-                    if 0<=k<=d-2:partial+=4*f(d-2,k)*fac[197-k]
++                    if 0<=k<=d-2:partial+=4*f(d-2,k)*fac[199-k]
+                     x=partial
+             elif family=='double':
+-                if i==1:x=4*fac[199]
++                if i==1:x=4*fac[201]
+             elif family=='single':
+                 u=f(L(j),d-1)
+                 if i==1:
+                     if t>=2:partial+=f(L(t),d)+2*(t-2)*(d-1)*f(L(t)-1,d-2)
+-                    x=2*d*fac[198-d]*((199-d)*u+2*partial)
+-                else:x=4*d*fac[198-d]*u
++                    x=2*d*fac[200-d]*((201-d)*u+2*partial)
++                else:x=4*d*fac[200-d]*u
+             elif family=='interior':
+                 if i>1:
+                     if t>i:partial+=8*d*(2*f(L(t),d)+(d-1)*(4*(t-i)-3)*f(L(t)-1,d-2))
+-                    x=fac[197-d]*(base+8*d*(198-d)*f(L(j),d-1)+partial)
++                    x=fac[199-d]*(base+8*d*(200-d)*f(L(j),d-1)+partial)
+             else:raise ValueError(family)
+-            assert x>=0 and x%(1<<100)==0
+-            yield x>>100
++            assert x>=0 and x%(1<<101)==0
++            yield x>>101
+ 
+ def profile(row):
+     def vec(name,n):return vector(row[name],n,int(row['gcd']))
+-    yield from vec('first_row',100)
+-    start,change,step=vec('diagonal',99),vec('changes_at_i2',98),vec('slope_by_i',98)
++    yield from vec('first_row',101)
++    start,change,step=vec('diagonal',100),vec('changes_at_i2',99),vec('slope_by_i',99)
+     for i,v in enumerate(start,2):
+         yield v
+-        for j in range(i+1,101):
++        for j in range(i+1,102):
+             v+=change[j-3]+(i-2)*step[j-3]
+             yield v
+ 
+ def label(u,v):
+-    if u*v==0:return 'incident',(v-u)%201
++    if u*v==0:return 'incident',(v-u)%203
+     if v>u:return 'forward',v-u
+-    return ('interior','single','double')[(u==200)+(v==1)],u-v
++    return ('interior','single','double')[(u==202)+(v==1)],u-v
+ 
+ def make(write=False):
+-    db=json.loads((D/'pool201.json').read_bytes());data=db['summary']
++    db=json.loads((D/'pool203.json').read_bytes());data=db['summary']
+     values={};tot=0
+-    for row in csv.DictReader((D/'timing201_profiles.tsv').read_text().splitlines(),delimiter='\t'):
++    for row in csv.DictReader((D/'timing203_profiles.tsv').read_text().splitlines(),delimiter='\t'):
+         key=row['family'],int(row['span'])
+-        a=list(profile(row));assert len(a)==5050 and a==list(formula(*key)) and key not in values,key
++        a=list(profile(row));assert len(a)==5151 and a==list(formula(*key)) and key not in values,key
+         values[key]=sum(a),sum(x>0 for x in a);tot+=len(a)
+-    assert tot==4004650 and len(values)==793
++    assert tot==4125951 and len(values)==801
+     groups=defaultdict(lambda:[0,set(),0,0,0]);weights={}
+     out=['tail\thead\tfamily\tspan\tweight']
+-    for u in range(201):
+-        for v in range(201):
+-            if v in (u,(u+1)%201):continue
++    for u in range(203):
++        for v in range(203):
++            if v in (u,(u+1)%203):continue
+             k,d=label(u,v);w,nz=values[k,d];weights[u,v]=w
+-            g=groups[k];g[0]+=1;g[1].add(d);g[2]+=nz;g[3]+=5050-nz;g[4]+=w
++            g=groups[k];g[0]+=1;g[1].add(d);g[2]+=nz;g[3]+=5151-nz;g[4]+=w
+             out.append(f'{u}\t{v}\t{k}\t{d}\t{w}')
+-    assert len(weights)==39999 and len(set(map(lambda e:label(*e),weights)))==len(values)
+-    assert weights[0,2]*19900==C
++    assert len(weights)==40803 and len(set(map(lambda e:label(*e),weights)))==len(values)
++    assert weights[0,2]*20301==C
+     total=3*C+sum(weights.values());ratio=Fraction(total,C)
+     assert [C,3*C,total]==[int(data[k]) for k in ('C','empty','full')]
+     assert list(map(int,data['ratio']))==[ratio.numerator,ratio.denominator]
+@@ -106,13 +106,13 @@
+         if not {'tail','head'}<=set(inp.fieldnames or []):raise ValueError('Missing tail or head')
+         edges={(int(r['tail']),int(r['head'])) for r in inp}
+     if not edges<=weights.keys():raise ValueError('Invalid optional arc')
+-    return 3*C+sum(weights[(u-b)%201,(v-b)%201] for u,v in edges)
++    return 3*C+sum(weights[(u-b)%203,(v-b)%203] for u,v in edges)
+ if __name__=='__main__':
+     if not __debug__:raise RuntimeError('Enable assertions')
+     limit_pc()
+     ap=argparse.ArgumentParser(description=__doc__)
+     ap.add_argument('--write',action='store_true');ap.add_argument('--pool')
+-    ap.add_argument('--start',default=0,type=int,choices=range(201),metavar='0..200')
++    ap.add_argument('--start',default=0,type=int,choices=range(203),metavar='0..202')
+     args=ap.parse_args()
+     if args.pool:print(query(args.pool,args.start))
+     else:make(args.write)

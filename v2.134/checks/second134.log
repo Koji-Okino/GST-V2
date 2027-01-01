@@ -1,0 +1,5 @@
+PASS raw 24-order enumeration, all 33 frontiers and support-minimal path counts
+PASS fixed catalogue and all 19 possible additions
+PASS 768 complete 33-ticket words via direct prefix tree
+PASS all 10 witness paths and their stated restrictions
+PASS endpoint convolution through 132 tickets

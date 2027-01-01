@@ -1,0 +1,17 @@
+{
+  "revision": "v2134b",
+  "pages": 9,
+  "bytes": 134787,
+  "sha256": "ff6fdf6dca99ab6f8247b3a7c2253f77a648406e5111812c0ec68e0b31fe9af9",
+  "title_matches_zenodo": true,
+  "required_text_present": true,
+  "replacement_characters": 0,
+  "text_bounds_pass": true,
+  "tex_overfull": 0,
+  "tex_underfull": 0,
+  "missing_glyphs": 0,
+  "all_pages_visually_reviewed": true,
+  "source_bytes": 96554,
+  "source_sha256": "e82f73476281ce37d85208750610d585b65ba75e6f245dae1a142f09f8ada40b",
+  "delivered_text_and_pixels_identical": true
+}

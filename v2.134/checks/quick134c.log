@@ -1,0 +1,14 @@
+PASS source lineage
+PASS growth134.py 0.448 seconds
+PASS check_growth134.py 0.282 seconds
+PASS schedules134.py 0.025 seconds
+PASS check_extensions134.py 0.906 seconds
+PASS catalogues134.py 0.213 seconds
+PASS weights203.py 4.125 seconds
+PASS rotation134.py 4.057 seconds
+PASS document134.py 0.033 seconds
+PASS check_finalization134b.py 0.126 seconds
+PASS check_release134c.py 0.201 seconds
+PASS ray84.mjs 0.451 seconds
+PASS quick verification 10.867 seconds
+Largest child peak RSS bytes 81133568

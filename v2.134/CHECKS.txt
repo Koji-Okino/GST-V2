@@ -1,0 +1,60 @@
+GST v2.134 / v2134c - final distribution; author-side check record
+Date: 2026-12-09
+DOI: 10.5281/zenodo.24981736
+
+PASS Received initial archive: 51,889 bytes; SHA-256 and MD5 match the handoff.
+PASS Initial archive manifest: all 25 listed members match, including source members.
+PASS v2133b source archive: 7,451,017 bytes; SHA-256 b30f101d457e87ceb882c0851a832d24b1048fbe1c1d29980395aa237bd217b3.
+PASS Exact equality of all 3,002 laws between the bijection and raw 24-column search.
+PASS All 768 append-only blocks: independent interval products and all-24-order tree agree.
+PASS Endpoint convolution and counts 5, 12, 22, 35 through 132 tickets.
+PASS All 33 (E,D) frontiers and direct (E,B) frontiers; same seven pairs from 26.
+PASS All 627 catalogue-horizon costs through 33 agree between two calculations.
+     At every horizon 26..33, ACDB costs nine; all 18 other additions cost eleven.
+PASS All 10 schedules, 330 transitions, witness restrictions and prefix-optimal times.
+PASS Terminal minimum rewrite costs max(0,p-m) for all 21 endpoints at 33 and 66.
+PASS 33-ticket terminal path counts 36, 12 and 4 and their zero cases.
+PASS Support-five continuation counts 0, 192, 64; at 66, total-cost-nine counts 6,912, 2,304, 768.
+PASS Rank boundary: direct sums equal moments at every one of 21,245 spans across seven sizes.
+PASS Rank persistence: 83 adjacent pairs, 586,444 nonnegative quadrant coefficients,
+     4,788 signed small rows, 1,433 translated rows, no negative/failing rows.
+PASS Parity witnesses: first positive edge orders 83 and 84; consecutive positivity through 85.
+PASS 801 timing profiles: all 4,125,951 integers agree with the separate formula evaluator.
+PASS All 40,803 optional-arc weights, five family subtotals, singleton example and reduced full-pool ratio.
+PASS Both expansions of 210,176,253 labelled bins agree, including zeros.
+     Logical stream: 73,695,442,102 bytes; 23 matching parts.
+     Whole-stream SHA-256: 22bd3ee32fdbabded511ec7abe403df55a65ca75fba0f55aea5f7cc05572972d
+PASS Rotation for both endpoints of 8,283,009 start-arc pairs; duplicate and wraparound pool queries.
+PASS Numerical generation reused unchanged from v2134a: sequential full run, 791.119 seconds.
+     Largest child peak RSS: 1,986,293,760 bytes; limit: 27,500,000,000 bytes.
+PASS English PDF: nine pages; extracted values and page boundaries checked; all pages visually reviewed.
+     No TeX overfull/underfull boxes or missing glyphs. Only the English PDF is packaged.
+PASS Final document numbers, finite-frontier table, stream summaries, references and DOI agree.
+PASS Revision scope: title separator, Language field, explicit patch target list and reused-file hashes.
+
+These are author-side checks. The two implementations share the mathematical
+problem specification. No independent-verification claim is made.
+
+OPEN Independent review of the completed v2134c package.
+OPEN External verification of inherited maximal-family, error and timing identities.
+
+The exact infinite extensions are supplied as proofs; finite sampling is not
+presented as a substitute. The expanded stream is never stored as one file.
+Use verify134.py for reproduction; log outside the extracted package.
+
+Revision v2134b: the published v2134a mathematical data and heavy-run code/logs
+are unchanged; no new run of the rank quadrants or full streams is claimed.
+The supplied review reported 62 PASS / 0 FAIL / 5 OPEN. Its five OPEN items
+were not independently resolved by this revision; see REVIEW134.md.
+
+Revision v2134c:
+PASS Metadata exclusion terms use integer character codes; no literal term
+     occurs in the distributed text files. All four exclusion controls fire.
+PASS New document log identifies its source hash and explicitly records title,
+     language, 66-ticket path counts and the 1433 translated rows.
+PASS English manuscript, English PDF and all mathematical data are unchanged
+     from v2134b. No heavy rank or stream rerun is claimed.
+
+Reported v2134b review: 78 PASS / 1 FAIL / 5 OPEN out of 84. The one reported
+failure is addressed in this release. No new result for that external checker
+is asserted. All five reported OPEN items remain open in that review.

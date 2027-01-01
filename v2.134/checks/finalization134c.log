@@ -1,0 +1,4 @@
+PASS finite-horizon uniqueness, title separator and English language field
+PASS exact patch coverage and explicit Japanese-proof exclusion
+PASS 56 unchanged members including rank/stream code, data and logs
+PASS reported review scope preserved; five OPEN items not promoted

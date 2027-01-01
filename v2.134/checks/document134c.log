@@ -1,0 +1,6 @@
+RUN document134.py SHA-256 9f830f57f1df0e6611c6527c058beddbab6ab09b7c0bd6e2b4766e6ce9f01c19
+PASS title/metadata: U+2014 separator, Language English, date 2026-12-09
+PASS terminal path counts at 66: 6912, 2304, 768; data and English manuscript agree
+PASS rank translation record: 1433 of 4788 signed rows
+PASS document numbers, finite frontiers, lineage-facing references and publication DOI
+PASS rank sign totals and stream bytes/parts; only the English PDF is packaged

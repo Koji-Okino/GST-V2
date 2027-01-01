@@ -1,0 +1,20 @@
+PASS manifest 25 and source mappings 8
+PASS 17 domination maps and 768 words, 12 segments
+PASS unrestricted and one-rewrite six-order frontiers through 33, stable from 26: [(0, 9), (1, 7), (2, 5), (3, 3), (4, 2), (6, 1), (9, 0)]
+PASS 24-order minimum support paths at 33: {'14567': (10, 36, 0, 0), '13567': (9, 36, 12, 4), '12567': (9, 36, 12, 4)}
+PASS all 19 additions to U, unique nine-rewrite addition ACDB
+PASS prefix-optimal schedules [7, 10, 12, 16, 18, 19, 24, 25, 26] [7, 10, 12, 14, 16, 18, 19, 20, 24, 25, 26] [8]
+PASS raw 24-order enumeration, all 33 frontiers and support-minimal path counts
+PASS fixed catalogue and all 19 possible additions
+PASS 768 complete 33-ticket words via direct prefix tree
+PASS all 10 witness paths and their stated restrictions
+PASS endpoint convolution through 132 tickets
+PASS 330 schedule steps
+PASS boundary (3033, 84, 2946, 85, 84, 83) 3029
+PASS boundary (3035, 84, 2948, 85, 84, 83) 3031
+PASS boundary (3037, 84, 2950, 85, 84, 83) 3033
+PASS boundary (3039, 84, 2952, 84, 85, 84) 3035
+PASS boundary (3041, 84, 2954, 84, 85, 84) 3037
+PASS boundary (3043, 84, 2956, 84, 85, 84) 3039
+PASS boundary (3045, 84, 2958, 84, 85, 84) 3041
+PASS boundary comparisons 21245 and timing summary 40803 801 210176253

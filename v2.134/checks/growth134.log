@@ -1,0 +1,5 @@
+PASS 17 domination maps and 768 words, 12 segments
+PASS unrestricted and one-rewrite six-order frontiers through 33, stable from 26: [(0, 9), (1, 7), (2, 5), (3, 3), (4, 2), (6, 1), (9, 0)]
+PASS 24-order minimum support paths at 33: {'14567': (10, 36, 0, 0), '13567': (9, 36, 12, 4), '12567': (9, 36, 12, 4)}
+PASS all 19 additions to U, unique nine-rewrite addition ACDB
+PASS prefix-optimal schedules [7, 10, 12, 16, 18, 19, 24, 25, 26] [7, 10, 12, 14, 16, 18, 19, 20, 24, 25, 26] [8]

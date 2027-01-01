@@ -1,0 +1,5 @@
+PASS exact equality of all 3002 laws between bijection and raw 24-column layers
+PASS full 24-order append tree; 768 words; dead ends at 31 distinguished
+PASS (E,B) frontiers on all 24 orders; same seven points from 26
+PASS minimum terminal recourse for all 6 + 15 endpoints through 66
+PASS continuation counts 0, 192, 64; total-cost-nine path counts 6912, 2304, 768 at 66
