@@ -1,0 +1,9 @@
+English paper: 5 pages. Embedded files: 0. Catalog /AF and /Metadata absent.
+Five reference targets and line endings checked on page 5. One annotation per DOI.
+Paragraph closed before the footnotesize reference block. No overfull boxes or missing characters.
+Pages 1-4 and the page 5 area above References render identically to precheck 01 at 90 dpi.
+[1] doi:10.5281/zenodo.24699765  https://doi.org/10.5281/zenodo.24699765  one line, one link
+[2] doi:10.5281/zenodo.24584642  https://doi.org/10.5281/zenodo.24584642  one line, one link
+[3] doi:10.5281/zenodo.24583212  https://doi.org/10.5281/zenodo.24583212  one line, one link
+[4] doi:10.5281/zenodo.24579558  https://doi.org/10.5281/zenodo.24579558  one line, one link
+[5] doi:10.5281/zenodo.24575476  https://doi.org/10.5281/zenodo.24575476  one line, one link

@@ -1,0 +1,3 @@
+v2.82 final distribution: all 63 manifest entries verified.
+rankings.tsv SHA-256: 163f30ed5cac8d584a1abd964648439e6f7184b1d48985185f3c96cf9304f804
+All 33 leading widths agree with v2.82 at each of 297 odd sizes, 1185 to 1777.
