@@ -326,5 +326,85 @@
     "full": [["python", "-B", "verify.py"]],
     "quick": [["python", "-B", "verify.py", "--quick"]],
     "manifest_check": []
+  },
+  "v2.109": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.108": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.107": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/verify.py", "--documents-only"], ["python", "-B", "scripts/check_tail.py"], ["python", "-B", "scripts/witness.py"], ["python", "-B", "scripts/rank57.py"], ["python", "-B", "scripts/verify_timing.py"], ["python", "-B", "scripts/check_timing_scope.py"]],
+    "manifest_check": []
+  },
+  "v2.106": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/verify.py", "--documents-only"], ["python", "-B", "scripts/extrema.py"], ["python", "-B", "scripts/rank56.py"], ["python", "-B", "scripts/verify_timing.py"], ["python", "-B", "scripts/check_timing_scope.py"]],
+    "manifest_check": []
+  },
+  "v2.105": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/verify.py", "--documents-only"], ["python", "-B", "scripts/support.py"], ["python", "-B", "scripts/rank55.py"], ["python", "-B", "scripts/verify_timing.py"], ["python", "-B", "scripts/check_timing_scope.py"]],
+    "manifest_check": []
+  },
+  "v2.104": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "scripts/verify.py"]],
+    "quick": [["python", "scripts/verify.py", "--documents-only"], ["python", "-B", "scripts/support.py"], ["python", "-B", "scripts/rank54.py"], ["python", "-B", "scripts/verify_timing.py"], ["python", "-B", "scripts/check_timing_scope.py"]],
+    "manifest_check": []
+  },
+  "v2.103": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/check_release.py"], ["python", "-B", "scripts/classify.py"], ["python", "-B", "scripts/rank53.py"], ["python", "-B", "scripts/verify_timing.py"], ["python", "-B", "scripts/check_timing_scope.py"]],
+    "manifest_check": []
+  },
+  "v2.102": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/waiting.py"], ["python", "-B", "scripts/rank52.py"], ["python", "-B", "scripts/verify_timing.py"], ["python", "-B", "scripts/check_timing_scope.py"]],
+    "manifest_check": []
+  },
+  "v2.101": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/waiting.py"], ["python", "-B", "scripts/rank51.py"], ["python", "-B", "scripts/verify_timing.py"]],
+    "manifest_check": []
+  },
+  "v2.100": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "scripts/verify.py"]],
+    "quick": [["python", "-B", "scripts/missing.py"], ["python", "-B", "scripts/rank50.py"], ["python", "-B", "scripts/verify_timing.py"]],
+    "manifest_check": []
   }
 }
