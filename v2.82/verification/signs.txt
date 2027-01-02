@@ -1,0 +1,4 @@
+Four 223 x 223 grids: 83,250 positive, 115,666 zero coefficients.
+3,748 translated rows: 3,790,721 positive, 7,877 zero; 381 positive endpoint linear coefficients.
+Reduced gap difference: 41/45 positive coefficients. Span two: 40/42 (+) and 39/41 (-).
+60 spacing polynomials: all 8,806 coefficients positive; all crossing bases and four rational enclosures match.

@@ -1,0 +1,1 @@
+First-cut weights agree at all 5832 boundary size/span pairs.

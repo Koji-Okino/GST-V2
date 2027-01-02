@@ -1,0 +1,4 @@
+v2.81 distribution: 60/60 payload hashes match its MANIFEST.sha256.
+ZIP SHA-256: 1ef1f92270681c895bb3edb50d2bdf3046d1d3baf05be544a65e610dc55600fa
+data/rankings.tsv SHA-256: 19e3afa64b1d680a8ea06111c98e16cb629a62068e8a310da29337c5d182c5aa
+All 32 leading widths agree with v2.81 at each of 286 odd sizes, 1149 to 1719.
