@@ -1,0 +1,7 @@
+small spans through s = 200
+small spans through s = 400
+small spans through s = 600
+small spans through s = 800
+small spans through s = 1000
+small spans through s = 1200
+small spans through s = 1400

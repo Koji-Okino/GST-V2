@@ -1,0 +1,3 @@
+All 29 leading widths agree with v2.78 at each of 253 odd sizes, 1039 to 1543.
+Source GST_v2.78_distribution.zip SHA-256 d6357dcbe248bf363ff2556d361b46df63d5fcddc0f77a09cc9aa66f0af1491a
+Source data/rankings.tsv SHA-256 839956d9de185d4f864ea4c7ffc628381a59c6bd95d7a42981f124f62da39a28 (matches its manifest).

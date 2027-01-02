@@ -1,0 +1,5 @@
+Quadrants: 70,380 positive and 97,720 zero coefficients.
+Translated rows: 2,758,920 positive and 6,670 zero coefficients.
+Shifted numerator/denominator: 38 and 42 positive coefficients.
+54 spacing polynomials: all 7,156 coefficients positive; all 27 crossing bases agree.
+Four strict rational enclosures verified.
