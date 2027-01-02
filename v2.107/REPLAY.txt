@@ -1,0 +1,150 @@
+GST v2.107 | 5 December 2026 | DOI 10.5281/zenodo.24784830
+Author-side replay log. The first manifest count below covers the calculation
+stage. The final manifest also covers the article, proofs, checks and this log.
+After the calculation run, the figure's label color and marker size were
+adjusted. The figure source was regenerated and checked again. No numerical
+inputs or table values changed.
+
+Optional input comparison (scripts/check_inputs.py)
+GST_v2.107_proposal(1).zip 610786 bytes, 24 verified members plus manifest, SHA-256 7659100d0b51740349f63bdb309fb99ed02e63b961c7e3b4d7d25a91b8014f72
+GST_v2.106_distribution.zip 2935192 bytes, 37 verified members plus manifest, SHA-256 6c93a1c9d9686bd320649ff385d609d57c795ef4bddf3153eb877b48afa54d6d
+PASS: 9 original and 13 release baseline files. Four byte comparisons, pool summary, scope and six exact rank rows agree.
+
+Calculation run (python -B scripts/verify.py --calculations-only)
+Linux x86_64 Python 3.12.16 Node v24.22.3 Windows job budget 27500000000 applied False
+Verified SHA-256 for 39 files.
+RUN baseline106/scripts/extrema.py
+R = 10154449 blocks and candidate counts: 10 22 32
+R = 1000000000000 blocks and candidate counts: 17 43 60
+R = 100000000000000000000 blocks and candidate counts: 32 77 113
+R = 1000000000000000000000000000000 blocks and candidate counts: 54 124 190
+R = 100000000000000000000000000000000000000000000000000 blocks and candidate counts: 106 249 374
+R = 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 blocks and candidate counts: 217 512 768
+RUN scripts/records.py
+10154449 5 562894 4 2043
+1000000000000 5 562894 4 2043
+100000000000000000000 7 4137568957809706 4 2043
+1000000000000000000000000000000 8 1539944988197973740173942414 5 958432920061959794
+100000000000000000000000000000000000000000000000000 8 1539944988197973740173942414 9 5377692694693018426206021200101249
+10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 9 197218255855273078535111873018670722327871663288501215745800050386194416805427345717309070489 9 5377692694693018426206021200101249
+RUN scripts/check_records.py
+All-break reference agrees at six limits: [68, 147, 373, 675, 965, 2069]
+{'subintervals': 127427, 'tied_endpoint_cases': 16}
+{'record_decisions': 10153449, 'total': 148779427848164}
+RUN scripts/check_tail.py
+Synthetic tail tests passed: 2656
+RUN scripts/witness.py
+Sharpness: 1223 decisions checked by addition; all four ranges agree.
+RUN scripts/rank57.py
+Rank scan: (2051, 57, 1991, 58, 57, 56) 2047 spans match.
+Rank scan: (2053, 57, 1993, 58, 57, 56) 2049 spans match.
+Rank scan: (2055, 57, 1995, 58, 57, 56) 2051 spans match.
+Rank scan: (2057, 57, 1997, 57, 58, 57) 2053 spans match.
+Rank scan: (2059, 57, 1999, 57, 58, 57) 2055 spans match.
+Rank scan: (2061, 57, 2001, 57, 58, 57) 2057 spans match.
+Total spans: 12312
+RUN scripts/ray57.mjs
+{
+  "q": 56,
+  "base": 1029,
+  "adjacentPairs": 56,
+  "degreeBound": 124,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 51678,
+          "zero": 20332,
+          "first": null,
+          "edgeMin": 56,
+          "edgeMax": 374
+        },
+        {
+          "neg": 0,
+          "pos": 51357,
+          "zero": 20653,
+          "first": null,
+          "edgeMin": 57,
+          "edgeMax": 374
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -124
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 68904,
+          "zero": 3106,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 68847,
+          "zero": 3163,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 967,
+    "zeroBase": [
+      0,
+      198
+    ],
+    "posBase": [
+      2394,
+      2196
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 198,
+    "minLinearOK": 198
+  }
+}
+K(57) = 2057. All 288040 mixed differences nonnegative.
+RUN scripts/pools.mjs
+149-arm interior weight checks: 145 spans, 10585 labelled arcs. Five-arm bins: 45.
+147 arms: arcs.tsv | 5349076 bytes | d76e7e2d6b9bf42ce9ba13cddd75fed28c16c83fed9e22acea02b19e00e2cf06 | BYTE_EQUAL
+147 arms: timing_profiles.tsv | 1201084 bytes | 744ca281d04a5a76a91b7694a25e10a920108c5158328bf3c147a7f972c12a65 | BYTE_EQUAL
+149-arm formula replay complete. All 147-arm weights and timing profiles reproduce the preceding release.
+RUN scripts/check_timing_scope.py
+REJECTED: legacy 137-arm fields
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 149-arm coverage accepted; six wrong-scope cases rejected.
+RUN scripts/expanded.mjs
+{
+  lines_excluding_header: 60780825,
+  size_bytes: 14468571267,
+  sha256: 'd9b910e34556b2780ee41b4dc813918a360b83c621ddab73ba56bc554c3a4b7b'
+}
+RUN scripts/verify_timing.py --digest
+Timing check coverage verified against the arc table: 149 arms, 145 spans, 10585 arcs.
+Decoded full-pool total matches the printed Section 7 ratio.
+Verified member hashes, 585 timing profiles, 21,903 arc weights and 60,780,825 bins.
+All 1,623,375 profile entries match the direct formula exactly.
+Expanded TSV: 14468571267 bytes, SHA-256 d9b910e34556b2780ee41b4dc813918a360b83c621ddab73ba56bc554c3a4b7b
+PASS: calculations, rank certificate and both timing streams.
+PASS: requested v2.107 checks.
+
+Final document and figure witnesses (python -B scripts/check_release.py)
+All 18 intervals, endpoint comparisons, six clipped reports and the long run agree.
+Checked PROOF_en.md
+Checked PROOF_ja.md
+Checked source/paper.tex
+Sharpness: 1223 decisions checked by addition; all four ranges agree.
+PASS: metadata, source, proofs, figure and numerical witnesses.

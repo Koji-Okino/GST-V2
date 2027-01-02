@@ -1,0 +1,51 @@
+{
+  "generic": {
+    "subintervals": 127427,
+    "tied_endpoint_cases": 16
+  },
+  "direct": {
+    "record_decisions": 10153449,
+    "total": 148779427848164
+  },
+  "reference_piece_counts": [
+    68,
+    147,
+    373,
+    675,
+    965,
+    2069
+  ],
+  "sharp_example": {
+    "L": 1487,
+    "R": 2710,
+    "high": {
+      "count": 58,
+      "run_count": 2,
+      "runs": [
+        [
+          1488,
+          1493
+        ],
+        [
+          1501,
+          1552
+        ]
+      ]
+    },
+    "low": {
+      "count": 1098,
+      "run_count": 2,
+      "runs": [
+        [
+          1494,
+          1494
+        ],
+        [
+          1614,
+          2710
+        ]
+      ]
+    }
+  },
+  "mismatches": 0
+}
