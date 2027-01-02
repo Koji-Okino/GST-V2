@@ -1,0 +1,152 @@
+GST v2.109 | 5 December 2026 | DOI 10.5281/zenodo.24802373
+Author-side reproduction record | Linux | Python 3.12.16 | Node.js 24.22.3
+The checks share the count law and the preceding formulas.
+
+Input archive SHA-256
+ba5d3603993c416a11d2e6060f7f0aed73a3cf863f499cc9758eb9912b4bb775  GST_v2.108_distribution.zip
+7b8f000ddef6e6420d105d7f658659322de6317a60b0d96d0a36f8a36d87cce3  GST_v2.109_proposal.zip
+
+The input proposal was extracted and its 37 manifest entries verified.
+The full sequential proposal replay included rank59.py, ray59.mjs,
+pool153.mjs, expanded153.mjs and decode153.py. It returned PASS full.
+The 151-arm comparison used the extracted v2.108 distribution.
+151 arms arcs.tsv BYTE_EQUAL
+151 arms timing151_profiles.tsv BYTE_EQUAL
+
+The release additionally checks every small endpoint pair, the crossing
+inequalities, digit categories, extremal gaps, full weight table and all
+individual decoded entries against timing formulas.
+
+Release numerical replay
+python -B verify.py --calculations-only
+The ray program returns JSON on captured stdout. The launcher requires
+equality with data/ray59.json before starting pool153.mjs.
+
+RUN digits.py
+{'prefixes': 223, 'eligible': 218, 'single': 109, 'multiple': 109, 'hits': 33, 'total_digits': 842, 'largest': {'p': 38256123038275263959243514912636188365487995672769433909680180496290291431613389112074573666726, 'q': 38522341682089824591880460205424899596408743558353475968365076156324100888325349764966803271797, 'T': 2205555486149131964612680787804224610418807894174828857062690599987393759831928685001409729237985973426200912229122001425091161957347207651736514815911665682460680225964167131199064000627468, 'actual': 50, 'low': 285, 'high': 428, 'count': 144, 'hit': 0}}
+{'p': 1, 'q': 1, 'T': 0, 'actual': 5, 'low': 0, 'high': 0, 'count': 0, 'hit': 0}
+{'p': 1, 'q': 5, 'T': 23, 'actual': 3, 'low': 0, 'high': 0, 'count': 0, 'hit': 0}
+{'p': 5, 'q': 16, 'T': 266, 'actual': 1, 'low': 0, 'high': 0, 'count': 0, 'hit': 0}
+{'p': 16, 'q': 21, 'T': 427, 'actual': 3, 'low': 0, 'high': 0, 'count': 0, 'hit': 0}
+{'p': 21, 'q': 79, 'T': 7480, 'actual': 1, 'low': 0, 'high': 0, 'count': 0, 'hit': 0}
+{'p': 79, 'q': 100, 'T': 11120, 'actual': 2, 'low': 8, 'high': 9, 'count': 2, 'hit': 0}
+{'p': 100, 'q': 279, 'T': 89309, 'actual': 4, 'low': 2, 'high': 2, 'count': 1, 'hit': 0}
+{'p': 279, 'q': 1216, 'T': 1886775, 'actual': 2, 'low': 2, 'high': 2, 'count': 1, 'hit': 1}
+{'p': 1216, 'q': 2711, 'T': 8129988, 'actual': 1, 'low': 2, 'high': 3, 'count': 2, 'hit': 0}
+{'p': 2711, 'q': 3927, 'T': 16196655, 'actual': 1, 'low': 4, 'high': 5, 'count': 2, 'hit': 0}
+{'p': 3927, 'q': 6638, 'T': 44829023, 'actual': 4, 'low': 3, 'high': 3, 'count': 1, 'hit': 0}
+{'p': 6638, 'q': 30479, 'T': 1191813782, 'actual': 1, 'low': 2, 'high': 2, 'count': 1, 'hit': 0}
+{'p': 30479, 'q': 37117, 'T': 1640472277, 'actual': 1, 'low': 8, 'high': 11, 'count': 4, 'hit': 0}
+[{'k': 1, 'p': 31, 'q': 57, 'T': 3271, 'lo': 3, 'hi': 3, 'count': 1}, {'k': 2, 'p': 57, 'q': 83, 'T': 6944, 'lo': 4, 'hi': 5, 'count': 2}, {'k': 5, 'p': 135, 'q': 161, 'T': 31088, 'lo': 11, 'hi': 13, 'count': 3}, {'k': 10, 'p': 265, 'q': 291, 'T': 111888, 'lo': 24, 'hi': 28, 'count': 5}, {'k': 100, 'p': 2605, 'q': 2631, 'T': 10235988, 'lo': 261, 'hi': 297, 'count': 37}, {'k': 1000, 'p': 26005, 'q': 26031, 'T': 1014950988, 'lo': 2635, 'hi': 2997, 'count': 363}, {'k': 1000000, 'p': 26000005, 'q': 26000031, 'T': 1014000950000988, 'lo': 2637679, 'hi': 2999997, 'count': 362319}]
+RUN test_digits.py
+{'actual_blocks': 223, 'actual_digit_checks': 2074, 'valid_digits': 842, 'test_prefixes': 3246, 'test_digits': 44388, 'test_valid': 3933, 'brute_blocks': 696, 'brute_starts': 19, 'brute_pairs': 16155384, 'family_checks': 35, 'mismatches': 0}
+RUN audit.py
+PASS: bracket, 223 decisions, 842 pairs and crossings, extremal gaps and family.
+RUN rank59.py
+(2123, 59, 2061, 60, 59, 58) 2119
+(2125, 59, 2063, 60, 59, 58) 2121
+(2127, 59, 2065, 60, 59, 58) 2123
+(2129, 59, 2067, 60, 59, 58) 2125
+(2131, 59, 2069, 59, 60, 59) 2127
+(2133, 59, 2071, 59, 60, 59) 2129
+spans 12744
+RUN weights.py
+PASS: 1,758,526 timing integers, 23,103 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	302	151	11552	872100
+forward	11325	150	33125625	11325
+interior	11175	149	31848750	849300
+single	300	150	309700	568100
+double	1	1	76	2850
+RUN ray59.mjs
+RUN pool153.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 23103 601 67599378 65295703 2303675 1758526
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 153,
+  distinctInteriorWeights153: 149,
+  interiorArcs153: 11175
+}
+151 arms arcs.tsv SHA256_EQUAL
+151 arms timing151_profiles.tsv SHA256_EQUAL
+RUN expanded153.mjs
+{
+  lines_excluding_header: 67599378,
+  size_bytes: 16631932456,
+  sha256: 'f697ac6441b8dc5e04826679559cb15a5d13fe44b47c1182e82db4c5a5d85f49'
+}
+RUN decode153.py
+Decoded 1758526 integers
+{'lines_excluding_header': 67599378, 'size_bytes': 16631932456, 'sha256': 'f697ac6441b8dc5e04826679559cb15a5d13fe44b47c1182e82db4c5a5d85f49'}
+PASS calculations.
+
+Regenerated certificate summary
+{
+  "q": 58,
+  "base": 1066,
+  "adjacentPairs": 58,
+  "degreeBound": 128,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 54943,
+          "zero": 21693,
+          "first": null,
+          "edgeMin": 58,
+          "edgeMax": 386
+        },
+        {
+          "neg": 0,
+          "pos": 54612,
+          "zero": 22024,
+          "first": null,
+          "edgeMin": 59,
+          "edgeMax": 386
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -128
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 73367,
+          "zero": 3269,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 73308,
+          "zero": 3328,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 1001,
+    "zeroBase": [
+      0,
+      162
+    ],
+    "posBase": [
+      2394,
+      2232
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 162,
+    "minLinearOK": 162
+  }
+}

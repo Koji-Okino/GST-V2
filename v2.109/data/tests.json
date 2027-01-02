@@ -1,0 +1,13 @@
+{
+  "actual_blocks": 223,
+  "actual_digit_checks": 2074,
+  "valid_digits": 842,
+  "test_prefixes": 3246,
+  "test_digits": 44388,
+  "test_valid": 3933,
+  "brute_blocks": 696,
+  "brute_starts": 19,
+  "brute_pairs": 16155384,
+  "family_checks": 35,
+  "mismatches": 0
+}
