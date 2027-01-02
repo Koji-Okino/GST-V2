@@ -1,0 +1,50 @@
+Title
+Generative Structural Theory v2.116 — Mixed Observations with Errors and Erasures, a Parity Law for Optimal Fixed Query Counts at Every Distance, and Shortest-Chain Counts for Every 167-Arm Pool
+
+DOI
+10.5281/zenodo.24850351
+
+Version
+v2.116
+
+Publication date
+2026-12-06
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+With one wrong answer, identifying the correct class requires 49 fixed observations or eight adaptive observations in the worst case. With one additional erasure, the minima are 68 and nine. These results concern 70 continued-fraction histories in 42 distinguishable classes at denominator 1,003,944, conditional on a known indexed increment tail.
+
+Each query reads an increment, an admissible count or both endpoints of an admissible interval. If each type and index pair can be read only once, identification is possible exactly when 2e + u ≤ 3, where e bounds substitutions and u bounds marked erasures. The optimal adaptive worst-case cost is then 5 + 3e + u. Two classes differ at only four coordinates over all positive indices.
+
+With repeated readings allowed, the minimum fixed cost at every required Hamming distance k ≥ 1 is 16k + (k mod 2). The paper also gives exact fixed costs for all seven nonempty choices of observation types. The archive includes query plans, decision trees and verifiable lower bounds.
+
+An integer certificate gives K(66) = 2,385. Every fixed pool on 167 unit arms has shortest distance 84. The archive supplies 27,555 arc weights and 657 timing profiles covering 96,056,730 labelled bins.
+
+Keywords
+Generative Structural Theory, continued fractions, admissible intervals, indexed increments, test cover, set multicover, Hamming distance, errors and erasures, adaptive search, decision trees, parametric integer programming, least stabilization threshold, shortest chains, minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.115 — Counting Exceptional Denominators, Moments of Indistinguishable History Counts, Optimal Fixed and Adaptive Observations, and Shortest-Chain Counts for Every 165-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850341
+
+[2] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+[3] de Bontridder, K. M. J., Halldórsson, B. V., Halldórsson, M. M., Hurkens, C. A. J., Lenstra, J. K., Ravi, R., and Stougie, L. (2003). Approximation algorithms for the test cover problem. Mathematical Programming, 98, 477–491. https://doi.org/10.1007/s10107-003-0414-6
+
+[4] Cui, P. (2007). Improved Approximability Result for Test Set with Small Redundancy. arXiv:0705.2503. https://doi.org/10.48550/arXiv.0705.2503
+
+[5] Pelc, A. (2002). Searching games with errors—fifty years of coping with liars. Theoretical Computer Science, 270(1–2), 71–109. https://doi.org/10.1016/S0304-3975(01)00303-6
+
+[6] Shen, B. (2018). Parametrizing an Integer Linear Program by an Integer. SIAM Journal on Discrete Mathematics, 32(1), 173–190. https://doi.org/10.1137/16M1102458

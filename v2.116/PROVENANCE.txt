@@ -1,0 +1,59 @@
+GST v2.116 | 6 December 2026 | DOI 10.5281/zenodo.24850351
+Koji Okino, SD Lab LLC. CC BY 4.0.
+
+Inputs (both manifests checked in full)
+GST_v2.116_proposal.zip, 4,311,443 bytes, 59 files, 58 listed hashes
+SHA-256  3c0ec30f5587c0a4f8cdc4de94ed0f1ca9198ac910f8ebd4209e36cdc45e8337
+GST_v2.115_distribution.zip, DOI 10.5281/zenodo.24850341
+SHA-256  e72e4bf3b81bff3bed8884fa97f10b3818d54a9a7cb07d4aac6f804d13616a30
+
+The full numerical replay used the same launcher, scripts and data as issued.
+The snapshot manifest covered the 58 inputs before the paper, documentation
+and log were finalized. The only change to the proposal launcher was its
+opening description. A separate endpoint-based check (audit116.py) was added
+and run. Its output follows the full run in REPLAY.txt. The final manifest
+covers all distributed files except SHA256SUMS.txt itself.
+
+The two methods for checking the trees share the history and interval laws.
+The Node.js and Python reconstructions share mathematical timing identities.
+Both 165-arm byte checks used actual prior tables. No expanded timing file
+was stored. The Linux peak child RSS in REPLAY.txt is the largest reported
+child peak, not an aggregate process-tree measurement. The Windows job
+limit applies on Windows. These are author-side consistency checks.
+
+PDF
+Original typeset bytes 130145. Issued bytes 175192.
+The extracted text, rendered pages at 144 dpi, URI targets and bookmarks
+agree (15 pages, 16 bookmarks). The archive contains the issued bytes.
+SHA-256  751404e5654961ef994ba847f570fe1d6bf283d4830100b02a741bdb1257c17c
+
+Files matching v2.115 at the same path (29)
+ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55  baseline107/baseline106/scripts/direct_rows.py
+9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160  baseline107/baseline106/scripts/exact_rows.py
+d2c24de4f409919efa877678c30ab979c89c166d0c1dcfe607345abce209267f  baseline107/baseline106/scripts/extrema.py
+3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff  baseline107/baseline106/scripts/pc_limit.py
+f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3  baseline107/baseline106/scripts/rank56.py
+4c9d359c4b5b6332f1962ac164e464ce9df9cc0d3a523eae39858b2a34415109  baseline107/baseline106/scripts/support.py
+8f68887653cdc19074a5b2d455a09e2fc5a0da7136c7f87b4a26bd89bf735447  baseline107/data/expanded.json
+e2e848f08e51329b82dcc0680d13a00a6c684829a289601ff58d84cb35414160  baseline107/data/pools.json
+3548e1f1da3733c80470390455215cbec069ade85a0c6281d3bd0115385a8e76  baseline107/data/rank57.json
+0e7b5161153792d68eede2f73545af97e327c752ebf34b4c1788a7e2f91201d6  baseline107/data/ray57.json
+481496f50008c0da9867e68ad6f3df74773511b9e952d25294450e3ebd7a22ea  baseline107/scripts/records.py
+f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921  baseline107/scripts/timing.mjs
+d03f83c416d5326d50fc5f067af8177a3ac833c7955cd5392a663307677269cf  collision113.py
+47ffce784ad6afe7fdd4d0435d19e5dad608b106d48bc5cd8bd4def3dc9abad8  count_code.py
+03bd90dad2fd87603ea51d6138599762e62ce5d1f13077125400836bbfe7d271  cross115.py
+12725f1bb08ff8f1491392da2ad7a8af961b527426f4c84ecc9dc8e40644153e  cutoff112.py
+59bd5dd1e1e01ed47274b2e96f7342667aeda62ccbe6e1919ab93bfc3d951e0a  data/changes115.json
+5453f110d82d1bdd3a48f049557ec4a11bcefbaf069216a8a1c7a62acbb39bb7  data/design115.json
+3bfce5bb49088976f5e94c4edfda3cfe91e31a9470a019a97f5785542747f854  data/full115.json
+555ff5d8aa6c7c34bf9149a977a328168ac57bf95e7a6d4b61094c97e467fd7c  design115.py
+46abc76c5a3be923d02f921677f348305a6bd723123168b9111537528e04f063  digits.py
+cf900d7e09b38f550c7db694e65d3391ec4723bb00650afeaeade171f5814a61  full115.py
+ed87f7932defb051309ac119f7ff55b76b12626fc2f1a699932543f65a964de8  inverse113.py
+ea09023e58203670bdfaa27ae1375cee336b6db2aaa7db9895020075fd30ca57  periods113.py
+3ec6714ff27468dea45caa71cb2e649b3bec3d54e332aa419e5a0fada2a3b090  phase.py
+53acb1d2ce0f42f58d53d3612453408d405cacdfd35a486f15687652a16defdf  probes115.py
+9864339f6ecbc4881fd30e44837890dfb3777a9deadb39e6260ed73520355064  recover114.py
+f691fd7c284f28e05a32b398166c237ef43923685046a65fdc0ddc488fb57707  rectangles.py
+f79906265639059a815019d81b8323d5eb40d306c2477341d7307bb73e67386d  two_digits.py

@@ -1,0 +1,125 @@
+GST v2.116 | 6 December 2026 | DOI 10.5281/zenodo.24850351
+Author-side numerical replay. GST_OLD_DATA selected the extracted v2.115 data directory.
+The manifest count below refers to the calculation snapshot. See PROVENANCE.txt.
+
+python -B verify.py
+Linux-6.18.64-x86_64-with-glibc2.41 3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ] v24.22.3
+Manifest 58 OK
+{'checks': 35889, 'matches': [485, 493, 517, 575], 'exclusions_by_index': {1: 16, 2: 22, 3: 9, 348: 1, 705: 9, 1060: 6, 2123: 3}}
+PASS full115.py 0.724 s
+sets [('offsets', 42), ('count_offsets', 42), ('increment_exceptions', 42)]
+cols 2712 477191
+max changes 2694
+PASS probes115.py 23.959 s
+Covering modulo 601: 300 residues, 600 multipliers, maximum circular gap 16.
+Quadratic and upper-bound checks: 1331200 intervals across 70 histories.
+PASS cross115.py 4.851 s
+increment_exceptions 37 {'minimum': 24, 'optimal_partition_sets': 216, 'example': (1, 348, 704, 1059, 1413, 1768, 2122, 2476, 2830, 3184, 3892, 4518, 4600, 5176, 5412, 5859, 6502, 6724, 7432, 8848, 9202, 13331, 20124, 26548), 'essential_constraints': 78, 'states': 142, 'optimal_index_sets': 581330534400} adaptive 7 60131
+count_offsets 44 {'minimum': 18, 'optimal_partition_sets': 76, 'example': (1, 705, 1060, 1414, 2123, 2477, 2831, 3185, 3893, 4601, 5177, 5413, 6017, 6725, 7433, 8849, 13451, 26549), 'essential_constraints': 25, 'states': 298} adaptive 5 1280
+offsets 41 {'minimum': 17, 'optimal_partition_sets': 14, 'example': (705, 1060, 2123, 2477, 2831, 3185, 3893, 4601, 5177, 5413, 6017, 6725, 7433, 8849, 13451, 23009, 63011), 'essential_constraints': 22, 'states': 46} adaptive 5 370
+{'global_minimum_window': [1, 26548], 'nonconstant_indices': 2712, 'last': 477191, 'first_mismatch_histogram': {1: 38, 2: 9, 347: 1, 704: 9, 1059: 6, 2122: 3}, 'optimal_pairs': [(2, 2122), (2, 2123), (4, 2122), (4, 2123), (9, 2122), (9, 2123)], 'minimum_prefix': 2122, 'minimum_window': [9, 2122], 'witness_719': [2122, 2123], 'witness_1002899': [1, 2, 3, 4, 7, 9]}
+PASS design115.py 1.367 s
+packing witnesses {'w': 18, 'I': 17, 'D': 52, 'Dw': 21, 'DI': 20}
+D 1 24 packing with parity
+D 2 41 ('46', '5')
+w 1 18 packing with parity
+I 1 17 packing with parity
+Dw 1 18 packing with parity
+Dw 2 34 ('36', '2')
+Dw 3 55 ('63', '8')
+DI 1 17 packing with parity
+DI 2 33 ('36', '3')
+DI 3 52 ('60', '8')
+wI 1 17 packing with parity
+wI 2 34 ('34', '0')
+DwI 1 17 packing with parity
+DwI 2 32 ('33', '1')
+DwI 3 49 ('51', '2')
+DwI 4 68 ('76', '8')
+PASS fixed116.py 0.68 s
+PASS losing states 22087 disproving depths 4 and 7, tests 795132
+PASS lower116.py 0.844 s
+0,0 {'max_depth': 5, 'expanded_paths': 70, 'depths': {2: 15, 3: 7, 4: 22, 5: 26}, 'nodes': {'I': 1, 'D': 35, 'w': 1}}
+0,1 {'max_depth': 6, 'expanded_paths': 339, 'depths': {2: 15, 3: 30, 4: 51, 5: 114, 6: 129}, 'nodes': {'I': 2, 'D': 165, 'w': 5}}
+0,2 {'max_depth': 7, 'expanded_paths': 1041, 'depths': {2: 15, 3: 30, 4: 74, 5: 178, 6: 362, 7: 382}, 'nodes': {'I': 3, 'D': 470, 'w': 34}}
+0,3 {'max_depth': 8, 'expanded_paths': 2548, 'depths': {2: 15, 3: 30, 4: 75, 5: 205, 6: 464, 7: 878, 8: 881}, 'nodes': {'I': 14, 'D': 1046, 'w': 125}}
+1,0 {'max_depth': 8, 'expanded_paths': 1475, 'depths': {3: 56, 4: 125, 5: 331, 6: 445, 7: 269, 8: 249}, 'nodes': {'I': 24, 'D': 515, 'w': 55}}
+1,1 {'max_depth': 9, 'expanded_paths': 10355, 'depths': {3: 56, 4: 257, 5: 853, 6: 2113, 7: 2970, 8: 2108, 9: 1998}, 'nodes': {'I': 150, 'D': 3345, 'w': 383}}
+DI {'max_depth': 8, 'expanded_paths': 1475, 'depths': {3: 56, 4: 125, 5: 331, 6: 445, 7: 269, 8: 249}, 'nodes': {'I': 79, 'D': 515}}
+PASS 17303 adaptive path checks, 420 fixed simulations.
+PASS query116.py 0.616 s
+DwI 0 False 1 -2 CacheInfo(hits=0, misses=1, maxsize=None, currsize=1)
+DwI 0 False 2 -2 CacheInfo(hits=0, misses=2, maxsize=None, currsize=2)
+DwI 0 False 3 -2 CacheInfo(hits=20, misses=55, maxsize=None, currsize=55)
+DwI 0 False 4 -2 CacheInfo(hits=1064, misses=446, maxsize=None, currsize=446)
+DwI 0 False 5 90 CacheInfo(hits=1064, misses=525, maxsize=None, currsize=525)
+minimax DwI 0 0 5 90 CacheInfo(hits=0, misses=79, maxsize=None, currsize=79)
+{'max_depth': 5, 'expanded_paths': 70, 'depths': {2: 15, 3: 7, 4: 22, 5: 26}, 'nodes': {'I': 1, 'D': 35, 'w': 1}}
+minimax DwI 0 1 6 90 CacheInfo(hits=3, misses=387, maxsize=None, currsize=387)
+{'max_depth': 6, 'expanded_paths': 339, 'depths': {2: 15, 3: 30, 4: 51, 5: 114, 6: 129}, 'nodes': {'I': 2, 'D': 165, 'w': 5}}
+minimax DwI 0 2 7 90 CacheInfo(hits=15, misses=1184, maxsize=None, currsize=1184)
+{'max_depth': 7, 'expanded_paths': 1041, 'depths': {2: 15, 3: 30, 4: 74, 5: 178, 6: 362, 7: 382}, 'nodes': {'I': 3, 'D': 470, 'w': 34}}
+minimax DwI 0 3 8 90 CacheInfo(hits=44, misses=2850, maxsize=None, currsize=2850)
+{'max_depth': 8, 'expanded_paths': 2548, 'depths': {2: 15, 3: 30, 4: 75, 5: 205, 6: 464, 7: 878, 8: 881}, 'nodes': {'I': 14, 'D': 1046, 'w': 125}}
+DwI 1 False 1 -2 CacheInfo(hits=0, misses=1, maxsize=None, currsize=1)
+DwI 1 False 2 -2 CacheInfo(hits=0, misses=2, maxsize=None, currsize=2)
+DwI 1 False 3 -2 CacheInfo(hits=0, misses=3, maxsize=None, currsize=3)
+DwI 1 False 4 -2 CacheInfo(hits=311, misses=347, maxsize=None, currsize=347)
+DwI 1 False 5 -2 CacheInfo(hits=9844, misses=3875, maxsize=None, currsize=3875)
+DwI 1 False 6 -2 CacheInfo(hits=86905, misses=21950, maxsize=None, currsize=21950)
+DwI 1 False 7 -2 CacheInfo(hits=442637, misses=80080, maxsize=None, currsize=80080)
+DwI 1 False 8 90 CacheInfo(hits=443519, misses=80852, maxsize=None, currsize=80852)
+minimax DwI 1 0 8 90 CacheInfo(hits=10, misses=1182, maxsize=None, currsize=1182)
+{'max_depth': 8, 'expanded_paths': 1475, 'depths': {3: 56, 4: 125, 5: 331, 6: 445, 7: 269, 8: 249}, 'nodes': {'I': 24, 'D': 515, 'w': 55}}
+minimax DwI 1 1 9 90 CacheInfo(hits=257, misses=7547, maxsize=None, currsize=7547)
+{'max_depth': 9, 'expanded_paths': 10355, 'depths': {3: 56, 4: 257, 5: 853, 6: 2113, 7: 2970, 8: 2108, 9: 1998}, 'nodes': {'I': 150, 'D': 3345, 'w': 383}}
+minimax DI 1 0 8 90 CacheInfo(hits=16, misses=1120, maxsize=None, currsize=1120)
+PASS robust116.py 2.86 s
+(2377, 66, 2308, 67, 66, 65) 2373
+(2379, 66, 2310, 67, 66, 65) 2375
+(2381, 66, 2312, 67, 66, 65) 2377
+(2383, 66, 2314, 67, 66, 65) 2379
+(2385, 66, 2316, 66, 67, 66) 2381
+(2387, 66, 2318, 66, 67, 66) 2383
+(2389, 66, 2320, 66, 67, 66) 2385
+spans 16653
+PASS rank66.py 9.904 s
+PASS: 2,290,302 timing integers, 27,555 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	330	165	13778	1136602
+forward	13530	164	47152050	13530
+interior	13366	163	45484498	1109378
+single	328	164	401554	741854
+double	1	1	83	3403
+PASS weights.py 1.927 s
+PASS ray66.mjs 244.491 s
+Arcs, profiles, bins, positive, zero, profile entries: 27555 657 96056730 93051963 3004767 2290302
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 167,
+  distinctInteriorWeights167: 163,
+  interiorArcs167: 13366
+}
+165 arms arcs.tsv BYTE_EQUAL
+165 arms timing165_profiles.tsv BYTE_EQUAL
+PASS pool167.mjs 21.215 s
+{
+  lines_excluding_header: 96056730,
+  size_bytes: 26398803609,
+  sha256: '289dfdd0e111c1f89964950732ccfb25d2d256ff26d8d8e0510311e9eba899eb'
+}
+PASS expanded167.mjs 44.07 s
+Decoded 2290302 integers
+{'lines_excluding_header': 96056730, 'size_bytes': 26398803609, 'sha256': '289dfdd0e111c1f89964950732ccfb25d2d256ff26d8d8e0510311e9eba899eb'}
+PASS decode167.py 22.083 s
+PASS full 379.626 s
+Peak child RSS (KiB) 1008068
+
+python -B audit116.py
+Endpoint-only reconstruction: 122 typed partitions, 117 distinct, all capacities through 4.
+distinct 16 schedules recomputed from endpoint changes.
+repeatable 14 schedules recomputed from endpoint changes.
+All seven trees checked by propagating integer error budgets.
+485 [42, 42, 13, 7, 5, 3, 3, 1] [485, 493, 517, 575]
+719 [42, 42, 13, 7, 5, 3, 3, 2, 1] [719, 733]
