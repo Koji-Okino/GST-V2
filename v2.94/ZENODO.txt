@@ -1,0 +1,31 @@
+Title
+Generative Structural Theory v2.94 — Spacing of 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 123-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.94
+
+Publication date
+2026-12-03
+
+DOI
+10.5281/zenodo.24715528
+
+Description
+For every fixed positive integer h and all sufficiently large starting ranks, the number of 38-arm increases in h consecutive increments of the least stabilization threshold K(r) is either the floor or the ceiling of hα, where α = (λ − 36)/2 and λ = 36.3799337236384…. Successive 38-arm increases eventually occur five or six ranks apart. Among consecutive gaps, the limiting shares are 73.5924% and 26.4076%, respectively. Exact all-span comparisons and an integer certificate covering every larger odd size give K(44) = 1,585.
+
+On 123 unit arms, every fixed pool and prescribed starting leaf has shortest distance 62. The weights of 14,883 optional arcs and 481 timing profiles determine the shortest-chain count for each of the 2^14883 fixed pools. Of the 28,143,753 labelled introduction–removal bins, 26,957,363 have positive counts and 1,186,390 have count zero.
+
+Keywords
+Generative Structural Theory, least stabilization thresholds, threshold increments, gap frequencies, interior backward chords, digraph reconfiguration, shortest-chain enumeration
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.93. Increments and Error Distribution of the Least Stabilization Threshold and Shortest-Chain Counts for Every 121-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715504.
+
+[2] Okino, K. (2026). Generative Structural Theory v2.92. Bounded Error in the Least Stabilization Threshold and Shortest-Chain Counts for Every 119-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715488.
+
+[3] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408.
