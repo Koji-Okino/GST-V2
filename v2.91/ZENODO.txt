@@ -1,0 +1,35 @@
+Title
+Generative Structural Theory v2.91 — The Asymptotic Growth of the Least Stabilization Threshold and Shortest-Chain Counts for Every 117-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.91
+
+Publication date
+2026-12-02
+
+DOI
+10.5281/zenodo.24715440
+
+Description
+The least odd arm count K(r) from which the r longest interior backward-chord spans permanently occupy the first r places in strict order of absolute error satisfies K(r)/r → 36.3799337236384…. The limit is the unique positive root of a degree-six polynomial. In particular, 36r < K(r) < 37r for all sufficiently large ranks. A uniform expansion for spans proportional to the arm count controls adjacent ranks. Span two supplies the matching lower bound. An exact certificate gives K(41) = 1,475 arms.
+
+On 117 unit arms, every fixed pool and every prescribed starting leaf has shortest distance 59. The weights of all 13,455 optional arcs and 457 timing profiles determine the shortest-chain count for each of the 2^13455 fixed pools. Of the 23,021,505 labelled introduction–removal bins, 22,002,763 have positive counts and 1,018,742 have count zero.
+
+Keywords
+Generative Structural Theory, digraph reconfiguration, interior backward chords, least stabilization thresholds, asymptotic growth, uniform asymptotic expansions, shortest-chain enumeration
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408.
+
+[2] Okino, K. (2026). Generative Structural Theory v2.89. Eventual Ordering of the Longest Spans at Every Fixed Rank and Shortest-Chain Counts for Every 113-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707392.
+
+[3] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707377.
+
+[4] Okino, K. (2026). Generative Structural Theory v2.36. Optimal Reconfiguration on Unit-Arm Stars and Shortest-Chain Counts for Every Five-Arm Pool. Zenodo. DOI 10.5281/zenodo.24575464.
+
+[5] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476.
