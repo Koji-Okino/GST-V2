@@ -1,0 +1,9 @@
+GST_v2.84_predictions_01.md 4037 3f0d44c58b9c9e37db9159a7941aec5250b4ff2cb3b75c283c7af530f32417aa
+GST_v2.84_predictions_01_addendum_ja.md 3355 5ba330ef66421e629181e0eecdffa08729b226d01c4b73f692e3987d8f769093
+rank (91n-42)/5: 19/20; misses [16]; next 1221; observed 1221; total 20/21
+rank (164n-81)/9: 17/20; misses [16, 17, 22]; next 1221; observed 1221; total 18/21
+rank (200n-86)/11: 19/20; misses [21]; next 1221; observed 1221; total 20/21
+gap (88n-63)/3: 20/20; misses []; next 1895; observed 1895; total 21/21
+gap (293n-200)/10: 17/20; misses [14, 17, 20]; next 1893; observed 1895; total 17/21
+gap (323n-239)/11: 17/20; misses [15, 18, 21]; next 1895; observed 1895; total 18/21
+Reduced translated coefficients: 43 numerator, 47 denominator, all positive.

@@ -1,0 +1,8 @@
+English PDF: 5 A4 pages; 130050 bytes; SHA-256 14359a5539e36256ee2f8187e453f7a7e66af3a99c1e81443cb00e8542af6394.
+All five pages rendered and visually reviewed. No overfull boxes or missing-character messages.
+Paper title, footer version DOI and English text checked. All five reference DOIs are clickable and printed on one line each.
+https://doi.org/10.5281/zenodo.24699779
+https://doi.org/10.5281/zenodo.24584642
+https://doi.org/10.5281/zenodo.24583212
+https://doi.org/10.5281/zenodo.24579558
+https://doi.org/10.5281/zenodo.24575476

@@ -1,0 +1,4 @@
+v2.83 final rankings.tsv aae1cff0fbf6c3b8f0c300aff910aaa652804eb6e4c6e0ea59facba09a98a44f matches its manifest.
+916 rows. Rank 34: span 2 at 1219; span 1184 at 1221.
+Ranks 1 through 34 equal D down to D-33 at all 308 odd sizes 1221..1835.
+All 34 leading widths agree with v2.83 at each of 308 odd sizes, 1221 to 1835.

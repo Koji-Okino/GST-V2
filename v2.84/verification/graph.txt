@@ -1,0 +1,1 @@
+Graph-state agreement: 2370 small-star bins; 39569 distinct 103-arm bins.

@@ -1,0 +1,2 @@
+Four 235 by 235 grids, 4468 translated rows, 526 endpoint linear coefficients verified.
+Reduced gap and span-two coefficients positive. All 64 spacing polynomials and crossing bases verified.

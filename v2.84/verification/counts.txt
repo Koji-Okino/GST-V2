@@ -1,0 +1,1 @@
+10403 arc weights, 13794378 timing bins, six pool totals.
