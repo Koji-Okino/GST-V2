@@ -1,0 +1,17 @@
+GST v2.89 Final | Author-side release replay | 2 December 2026
+Python 3.12.16 | Node.js v24.22.3
+Command: python scripts/replay_release.py path/to/GST_v2.88_distribution.zip
+
+GST v2.88 distribution SHA-256: 0cbb86075b6296a8db7ac2ccec6168929c3ad88875f6403742f36d50034937f7
+Quadrant [0, 32] [(432, 64), (403, 93)]
+Quadrant [64, -8] [(378, 118), (377, 119)]
+All 244 fixed-span sign rows reproduced by evaluation and basis multiplication.
+111 arms: arcs.tsv | 2181421 bytes | f376ceb3ba8194b1160252f7ebb29dcd1a48a4e97e888089e1ad86cd75a163a5 | BYTE_EQUAL
+111 arms: timing_profiles.tsv | 545360 bytes | 0aa8e41c2da0c356046c3b02393fd870fa097e75b418e0e1f8ecb3e7cd279cb0 | BYTE_EQUAL
+113-arm formula replay complete. All 111-arm weights and timing profiles reproduce the preceding release.
+v2.89: uniform_certificate.json | 147599 bytes | d62c192f1c03292060b5a4ae9fad57d723a744a9c1d32a137f3f8841409785a0 | BYTE_EQUAL
+v2.89: pools.json | 1927 bytes | d9dc445ee529e53c7e06a5407debb08ec387b6189d3f4cc3559d80158c71ee35 | BYTE_EQUAL
+v2.89: arcs.tsv | 2312013 bytes | b026939694e40519334bd5950fa2e928898cd305c3beb660c7e2e303796a4836 | BYTE_EQUAL
+v2.89: timing_profiles.tsv | 573202 bytes | a934ae07ef826d2d0d13739cfa2d614834e2a458190bb99627955fa20019ca71 | BYTE_EQUAL
+v2.89: timing_checks.json | 117 bytes | 23d063d175c5cbdad12236dc0ac4c70f00e88c8780d82c1c912ee7228569b42c | BYTE_EQUAL
+Five v2.89 files and both v2.88 reference tables agree byte for byte.
