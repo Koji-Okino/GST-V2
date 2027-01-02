@@ -1,0 +1,1 @@
+All 28 leading widths agree with v2.77 at each of 241 odd sizes, 1003 to 1483.
