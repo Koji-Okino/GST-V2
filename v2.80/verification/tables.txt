@@ -1,0 +1,2 @@
+All 9,965,880 bins and 8,835 sums match. Six pool totals agree. Rotation checked at all 95 starts.
+All tabulated gap-order rows and all four exact gap boundary values match.

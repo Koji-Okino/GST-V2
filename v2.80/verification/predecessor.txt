@@ -1,0 +1,2 @@
+v2.79 distribution: 58 payloads match its SHA-256 manifest.
+v2.79 data/rankings.tsv SHA-256: 592cea96b489fa3f4c0a29768af703500834299f6c8e303d440723b08c538953
