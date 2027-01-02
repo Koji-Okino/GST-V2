@@ -1,0 +1,130 @@
+ENVIRONMENT {"system": "Linux", "machine": "x86_64", "python": "3.12.16", "node": "v24.22.3", "windows_job_limit_bytes": 27500000000, "windows_job_limit_applied": false}
+SHA-256 verified for 26 listed files.
+RUN python scripts/support.py
+Stored counts, v2.103 support formula and positive atoms: 1000 lengths agree.
+General integer triples, shape/prefix/extrema: 796140 length cases agree.
+Point formula and cumulative sum: all lengths 1 through 1000000 agree.
+Direct binary-word checks: 27 lengths, 34838 cells, 28888765 gaps.
+A(1000) = 1425245
+A(10000) = 175299971
+A(1000000) = 4939374920766
+A(1000000000) = 1661320266050497270
+A(1000000000000) = 1537940255565805410277452
+EXIT 0
+RUN python scripts/rank54.py
+All-span scan verified. Last failure at 1947 arms, success at 1949, 1951 and 1953.
+EXIT 0
+RUN python scripts/direct_rows.py
+1943 arms: direct sum and moments agree on all 1939 spans.
+1945 arms: direct sum and moments agree on all 1941 spans.
+1947 arms: direct sum and moments agree on all 1943 spans.
+1949 arms: direct sum and moments agree on all 1945 spans.
+1951 arms: direct sum and moments agree on all 1947 spans.
+1953 arms: direct sum and moments agree on all 1949 spans.
+EXIT 0
+RUN node scripts/ray54.mjs
+{
+  "q": 53,
+  "base": 975,
+  "adjacentPairs": 53,
+  "degreeBound": 118,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 46968,
+          "zero": 18373,
+          "first": null,
+          "edgeMin": 53,
+          "edgeMax": 356
+        },
+        {
+          "neg": 0,
+          "pos": 46662,
+          "zero": 18679,
+          "first": null,
+          "edgeMin": 54,
+          "edgeMax": 356
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -118
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 62472,
+          "zero": 2869,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 62418,
+          "zero": 2923,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 915,
+    "zeroBase": [
+      0,
+      251
+    ],
+    "posBase": [
+      2394,
+      2143
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 251,
+    "minLinearOK": 251
+  }
+}
+EXIT 0
+Rank 54 certified at every odd size from 1951 onwards.
+RUN node scripts/pools.mjs --previous-data PATH_TO_V2_103/data
+143-arm interior weight checks: 139 spans, 9730 labelled arcs. Five-arm bins: 45.
+141 arms: arcs.tsv | 4681519 bytes | 480ef5e285c65080fc9128d46b6893f903cb83e15c6d110ab203c967a6c646cc | BYTE_EQUAL
+141 arms: timing_profiles.tsv | 1068083 bytes | 09aaa2e194293cf2707e2c6a3e6ffd88a0c273e8c9dd6be5d85a786389f815a4 | BYTE_EQUAL
+143-arm formula replay complete. All 141-arm weights and timing profiles reproduce the preceding release.
+EXIT 0
+RUN python scripts/check_timing_scope.py
+REJECTED: legacy 137-arm fields
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 143-arm coverage accepted; six wrong-scope cases rejected.
+EXIT 0
+RUN node scripts/expanded.mjs
+{
+  lines_excluding_header: 51536628,
+  size_bytes: 11650757500,
+  sha256: 'd81d70ca66644246f3eb33211d3aa30d3490a747d013e397e476cf4edafee8bc'
+}
+EXIT 0
+RUN python scripts/verify_timing.py --digest
+Timing check coverage verified against the arc table: 143 arms, 139 spans, 9730 arcs.
+Decoded full-pool total matches the printed Section 7 ratio.
+Verified member hashes, 561 timing profiles, 20,163 arc weights and 51,536,628 bins.
+All 1,433,916 profile entries match the direct formula exactly.
+Expanded TSV: 11650757500 bytes, SHA-256 d81d70ca66644246f3eb33211d3aa30d3490a747d013e397e476cf4edafee8bc
+EXIT 0
+PASS: intervals, cumulative counts, K(54) = 1949 and 143-arm timing tables.
+RUN python scripts/check_release.py
+REJECTED: perturbed full-pool total.
+Metadata, printed tables, certificate counts, full-pool fraction and language scope agree.
+EXIT 0
+PASS: full v2.104 replay.

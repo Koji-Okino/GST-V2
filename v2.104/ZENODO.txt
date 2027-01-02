@@ -1,0 +1,53 @@
+Title
+Generative Structural Theory v2.104 — Extrema, Growth and Cumulative Counts of Full Collection Processes for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 143-Arm Pool
+
+DOI
+10.5281/zenodo.24763604
+
+Version
+v2.104
+
+Publication date
+2026-12-05
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+At pattern lengths 177, 178 and 179, the number of distinct first-arrival vectors for increments of the least stabilization threshold is 454, 357 and 456, respectively. The count then stays at 456 through length 277 and drops to 279 at length 278. We determine the complete sequence of counts on each interval between consecutive continued-fraction denominators, including the location of every maximum and minimum.
+
+For three consecutive denominators p, q, Q with p at least 2, the ratio S(h)/h has its unique maximum at q and its unique minimum at Q minus 1. Its lower limit is 1. Its upper limit is 1 plus the upper limit of the ratio of consecutive denominators. The cumulative count A(H) grows at most quadratically if and only if the partial quotients are bounded. Their boundedness for the slope studied here remains undecided.
+
+Summing by denominator intervals gives A(10^12) = 1,537,940,255,565,805,410,277,452 in 23 intervals, counting each pattern length separately. Direct summation agrees through H = 1,000,000. An integer certificate proves K(54) = 1,949, an increase of 36 arms. On 143 unit arms, each of the 2^20163 fixed optional-arc pools has shortest distance 72. The archive includes exact weights, 561 compressed timing profiles covering 51,536,628 bins, verification programs and the Japanese proof text.
+
+Keywords
+Generative Structural Theory; least stabilization threshold; Sturmian words; continued fractions; pattern collection; first-arrival times; support size; extremal values; cumulative counts; growth rates; shortest chains; minimal strong connectivity
+
+References
+
+[1] Okino, K. (2026). Generative Structural Theory v2.103 — An Explicit Continued-Fraction Classification and Count of Full Collection Processes for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 141-Arm Pool. Zenodo. https://doi.org/10.5281/zenodo.24763597
+
+[2] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. https://doi.org/10.5281/zenodo.24715546
+
+[3] Morse, M. and Hedlund, G. A. (1940). Symbolic Dynamics II. Sturmian Trajectories. American Journal of Mathematics, 62(1), 1–42. https://doi.org/10.2307/2371431
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. https://doi.org/10.5281/zenodo.24707377
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. https://doi.org/10.5281/zenodo.24707408
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. https://doi.org/10.5281/zenodo.24575476
+
+[7] Okino, K. (2026). Generative Structural Theory v2.102 — The Full Collection Process and the Unique Waiting Interval for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 139-Arm Pool. Zenodo. https://doi.org/10.5281/zenodo.24751115
+
+[8] Rotondo, P. and Vallée, B. (2017). The recurrence function of a random Sturmian word. Proceedings of ANALCO 2017, 100–114. https://doi.org/10.1137/1.9781611974775.10
