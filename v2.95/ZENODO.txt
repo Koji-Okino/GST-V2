@@ -1,0 +1,33 @@
+Title
+Generative Structural Theory v2.95 — Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.95
+
+Publication date
+2026-12-03
+
+DOI
+10.5281/zenodo.24715546
+
+Description
+For every fixed positive integer h, exactly h + 1 patterns occur arbitrarily far along the sequence of 36- and 38-arm increments of the least stabilization threshold K(r). The limiting frequency of each pattern among starting ranks is the length of its interval on the unit circle, cut at the fractional parts of −jα for j = 0, …, h, where α = (λ − 36)/2 and λ = 36.3799337236384…. For six increments there are seven patterns with individual frequencies of 5.0166%, 18.9967%, or 13.9801%. Exact comparisons at 1,619 and 1,621 arms and an integer certificate for every larger odd size establish K(45) = 1,621.
+
+On 125 unit arms, all 2^15375 fixed pools and every prescribed starting leaf have shortest distance 63. The weights of 15,375 optional arcs give the shortest-chain count for any such pool. Direct timing formulas and a separate decoder of 489 packed profiles agree on all 30,027,375 labelled introduction–removal bins, including 28,781,267 positive counts and 1,246,108 zeros.
+
+Keywords
+Generative Structural Theory, least stabilization thresholds, threshold increments, Sturmian words, factor frequencies, interior backward chords, digraph reconfiguration, shortest-chain enumeration
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.94. Spacing of 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 123-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715528.
+
+[2] Okino, K. (2026). Generative Structural Theory v2.93. Increments and Error Distribution of the Least Stabilization Threshold and Shortest-Chain Counts for Every 121-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715504.
+
+[3] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408.
+
+[4] Alessandri, P., and Berthé, V. (1998). Three distance theorems and combinatorics on words. L’Enseignement Mathématique, 44(1–2), 103–132. DOI 10.5169/seals-63900.
