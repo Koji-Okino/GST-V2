@@ -1,0 +1,189 @@
+GST v2.118 computation and release record — 2026-12-06
+Author-side checks; not independent validation.
+Sections 1-7 preserve the proposal component record; sections 8-10 record
+release work performed after receipt of matching record v2118a.
+
+1. Inputs and scope
+The experiment is inherited from the v2.117 confirmed distribution, SHA-256
+00598743594018585db8f83e6a3302a69cc6bc0578922b1931b13fbd76e366d9.
+The predecessor DOI is 10.5281/zenodo.24850361.
+The assigned DOI for this release is 10.5281/zenodo.24860206.
+The unchanged lower certificate and uniform strategy are retained. The
+inherited file comparison is recorded in checks/inherited118.json.
+
+2. New interval-only strategies
+A separate C++ minimax search using the 27 maximal interval partitions found
+winning strategies at depths 5,8,12,15,18,21,24,27,30 for e=0,...,8.
+Each graph was exported in postorder. All graph questions are intervals.
+The proof of optimality combines the checked upper graphs with the inherited
+mixed-query lower bound. The search pruning itself is not relied upon in
+verification, and a failed search would not by itself prove a lower bound.
+
+The final C++ verifier checked every edge of every distributed graph.
+The portable Python verifier independently implemented the graph traversal
+and checked all nine graphs. Their nodes, edges, paths and depth histograms
+agree exactly. See strategyI0.json through strategyI8.json, portable0_6.log
+and portable7_8.log. The existing v2.117 JSON graph verification routine also
+checked the e=0,...,7 uncompressed intermediate graphs; its outputs agree.
+
+Totals: 26,043,858 internal nodes; 101,537,389 edges;
+37,271,293,201 input-history/registered-response-path pairs.
+These pairs are counted by dynamic addition at shared nodes, not individually
+executed as separate simulations. Missing and out-of-alphabet aliases are
+handled by the normalization argument in PROOF_ja.md.
+
+There are 34 gzip parts, each expanding to at most 32,000,000 bytes.
+The interactive reader caches at most four expanded parts. The e=8 C++ full
+verification peak reported by getrusage was 1,760,868 KiB (1,803,128,832 bytes).
+Search and the C++ checker enforce a 6,500,000,000-byte address-space cap.
+The general PC calculation limit remains 27,500,000,000 bytes. No claim of
+one combined peak for separately launched processes is made.
+
+Seven negative controls were rejected: question ID, arity, incorrect leaf,
+self-reference, nonzero padding, truncated record and insufficient depth.
+See negative118.json and check_controls118.py. These are targeted corruption
+checks, not a complete mutation-coverage claim.
+
+3. Observation labels, lower bound and uniform strategy
+All 70 histories were recomputed at all 122 representative coordinates:
+8,540 checks, agreeing with the partition metadata. The lower certificate
+replay covers the e=0 and e=1 roots and the e=2 certificate's 496 states and
+17,856 tests. Its breakdown is 10,109 triple, 5,302 volume, 993 earlier-row and
+1,452 constant tests. The original lifting proof is reproduced for review.
+The inherited uniform strategy's 27 interval partitions, 39 internal cuts,
+rational inequalities and initial weights also passed. Its general upper
+bound remains 3e+9; this proposal does not improve that constant.
+
+4. Decoder executions
+All 2,940 seeded simulations passed. The suite includes all 70 histories,
+optimal graphs for e=0,...,8, the uniform strategy, larger budgets 12,25,50,
+and erasure budgets 0 and 2. Injected positions beyond early termination
+have no effect. See simulations118.log.
+The stored e=8 witness has s=502537 and false replies at ordinary positions
+4,6,8,10,17,27,28,29. It returns [502537] after 30 calls. Inserting one initial
+marked erasure gives 31. See witness30.log and witness31.log.
+
+5. K(68)
+All 17,157 spans for 2,449 through 2,461 arms agree between direct summation
+and the binomial-moment formula. The boundary is 2,457 arms. ray68.mjs
+completed 67 adjacent comparisons, 396,940 mixed forward differences (none
+negative), and 4,788 small-span signed rows, with 1,157 translations and four
+zero endpoints whose next difference is positive. This covers odd arms
+from 2,459 onwards. See rank68.log, ray68.log and the saved JSON reports.
+
+6. 171-arm pools
+The Node formulas and the separately written Python formulas agree at all
+2,459,815 profile entries. There are 28,899 arcs, 673 profiles and 3,655 timing
+pairs: 105,625,845 labelled bins, including 102,397,459 positive and 3,228,386
+zero bins. All arc weights, family totals, the singleton weight and the
+reduced full-pool ratio agree.
+The Python decoder and Node direct-formula stream match in all 19 ranges and
+in the whole-stream SHA-256:
+cd57768fb38644df70d6d161eb46ac1c6ebbfcb3f2d6a531504491f97d97988c
+Cumulative bytes: 29,883,332,501. Largest range: 1,604,512,596 bytes.
+No expanded stream file was written. The 169-arm predecessor arcs.tsv and
+timing169_profiles.tsv were regenerated and compared byte for byte with the
+v2.117 confirmed files. See pool171.log, weights171_final.log,
+decode171_v2.log and expanded171.log.
+
+7. Draft implementation corrections
+The first mechanical adaptation of the 169-arm Python loops omitted the new
+final timing column. The profile assertions rejected it before acceptance.
+The range endpoint was corrected, then all values and both complete streams
+were recomputed successfully. The failed first-run logs weights171.log and
+decode171.log are retained separately from the passing logs.
+A diagnostic count string was corrected after numeric substitution altered
+its comma-separated text. It did not affect computed data.
+The first draft's numeric substitution also missed digits adjacent to
+Japanese words or TeX commands and treated the coordinate (0,600) as a
+thousands-separated number. The manuscript was corrected before packaging.
+All 81 final document/data checks pass; see document118.json. Those checks
+cover the printed strategy, cost, boundary, family and witness tables and
+selected proof constants; they are not an independent proof review.
+The prefix-weight exploration did not yield a new general upper bound; no
+impossibility statement about 3e+8 is inferred from that exploration.
+
+8. Proposal matching record and release corrections
+The supplied record v2118a reports 50 PASS, 1 FAIL and 3 OPEN among 54 items.
+That historical result is preserved as reported; its checker was not rerun or
+relabelled as 54 passes. The sole reported FAIL concerned reference [1].
+Its title now equals the TITLE in the v2.117 confirmed ZENODO.txt, and its
+English PDF title, rather than the older README subtitle. Direct retrieval
+of the live Zenodo record was unavailable; live registration is not claimed.
+The reserved DOI is present in the English PDF/source, PROOF_ja.md, README.md
+and ZENODO.txt. The English manuscript includes the inherited lower lifting
+proof and a complete uniform-upper-bound appendix.
+
+The old quick log checked a 137-file snapshot before that log was added.
+The received proposal has 139 ZIP members, comprising 138 manifest entries
+and SHA256SUMS.txt. All 138 hashes and the ZIP CRCs passed on intake.
+The historical quick log is explicitly labelled and its interpreter path
+is shortened. New logs state their input snapshots. The final manifest is
+regenerated after inclusion of the logs, and checked from the finished ZIP.
+
+The launcher now verifies the exact listed file set as well as every hash;
+--manifest-only supports final readback. It rejects a changed file, an extra
+file, a missing file and a duplicate manifest entry in targeted controls.
+Its C++ branch compares every reported graph dimension and depth histogram
+with data/strategies118.json. That changed branch was replayed for all nine
+graphs. All 81 Japanese document checks and 95 release metadata/English-table
+checks pass. The PDF has 14 pages; rendered pages, text bounds, every-page
+DOI and the external-reference DOI links were checked.
+
+9. Release replay scope
+The computational replay starts from the verified 138-entry proposal
+snapshot. All distributed computational data and core mathematical programs
+remain byte-identical to that snapshot. The release changes concern the
+manuscript, metadata, check driver and release checks. The full core replay
+and the final-driver graph replay are recorded separately. This distinction
+allows the input state of each log to be reconstructed without claiming
+that a log verifies its own later-added hash.
+
+The mathematical arguments for the new finite optimality, erasure equality,
+fixed costs and asymptotic ratios have been re-examined in preparing the
+English text. The proof review in the supplied matching record remained
+OPEN; no independent proof validation is claimed. Exact costs for e >= 9
+remain open. Finite representative labels were recomputed; the complete
+all-coordinate reduction is inherited, with unchanged certificates.
+
+The Windows launcher enforces 27,500,000,000 bytes for its process tree.
+The separate matching script's reported memory cap was not changed here.
+The C++ verifier enforces its own 6,500,000,000-byte address-space cap.
+Peak C++ RSS in the core replay was 1,802,891,264 bytes; this is a component
+measurement, not a common peak for the entire run or a Windows measurement.
+
+Publication and Zenodo upload are performed by the user. The final English
+PDF and ZIP are to be copied to the user's PC V2/v2.118 directory and the
+Google Drive AI/V2/v2.118 directory. Files exceeding 400 MB remain on the
+PC only. No PC or Google Drive copy is claimed by this execution.
+
+10. Completed release results
+The full core replay passed in 639.562 seconds. All nine C++ graphs passed,
+with totals equal to the saved metadata; the revised driver repeated these
+graph comparisons successfully. The 496-state lower certificate, uniform
+inequalities, 8,540 representative truth labels, all 2,940 simulations,
+both witness transcripts, 17,157 boundary span pairs, and all 2,459,815
+profile entries passed. ray68.mjs recomputed and matched the complete
+integer-certificate report.
+
+The Node direct formulas and Python decoding each regenerated and hashed
+the complete 105,625,845-row stream. All 19 part digests and the whole digest
+matched the distributed reports. Total bytes: 29,883,332,501. No expanded
+file was written. The whole SHA-256 is
+cd57768fb38644df70d6d161eb46ac1c6ebbfcb3f2d6a531504491f97d97988c.
+In this replay, regenerated 169-arm tables were compared with the saved
+digests; the proposal component record additionally contains its actual-file
+byte comparison. The unchanged predecessor files' current digests were
+checked separately during release preparation.
+
+Final quick mode is recorded in checks/release_quick118.log. Its manifest
+count names the snapshot before that log was added. The final manifest is
+regenerated afterward and verified from the finished ZIP.
+
+11. Delivered PDF comparison
+Delivery normalizes the compiled PDF from 143,340 to 205,827 bytes. All 14
+pages have identical extracted text, identical rendered pixels at 72 dpi
+and identical link destinations. The archive includes these delivered bytes,
+so its PDF is byte-identical to the standalone PDF. The comparison is stored
+in checks/pdf_transfer_comparison.json. The final manifest includes this
+additional report; its entry count supersedes the pre-delivery quick snapshot.

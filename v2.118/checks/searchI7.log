@@ -1,0 +1,6 @@
+states 1000000 RSS_kB 135656 seconds 10.943
+states 2000000 RSS_kB 269232 seconds 24.7529
+states 3000000 RSS_kB 430768 seconds 38.3107
+states 4000000 RSS_kB 535040 seconds 55.0798
+budget 7 depth 27 root 90 cache 4642233
+nodes 4638898 edges 17298618 root_id 4638897

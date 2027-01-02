@@ -1,0 +1,24 @@
+{
+  "unchanged": 132,
+  "changed": [
+    "CHECKS.txt",
+    "PROOF_ja.md",
+    "README.md",
+    "ZENODO.txt",
+    "checks/check_document118.py",
+    "verify.py"
+  ],
+  "added": [
+    "GST_v2.118_EN.pdf",
+    "GST_v2.118_EN.tex",
+    "REVIEW118.md",
+    "checks/check_release118.py",
+    "checks/proposal_quick118.log"
+  ],
+  "removed": [
+    "checks/quick118.log"
+  ],
+  "all_original_data_unchanged": true,
+  "mathematical_programs_unchanged": true,
+  "scope": "document-preparation checkpoint; before adding release logs and final manifest"
+}

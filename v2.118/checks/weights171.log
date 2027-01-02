@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ef1fc1708862/v2118_proposal/weights171.py", line 118, in <module>
+    else:make(args.write)
+         ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ef1fc1708862/v2118_proposal/weights171.py", line 72, in make
+    a=list(profile(row));assert len(a)==3655 and a==list(formula(*key)) and key not in values,key
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('incident', 2)

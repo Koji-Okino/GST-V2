@@ -1,0 +1,22 @@
+states 1000000 RSS_kB 142300 seconds 11.2919
+states 2000000 RSS_kB 280100 seconds 24.5173
+states 3000000 RSS_kB 442788 seconds 41.3908
+states 4000000 RSS_kB 549068 seconds 58.1969
+states 5000000 RSS_kB 673228 seconds 76.9397
+states 6000000 RSS_kB 889548 seconds 94.6349
+states 7000000 RSS_kB 972276 seconds 106.51
+states 8000000 RSS_kB 1096820 seconds 120.204
+states 9000000 RSS_kB 1220980 seconds 136.043
+states 10000000 RSS_kB 1347060 seconds 153.828
+states 11000000 RSS_kB 1472500 seconds 173.921
+states 12000000 RSS_kB 1596660 seconds 197.342
+states 13000000 RSS_kB 1816248 seconds 213.807
+states 14000000 RSS_kB 1936568 seconds 227.806
+states 15000000 RSS_kB 2058424 seconds 242.084
+states 16000000 RSS_kB 2179640 seconds 256.06
+states 17000000 RSS_kB 2301368 seconds 271.963
+states 18000000 RSS_kB 2423352 seconds 288.469
+states 19000000 RSS_kB 2543416 seconds 303.811
+states 20000000 RSS_kB 2664376 seconds 318.317
+budget 8 depth 30 root 90 cache 20109633
+nodes 20105473 edges 79898773 root_id 20105472

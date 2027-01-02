@@ -1,0 +1,48 @@
+TITLE
+Generative Structural Theory v2.118 — Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool
+
+DOI
+10.5281/zenodo.24860206
+
+VERSION
+v2.118
+
+PUBLICATION DATE
+2026-12-06
+
+RESOURCE TYPE
+Preprint
+
+LANGUAGE
+English
+
+CREATOR
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+LICENSE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+DESCRIPTION
+Admissible-interval observations alone attain the optimal worst-case adaptive query counts through eight adversarial substitutions for a specified GST experiment. A trusted indexed increment tail at denominator 1,003,944 leaves 70 continued-fraction histories in 42 observational classes. Each trial appends c, 1 to the same prefix and observes the interval of next partial quotients allowing two runs each of strict upper and lower records of A(H)/H² within one denominator block. Here A(H) counts first-arrival vectors of positive limiting frequency across pattern lengths. The two interval endpoints form one response symbol, and repeated readings are allowed.
+
+For substitution budgets zero through eight, the exact costs are 5, 8, 12, 15, 18, 21, 24, 27 and 30. These match the optimum when increments, counts and intervals can all be queried. Every marked erasure adds exactly one reading. The interval-only decision graphs extend the exact values to seven and eight substitutions and establish interval-only optimality throughout the range. Their full edge verification is separate from strategy search.
+
+For fixed observations at required distance k, the previously established interval-only cost is 17k, whereas the mixed cost is 16k plus the parity of k. Thus mixing saves 2e fixed readings without erasures, while the optimal adaptive costs agree through eight substitutions. The inherited general bounds remain 3e+6+u through 3e+9+u for every e at least two and erasure budget u. They imply an interval-only fixed-to-adaptive ratio tending to 34/3. Equality with 3e+6+u for all larger substitution budgets remains open.
+
+The least stabilization threshold for the first 68 widths is K(68)=2,457. Integer certificates cover every larger odd arm count. For all 2^28899 fixed pools on 171 arms, the shortest length is 86. Exact arc weights cover 105,625,845 labelled timing bins, checked through compressed profiles and separately streamed formulas. The archive includes proofs, executable decoders, certificates and computation records.
+
+KEYWORDS
+Generative Structural Theory, adaptive query complexity, admissible intervals, search with lies, repeated observations, adversarial substitutions, marked erasures, continued fractions, decision graphs, integer certificates, shortest chains, minimal strong digraphs
+
+REFERENCES
+1. Okino, K. (2026). Generative Structural Theory v2.117 — Repeated Readings with Multiple Errors, Adaptive Query Counts with Slope Three and Uniform Bounds, and Shortest-Chain Counts for Every 169-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850361
+
+2. Okino, K. (2026). Generative Structural Theory v2.116 — Mixed Observations with Errors and Erasures, a Parity Law for Optimal Fixed Query Counts at Every Distance, and Shortest-Chain Counts for Every 167-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850351
+
+3. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+4. Rivest, R. L., Meyer, A. R., Kleitman, D. J., Winklmann, K., and Spencer, J. (1980). Coping with errors in binary search procedures. Journal of Computer and System Sciences, 20(3), 396–404. [https://doi.org/10.1016/0022-0000(80)90014-8](<https://doi.org/10.1016/0022-0000(80)90014-8>)
+
+5. Spencer, J., and Winkler, P. (1992). Three Thresholds for a Liar. Combinatorics, Probability and Computing, 1(1), 81–93. [https://doi.org/10.1017/S0963548300000080](https://doi.org/10.1017/S0963548300000080)

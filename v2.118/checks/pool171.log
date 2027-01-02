@@ -1,0 +1,10 @@
+Arcs, profiles, bins, positive, zero, profile entries: 28899 673 105625845 102397459 3228386 2459815
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 171,
+  distinctInteriorWeights171: 167,
+  interiorArcs171: 14028
+}
+169 arms arcs.tsv BYTE_EQUAL
+169 arms timing169_profiles.tsv BYTE_EQUAL

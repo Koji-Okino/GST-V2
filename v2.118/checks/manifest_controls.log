@@ -1,0 +1,6 @@
+Manifest snapshot 1 PASS
+REJECTED tampered
+REJECTED extra
+REJECTED missing
+REJECTED duplicate
+PASS: valid manifest accepted; four corruptions rejected

@@ -1,0 +1,150 @@
+{
+  "predecessor": "v2.117",
+  "unchanged": 36,
+  "files": [
+    {
+      "path": "adapt116.py",
+      "sha256": "130f1950aa17ab5964a5f8ef7f8a7c5050cfa163668bdc85646e069f791d91aa"
+    },
+    {
+      "path": "baseline107/baseline106/scripts/direct_rows.py",
+      "sha256": "ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55"
+    },
+    {
+      "path": "baseline107/baseline106/scripts/exact_rows.py",
+      "sha256": "9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160"
+    },
+    {
+      "path": "baseline107/baseline106/scripts/extrema.py",
+      "sha256": "d2c24de4f409919efa877678c30ab979c89c166d0c1dcfe607345abce209267f"
+    },
+    {
+      "path": "baseline107/baseline106/scripts/pc_limit.py",
+      "sha256": "3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff"
+    },
+    {
+      "path": "baseline107/baseline106/scripts/rank56.py",
+      "sha256": "f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3"
+    },
+    {
+      "path": "baseline107/baseline106/scripts/support.py",
+      "sha256": "4c9d359c4b5b6332f1962ac164e464ce9df9cc0d3a523eae39858b2a34415109"
+    },
+    {
+      "path": "baseline107/data/expanded.json",
+      "sha256": "8f68887653cdc19074a5b2d455a09e2fc5a0da7136c7f87b4a26bd89bf735447"
+    },
+    {
+      "path": "baseline107/data/pools.json",
+      "sha256": "e2e848f08e51329b82dcc0680d13a00a6c684829a289601ff58d84cb35414160"
+    },
+    {
+      "path": "baseline107/data/rank57.json",
+      "sha256": "3548e1f1da3733c80470390455215cbec069ade85a0c6281d3bd0115385a8e76"
+    },
+    {
+      "path": "baseline107/data/ray57.json",
+      "sha256": "0e7b5161153792d68eede2f73545af97e327c752ebf34b4c1788a7e2f91201d6"
+    },
+    {
+      "path": "baseline107/scripts/records.py",
+      "sha256": "481496f50008c0da9867e68ad6f3df74773511b9e952d25294450e3ebd7a22ea"
+    },
+    {
+      "path": "baseline107/scripts/timing.mjs",
+      "sha256": "f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921"
+    },
+    {
+      "path": "collision113.py",
+      "sha256": "d03f83c416d5326d50fc5f067af8177a3ac833c7955cd5392a663307677269cf"
+    },
+    {
+      "path": "count_code.py",
+      "sha256": "47ffce784ad6afe7fdd4d0435d19e5dad608b106d48bc5cd8bd4def3dc9abad8"
+    },
+    {
+      "path": "cross115.py",
+      "sha256": "03bd90dad2fd87603ea51d6138599762e62ce5d1f13077125400836bbfe7d271"
+    },
+    {
+      "path": "cutoff112.py",
+      "sha256": "12725f1bb08ff8f1491392da2ad7a8af961b527426f4c84ecc9dc8e40644153e"
+    },
+    {
+      "path": "data/changes115.json",
+      "sha256": "59bd5dd1e1e01ed47274b2e96f7342667aeda62ccbe6e1919ab93bfc3d951e0a"
+    },
+    {
+      "path": "data/design115.json",
+      "sha256": "5453f110d82d1bdd3a48f049557ec4a11bcefbaf069216a8a1c7a62acbb39bb7"
+    },
+    {
+      "path": "data/full115.json",
+      "sha256": "3bfce5bb49088976f5e94c4edfda3cfe91e31a9470a019a97f5785542747f854"
+    },
+    {
+      "path": "data/lower117.json",
+      "sha256": "7c1c1c9c1fbc5d25eb5c0628269976cda4377ea6db4b0d5e858bc1a166d147b0"
+    },
+    {
+      "path": "design115.py",
+      "sha256": "555ff5d8aa6c7c34bf9149a977a328168ac57bf95e7a6d4b61094c97e467fd7c"
+    },
+    {
+      "path": "digits.py",
+      "sha256": "46abc76c5a3be923d02f921677f348305a6bd723123168b9111537528e04f063"
+    },
+    {
+      "path": "full115.py",
+      "sha256": "cf900d7e09b38f550c7db694e65d3391ec4723bb00650afeaeade171f5814a61"
+    },
+    {
+      "path": "inverse113.py",
+      "sha256": "ed87f7932defb051309ac119f7ff55b76b12626fc2f1a699932543f65a964de8"
+    },
+    {
+      "path": "lift117.py",
+      "sha256": "e80dd3af8730bf6fc29353275471dd408c2767d3f22168250679fc1f4eecd08e"
+    },
+    {
+      "path": "lower117.py",
+      "sha256": "ab57abdd58a3a408da573d8fb3e9ab5603f7df0787b5cd3a6b321121a053f2bf"
+    },
+    {
+      "path": "mix116.py",
+      "sha256": "2d354aae8b60503e77d41e689d3872674655e82aab9ff0b50fc8ec3fffa08feb"
+    },
+    {
+      "path": "periods113.py",
+      "sha256": "ea09023e58203670bdfaa27ae1375cee336b6db2aaa7db9895020075fd30ca57"
+    },
+    {
+      "path": "phase.py",
+      "sha256": "3ec6714ff27468dea45caa71cb2e649b3bec3d54e332aa419e5a0fada2a3b090"
+    },
+    {
+      "path": "probes115.py",
+      "sha256": "53acb1d2ce0f42f58d53d3612453408d405cacdfd35a486f15687652a16defdf"
+    },
+    {
+      "path": "recover114.py",
+      "sha256": "9864339f6ecbc4881fd30e44837890dfb3777a9deadb39e6260ed73520355064"
+    },
+    {
+      "path": "rectangles.py",
+      "sha256": "f691fd7c284f28e05a32b398166c237ef43923685046a65fdc0ddc488fb57707"
+    },
+    {
+      "path": "search117.py",
+      "sha256": "580a3bb55644eaae00ed79f1ee3d92eac8a9c55ddbb17ecc82d6fb0393ee4cab"
+    },
+    {
+      "path": "two_digits.py",
+      "sha256": "f79906265639059a815019d81b8323d5eb40d306c2477341d7307bb73e67386d"
+    },
+    {
+      "path": "uniform117.py",
+      "sha256": "831bb79abc93032b6d9b0cec9e464194a167a87ed6e317e2c4bf5d1648b4b3d4"
+    }
+  ]
+}

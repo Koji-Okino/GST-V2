@@ -1,0 +1,15 @@
+budget 0 depth 5 root 90 cache 79
+nodes 37 edges 78 root_id 36
+budget 1 depth 8 root 90 cache 628
+nodes 365 edges 792 root_id 364
+budget 2 depth 12 root 90 cache 2572
+nodes 2079 edges 4869 root_id 2078
+budget 3 depth 15 root 90 cache 10947
+nodes 10068 edges 25800 root_id 10067
+budget 4 depth 18 root 90 cache 53686
+nodes 52296 edges 148806 root_id 52295
+budget 5 depth 21 root 90 cache 224701
+nodes 222746 edges 696667 root_id 222745
+states 1000000 RSS_kB 118676 seconds 8.94436
+budget 6 depth 24 root 90 cache 1014498
+nodes 1011896 edges 3462986 root_id 1011895

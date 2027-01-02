@@ -1,0 +1,44 @@
+[
+  {
+    "control": "question",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "noninterval question"
+  },
+  {
+    "control": "arity",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "arity range"
+  },
+  {
+    "control": "leaf",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "incorrect leaf"
+  },
+  {
+    "control": "cycle",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "not a DAG"
+  },
+  {
+    "control": "padding",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "padding"
+  },
+  {
+    "control": "truncate",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "gzip length"
+  },
+  {
+    "control": "depth",
+    "rejected": true,
+    "returncode": 1,
+    "reason": "unreachable or depth"
+  }
+]

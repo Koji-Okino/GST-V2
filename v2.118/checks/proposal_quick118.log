@@ -1,0 +1,102 @@
+Historical proposal run. Its 137-file input manifest preceded addition of this log.
+The received proposal manifest had 138 entries, all verified on release intake.
+Manifest 137 PASS
+RUN python -B lower117.py
+e 0 excluded 4 states 1 checks 36 {'volume': 36}
+e 1 excluded 7 states 1 checks 36 {'volume': 36}
+e 2 excluded 11 states 496 checks 17856 {'triple': 10109, 'constant': 1452, 'volume': 5302, 'earlier': 993}
+RUN python -B uniform117.py
+group 0 size 13 C 8 max normalized mass 13 13.0
+group 1 size 23 C 9 max normalized mass 32328853/1510000 21.40983642384106
+group 2 size 6 C 8 max normalized mass 6 6.0
+All 39 internal cuts and the three-way identification by every selected interval checked.
+RUN python -B verify118.py --graphs 0 1 2
+PASS: 8,540 truth recomputations and all partition labels
+{'e': 0, 'depth': 5, 'nodes': 37, 'edges': 78, 'paths': 70, 'interval_nodes': 37, 'depths': {'2': 15, '3': 7, '4': 22, '5': 26}} seconds 0.0
+{'e': 1, 'depth': 8, 'nodes': 365, 'edges': 792, 'paths': 1081, 'interval_nodes': 365, 'depths': {'3': 41, '4': 86, '5': 290, '6': 324, '7': 167, '8': 173}} seconds 0.002
+{'e': 2, 'depth': 12, 'nodes': 2079, 'edges': 4869, 'paths': 14130, 'interval_nodes': 2079, 'depths': {'4': 71, '5': 785, '6': 2320, '7': 3576, '8': 2769, '9': 2737, '10': 1078, '11': 769, '12': 25}} seconds 0.011
+RUN python -B query118.py --test
+Simulation checks 2940
+RUN python -B query118.py --witness
+1. I(2477) -> 4960,7430 
+2. I(3893) -> 7796,11678 
+3. I(7079) -> 14176,21236 
+4. I(4601) -> 9214,13802 (true 9213,13802)
+5. I(4955) -> 9922,14864 
+6. I(4601) -> 9214,13802 (true 9213,13802)
+7. I(6017) -> 12049,18050 
+8. I(4601) -> 9214,13802 (true 9213,13802)
+9. I(6017) -> 12049,18050 
+10. I(4601) -> 9214,13802 (true 9213,13802)
+11. I(4955) -> 9922,14864 
+12. I(4955) -> 9922,14864 
+13. I(4601) -> 9213,13802 
+14. I(4601) -> 9213,13802 
+15. I(4601) -> 9213,13802 
+16. I(4601) -> 9213,13802 
+17. I(3893) -> 7795,11678 (true 7796,11678)
+18. I(3185) -> 6378,9554 
+19. I(1060) -> 2122,3179 
+20. I(3893) -> 7796,11678 
+21. I(4601) -> 9213,13802 
+22. I(3893) -> 7796,11678 
+23. I(4601) -> 9213,13802 
+24. I(3893) -> 7796,11678 
+25. I(4601) -> 9213,13802 
+26. I(3893) -> 7796,11678 
+27. I(4601) -> 9214,13802 (true 9213,13802)
+28. I(4601) -> 9214,13802 (true 9213,13802)
+29. I(4601) -> 9214,13802 (true 9213,13802)
+30. I(4601) -> 9213,13802 
+Possible s: [502537] queries: 30
+RUN python -B query118.py --witness --erasures 1
+1. I(2477) -> ?
+2. I(2477) -> 4960,7430 
+3. I(3893) -> 7796,11678 
+4. I(7079) -> 14176,21236 
+5. I(4601) -> 9214,13802 (true 9213,13802)
+6. I(4955) -> 9922,14864 
+7. I(4601) -> 9214,13802 (true 9213,13802)
+8. I(6017) -> 12049,18050 
+9. I(4601) -> 9214,13802 (true 9213,13802)
+10. I(6017) -> 12049,18050 
+11. I(4601) -> 9214,13802 (true 9213,13802)
+12. I(4955) -> 9922,14864 
+13. I(4955) -> 9922,14864 
+14. I(4601) -> 9213,13802 
+15. I(4601) -> 9213,13802 
+16. I(4601) -> 9213,13802 
+17. I(4601) -> 9213,13802 
+18. I(3893) -> 7795,11678 (true 7796,11678)
+19. I(3185) -> 6378,9554 
+20. I(1060) -> 2122,3179 
+21. I(3893) -> 7796,11678 
+22. I(4601) -> 9213,13802 
+23. I(3893) -> 7796,11678 
+24. I(4601) -> 9213,13802 
+25. I(3893) -> 7796,11678 
+26. I(4601) -> 9213,13802 
+27. I(3893) -> 7796,11678 
+28. I(4601) -> 9214,13802 (true 9213,13802)
+29. I(4601) -> 9214,13802 (true 9213,13802)
+30. I(4601) -> 9214,13802 (true 9213,13802)
+31. I(4601) -> 9213,13802 
+Possible s: [502537] queries: 31
+RUN python -B rank68.py
+(2449, 68, 2378, 69, 68, 67) 2445
+(2451, 68, 2380, 69, 68, 67) 2447
+(2453, 68, 2382, 69, 68, 67) 2449
+(2455, 68, 2384, 69, 68, 67) 2451
+(2457, 68, 2386, 68, 69, 68) 2453
+(2459, 68, 2388, 68, 69, 68) 2455
+(2461, 68, 2390, 68, 69, 68) 2457
+spans 17157
+RUN python -B weights171.py
+PASS: 2,459,815 timing integers, 28,899 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	338	169	14450	1220940
+forward	14196	168	51872184	14196
+interior	14028	167	50079960	1192380
+single	336	168	430780	797300
+double	1	1	85	3570
+PASS quick seconds 28.773

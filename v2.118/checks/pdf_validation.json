@@ -1,0 +1,79 @@
+{
+  "pages": 14,
+  "missing_character_markers": 0,
+  "pages_with_DOI": 14,
+  "external_reference_DOI_links": true,
+  "render_review": "All pages reviewed; title re-rendered after line-break adjustment",
+  "pages_detail": [
+    {
+      "page": 1,
+      "characters": 3067,
+      "bounds_ok": true
+    },
+    {
+      "page": 2,
+      "characters": 2614,
+      "bounds_ok": true
+    },
+    {
+      "page": 3,
+      "characters": 2740,
+      "bounds_ok": true
+    },
+    {
+      "page": 4,
+      "characters": 2251,
+      "bounds_ok": true
+    },
+    {
+      "page": 5,
+      "characters": 1898,
+      "bounds_ok": true
+    },
+    {
+      "page": 6,
+      "characters": 1732,
+      "bounds_ok": true
+    },
+    {
+      "page": 7,
+      "characters": 2583,
+      "bounds_ok": true
+    },
+    {
+      "page": 8,
+      "characters": 2780,
+      "bounds_ok": true
+    },
+    {
+      "page": 9,
+      "characters": 3103,
+      "bounds_ok": true
+    },
+    {
+      "page": 10,
+      "characters": 3643,
+      "bounds_ok": true
+    },
+    {
+      "page": 11,
+      "characters": 2789,
+      "bounds_ok": true
+    },
+    {
+      "page": 12,
+      "characters": 2958,
+      "bounds_ok": true
+    },
+    {
+      "page": 13,
+      "characters": 3192,
+      "bounds_ok": true
+    },
+    {
+      "page": 14,
+      "characters": 2914,
+      "bounds_ok": true
+    }
+  ]
+}

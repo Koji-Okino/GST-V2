@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ef1fc1708862/v2118_proposal/decode171.py", line 61, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/ef1fc1708862/v2118_proposal/decode171.py", line 30, in main
+    assert len(bins)==3655 and min(bins)>=0 and key not in lookup
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
