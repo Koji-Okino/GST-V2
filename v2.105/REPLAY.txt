@@ -1,0 +1,144 @@
+ENVIRONMENT {"system": "Linux", "machine": "x86_64", "python": "3.12.16", "node": "v24.22.3", "windows_job_limit_bytes": 27500000000, "windows_job_limit_applied": false}
+SHA-256 verified for 31 listed files.
+RUN python scripts/support.py
+Reference support and joint law agree at 1000 lengths with 1425245 positive atoms.
+EXIT 0
+RUN python scripts/oscillation.py
+Euclidean chain for f and X^841-X reduced modulo f over F29: [[25, 5, 26, 27, 0, 28, 1], [15, 27, 21, 6, 8], [15, 22, 26, 7], [9, 11, 7], [4, 6], [8], []]
+Generic blocks and lengths: 6606 796140
+Direct binary scans H=1..200, cells, gaps, A(200): 68378 9055901 53918
+Every H from 1 through 1000000 matched both v2.104 prefix methods and the envelope estimates.
+All 76 archived subtotal and cumulative rows matched.
+Complete denominator blocks: 23 Sample rows: 86 Mismatches: 0
+EXIT 0
+RUN python scripts/scan.py
+Range 1000..10154449, unique maximum at 1125630 with A = 6348599859901
+Sequential totals: [[591160, 462565555858], [1000000, 4939374920766], [1125630, 6348599859901], [1182321, 6989685781576], [10154449, 148779427848164]]
+Transition bounds: 781/2880 1937/7056 > 7/26 > 1/4
+EXIT 0
+RUN python scripts/rank55.py
+All-span scan verified. Last failure at 1983 arms, success at 1985, 1987 and 1989.
+EXIT 0
+RUN python scripts/direct_rows.py
+1979 arms: direct sum and moments agree on all 1975 spans.
+1981 arms: direct sum and moments agree on all 1977 spans.
+1983 arms: direct sum and moments agree on all 1979 spans.
+1985 arms: direct sum and moments agree on all 1981 spans.
+1987 arms: direct sum and moments agree on all 1983 spans.
+1989 arms: direct sum and moments agree on all 1985 spans.
+EXIT 0
+RUN node scripts/ray55.mjs
+{
+  "q": 54,
+  "base": 993,
+  "adjacentPairs": 54,
+  "degreeBound": 120,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 48513,
+          "zero": 19015,
+          "first": null,
+          "edgeMin": 54,
+          "edgeMax": 362
+        },
+        {
+          "neg": 0,
+          "pos": 48202,
+          "zero": 19326,
+          "first": null,
+          "edgeMin": 55,
+          "edgeMax": 362
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -120
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 64581,
+          "zero": 2947,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 64526,
+          "zero": 3002,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 932,
+    "zeroBase": [
+      0,
+      233
+    ],
+    "posBase": [
+      2394,
+      2161
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 233,
+    "minLinearOK": 233
+  }
+}
+EXIT 0
+Rank 55 certified at every odd size from 1987 onwards.
+RUN node scripts/pools.mjs --previous-data PATH_TO_V2_104/data
+145-arm interior weight checks: 141 spans, 10011 labelled arcs. Five-arm bins: 45.
+143 arms: arcs.tsv | 4897496 bytes | 4a4f24df709cc57d03111afc510b50f77e765e2f12c08cdf03ed2097ece9ed33 | BYTE_EQUAL
+143 arms: timing_profiles.tsv | 1110602 bytes | c5c7988447eb81409922e860384e5aad027943dfee131cb30966e1e0158b601c | BYTE_EQUAL
+145-arm formula replay complete. All 143-arm weights and timing profiles reproduce the preceding release.
+EXIT 0
+RUN python scripts/check_timing_scope.py
+REJECTED: legacy 137-arm fields
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 145-arm coverage accepted; six wrong-scope cases rejected.
+EXIT 0
+RUN node scripts/expanded.mjs
+{
+  lines_excluding_header: 54491580,
+  size_bytes: 12536220085,
+  sha256: 'c3f7e5e91f06cfb25c338a11a9327cc7c722121f010b81a07fcdc6094923b32e'
+}
+EXIT 0
+RUN python scripts/verify_timing.py --digest
+Timing check coverage verified against the arc table: 145 arms, 141 spans, 10011 arcs.
+Decoded full-pool total matches the printed Section 7 ratio.
+Verified member hashes, 569 timing profiles, 20,735 arc weights and 54,491,580 bins.
+All 1,495,332 profile entries match the direct formula exactly.
+Expanded TSV: 12536220085 bytes, SHA-256 c3f7e5e91f06cfb25c338a11a9327cc7c722121f010b81a07fcdc6094923b32e
+EXIT 0
+PASS: intervals, cumulative counts, K(55) = 1985 and 145-arm timing tables.
+PASS: v2.105 calculations.
+RUN python scripts/check_inputs.py GST_v2.105_proposal.zip GST_v2.104_distribution.zip
+GST_v2.105_proposal.zip 527071 bytes, 24 verified members plus manifest, SHA-256 501e9a6c064baa6ea7fed3d17fa32a1268c460d6c6388212e8bf30705ffcc47a
+GST_v2.104_distribution.zip 2643794 bytes, 34 verified members plus manifest, SHA-256 d26f965556c5930eb5fe66f214c3e2bc3a1f072a9c062752fda536ff7903177f
+All 11 baseline files match v2.104.
+denominator_blocks.tsv BYTE_EQUAL
+examples.tsv BYTE_EQUAL
+timing_profiles.tsv BYTE_EQUAL
+145-arm pool summary, scope, six ranks and exact rational margins agree.
+PASS: inputs and values. The earlier proposal contains the weaker 1/4 bound.
+RUN python scripts/check_release.py
+Rejected a perturbed full-pool count.
+Rejected all three perturbed small-span coefficient tables.
+Metadata, figure, bounds, rank witnesses, family counts, full-pool fraction and language scope agree.

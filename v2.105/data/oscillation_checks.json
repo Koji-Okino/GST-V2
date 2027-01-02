@@ -1,0 +1,55 @@
+{
+  "version": "v2.105",
+  "edition_date": "2026-12-05",
+  "modulus": 29,
+  "euclidean_chain_low_to_high": [
+    [
+      25,
+      5,
+      26,
+      27,
+      0,
+      28,
+      1
+    ],
+    [
+      15,
+      27,
+      21,
+      6,
+      8
+    ],
+    [
+      15,
+      22,
+      26,
+      7
+    ],
+    [
+      9,
+      11,
+      7
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      8
+    ],
+    []
+  ],
+  "generic_blocks": 6606,
+  "generic_lengths": 796140,
+  "sequential_H": 1000000,
+  "prior_rows": 76,
+  "certified_blocks": 23,
+  "direct_lengths": 200,
+  "direct_cells": 68378,
+  "direct_gaps": 9055901,
+  "direct_total": 53918,
+  "samples": 86,
+  "prefix_comparison_limit": 1000000,
+  "mismatches": 0,
+  "independent_verification": false
+}
