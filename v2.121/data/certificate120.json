@@ -1,0 +1,20 @@
+[
+  {
+    "n": 13,
+    "rows": 218,
+    "distinct_weighted_tails": 192,
+    "pivot": 207,
+    "row_edges": 225,
+    "cut": 11,
+    "tail_edges": 211
+  },
+  {
+    "n": 23,
+    "rows": 21268,
+    "distinct_weighted_tails": 15554,
+    "cut": 2500,
+    "row_edges": 24502,
+    "tail_edges": 18034,
+    "pivot": 18768
+  }
+]

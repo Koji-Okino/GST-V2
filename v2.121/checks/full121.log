@@ -1,0 +1,396 @@
+RUN python -B optimal119.py
+PASS: 22 constraints, 17 disjoint witnesses, all equality cases, 14 generators, 12824 enumerated schedules.
+[
+  {
+    "k": 1,
+    "length": 17,
+    "count": 14,
+    "support17_to21": [
+      14,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "k": 2,
+    "length": 34,
+    "count": 69,
+    "support17_to21": [
+      14,
+      25,
+      21,
+      8,
+      1
+    ]
+  },
+  {
+    "k": 3,
+    "length": 51,
+    "count": 216,
+    "support17_to21": [
+      14,
+      50,
+      78,
+      58,
+      16
+    ]
+  },
+  {
+    "k": 4,
+    "length": 68,
+    "count": 525,
+    "support17_to21": [
+      14,
+      75,
+      171,
+      187,
+      78
+    ]
+  },
+  {
+    "k": 5,
+    "length": 85,
+    "count": 1086,
+    "support17_to21": [
+      14,
+      100,
+      300,
+      432,
+      240
+    ]
+  },
+  {
+    "k": 6,
+    "length": 102,
+    "count": 2009,
+    "support17_to21": [
+      14,
+      125,
+      465,
+      830,
+      575
+    ]
+  },
+  {
+    "k": 7,
+    "length": 119,
+    "count": 3424,
+    "support17_to21": [
+      14,
+      150,
+      666,
+      1418,
+      1176
+    ]
+  },
+  {
+    "k": 8,
+    "length": 136,
+    "count": 5481,
+    "support17_to21": [
+      14,
+      175,
+      903,
+      2233,
+      2156
+    ]
+  }
+]
+DONE seconds 1.01
+RUN python -B lower117.py
+e 0 excluded 4 states 1 checks 36 {'volume': 36}
+e 1 excluded 7 states 1 checks 36 {'volume': 36}
+e 2 excluded 11 states 496 checks 17856 {'triple': 10109, 'constant': 1452, 'volume': 5302, 'earlier': 993}
+DONE seconds 0.817
+RUN python -B certify120.py
+[
+  {
+    "n": 13,
+    "rows": 218,
+    "distinct_weighted_tails": 192,
+    "pivot": 207,
+    "row_edges": 225,
+    "cut": 11,
+    "tail_edges": 211
+  },
+  {
+    "n": 23,
+    "rows": 21268,
+    "distinct_weighted_tails": 15554,
+    "cut": 2500,
+    "row_edges": 24502,
+    "tail_edges": 18034,
+    "pivot": 18768
+  }
+]
+Rejected corrupted certificates: 10
+PASS: all explicit successor bounds, depth-zero cases and exact weighted tails.
+DONE seconds 1.983
+RUN python -B small120.py
+palette 0 no errors [86, 89, 90, 91, 92, 93, 94, 97, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 1 no errors [86, 89, 90, 91, 92, 93, 94, 97, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 2 no errors [86, 89, 90, 91, 92, 93, 94, 97, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 3 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 106, 108, 110, 113, 117, 120] one error [91]
+palette 4 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 5 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 6 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 7 no errors [86, 89, 90, 91, 92, 94, 97, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 8 no errors [86, 89, 90, 91, 92, 94, 97, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 9 no errors [86, 89, 90, 91, 92, 94, 97, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 10 no errors [86, 89, 90, 91, 92, 94, 97, 100, 106, 108, 110, 113, 117, 120] one error [91]
+palette 11 no errors [86, 89, 90, 91, 92, 94, 97, 100, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 12 no errors [86, 89, 90, 91, 92, 94, 97, 100, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 13 no errors [86, 89, 90, 91, 92, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+Ordered binary comparisons, one error: 13 labels, exact depth 8
+Ordered binary comparisons, one error: 23 labels, exact depth 9
+PASS: all 14 repertoires, local forced first questions at depths 5 and 8.
+DONE seconds 9.313
+RUN python -B play120.py
+All 14112 seeded trials and 7 stress trials passed. Observed maxima with two erasures: {'0': 7, '1': 10, '2': 14, '3': 17, '8': 31, '9': 35, '12': 43, '25': 73}
+Observed transitions: {'table_cut': 63004, 'odd_transfer': 6535, 'out': 10271, 'even_restart': 1692, 'weighted_pivot': 1248, 'unfinished': 9, 'weighted_balanced': 618, 'odd_restart': 23}
+DONE seconds 2.12
+RUN python -B checks/cross120.py
+13 budget replay: {'stored': 225, 'weighted': 211}
+23 budget replay: {'stored': 24502, 'weighted': 18034}
+Pivot prefixes to length 18: {'unfinished': 7203, 'out': 1, 'odd_transfer': 65, 'even': 911, 'odd_restart': 280}
+DONE seconds 0.59
+RUN python -B weights177.py
+PASS: 2,729,452 timing integers, 30,975 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	350	175	15488	1355112
+forward	15225	174	59605875	15225
+interior	15051	173	57615228	1324488
+single	348	174	477224	885544
+double	1	1	88	3828
+DONE seconds 2.458
+RUN python -B checks/check121.py
+PASS: 70 histories from the phase inequality, 70 phase checks, 8540 representative answers.
+PASS: 546 cut witnesses, range blocks, first-call classifications and central cuts.
+PASS: saved ray and boundary reports, 429664 differences and signed small rows.
+PASS: both saved 177-arm stream reports, 20 parts, rotation and factorial checks.
+DONE seconds 0.739
+RUN python -B classify121.py
+PASS: 861 pairs, 18 minimal constraints, 78 repertoires, coarsening tests.
+Middle range 21 0 [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120]
+Middle range 21 1 [90, 91]
+Middle range 19 1 [91]
+14 repertoires, total incidences 238
+regime 0 counts {14: 3, 15: 6, 16: 4, 17: 1} total 213 intersection [86, 89, 90, 91, 92, 94, 97, 106, 108, 110, 113, 117, 120]
+regime 1 counts {1: 2, 2: 12} total 26 intersection [91]
+regime 2 counts {17: 14} total 238 intersection [86, 89, 90, 91, 92, 94, 97, 106, 108, 110, 113, 117, 120]
+regime 3 counts {16: 6, 17: 8} total 232 intersection [86, 89, 90, 91, 92, 94, 97, 106, 108, 110, 113, 117, 120]
+78 repertoires, total incidences 1433
+regime 0 counts {14: 6, 15: 24, 16: 32, 17: 16} total 1228 intersection [86, 89, 90, 91, 92, 94, 97, 106, 108, 110, 113, 117, 120]
+regime 1 counts {1: 6, 2: 72} total 150 intersection [91]
+regime 2 counts {17: 14, 18: 31, 19: 24, 20: 8, 21: 1} total 1433 intersection [86, 89, 90, 91, 92, 94, 97, 106, 108, 110, 113, 117, 120]
+regime 3 counts {16: 6, 17: 27, 18: 30, 19: 13, 20: 2} total 1382 intersection [86, 89, 90, 91, 92, 94, 97, 106, 108, 110, 113, 117, 120]
+Binary starts 0 [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+Binary starts 1 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+PASS: 14 fixed supports at k=1 and 69 at k=2..8, nine separating exceptions.
+PASS: all first-type lists and 3,042 internal cut witnesses.
+DONE seconds 1.598
+RUN python -B certify121.py
+{'rows': 90360, 'edges': 180720, 'cuts': 6672, 'new_edge': 107029, 'old_edge': 5090, 'weighted_edge': 68601, 'pivots': 83688, 'distinct_weighted': 55749, 'distinct_old': 1961}
+PASS: two forms of each transition and four corrupted-root controls.
+DONE seconds 6.386
+RUN python -B lower121.py
+PASS: type 99, e=3+h, excluded remaining depth 14+3h, rows 1130 decisions 23730 {'constant': 1167, 'triple': 17155, 'volume': 3333, 'earlier': 2075}
+DONE seconds 1.25
+RUN python -B bridge121.py
+One ternary node total, first action after majority: {'97': -1, '100': -1, '102': -1, '104': 12, '106': -1, '108': -1, '110': -1, '113': -1, '117': 13, '120': -1}
+Placement states at d=11 down to 1: [1, 22, 256, 1989, 7247, 9293, 4693, 1249, 297, 179, 128]
+All successful placements (second cut, branch, third type): [(12, 'R', 104), (13, 'L', 117)]
+Type 104 binary nodes incl. first 1364 ternary 1 leaves 1367
+Type 117 binary nodes incl. first 1371 ternary 1 leaves 1374
+DONE seconds 19.92
+RUN python -B play121.py --test
+PASS 0 1433
+PASS 1 1433
+PASS 2 1433
+PASS 3 1433
+PASS 8 1433
+PASS 25 1433
+PASS: 8598 seeded trials plus 30 high-budget tests.
+DONE seconds 2.463
+RUN python -B checks/paths121.py
+Forced cut 3, errors 2 depth 12 disjoint words 1817
+Forced cut 3, errors 3 depth 15 disjoint words 13248
+Forced cut 3, errors 4 depth 18 disjoint words 93104
+Registered traces 0 2 99 38187
+Registered traces 7 2 85 43792
+DONE seconds 16.923
+RUN python -B build120.py
+13 rows 218 frontier included 410 first action 24
+23 rows 21268 frontier included 36822 first action 11
+DONE seconds 20.526
+RUN python -B checks/cross120.py --paths
+13 budget replay: {'stored': 225, 'weighted': 211}
+23 budget replay: {'stored': 24502, 'weighted': 18034}
+Pivot prefixes to length 18: {'unfinished': 7203, 'out': 1, 'odd_transfer': 65, 'even': 911, 'odd_restart': 280}
+13 0 5 13 disjoint target/error-position words
+13 1 8 117 disjoint target/error-position words
+13 2 11 871 disjoint target/error-position words
+13 3 14 6110 disjoint target/error-position words
+23 2 12 1817 disjoint target/error-position words
+23 3 15 13248 disjoint target/error-position words
+23 4 18 93104 disjoint target/error-position words
+DONE seconds 12.854
+RUN python -B rank71.py
+(2559, 71, 2485, 72, 71, 70) 2555
+(2561, 71, 2487, 72, 71, 70) 2557
+(2563, 71, 2489, 72, 71, 70) 2559
+(2565, 71, 2491, 72, 71, 70) 2561
+(2567, 71, 2493, 71, 72, 71) 2563
+(2569, 71, 2495, 71, 72, 71) 2565
+(2571, 71, 2497, 71, 72, 71) 2567
+spans 17927
+DONE seconds 13.17
+RUN node pool177.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 30975 697 121298100 117713903 3584197 2729452
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 177,
+  distinctInteriorWeights177: 173,
+  interiorArcs177: 15051
+}
+DONE seconds 18.755
+RUN node ray71.mjs
+Infinite ray PASS
+RUN node expanded177.mjs
+{
+  lines_excluding_header: 121298100,
+  size_bytes: 35847713574,
+  sha256: '2cbd58fac0d05a7aee65bb160c24bb2c1e889aaf12a2f86e53055df4887da00b',
+  parts: [
+    [
+      0,
+      8,
+      1660895545,
+      '1f1916def0665c10c516cf0b3240276b4d8637b75cff6b7e43a581a51ccd39fa'
+    ],
+    [
+      9,
+      17,
+      1858366793,
+      'c8586c23dc047514b29e2e0c1c7e5d2ed7e4a71fa41a5c5b41ccfc49f0a6044a'
+    ],
+    [
+      18,
+      26,
+      1855999573,
+      '319bf790a4be224e4f4e31942945cc1c42e09275459462afe2628fee8cf3b8a1'
+    ],
+    [
+      27,
+      35,
+      1853018674,
+      '23b8f86a39904dfb09a42cdb44381a8511ad4ca0b091f4037bab85c6bfdaa77f'
+    ],
+    [
+      36,
+      44,
+      1850137940,
+      '4cbaaa6e491ec72e5d62d2b5665f1c6acc9ea3f939c2257076d26f95f8135d35'
+    ],
+    [
+      45,
+      53,
+      1847316576,
+      'b9babc9256221f679439d07b418d73bcdbe39c744961921a84f6c96ef517a709'
+    ],
+    [
+      54,
+      62,
+      1844585046,
+      '10cc110e5a9059e6ccc51277fb4dd41af37c34e87ae027a74be22b17c243cbe3'
+    ],
+    [
+      63,
+      71,
+      1841904771,
+      '3598963961a4d2cc48d068a328420bba845f3045737d272b13db6dd730fd7dd0'
+    ],
+    [
+      72,
+      80,
+      1839298387,
+      '7252ee9d305925ce519f5a44b95448a5c0c15846dabc1fae97f70c8e115377a6'
+    ],
+    [
+      81,
+      89,
+      1836737659,
+      '9055f02377d48a6e8e96b1516a937d419b7578a29aa9893dbb260218fc53a698'
+    ],
+    [
+      90,
+      98,
+      1834242510,
+      '4231653ecdbf79a5817defa74780d267957d1eda0bdfceea66d620d2b32c492e'
+    ],
+    [
+      99,
+      107,
+      1837206654,
+      'e4d41a538a30ebec09885f7c20e598491ee14b7d4f7e6cae7112f0bad85f46b7'
+    ],
+    [
+      108,
+      116,
+      1835493911,
+      '21f1620eccfab0b5ac8664ed9bfb4a7886016a1a4ce46c400e8991fd86ba54e7'
+    ],
+    [
+      117,
+      125,
+      1833141096,
+      'f3ae4c6af86994dd2f3493d5620c992f8221b6a81c7c85b30304e1752c9724db'
+    ],
+    [
+      126,
+      134,
+      1830841730,
+      'bdb8736613c048a767eb13e8873bbee5efed0117970299dabe073af081e0d803'
+    ],
+    [
+      135,
+      143,
+      1828583739,
+      'cbc2b0566e05d3fcb53b250b61458f841a09ea65fe6d17d524da19d0231534af'
+    ],
+    [
+      144,
+      152,
+      1826376064,
+      '343e006e6ef56518c5872036423c59dd58144775089c7e9c13216c8ef80a2494'
+    ],
+    [
+      153,
+      161,
+      1824211318,
+      '194242ec5cf803add238539ca953f6f0906fa57eb1faf9b3ead6dd41a573d535'
+    ],
+    [
+      162,
+      170,
+      1822095831,
+      '2a6d002ecc38f7ee80015ff79b84d46734fddb9982524041d591715ad87b7e15'
+    ],
+    [
+      171,
+      176,
+      1087259757,
+      'e1a895c3f18bb2ccec2ea4c7dd2dc371d794d5a47ea0c2daad9ba57c617edee1'
+    ]
+  ]
+}
+DONE seconds 90.261
+RUN python -B decode177.py
+Decoded 2729452 integers
+{'lines_excluding_header': 121298100, 'size_bytes': 35847713574, 'sha256': '2cbd58fac0d05a7aee65bb160c24bb2c1e889aaf12a2f86e53055df4887da00b', 'parts': [[0, 8, 1660895545, '1f1916def0665c10c516cf0b3240276b4d8637b75cff6b7e43a581a51ccd39fa'], [9, 17, 1858366793, 'c8586c23dc047514b29e2e0c1c7e5d2ed7e4a71fa41a5c5b41ccfc49f0a6044a'], [18, 26, 1855999573, '319bf790a4be224e4f4e31942945cc1c42e09275459462afe2628fee8cf3b8a1'], [27, 35, 1853018674, '23b8f86a39904dfb09a42cdb44381a8511ad4ca0b091f4037bab85c6bfdaa77f'], [36, 44, 1850137940, '4cbaaa6e491ec72e5d62d2b5665f1c6acc9ea3f939c2257076d26f95f8135d35'], [45, 53, 1847316576, 'b9babc9256221f679439d07b418d73bcdbe39c744961921a84f6c96ef517a709'], [54, 62, 1844585046, '10cc110e5a9059e6ccc51277fb4dd41af37c34e87ae027a74be22b17c243cbe3'], [63, 71, 1841904771, '3598963961a4d2cc48d068a328420bba845f3045737d272b13db6dd730fd7dd0'], [72, 80, 1839298387, '7252ee9d305925ce519f5a44b95448a5c0c15846dabc1fae97f70c8e115377a6'], [81, 89, 1836737659, '9055f02377d48a6e8e96b1516a937d419b7578a29aa9893dbb260218fc53a698'], [90, 98, 1834242510, '4231653ecdbf79a5817defa74780d267957d1eda0bdfceea66d620d2b32c492e'], [99, 107, 1837206654, 'e4d41a538a30ebec09885f7c20e598491ee14b7d4f7e6cae7112f0bad85f46b7'], [108, 116, 1835493911, '21f1620eccfab0b5ac8664ed9bfb4a7886016a1a4ce46c400e8991fd86ba54e7'], [117, 125, 1833141096, 'f3ae4c6af86994dd2f3493d5620c992f8221b6a81c7c85b30304e1752c9724db'], [126, 134, 1830841730, 'bdb8736613c048a767eb13e8873bbee5efed0117970299dabe073af081e0d803'], [135, 143, 1828583739, 'cbc2b0566e05d3fcb53b250b61458f841a09ea65fe6d17d524da19d0231534af'], [144, 152, 1826376064, '343e006e6ef56518c5872036423c59dd58144775089c7e9c13216c8ef80a2494'], [153, 161, 1824211318, '194242ec5cf803add238539ca953f6f0906fa57eb1faf9b3ead6dd41a573d535'], [162, 170, 1822095831, '2a6d002ecc38f7ee80015ff79b84d46734fddb9982524041d591715ad87b7e15'], [171, 176, 1087259757, 'e1a895c3f18bb2ccec2ea4c7dd2dc371d794d5a47ea0c2daad9ba57c617edee1']]}
+DONE seconds 52.575
+Largest child peak RSS bytes 1594413056
+PASS full seconds 567.614

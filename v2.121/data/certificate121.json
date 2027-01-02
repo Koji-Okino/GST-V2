@@ -1,0 +1,11 @@
+{
+  "rows": 90360,
+  "edges": 180720,
+  "cuts": 6672,
+  "new_edge": 107029,
+  "old_edge": 5090,
+  "weighted_edge": 68601,
+  "pivots": 83688,
+  "distinct_weighted": 55749,
+  "distinct_old": 1961
+}

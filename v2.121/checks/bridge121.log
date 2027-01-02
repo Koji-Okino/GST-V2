@@ -1,0 +1,5 @@
+One ternary node total, first action after majority: {'97': -1, '100': -1, '102': -1, '104': 12, '106': -1, '108': -1, '110': -1, '113': -1, '117': 13, '120': -1}
+Placement states at d=11 down to 1: [1, 22, 256, 1989, 7247, 9293, 4693, 1249, 297, 179, 128]
+All successful placements (second cut, branch, third type): [(12, 'R', 104), (13, 'L', 117)]
+Type 104 binary nodes incl. first 1364 ternary 1 leaves 1367
+Type 117 binary nodes incl. first 1371 ternary 1 leaves 1374

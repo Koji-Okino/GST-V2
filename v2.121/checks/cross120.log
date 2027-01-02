@@ -1,0 +1,10 @@
+13 budget replay: {'stored': 225, 'weighted': 211}
+23 budget replay: {'stored': 24502, 'weighted': 18034}
+Pivot prefixes to length 18: {'unfinished': 7203, 'out': 1, 'odd_transfer': 65, 'even': 911, 'odd_restart': 280}
+13 0 5 13 disjoint target/error-position words
+13 1 8 117 disjoint target/error-position words
+13 2 11 871 disjoint target/error-position words
+13 3 14 6110 disjoint target/error-position words
+23 2 12 1817 disjoint target/error-position words
+23 3 15 13248 disjoint target/error-position words
+23 4 18 93104 disjoint target/error-position words

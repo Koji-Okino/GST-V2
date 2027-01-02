@@ -1,0 +1,15 @@
+Arcs, profiles, bins, positive, zero, profile entries: 30975 697 121298100 117713903 3584197 2729452
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 177,
+  distinctInteriorWeights177: 173,
+  interiorArcs177: 15051
+}
+PASS: 2,729,452 timing integers, 30,975 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	350	175	15488	1355112
+forward	15225	174	59605875	15225
+interior	15051	173	57615228	1324488
+single	348	174	477224	885544
+double	1	1	88	3828

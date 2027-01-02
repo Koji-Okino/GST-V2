@@ -1,0 +1,3 @@
+zones 6
+lift 3 14 68719468544 True CacheInfo(hits=643, misses=1525, maxsize=None, currsize=1525) 0.2556777000427246
+PASS: type 99, e=3+h, excluded remaining depth 14+3h, rows 1130 decisions 23730 {'constant': 1167, 'triple': 17155, 'volume': 3333, 'earlier': 2075}

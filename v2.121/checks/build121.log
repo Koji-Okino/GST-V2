@@ -1,0 +1,6 @@
+0 nodes 991 generated 998 dead 7 t 0.02768
+100 nodes 3256 generated 11691 dead 242 t 0.141378
+200 nodes 1648 generated 15404 dead 342 t 0.229722
+300 nodes 2208 generated 36280 dead 442 t 0.973974
+400 nodes 21808 generated 57670 dead 542 t 4.60055
+456 nodes 90360 generated 102141 dead 597 t 8.80611

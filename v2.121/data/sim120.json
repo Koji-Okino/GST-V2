@@ -1,0 +1,26 @@
+{
+  "seed": 120,
+  "trials": 14112,
+  "stress_trials": 7,
+  "stress_e": 100,
+  "worst": {
+    "0": 7,
+    "1": 10,
+    "2": 14,
+    "3": 17,
+    "8": 31,
+    "9": 35,
+    "12": 43,
+    "25": 73
+  },
+  "observed": {
+    "table_cut": 63004,
+    "odd_transfer": 6535,
+    "out": 10271,
+    "even_restart": 1692,
+    "weighted_pivot": 1248,
+    "unfinished": 9,
+    "weighted_balanced": 618,
+    "odd_restart": 23
+  }
+}
