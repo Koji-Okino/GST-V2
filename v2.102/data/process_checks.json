@@ -1,0 +1,11 @@
+{
+  "lengths": 1000,
+  "phase_cells": 1657730,
+  "adjacent_arrival_gaps": 1037552705,
+  "positive_arrival_vectors": 1425245,
+  "cells_without_stall": 5666,
+  "cells_with_two_stalls": 0,
+  "joint_law_mismatches": 0,
+  "canonical_joint_header": "h\tJ\tE\tmass_A\tmass_B\tmass_pct",
+  "canonical_joint_sha256": "b7c4669909f8af0b79bea9a13a710364aeca3aaebbbef244bf9745a13b4d568c"
+}

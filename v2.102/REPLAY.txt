@@ -1,0 +1,50 @@
+GST v2.102 precheck 02 | 4 December 2026
+Author-side correction replay; not external validation.
+
+Publication note (4 December 2026): this is the public copy of the precheck-02
+correction replay. Only its four RUN command lines have been normalized.
+Script paths are relative to the extracted archive root; "python" denotes the
+64-bit Python interpreter. Replace PATH_TO_V2.101_DATA with the extracted
+v2.101 data directory when reproducing the optional byte comparison.
+Environment-specific absolute paths have been omitted. Program-output lines
+below are unchanged. No calculation was rerun for this publication-only edit.
+
+Correction: timingChecks in precheck 01 used 137 arms (133 interior spans,
+8911 arcs). It now receives the release arm count explicitly and runs at
+139 arms (135 interior spans, 9180 arcs). Report scope is checked in both
+the producer and the Python verifier against the actual tables.
+
+The following rerun covers all changed timing functions and their downstream
+checks. Pattern and rank calculations were not rerun for this correction.
+Their scripts and data, both proof texts, the English PDF, typesetting source
+and ZENODO.txt are byte-identical to precheck 01. The original full-run record
+is preserved as REPLAY_precheck01.txt, subject to its old timing scope.
+
+RUN: node scripts/pools.mjs --previous-data PATH_TO_V2.101_DATA
+139-arm interior weight checks: 135 spans, 9180 labelled arcs. Five-arm bins: 45.
+137 arms: arcs.tsv | 4268713 bytes | 35cb086198dd666455a659f75f34f1d39c6cb98301f728b86d1ec7507ecf86a0 | BYTE_EQUAL
+137 arms: timing_profiles.tsv | 985034 bytes | c8c682a03c97af68f81ad7f3499b299486e5fd977cd5adc6f5c173ed44264591 | BYTE_EQUAL
+139-arm formula replay complete. All 137-arm weights and timing profiles reproduce the preceding release.
+RUN: python scripts/check_timing_scope.py
+REJECTED: original precheck-01 report
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 139-arm coverage accepted; six wrong-scope cases rejected.
+RUN: node scripts/expanded.mjs
+{
+  lines_excluding_header: 45988845,
+  size_bytes: 10030140021,
+  sha256: 'cccd2ce8004a03c5aa4158ab1199c67b597e804ef567350faa572b92647c356d'
+}
+RUN: python scripts/verify_timing.py --digest
+Timing check coverage verified against the arc table: 139 arms, 135 spans, 9180 arcs.
+Verified member hashes, 545 timing profiles, 19,043 arc weights and 45,988,845 bins.
+All 1,316,175 profile entries match the direct formula exactly.
+Expanded TSV: 10030140021 bytes, SHA-256 cccd2ce8004a03c5aa4158ab1199c67b597e804ef567350faa572b92647c356d
+PASS: precheck 02 timing correction and all affected downstream checks.
+
+Additional argument guard check: missing, even, too-small and nonnumeric
+arm counts all rejected before calculation.

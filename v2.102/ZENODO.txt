@@ -1,0 +1,65 @@
+Title
+Generative Structural Theory v2.102 — The Full Collection Process and the Unique Waiting Interval for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 139-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.102
+
+Publication date
+2026-12-04
+
+DOI
+10.5281/zenodo.24751115
+
+Resource type
+Preprint
+
+Language
+English
+
+License
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Description
+For every fixed pattern length h, the h+1 recurring patterns in the increments of the least stabilization threshold have at most one waiting interval between consecutive discoveries. We prove this pointwise for every sufficiently late starting rank. If J distinct patterns have been collected before the interval and E repeated-pattern occurrences fill it, every arrival time is F(h,j)=h+j-1+E 1(j>J). The joint distribution of (J,E), and hence of the entire arrival vector, follows explicitly from the last-pattern waiting laws at shorter lengths.
+
+At h=100 there are 377 arrival vectors of positive limiting frequency. A stall follows discovery 79 with probability 25.8478%, discoveries 80 through 99 with total probability 6.6276%, and discovery 100 with probability 66.8618%. No stall occurs with probability 0.6628%. The mean excess length, including zero-stall starts, is 85.6695 increments; its maximum is 278. Direct binary-word scans for lengths 1 through 1000 inspect 1,037,552,705 adjacent arrival differences over 1,657,730 phase cells and reproduce 1,425,245 positive arrival-vector masses.
+
+An exact integer certificate proves K(52)=1875. On 139 unit arms, every one of the 2^19043 fixed pools and every prescribed starting leaf has shortest distance 70. Exact additive arc weights and compressed timing profiles determine shortest-chain counts for all pools. The timing data comprise 45,988,845 labelled bins, with 44,267,731 positive and 1,721,114 zero entries.
+
+Keywords
+Generative Structural Theory; least stabilization threshold; Sturmian words; pattern collection; first-arrival times; joint distribution; waiting times; initial non-repetitive complexity; Rauzy graphs; continued fractions; shortest chains; minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.99 — The Distribution of Observation Lengths Needed to See All Increment Patterns of the Least Stabilization Threshold and Shortest-Chain Counts for Every 133-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751060](https://doi.org/10.5281/zenodo.24751060).
+
+[2] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24715546](https://doi.org/10.5281/zenodo.24715546).
+
+[3] Morse, M. and Hedlund, G. A. (1940). Symbolic Dynamics II. Sturmian Trajectories. American Journal of Mathematics, 62(1), 1–42. [DOI 10.2307/2371431](https://doi.org/10.2307/2371431).
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24707377](https://doi.org/10.5281/zenodo.24707377).
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24707408](https://doi.org/10.5281/zenodo.24707408).
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. [DOI 10.5281/zenodo.24575476](https://doi.org/10.5281/zenodo.24575476).
+
+[7] Okino, K. (2026). Generative Structural Theory v2.98. Return Gaps and Shortest Complete Windows for Increment Patterns of the Least Stabilization Threshold and Shortest-Chain Counts for Every 131-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24732952](https://doi.org/10.5281/zenodo.24732952).
+
+[8] Okino, K. (2026). Generative Structural Theory v2.100 — The Distribution of Missing Pattern Counts for Increments of the Least Stabilization Threshold, Sharp Guarantees for Partial Collection, and Shortest-Chain Counts for Every 135-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751070](https://doi.org/10.5281/zenodo.24751070).
+
+[9] Nicholson, J. and Rampersad, N. (2016). Initial non-repetitive complexity of infinite words. Discrete Applied Mathematics, 208, 114–122. [DOI 10.1016/j.dam.2016.03.010](https://doi.org/10.1016/j.dam.2016.03.010).
+
+[10] Rotondo, P. and Vallée, B. (2017). The recurrence function of a random Sturmian word. Proceedings of ANALCO 2017, 100–114. [DOI 10.1137/1.9781611974775.10](https://doi.org/10.1137/1.9781611974775.10).
+
+[11] Wojcik, C. (2025). α-numbers, diophantine exponent and factorisations of sturmian words. [arXiv:2504.13636](https://arxiv.org/abs/2504.13636), §1.2.
+
+[12] Okino, K. (2026). Generative Structural Theory v2.101 — Waiting for the Last Increment Pattern of the Least Stabilization Threshold and Shortest-Chain Counts for Every 137-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751088](https://doi.org/10.5281/zenodo.24751088).
+
+[13] de Luca, A. (1999). On the combinatorics of finite words. Theoretical Computer Science, 218(1), 13–39. [DOI 10.1016/S0304-3975(98)00248-5](https://doi.org/10.1016/S0304-3975(98)00248-5).
+
+[14] Bucci, M., De Luca, A. and Fici, G. (2013). Enumeration and structure of trapezoidal words. Theoretical Computer Science, 468, 12–22. [DOI 10.1016/j.tcs.2012.11.007](https://doi.org/10.1016/j.tcs.2012.11.007).

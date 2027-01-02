@@ -1,0 +1,49 @@
+GST v2.102 precheck 01 | 4 December 2026
+Author-side replay; not external validation.
+Command: python -u scripts/verify.py --previous-data PATH_TO_V2.101_DATA
+
+v2.99 coverage.tsv and v2.100 jumps.tsv regenerated, both SHA-256 matched.
+h=1..1000. Cells, waits tested, positive masses: 1657730 656730 6431
+Cells with wait > 1, all at earliest penultimate time: 7601
+Closed mass law matched for all 1000 lengths. Positive joint masses verified: 660668
+Direct discovery scan: 100 lengths complete.
+Direct discovery scan: 200 lengths complete.
+Direct discovery scan: 300 lengths complete.
+Direct discovery scan: 400 lengths complete.
+Direct discovery scan: 500 lengths complete.
+Direct discovery scan: 600 lengths complete.
+Direct discovery scan: 700 lengths complete.
+Direct discovery scan: 800 lengths complete.
+Direct discovery scan: 900 lengths complete.
+Direct discovery scan: 1000 lengths complete.
+{
+  "lengths": 1000,
+  "phase_cells": 1657730,
+  "adjacent_arrival_gaps": 1037552705,
+  "positive_arrival_vectors": 1425245,
+  "cells_without_stall": 5666,
+  "cells_with_two_stalls": 0,
+  "joint_law_mismatches": 0,
+  "canonical_joint_header": "h\tJ\tE\tmass_A\tmass_B\tmass_pct",
+  "canonical_joint_sha256": "b7c4669909f8af0b79bea9a13a710364aeca3aaebbbef244bf9745a13b4d568c"
+}
+All-span scan verified. Last failure at 1873 arms, success at 1875, 1877, 1879 and 1881.
+1871 arms: direct sum and moments agree on all 1867 spans.
+1873 arms: direct sum and moments agree on all 1869 spans.
+1875 arms: direct sum and moments agree on all 1871 spans.
+1877 arms: direct sum and moments agree on all 1873 spans.
+1879 arms: direct sum and moments agree on all 1875 spans.
+1881 arms: direct sum and moments agree on all 1877 spans.
+Rank 52 verified at every odd size from 1877 onwards.
+137 arms: arcs.tsv | 4268713 bytes | 35cb086198dd666455a659f75f34f1d39c6cb98301f728b86d1ec7507ecf86a0 | BYTE_EQUAL
+137 arms: timing_profiles.tsv | 985034 bytes | c8c682a03c97af68f81ad7f3499b299486e5fd977cd5adc6f5c173ed44264591 | BYTE_EQUAL
+139-arm formula replay complete. All 137-arm weights and timing profiles reproduce the preceding release.
+{
+  lines_excluding_header: 45988845,
+  size_bytes: 10030140021,
+  sha256: 'cccd2ce8004a03c5aa4158ab1199c67b597e804ef567350faa572b92647c356d'
+}
+Verified member hashes, 545 timing profiles, 19,043 arc weights and 45,988,845 bins.
+All 1,316,175 profile entries match the direct formula exactly.
+Expanded TSV: 10030140021 bytes, SHA-256 cccd2ce8004a03c5aa4158ab1199c67b597e804ef567350faa572b92647c356d
+PASS: full collection process, K(52) = 1875, and 139-arm enumeration.
