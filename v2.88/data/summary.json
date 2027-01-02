@@ -1,0 +1,126 @@
+{
+  "version": "2.88",
+  "stage": "Final",
+  "date": "2026-12-02",
+  "doi": "10.5281/zenodo.24707377",
+  "preceding_distribution_sha256": "0b381d3e270c73f9df0d80a11fc4487a820ca9a38be214dc21fb3af9b3248572",
+  "preceding_rankings_sha256": "38debbd8f8c857218d0ff0f97add3ff0eb5917225ba0c085ccc66079d5986d0d",
+  "rank": {
+    "threshold_arms": 1367,
+    "ranks_37_to_39": {
+      "1365": [
+        1325,
+        2,
+        1324
+      ],
+      "1367": [
+        1327,
+        1326,
+        2
+      ]
+    },
+    "full_span_sorts": 383,
+    "common_rows_with_v287": 354,
+    "common_rows_at_or_above_threshold": 353,
+    "quadrants": [
+      [
+        0,
+        600
+      ],
+      [
+        1200,
+        -84
+      ]
+    ],
+    "small": {
+      "signRows": 4788,
+      "translated": 638,
+      "zeroBase": [
+        0,
+        535
+      ],
+      "posBase": [
+        2394,
+        1859
+      ],
+      "neg": 0,
+      "fail": [],
+      "endpointZero": 535,
+      "minLinearOK": 535
+    }
+  },
+  "gaps": {
+    "threshold_arms": 2129,
+    "negative_sizes_in_rank_regime": 381,
+    "probe_arms": [
+      2125,
+      2127,
+      2129,
+      2131
+    ],
+    "probe_signs": [
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "positive_power_coefficients": [
+      47,
+      51
+    ],
+    "main_matches": 25,
+    "293_over_10_matches": 20,
+    "323_over_11_matches": 21,
+    "gap_counts_scored": [
+      13,
+      37
+    ],
+    "common_denominator_degree": 187,
+    "higher_signed_differences": 630,
+    "positive_newton_coefficients": 12619
+  },
+  "pool": {
+    "arms": 111,
+    "steps": 56,
+    "optional_arcs": 12099,
+    "time_pairs": 1540,
+    "profiles": 433,
+    "total_bins": 18632460,
+    "positive_bins": 17764779,
+    "zero_bins": 867681,
+    "full_over_C": [
+      "37973532637929006068018500796114421035951745076399",
+      "4784804462415734191572143161232703741941826000"
+    ],
+    "expanded_tsv_bytes": 3058121322
+  },
+  "checks": {
+    "physicalFiveArmBins": 45,
+    "emptyFive": "18",
+    "distinctInteriorWeights111": 107,
+    "interiorArcs111": 5778
+  },
+  "fixed_offset": {
+    "variable": "p = D-d held fixed as m tends to infinity",
+    "coefficients_of_32E_in_1_over_m_ascending": [
+      "0",
+      "0",
+      "36",
+      "18-144p",
+      "9-342p-62p^2"
+    ],
+    "interpolation_nodes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "extra_test_offset": 37,
+    "scope": "eventual ordering within every fixed finite initial list of offsets; arbitrary-r global thresholds remain open"
+  }
+}

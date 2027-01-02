@@ -1,0 +1,18 @@
+[
+  {
+    "neg": 0,
+    "pos": 24307,
+    "zero": 9363,
+    "first": null,
+    "edgeMin": 37,
+    "edgeMax": 254
+  },
+  {
+    "neg": 0,
+    "pos": 24087,
+    "zero": 9583,
+    "first": null,
+    "edgeMin": 38,
+    "edgeMax": 254
+  }
+]
