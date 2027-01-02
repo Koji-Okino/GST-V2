@@ -1,0 +1,136 @@
+ENVIRONMENT {"system": "Linux", "machine": "x86_64", "python": "3.12.16", "node": "v24.22.3", "windows_job_limit_bytes": 27500000000, "windows_job_limit_applied": false}
+SHA-256 verified for 26 listed files.
+RUN python scripts/extrema.py
+R = 10154449 blocks and candidate counts: 10 22 32
+R = 1000000000000 blocks and candidate counts: 17 43 60
+R = 100000000000000000000 blocks and candidate counts: 32 77 113
+R = 1000000000000000000000000000000 blocks and candidate counts: 54 124 190
+R = 100000000000000000000000000000000000000000000000000 blocks and candidate counts: 106 249 374
+R = 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 blocks and candidate counts: 217 512 768
+EXIT 0
+RUN python scripts/check.py
+All-break search matches the six global extrema pairs and the entire pre-crossing maximum.
+Certified blocks, distinct windows, pieces with all breaks: 223 228 2134
+First strict record after 1125630: 18702832007848 in block: 5920574308515 16561934176274 651836007183201
+Generic blocks, prefixes, q<=12 subintervals, decreasing steps, tied tests: 6606 796140 127427 552875 434
+GST 1..10154449: pointwise extrema agree on each full interval.
+EXIT 0
+RUN python scripts/rank56.py
+Direct sums match moment calculations at all 12,096 spans.
+All-span scan verified. Last failure at 2019 arms, success at 2021, 2023 and 2025.
+EXIT 0
+RUN node scripts/ray56.mjs
+{
+  "q": 55,
+  "base": 1011,
+  "adjacentPairs": 55,
+  "degreeBound": 122,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 50083,
+          "zero": 19668,
+          "first": null,
+          "edgeMin": 55,
+          "edgeMax": 368
+        },
+        {
+          "neg": 0,
+          "pos": 49767,
+          "zero": 19984,
+          "first": null,
+          "edgeMin": 56,
+          "edgeMax": 368
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -122
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 66725,
+          "zero": 3026,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 66669,
+          "zero": 3082,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 949,
+    "zeroBase": [
+      0,
+      216
+    ],
+    "posBase": [
+      2394,
+      2178
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 216,
+    "minLinearOK": 216
+  }
+}
+EXIT 0
+Rank 56 certified at every odd size from 2023 onwards.
+RUN node scripts/pools.mjs --previous-data ../prev/data
+147-arm interior weight checks: 143 spans, 10296 labelled arcs. Five-arm bins: 45.
+145 arms: arcs.tsv | 5119983 bytes | fe30ab73fe1d38a324b3175e5fcb0396c09af550f6d575caa5b60e37710d1816 | BYTE_EQUAL
+145 arms: timing_profiles.tsv | 1155525 bytes | 95d1c25b09d2f60b9ce9a2ad1f9d6e6437764cfc167a61c8b733bd25e856c9bc | BYTE_EQUAL
+147-arm formula replay complete. All 145-arm weights and timing profiles reproduce the preceding release.
+EXIT 0
+RUN python scripts/check_timing_scope.py
+REJECTED: legacy 137-arm fields
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 147-arm coverage accepted; six wrong-scope cases rejected.
+EXIT 0
+RUN node scripts/expanded.mjs
+{
+  lines_excluding_header: 57571815,
+  size_bytes: 13474608791,
+  sha256: 'b4bdb0a82dac202082e9ece3d12266f00e17f6f5172312988ebd0ccc0fafcce3'
+}
+EXIT 0
+RUN python scripts/verify_timing.py --digest
+Timing check coverage verified against the arc table: 147 arms, 143 spans, 10296 arcs.
+Decoded full-pool total matches the printed Section 7 ratio.
+Verified member hashes, 577 timing profiles, 21,315 arc weights and 57,571,815 bins.
+All 1,558,477 profile entries match the direct formula exactly.
+Expanded TSV: 13474608791 bytes, SHA-256 b4bdb0a82dac202082e9ece3d12266f00e17f6f5172312988ebd0ccc0fafcce3
+EXIT 0
+PASS: intervals, cumulative counts, K(56) = 2021 and 147-arm timing tables.
+PASS: v2.106 calculations.
+RUN python scripts/check_inputs.py GST_v2.106_proposal(1).zip GST_v2.105_distribution.zip
+GST_v2.106_proposal(1).zip 596203 bytes, 26 verified members plus manifest, SHA-256 4e5bddf98dc4d7bbe213be53960c8fdb9b263d9010d7bbec607322213936047a
+GST_v2.105_distribution.zip 2777435 bytes, 42 verified members plus manifest, SHA-256 e4d7fb2ab251e40d391947d787d5199daca09c432392fe39a56e4756922ab685
+All 12 baseline files match v2.105.
+timing_profiles.tsv BYTE_EQUAL
+interval_extrema.tsv BYTE_EQUAL
+ranges.json BYTE_EQUAL
+blocks105.tsv BYTE_EQUAL
+147-arm pool summary, scope, six ranks and exact rational margins agree.
+PASS: inputs and values.
+RUN python scripts/check_release.py
+PASS: figure, extrema, crossing, rank, pool, seven references and metadata.
+Rejected 27 altered document witnesses and one perturbed full-pool ratio.

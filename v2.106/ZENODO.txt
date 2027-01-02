@@ -1,0 +1,51 @@
+Title
+Generative Structural Theory v2.106 — Exact Extrema and Record Values of Quadratically Normalized Cumulative Counts of Full Collection Processes, and Shortest-Chain Counts for Every 147-Arm Pool
+
+DOI
+10.5281/zenodo.24784807
+
+Version
+v2.106
+
+Publication date
+2026-12-05
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+Let A(H) count the distinct first-arrival vectors of positive limiting frequency for pattern lengths through H in the increments of the least stabilization threshold K(r). On any integer subinterval between consecutive convergent denominators q and Q, at most four candidates suffice to find all maximizers of A(H)/H², and at most four suffice for all minimizers. For q > 1 and Q > 2q, the ratio decreases strictly from 2q − 1 through Q − 1. Given the continued-fraction prefix, finding both extremes or the first strict crossing of a fixed level through R takes O(log R) arithmetic operations.
+
+With the search starting at 1,000, the record at H = 1,125,630 is first exceeded at H = 18,702,832,007,848. Through 10^100 the maximum is 36.564042145870 and the minimum is 1.000413877187, rounded to twelve decimal places. Along any subsequence with Q/q tending to infinity, every maximizing position divided by q tends to 2 and the maximum divided by Q/q tends to 1/4. The existence of such a subsequence for this slope remains open.
+
+An integer certificate establishes K(56) = 2,021, an increase of 36 arms. On 147 unit arms, every one of the 2^21315 fixed optional-arc pools has shortest distance 74. The archive gives exact weights for 21,315 arcs and 577 timing profiles covering 57,571,815 bins, with proofs and verification programs.
+
+Keywords
+Generative Structural Theory; least stabilization threshold; Sturmian words; continued fractions; first-arrival times; cumulative counts; quadratic normalization; discrete extrema; record values; shortest chains; minimal strong connectivity
+
+References
+
+[1] Okino, K. (2026). Generative Structural Theory v2.105 — The Growth Exponent of Cumulative Counts of Full Collection Processes, Oscillation after Quadratic Normalization, and Shortest-Chain Counts for Every 145-Arm Pool. Zenodo. DOI 10.5281/zenodo.24784789
+
+[2] Okino, K. (2026). Generative Structural Theory v2.104 — Extrema, Growth and Cumulative Counts of Full Collection Processes for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 143-Arm Pool. Zenodo. DOI 10.5281/zenodo.24763604
+
+[3] Roth, K. F. (1955). Rational approximations to algebraic numbers. Mathematika, 2(1), 1–20. https://doi.org/10.1112/S0025579300000644
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707377
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+[7] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715546

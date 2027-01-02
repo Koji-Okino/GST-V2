@@ -1,0 +1,44 @@
+{
+  "large": {
+    "certified_blocks": 223,
+    "windows": 228,
+    "segments": 2134,
+    "peak_bounds": 81,
+    "global_queries": 6,
+    "prior_unique_maximum": [
+      1125630
+    ]
+  },
+  "crossing": {
+    "previous_H": 1125630,
+    "previous_A": 6348599859901,
+    "first_strict_record": 18702832007848,
+    "block": [
+      5920574308515,
+      16561934176274,
+      651836007183201
+    ],
+    "witnesses": [
+      {
+        "H": 18702832007847,
+        "A": 1752674961995306847680893370,
+        "cross": -439108987405015230551221509
+      },
+      {
+        "H": 18702832007848,
+        "A": 1752674961995977386520084417,
+        "cross": 173018892558027058807686596
+      }
+    ]
+  },
+  "generic": {
+    "blocks": 6606,
+    "prefixes": 796140,
+    "all_subintervals_q_le_12": 127427,
+    "decreasing_steps": 552875,
+    "tests_with_ties": 434
+  },
+  "direct_total": 148779427848164,
+  "mismatches": 0,
+  "independent_verification": false
+}
