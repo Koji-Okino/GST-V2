@@ -246,5 +246,85 @@
     "full": [["python", "-B", "verify120.py"]],
     "quick": [["python", "-B", "verify120.py", "--quick"]],
     "manifest_check": [["python", "-B", "verify120.py", "--manifest-only"]]
+  },
+  "v2.119": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify119.py"]],
+    "quick": [["python", "-B", "verify119.py", "--quick"]],
+    "manifest_check": [["python", "-B", "verify119.py", "--manifest-only"]]
+  },
+  "v2.118": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": [["python", "-B", "verify.py", "--manifest-only"]]
+  },
+  "v2.117": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.116": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.115": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.114": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "verify.py"]],
+    "quick": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.113": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.112": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.111": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
+  },
+  "v2.110": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "SHA256SUMS.txt",
+    "full": [["python", "-B", "verify.py"]],
+    "quick": [["python", "-B", "verify.py", "--quick"]],
+    "manifest_check": []
   }
 }
