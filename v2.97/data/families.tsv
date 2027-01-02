@@ -1,0 +1,6 @@
+family	arcs	profiles	positive	zero
+incident	254	127	8192	520128
+forward	8001	126	16634079	8001
+interior	7875	125	15876000	504000
+single	252	126	186816	337344
+double	1	1	64	2016

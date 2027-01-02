@@ -1,0 +1,42 @@
+GST v2.97 | Calculation record | 3 December 2026
+
+Scope
+Author-side numerical replay. This report records a separate run of the
+calculations with the revised scripts and the 127-arm data from GST v2.96.
+The mathematical arguments are in Sections 2 and 4 through 7 of the paper.
+The calculation does not certify the cited results or replace peer review.
+
+Environment
+Linux, Python 3.12.16, Node.js v24.22.3, Python assertions enabled.
+The Windows job memory limit was not exercised in this run.
+
+Command in the calculation directory
+PYTHONDONTWRITEBYTECODE=1 python -u scripts/verify.py --previous-data ../prev/data
+
+The relative path refers to the extracted v2.96 data directory. All files
+under scripts/ and data/ were checked byte for byte against the calculation
+directory after the run. The final manifest also covers the revised PDF
+and this record, which were assembled separately after the calculations.
+
+Process exit status 0
+Captured output
+
+PASS: exact mediants and accelerated counts through 10^12, all circle partitions through 1000.
+Last included and first excluded: [964680435750, 1043049873590]
+All-span scan verified. Last failure at 1691 arms, success at 1693 and 1695.
+1691 arms: direct sum and moments agree on all 1687 spans.
+1693 arms: direct sum and moments agree on all 1689 spans.
+1695 arms: direct sum and moments agree on all 1691 spans.
+Rank 47 verified at every odd size from 1695 onwards.
+127 arms: arcs.tsv | 3359141 bytes | 97c248b9c6b4c1f310d216972fd7f88baaddccfc3e781607e954031c8fde4613 | BYTE_EQUAL
+127 arms: timing_profiles.tsv | 795704 bytes | 880f920adb3067d1bdb213d8e4353e6a5890677ae24fdaa41a7ae63cd4e8a26c | BYTE_EQUAL
+129-arm formula replay complete. All 127-arm weights and timing profiles reproduce the preceding release.
+{
+  lines_excluding_header: 34076640,
+  size_bytes: 6755704569,
+  sha256: '0cf2ab32358d1323554b24136865c4fbe212f133ad7c7cf30d4410f3a2f65952'
+}
+Verified member hashes, 505 timing profiles, 16,383 arc weights and 34,076,640 bins.
+All 1,050,400 profile entries match the direct formula exactly.
+Expanded TSV: 6755704569 bytes, SHA-256 0cf2ab32358d1323554b24136865c4fbe212f133ad7c7cf30d4410f3a2f65952
+PASS: numerical enclosures, K(47) = 1693, and 129-arm enumeration.

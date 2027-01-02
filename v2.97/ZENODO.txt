@@ -1,0 +1,37 @@
+Title
+Generative Structural Theory v2.97 — Lengths with Exactly Two Pattern Frequencies for Increments of the Least Stabilization Threshold and Shortest-Chain Counts for Every 129-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.97
+
+Publication date
+2026-12-03
+
+DOI
+10.5281/zenodo.24717287
+
+Description
+Among the first trillion positive integers h, exactly 90 give two distinct limiting frequencies for recurring patterns of h consecutive increments of the least stabilization threshold K(r). Every other length in this range gives three. The 90th and 91st such lengths are 964,680,435,750 and 1,043,049,873,590. A mediant algorithm generates all qualifying lengths in increasing order. Their counting function A(H) is at least floor(log₂(H + 1)), yet A(H)/H tends to zero. For the algebraic irrational slope α = (λ − 36)/2, Roth’s theorem gives A(H) = O(H^ε) for every ε > 0. Exact circle partitions confirm the frequency multiplicities for every length from 1 to 1,000.
+
+All-span comparisons and an integer certificate establish K(47) = 1,693. On 129 unit arms, the shortest distance is 65 moves for every prescribed starting leaf and all 2^16383 fixed pools. The weights of 16,383 optional arcs determine the count for any pool. Direct formulas and a separate decoder agree on all 1,050,400 entries of 505 timing profiles. With labelled arcs, the 34,076,640 introduction–removal bins comprise 32,705,151 positive counts and 1,371,489 zeros.
+
+Keywords
+Generative Structural Theory, least stabilization thresholds, threshold increments, factor frequencies, three-gap theorem, Farey fractions, Diophantine approximation, interior backward chords, digraph reconfiguration, shortest-chain enumeration
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.96. Frequencies and Multiplicities of Increment Patterns in the Least Stabilization Threshold and Shortest-Chain Counts for Every 127-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715604.
+
+[2] van Ravenstein, T. (1988). The Three Gap Theorem (Steinhaus Conjecture). Journal of the Australian Mathematical Society, Series A, 45(3), 360–370. DOI 10.1017/S1446788700031062.
+
+[3] Roth, K. F. (1955). Rational approximations to algebraic numbers. Mathematika, 2(1), 1–20. DOI 10.1112/S0025579300000644.
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707377.
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408.
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476.
