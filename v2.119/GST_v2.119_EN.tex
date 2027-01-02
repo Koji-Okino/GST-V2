@@ -1,0 +1,392 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,enumitem,microtype}
+\usepackage[margin=22mm,top=23mm,bottom=23mm,headheight=15pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{xcolor,fancyhdr,lastpage,titlesec,hyperref}
+\definecolor{ink}{HTML}{17314A}
+\definecolor{accent}{HTML}{006961}
+\definecolor{muted}{HTML}{456175}
+\hypersetup{pdftitle={Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool},pdfauthor={Koji Okino},pdfsubject={DOI 10.5281/zenodo.24860215},colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent}
+\input{glyphtounicode}\pdfgentounicode=1
+\newcommand{\doi}{10.5281/zenodo.24860215}
+\newcommand{\code}[1]{\texttt{\small\detokenize{#1}}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1.}\enspace}
+\newcommand{\thm}[1]{\par\medskip\noindent\textbf{\color{accent}Theorem #1.}\enspace}
+\newcommand{\hd}[1]{\par\medskip\noindent{\sffamily\bfseries\color{ink}#1}\par\nobreak}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{ink}GENERATIVE STRUCTURAL THEORY\quad\color{accent}v2.119}
+\fancyhead[R]{\sffamily\small\color{muted}Koji Okino \enspace/\enspace SD Lab LLC}
+\fancyfoot[L]{\sffamily\small\href{https://doi.org/\doi}{https://doi.org/\doi}}
+\fancyfoot[R]{\sffamily\small\color{muted}6 December 2026\qquad\textbf{\thepage}\,/\,\pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.5pt}
+\titleformat{\section}{\sffamily\bfseries\Large\color{ink}}{\color{accent}\thesection}{.7em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{ink}}{\thesubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{12pt}{7pt}
+\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\setlength\parindent{0pt}\setlength\parskip{5pt plus 1pt minus 1pt}
+\setlength\emergencystretch{1.5em}\raggedbottom
+\setlist{topsep=3pt,parsep=1pt,itemsep=3pt,leftmargin=*}
+\renewcommand\arraystretch{1.14}
+\begin{document}
+{\sffamily\bfseries\color{accent}\large Generative Structural Theory v2.119\par}
+\vspace{2pt}
+{\sffamily\bfseries\color{ink}\fontsize{18.5}{22}\selectfont\raggedright
+All Optimal Fixed Interval Designs, Minimum Query\\Repertoires for Error-Tolerant Adaptation, and\\Shortest-Chain Counts for Every 173-Arm Pool\par}
+\vspace{3pt}
+{\sffamily\textbf{Koji Okino}\quad SD Lab LLC\hfill
+\href{https://orcid.org/0009-0003-9273-9813}{ORCID 0009-0003-9273-9813}\\
+6 December 2026\hfill\href{https://doi.org/\doi}{DOI \doi}\par}
+\smallskip
+\lead{Abstract}How many ways can one identify an observational class using the fewest fixed interval readings? In a specified experiment with 70 continued-fraction histories in 42 classes, the minimum length at distance $k$ is $17k$. We classify all minimizers and count
+$(k+1)^2(5k^2+10k+6)/6$ of them, identifying readings that give the same partition and ignoring order. Every minimizer is a sum of $k$ elementary designs drawn from a set of 14. Each of their 17-type repertoires also supports adaptive identification in at most $3e+9+u$ readings for $e$ substitutions and $u$ marked erasures. We prove $K(69)=2{,}495$, an increase of 38, and give the exact shortest-chain count for every fixed pool on 173 arms. The shortest length is 87 in every case.
+
+\section{The identification problem}
+Fix a continued-fraction prefix beginning $[0;5,\ldots]$, retaining any specified final one, with last two denominators $s<r$. Each trial returns to that prefix and appends $c,1,v$ with positive integers $c,v$. The next denominators are $p=cr+s$, $q=p+r$ and $Q=vq+p$. In the block law of [1, \S1] and [2, \S1], $A(H)$ sums, over lengths through $H$, the numbers of first-arrival vectors of positive limiting frequency for patterns of increments of $K$. The law extends this experiment to arbitrary prefixes.
+
+More precisely, put $A(H)=\sum_{h=1}^H S(h)$ with initial values $5,6,7,5$ for $S(1),\ldots,S(4)$. In each successive block set $S(Q-1)=Q$. For $q\le h\le Q-2$ take $S(h)=Q+q-2$ if $v=1$. If $v\ge2$, use
+\[
+ S(h)=\begin{cases}
+ Q+h-2,&q\le h\le q+p-2,\\
+ Q+h-1-(q-1)\one_{q\mid h+1-p},&q+p-1\le h\le Q-q-1,\\
+ 2Q-q-2,&Q-q\le h\le Q-2.
+ \end{cases}
+\]
+The interval $I_c$ consists of the values of $v$ for which some window in $[q,Q-1]$ has exactly two runs each of strict upper and lower records of $A(H)/H^2$. A record compares a position with all earlier positions in the window. The first position and ties are excluded. One reading returns both endpoints as one symbol.
+
+The trusted tail of the indexed increments $|I_{c+1}|-|I_c|$ gives the least eventual period, zero count and phase residue $(B,a,j)=(354,1,0)$. Its acquisition cost is excluded. The inverse in [1] leaves $r=1{,}003{,}944$ and 70 histories, grouped into 42 classes by equality of their entire interval sequences. Class labels $0,\ldots,41$ follow \code{data/design115.json}. The target is the class.
+
+\lead{Counting convention}The finite reduction gives 41 nonconstant interval partitions. A design is a nonnegative integer multiplicity vector on these types. We identify indices inducing the same partition, even if the endpoint labels differ. We also ignore reading order. Every repeat counts as a reading, and every faulty repeat costs one substitution. A marked erasure removes one symbol. The trusted tail is outside both budgets.
+
+\newpage
+\section{All minimum-length fixed designs}
+For classes $i<j$, let $E_{ij}$ be the set of query types separating them. A design $x$ corrects every pattern of at most $e$ substitutions and $u$ marked erasures precisely when
+\begin{equation}
+\sum_{q\in E_{ij}}x_q\ge k,\qquad k=2e+u+1,\qquad 0\le i<j<42.
+\end{equation}
+Indeed, erasing at most $u$ positions and splitting at most $2e$ remaining differences between two words makes them confusable. Conversely, any common received word accounts for at most $u+2e$ differences.
+
+\thm{1}For each integer $k\ge1$, the minimum length is $17k$. Every minimizer uses the following 13 representative indices exactly $k$ times each.
+\[
+1060,\ 2123,\ 2477,\ 2831,\ 3185,\ 3893,\ 4601,\ 6725,\ 7433,\ 8849,\ 13451,\ 23009,\ 63011.
+\]
+Four pairs supply all other readings. The parameters are integers with $0\le a,b,c,d\le k$ and $b+c+d\ge k$. Every such choice has minimum distance exactly $k$.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Query labels & Representative indices & Multiplicities in this order\\\midrule
+85, 93 & 705, 3539 & $a,\ k-a$\\
+99, 100 & 5177, 5309 & $k-b,\ b$\\
+101, 102 & 5413, 5663 & $k-c,\ c$\\
+103, 104 & 5860, 6017 & $k-d,\ d$\\\bottomrule
+\end{tabular}
+\end{center}
+\lead{Proof}Use the zero-based labels $81,\ldots,121$ of \code{mix116.py}. Of the 861 pair constraints, keep the distinct inclusion-minimal sets. The following list groups all 22 by their role. A class pair realizing each set appears in \code{data/optimal119.json}.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Role & Minimal separating sets\\\midrule
+Nine singletons & $\{86\},\{89\},\{90\},\{91\},\{92\},\{94\},\{97\},\{108\},\{110\}$\\
+Four choices & $\{85,93\},\{99,100\},\{101,102\},\{103,104\}$\\
+Four more disjoint sets & $\{105,106\},\{111,113\},\{81,119,120,121\},\{87,117\}$\\
+Equality constraints & $\{106,107\},\{112,113,114\},\{118,120\},\{115,116,117,118\}$\\
+Remaining constraint & $\{84,98,100,102,104\}$\\\bottomrule
+\end{tabular}
+\end{center}
+The first three rows give 17 pairwise disjoint sets. Each requires at least $k$ readings. At equality each receives exactly $k$, and every type outside their union has multiplicity zero. The fourth row then forces $x_{106}=x_{113}=x_{120}=x_{117}=k$, respectively. Their partners $105,111,81,119,121,87$ vanish. This leaves 13 mandatory types, the four pairs and 20 zero types. The last row reduces to $x_{100}+x_{102}+x_{104}=b+c+d\ge k$.
+
+Conversely, the stated form satisfies every displayed constraint. Each original separating set contains a minimal one, so all 861 inequalities hold. A singleton witness realizes distance $k$. The length is $13k+4k=17k$. This argument retains all equality cases, including choices that a replacement by a finer partition might remove.\hfill$\square$
+
+\newpage
+\section{Counting and constructing the designs}
+\thm{2}The number of minimum-length designs at distance $k$ is
+\begin{equation}
+ N(k)=(k+1)\left((k+1)^3-\binom{k+2}{3}\right)
+ =\frac{(k+1)^2(5k^2+10k+6)}6.
+\end{equation}
+The number using exactly $17+j$ distinct types is the coefficient of $t^j$ in
+\begin{equation}
+ P_k(t)=\bigl(2+(k-1)t\bigr)
+ \left[\bigl(2+(k-1)t\bigr)^3-
+ \sum_{r=0}^3\binom3r\binom{k-1}{r}t^r\right].
+\end{equation}
+Here $\binom{k-1}{r}=0$ for $r>k-1$. Exactly 14 designs use 17 types for every $k$. For $k\ge2$ every support size from 17 to 21 occurs.
+
+\lead{Proof}The free coordinate $a$ has $k+1$ choices. From the cube of triples $(b,c,d)$ remove those with sum at most $k-1$. Adding a slack variable shows that there are $\binom{k+2}{3}$ excluded triples. Each coordinate contributes one type at either endpoint and two at each interior value, giving the factor $2+(k-1)t$. In an excluded triple no entry equals $k$. Choose the $r$ positive coordinates and then their positive values with sum at most $k-1$. Their respective counts are $\binom3r$ and $\binom{k-1}r$, giving the subtraction in (3).
+
+The constant term is $2(8-1)=14$. For $k\ge2$, assign $k-1$ to any $j$ of the four coordinates and $k$ to the rest. Even the smallest possible triple sum is $3(k-1)\ge k$.\hfill$\square$
+
+\begin{center}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+&&&\multicolumn{5}{c}{Number of distinct types}\\\cmidrule(l){4-8}
+$k$ & Length & $N(k)$ & 17 & 18 & 19 & 20 & 21\\\midrule
+1 & 17 & 14 & 14 & 0 & 0 & 0 & 0\\
+2 & 34 & 69 & 14 & 25 & 21 & 8 & 1\\
+3 & 51 & 216 & 14 & 50 & 78 & 58 & 16\\
+4 & 68 & 525 & 14 & 75 & 171 & 187 & 78\\
+5 & 85 & 1,086 & 14 & 100 & 300 & 432 & 240\\\bottomrule
+\end{tabular}
+\end{center}
+\thm{3}Every minimum design at distance $k$ is a sum of $k$ of the 14 minimum designs at distance one, with repetition allowed. Every such sum is optimal.
+
+\lead{Proof}Arrange $k$ rows in a circle. Place $b$ ones in column $B$, then $c$ in $C$, then $d$ in $D$, continuing from the next row each time. No column visits any row twice. Since $b+c+d\ge k$, the three columns together visit every row. Put ones in any $a$ rows of column $A$. Each row is now one of the $2(2^3-1)=14$ admissible binary vectors. Their column sums are the desired parameters. Conversely, adding $k$ rows preserves the pair sums and the required inequality.\hfill$\square$
+
+\lead{Example}One substitution and no erasure give $k=3$. The parameters $(1,1,1,1)$ give 51 readings using all 21 types. One decomposition uses $(1,1,0,0)$, $(0,0,1,0)$ and $(0,0,0,1)$. Moving the first-coordinate one to another row gives a different decomposition.
+
+
+\newpage
+\section{The smallest adaptive repertoires}
+A repertoire $P$ is the set of query types available across all branches of a strategy. Its size measures the available choices. A particular execution may use only some of them. Let $T_P(e,u)$ be the smallest worst-case number of readings for deterministic identification with those choices.
+
+\thm{4}A separating interval repertoire has at least 17 types. Exactly 14 repertoires attain this minimum. Each has $T_P(0,0)=5$ and permits at most $3e+9+u$ readings for all nonnegative integer budgets. In particular, for every one of the 14 repertoires,
+\begin{equation}
+ 3e+6+u\ \le\ T_P(e,u)\ \le\ 3e+9+u\qquad(e\ge2).
+\end{equation}
+Thus each minimum repertoire preserves the optimal leading coefficient three for errors at fixed $u$.
+
+\lead{Separation and depth}Two classes that agree on the entire repertoire follow the same truthful path. The repertoire must therefore separate. Its indicator vector has minimum distance at least one, so Theorem 1 gives the minimum and all 14 possibilities. For a candidate set $S$ with $|S|>1$ compute
+\[
+ d(S)=1+\min_{\substack{q\in P\\q\text{ splits }S}}\ \max_{B\in q}d(S\cap B),
+ \qquad d(S)=0\quad(|S|\le1).
+\]
+Here $B$ ranges over truth blocks of the partition. The recursion examines every useful first question and every possible truthful child, each strictly smaller than $S$. The calculation in \code{uniform119.py} gives depth five on the full class set for all 14 choices.
+
+\hd{A common list of comparisons}
+Use inclusive ranges $G_0=[0,12]$, $G_1=[13,35]$, $G_2=[36,41]$. For each of the 21 possible installed types, every block lies within one range. A boundary $c$ separates labels below $c$ from labels at least $c$. Write $A,B,C,D$ for the selected labels of the four pairs in Theorem 1, and $J$ for the least installed member of $\{100,102,104\}$. The triple condition guarantees that $J$ exists. Here $c$ denotes a class boundary, distinct from the parameter in Theorem 1.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Boundary $c$ & Query labels, in increasing order of $c$\\\midrule
+$1$--$12$ & $89,90,86,92,A,94,97,J,108,110,113,117$\\
+$14$--$24$ & $97,B,C,D,106,108,113,117,120,89,90$\\
+$25$--$35$ & $91,92,86,94,97,J,106,108,110,117,120$\\
+$37$--$41$ & $89,86,91,92,94$\\\bottomrule
+\end{tabular}
+\end{center}
+For each listed query the minimum and maximum of every block lie on the same side of its boundary. This tests $14\cdot39=546$ comparisons. The central initial queries $I_{2477}$ and $I_{3893}$ have labels 90 and 94 and are mandatory. Label 90 also supplies range information for a constant comparison. The list provides one choice at each boundary. The implementation takes the first available valid query, which can differ from the displayed choice at 33 and 40. Appendix B proves the upper bound using only these properties.
+
+Appendix A recalls the mixed-query lower certificate of [1,3]. Restricting the questions preserves that lower bound. Repeating each erased call gives $T_P(e,u)\le T_P(e,0)+u$. Erasing the first $u$ calls leaves the entire identification problem, giving the reverse inequality.\hfill$\square$
+
+\newpage
+\section{The rank-69 threshold}
+On an odd unit-arm star, order the interior backward spans by decreasing absolute error. The least odd number of arms from which the $j$ longest spans always occupy the first $j$ places in strict order, longest first, is $K(j)$.
+
+\thm{5}We have $K(69)=2{,}495$, with $K(69)-K(68)=38$.
+
+\lead{Boundary}With $2m+1$ arms, let $n=2m$, $D=n-3$, $s=d+3$, $p=D-d=n-s$, $t=s/n$ for a span $1\le d\le D$. Write $R$ for its interior backward weight divided by $n!/2^m$. In the normalization of [1, \S6],
+\[
+ F=\frac23-\frac4{(d+2)(d+3)}+\frac{d+4}{4m(d+2)},\]
+\[
+ E_p=\frac{t^2}{(2-t)^2}-\frac1m
+ \left(\frac{t(48-44t+6t^2-t^3)}{4(2-t)^4}+\frac{\one_{s=4}}2\right)-n(F-R).
+\]
+Direct sums and binomial moments agree on all 17,423 spans below. The candidate has offset $q=68$. At 2,493 arms it loses to span two, excluding every smaller permanent threshold. At 2,495 arms it overtakes span two.
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Arms & Candidate span & Candidate rank & Span-two rank & Strict prefix\\\midrule
+2,487 & 2,415 & 70 & 69 & 68\\
+2,489 & 2,417 & 70 & 69 & 68\\
+2,491 & 2,419 & 70 & 69 & 68\\
+2,493 & 2,421 & 70 & 69 & 68\\\midrule
+2,495 & 2,423 & 69 & 70 & 69\\
+2,497 & 2,425 & 69 & 70 & 69\\
+2,499 & 2,427 & 69 & 70 & 69\\\bottomrule
+\end{tabular}
+\end{center}
+\subsection{Adjacent offsets and both signs}
+Write $(y)_i$ for the falling factorial. For $m\ge1247$ put
+\[
+ L_p=(2m+p)^4(2m)_{p+3},\qquad P_p=4mL_pE_p.
+\]
+The fixed-offset degree bound of [1, \S6.1] gives $\deg P_p\le p+8$, so 77 evaluations determine $P_{68}$. For $0\le p<68$ clear $E_p-E_{p+1}$ with the positive factor $4m(2m)_{p+4}(2m+p)^4(2m+p+1)^4$. After cancellation, all 68 numerators and denominators have nonnegative coefficients in $m-1247$ and positive constants. Hence $E_0>\cdots>E_{68}$.
+
+To compare the remaining spans put $w=4m-s$, $B=s(s-1)(s-2)\binom{2m}{s}$, $N=Bn(F-R)$ and $U=4mw^4(E_{2m-s}+N/B)$. For each sign use the binomial expansion
+\begin{equation}
+ (2m-s)_q\big[P_qw^4B\ \pm\ L_q(UB-4mw^4N)\big]
+ =\sum_j c_j^\pm(s)\binom mj .
+\end{equation}
+Its left side is a positive multiple of $E_q\pm E_{2m-s}$ when $2m-s\ge q$. The plus sign also tests $2E_q$ at equality.
+
+\newpage
+\subsection{A certificate for the entire infinite range}
+The binomial rows for $B$ and $N$ are those of [1, \S6.2]. To specify their implementation, let $a=2j-s$ and $b=s-j$. For $\lceil s/2\rceil\le j\le s$ the coefficients in the basis $\binom mj$ are
+\begin{align*}
+ B_{s,j}&=s(s-1)(s-2)\,2^a\binom{j}{b},\\
+ N_{s,j}&=2^a j(s-2)\left[(a+5b-10)\binom{j-4}{a-2}
+ +8(b-2)\binom{j-4}{a-1}+(4b-11)\binom{j-4}a\right]\quad(s\ge9).
+\end{align*}
+Out-of-range binomial coefficients vanish. For $s=4,\ldots,8$ the nonzero $(j,N_{s,j})$ pairs are given below.
+\[
+\begin{array}{c|l@{\qquad}c|l}
+4&(2,-12),(3,-48)&5&(3,54)\\
+6&(3,12),(4,128)&7&(4,320),(5,600)\\
+8&(4,120),(5,1800),(6,2304)&&
+\end{array}
+\]
+Multiplication by $m$ takes a row $z_j$ to $j(z_j+z_{j-1})$. Applying this rule in (5) gives multiplier degree at most $\nu=2q+12=148$. On the two quadrants below the normalized coefficient
+\[
+ c_j^\pm(s)\,\frac{2^{2\nu}(b+\nu)!\,a!\,(j-1)_{\nu+3}}{2^a j!}
+\]
+is a polynomial in $a,b$ of total degree at most $3\nu+6=450$ by [1, \S6.2]. The factor is positive there. The program \code{ray69.mjs} computes all $\binom{452}{2}=101{,}926$ mixed forward differences through that degree per base and sign.
+\begin{center}
+\begin{tabular}{@{}lcrrr@{}}
+\toprule
+Base $(a,b)$ & Sign & Positive & Zero & Negative\\\midrule
+$(0,600)$ & $+$ & 72,768 & 29,158 & 0\\
+$(0,600)$ & $-$ & 72,387 & 29,539 & 0\\
+$(1200,-148)$ & $+$ & 97,782 & 4,144 & 0\\
+$(1200,-148)$ & $-$ & 97,713 & 4,213 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+The bivariate Newton expansion gives nonnegativity on both integer quadrants. The support has $a\ge0$, $b\ge-148$. For $s=a+2b\ge2398$, either $b\ge600$ or $a\ge1200$, so the quadrants cover the support.
+
+\lead{Strictness}At the first base the first positive horizontal differences have orders 68 and 69 for the plus and minus signs. For even $s$ choose $a=68$ for plus and $a=70$ for minus. For odd $s$ choose $a=69$ for both signs. Then $b=(s-a)/2\ge600$. Since $2m-s$ has the parity of $s$, $j=(s+a)/2\le m$ whenever $2m-s\ge68$ for plus or $2m-s>68$ for minus. This gives a positive term in each required sum.
+
+For $4\le s\le2397$, all 4,788 signed rows pass. For 1,174 rows translate to $m_0=\max(1247,\lceil(s+68)/2\rceil)$ using coefficients $\sum_j c_j^\pm(s)\binom{m_0}{j-i}$ in the basis $\binom{m-m_0}i$. All translated coefficients are nonnegative. The other rows are already nonnegative, and every base value is positive. Thus $E_{68}>0$ and $E_{68}>|E_p|$ for every $p>68$ in range. Together with $K(68)=2457$ from [1], this proves Theorem 5.\hfill$\square$
+
+\newpage
+\section{Shortest chains for every 173-arm pool}
+Label the leaves modulo 173. The permitted arcs are the directed rim, both directions between the centre and each leaf, and a fixed subset $S$ of the $173\cdot171=29{,}583$ directed leaf arcs excluding loops and rim arcs. Each state is an inclusion-minimal strongly connected spanning subgraph. A step deletes at most two arcs and may simultaneously add permitted arcs. The initial state consists of the rim and the two opposite centre arcs at leaf $b$. The target consists of both centre arcs at every leaf. We count sequences of states.
+
+\thm{6}Every one of the $2^{29{,}583}$ pools has shortest length 87 for every starting leaf $b$. Put $C=172!/2^{86}$. With $w$ the single-arc contribution at start zero, the exact count is
+\begin{equation}\label{rotation}
+ N_b(S)=3C+\sum_{(u,v)\in S} w\big((u-b)\bmod 173,\ (v-b)\bmod 173\big).
+\end{equation}
+\lead{Proof}The 173 rim deletions require at least 87 steps. The empty pool attains this length with $3C$ shortest chains [4, Theorem 1]. The 174 deletion slots leave room for just one further deletion. Any optional arc introduced must later be removed. Hence a shortest chain uses at most one optional arc, introduced and removed once. Unused permissions do not affect inclusion-minimality. The disjoint families therefore add, and rotation gives (6).\hfill$\square$
+
+\subsection{Exact timing formulas}
+Let $1\le i<j\le87$ be the introduction and removal times. Write $L_t=174-2t$, and let $f(n,r)=(n)_r$ for $0\le r\le n$ and zero otherwise. The timing rules of [1,3,4], with the corrections in Section 7, give $w(u,v)=2^{-86}\sum_{i<j}x_{ij}$. Unspecified bins and empty sums vanish.
+
+\lead{Start-incident}If $u=0$ or $v=0$, put $d=(v-u)\bmod 173$. Only $i=1$ and $k=2(j-2)\le d-2$ contribute, with $x_{1j}=2(170-k)!\,f(d-2,k)$. For all remaining arcs use $d=|v-u|$.
+
+\lead{Forward}For $u<v$, the first sum runs over $0\le t\le j-3$ with $2t\le d-2$.
+\[
+ x_{1j}=4\sum_t f(d-2,2t)(169-2t)!,\qquad
+ x_{ij}=(16(87-i)-4)169!\quad(i>1).
+\]
+\lead{Backward}Count the true conditions $u=172$ and $v=1$. With both contacts only the first row contributes, with $x_{1j}=4\cdot171!$. For one contact define
+\[
+ U_j=f(L_j,d-1),\qquad V_t=f(L_t,d)+2(t-2)(d-1)f(L_t-1,d-2).
+\]
+Then
+\[
+ x_{1j}=2d(170-d)!\left[(171-d)U_j+2\sum_{t=2}^{j-1}V_t\right],\quad
+ x_{ij}=4d(170-d)!\,U_j\quad(i>1).
+\]
+\lead{Interior backward}With no contacts, $x_{1j}=0$. For $i>1$ put $z=L_i-1$, $P=f(169,d)$ and
+\begin{align*}
+ B_i&=4(P-f(z,d))+8z(P-f(z-1,d)),\\
+ T_{it}&=2f(L_t,d)+(d-1)(4(t-i)-3)f(L_t-1,d-2),\\
+ x_{ij}&=(169-d)!\left[B_i+8d(170-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
+\end{align*}
+
+
+\newpage
+\subsection{Timing profiles and the complete labelled stream}
+The family and span determine a profile with $\binom{87}{2}=3{,}741$ entries. The 681 profiles contain 2,547,621 integers. The compressed representation stores the first row, the first entry of each subsequent row and two difference sequences. For $y_{ij}=2^{-86}x_{ij}$ and $2\le i<j<87$, the decoder uses
+\[
+ y_{i,j+1}-y_{ij}=\Delta_j+(i-2)\sigma_j .
+\]
+Here $\Delta_j$ is the change at $i=2$ and $\sigma_j$ is the change at $i=3$ minus $\Delta_j$ for $j\ge4$. Take $\sigma_3=0$, since only $i=2$ is possible there. Direct substitution is checked at every entry.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Family & Arcs & Profiles & Positive bins & Zero bins\\\midrule
+Start-incident & 342 & 171 & 14,792 & 1,264,630\\
+Forward & 14,535 & 170 & 54,360,900 & 14,535\\
+Interior backward & 14,365 & 169 & 52,504,075 & 1,235,390\\
+One boundary contact & 340 & 170 & 445,910 & 826,030\\
+Both boundary contacts & 1 & 1 & 86 & 3,655\\\midrule
+Total & 29,583 & 681 & 107,325,763 & 3,344,240\\\bottomrule
+\end{tabular}
+\end{center}
+For example, the optional arc $b\to b+2$ contributes only at $(i,j)=(1,2)$. Its weight is $2\cdot170!/2^{86}=C/14{,}706$. A pool containing only this arc therefore has $(3+1/14{,}706)C$ shortest chains.
+
+The labelled stream has 110,670,003 data rows and 31,754,487,553 bytes including the header. The direct formulas and the profile decoder give the same SHA-256 digest on the complete stream and on each of 20 consecutive parts. The first 19 parts cover nine tail labels apiece. The last covers labels 171 and 172. The whole-stream digest is
+
+\begin{center}\small\ttfamily
+7911723d9ac740b057a90fb9c72610c21b86444ba98438915518072c6c6baf8f
+\end{center}
+\section{Corrections to v2.118}
+Two displayed expressions on page 8 of the English PDF of [1] require correction. Both corrections concern the 171-arm formulas.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Location in v2.118 & Printed & Correct\\\midrule
+Equation (5), first coordinate & $(u-b)\bmod 169$ & $(u-b)\bmod 171$\\
+Interior backward, fixed factor & $P=f(165,d)$ & $P=f(167,d)$\\\bottomrule
+\end{tabular}
+\end{center}
+The supplied \code{weights171.py} and general \code{timing.mjs} already use the correct values. The tabulated results stand. At $i=2,j=3,d=1$ the corrected 171-arm bracket is $2672$, while the printed factor would give $-8$. In the present 173-arm specialization both coordinates in (6) are reduced modulo 173 and the fixed factor is $f(169,d)$.
+
+\newpage
+\section{Verification and scope}
+The classification concerns this particular 42-class experiment. It counts unordered multiplicities of interval partitions. An ordered list, or a choice among indices with identical partitions, describes a different counting problem. The value $17k$ was known from [1]. Theorems 1--3 identify all minimizers, count them by support size and give a construction from distance-one designs.
+
+Theorem 4 distinguishes the size of the available repertoire from the number of calls. For example, with one substitution and no erasures, 216 fixed designs attain 51 readings. A minimum repertoire permits an adaptive strategy with at most 12 readings by the uniform bound. The full vocabulary attains eight [1]. We leave the exact positive-error costs of the restricted repertoires open. For the full vocabulary, [1] determines costs through eight errors. The general exact cost for $e\ge9$ remains open.
+
+\subsection{Finite checks and reproducibility}
+The 14 elementary designs give 12,054 class-pair tests. Each design has minimum distance one. The number of pairs at distance one ranges from 29 to 31, and some pairs differ on all 17 readings. The enumeration for $1\le k\le8$ covers 12,824 designs, with each decomposition summed back to its input. All 238 deletions of a single type from a minimum repertoire leave some pair indistinguishable.
+
+Each repertoire passes the 39 boundary tests, the central split tests and the exact minimax recursion. The seeded simulation uses all 42 targets, six budgets, three error patterns and all 14 repertoires. It returns the correct class in 10,584 trials, allowing two erasures per trial. The following maxima refer to the uniform strategy, which may stop early.
+\begin{center}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Substitutions allowed $e$ & 0 & 1 & 2 & 3 & 8 & 20\\\midrule
+Observed maximum calls & 9 & 12 & 14 & 17 & 26 & 56\\
+Upper bound $3e+9+2$ & 11 & 14 & 17 & 20 & 35 & 71\\\bottomrule
+\end{tabular}
+\end{center}
+The proofs establish the statements for arbitrary budgets. The simulations test the implementation. All verification reported here is author-side work. No claim of independent validation or peer review is made.
+
+Run the following commands from an extracted copy with assertions enabled. Use 64-bit Python 3.10 or later and Node.js 18 or later for the complete run.
+\begin{quote}\ttfamily\small
+python -B verify119.py --quick\\
+python -B verify119.py
+\end{quote}
+The first command checks the manifest, representative answers, finite designs, restricted strategies, lower certificate, timing formulas, negative controls and saved digest agreement. The second also recomputes the boundary and infinite-range certificates, regenerates the profiles in memory and hashes both complete streams. The expanded table is never saved. The exact input tables, commands and verification logs accompany this paper.
+
+\newpage\appendix
+\section{Why the lower bound survives restriction}
+The inverse calculation in [1, \S1.1] uses $r=1{,}003{,}944$ and $\theta=-1511149059517/1422588648$. Solve
+\[
+354z\le\theta+s/1416<354z+1,\qquad 1\le s<r.
+\]
+For $z=-3,-2,-1$ the integer ranges for $s$ are $[359,1774]$, $[501623,503038]$ and $[1002887,1003943]$. Reverse Euclidean division of $(s,r)$ must reach $(1,5)$. This leaves 23, 31 and 16 histories, respectively. The program \code{checks/paper119.py} reconstructs these histories and evaluates their 8,540 answers at the representative queries.
+
+We recall the certificate of [1, Appendix A] and [3]. The mixed system permits interval, count and count-increment queries. Its 122 type-labelled partitions reduce to 117 distinct partitions. Each is refined by one of 36 maximal partitions. A finer truthful answer maps to the correct coarse block, and this conversion cannot increase the number of errors. A lower bound even with all 36 refinements therefore applies to each repertoire in Theorem 4.
+
+Let $S_i$ be the set of classes with $i$ remaining substitutions. On receiving the answer block $B$ the state changes to
+\[
+ S'_i=(S_i\cap B)\cup(S_{i+1}\setminus B),\qquad S_{e+1}=\varnothing .
+\]
+A subset is binary if every question has at most two truths on it. The following inclusive class intervals are binary by direct inspection.
+\[
+ [13,28],\quad[14,29],\quad[17,30],\quad[19,32],\quad[21,34],\quad[22,35].
+\]
+\lead{Two and three survivors}Two distinct classes with remaining budgets $a,b$ require exactly $a+b+1$ calls. An adversary preserves both for $a+b$ calls by returning a common truth when possible and otherwise charging a class with positive budget. Repeating a separating query achieves the bound. For three classes in a binary subset with budgets $a,b,c$, majority replies charge at most one per call. When the first class is eliminated, say the third, and the other budgets are $a',b'$, at least $c+1+a-a'+b-b'$ calls have elapsed. The pair requires $a'+b'+1$ more, giving $a+b+c+2$ in total.
+
+\lead{Lifting}For a binary state with at least three classes unsolvable in $d$ calls, increasing every budget by $h\ge1$ leaves it unsolvable in $d+3h$ calls. Induct on $d$. The base follows from the triple bound. For every first question choose an answer whose original child is unsolvable in $d-1$ calls. If it retains three or more classes, apply induction. If only two remain with budgets $a,b$, one eliminated class had budget zero. The lifted child contains a triple with budgets $a+h,b+h,h-1$. Its cost is at least $a+b+1+3h>d-1+3h$.
+
+\lead{Volume}A binary state with budgets $a_i$ is unsolvable within $d$ calls if
+$\sum_i\sum_{j=0}^{a_i}\binom dj>2^d$. At each node keep two reply symbols covering the truths, adding a second symbol if necessary. Extend early leaves to depth $d$. For a fixed class, distinct sets of mismatch positions give distinct words. Different classes must have disjoint word sets. For three or more classes the obstruction lifts as above.
+
+\lead{Finite certificate}Restrict to $[13,35]$. Check rows of \code{data/lower117.json} in increasing depth against all 36 maximal partitions. A constant question has a truthful branch with unchanged state and can be omitted. For every other question an answer leads to a binary triple obstruction, a binary volume obstruction with at least three survivors, or an earlier certified row. Extra survivors after lifting may be ignored. For the two-error root, \code{lower117.py} checks 496 rows and 17,856 cases, comprising 10,109 triples, 5,302 volumes, 993 earlier rows and 1,452 constants. The root excludes $11+3h$ calls at budget $2+h$. Thus for $e\ge2$ the cost is at least $3e+6$ before erasures.
+
+\newpage
+\input{UNIFORM_PROOF.tex}
+
+\section*{References}
+\begin{enumerate}[label={[\arabic*]},leftmargin=2em,itemsep=5pt]
+
+\item Okino, K. (2026). Generative Structural Theory v2.118 --- Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo.\newline \mbox{DOI 10.5281/zenodo.24860206}.
+\item Okino, K. (2026). Generative Structural Theory v2.116 --- Mixed Observations with Errors and Erasures, a Parity Law for Optimal Fixed Query Counts at Every Distance, and Shortest-Chain Counts for Every 167-Arm Pool. Zenodo.\newline \mbox{DOI 10.5281/zenodo.24850351}.
+\item Okino, K. (2026). Generative Structural Theory v2.117 --- Repeated Readings with Multiple Errors, Adaptive Query Counts with Slope Three and Uniform Bounds, and Shortest-Chain Counts for Every 169-Arm Pool. Zenodo.\newline \mbox{DOI 10.5281/zenodo.24850361}.
+\item Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo.\newline \mbox{DOI 10.5281/zenodo.24575476}.
+\end{enumerate}
+\smallskip
+{\small\color{muted}\copyright\ 2026 Koji Okino. Creative Commons Attribution 4.0 International.}
+\end{document}

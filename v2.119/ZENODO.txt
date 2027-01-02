@@ -1,0 +1,43 @@
+TITLE
+Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool
+
+DOI
+10.5281/zenodo.24860215
+
+VERSION
+v2.119
+
+DATE
+2026-12-06
+
+RESOURCE TYPE
+Preprint
+
+LANGUAGE
+English
+
+CREATOR
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+LICENSE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+DESCRIPTION
+For a fixed experiment with 70 continued-fraction histories in 42 observational classes, we classify every shortest fixed design using admissible intervals. The trusted indexed increment tail determines the denominator 1,003,944. Each reading returns both endpoints as one symbol. We count multiplicities of 41 distinct partitions, identifying equivalent indices and ignoring reading order.
+
+With e substitutions and u marked erasures, put k = 2e + u + 1. The minimum length is 17k. Four integers a, b, c, d between 0 and k with b + c + d ≥ k describe all (k+1)²(5k²+10k+6)/6 minimizers. Each is a sum of k of 14 distance-one designs. A polynomial counts them by the number of distinct query types.
+
+Exactly 14 separating repertoires attain the minimum size of 17 types. Each has adaptive optimum five without faults and permits at most 3e + 9 + u readings for all budgets. For e ≥ 2 the lower bound is 3e + 6 + u. The exact positive-error costs of the restricted repertoires remain open.
+
+The least stabilization threshold is K(69) = 2,495, an increase of 38. Every fixed pool on 173 arms has shortest length 87. Exact arc weights give the number of shortest chains for all 2^29583 pools. Two streamed evaluations agree on all 110,670,003 labelled timing bins. The paper also corrects two displayed formulas on page 8 of v2.118. Its computed tables are unchanged.
+
+KEYWORDS
+Generative Structural Theory, optimal observation designs, admissible intervals, integer decomposition, minimum query repertoires, adaptive identification, search with lies, adversarial substitutions, marked erasures, continued fractions, exact enumeration, shortest chains
+
+REFERENCES
+1. Okino, K. (2026). Generative Structural Theory v2.118 — Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860206
+2. Okino, K. (2026). Generative Structural Theory v2.116 — Mixed Observations with Errors and Erasures, a Parity Law for Optimal Fixed Query Counts at Every Distance, and Shortest-Chain Counts for Every 167-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850351
+3. Okino, K. (2026). Generative Structural Theory v2.117 — Repeated Readings with Multiple Errors, Adaptive Query Counts with Slope Three and Uniform Bounds, and Shortest-Chain Counts for Every 169-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850361
+4. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

@@ -1,0 +1,88 @@
+% Adapted from GST v2.118, Appendix B, CC BY 4.0, Koji Okino.
+% This is an inherited proof fragment, not a standalone paper.
+\section{The uniform interval strategy on each minimum repertoire}\label{uniform}
+\subsection{Weighted comparisons in a finite ordered set}
+Suppose comparisons at every boundary of an ordered finite set are available. A fixed initial comparison phase is also allowed. Put
+\[
+x=\frac{151}{200},\qquad b=x^3,\qquad r_* =\frac{1}{1+x+x^2}.
+\]
+Give a candidate with $v$ local mismatches weight $b^v$, and keep every candidate, even when its mismatch count is large. Write $W$ for the total weight. Direct rational calculation gives
+\begin{gather}
+r_*<\tfrac12,\qquad 1-r_*(1-b)=x,\qquad b+r_*(1-b)\le x,\label{rational1}\\
+1+r_*(1-b)^2/b\le1/x.\label{rational2}
+\end{gather}
+The last inequality is equivalent to $x^2+x^3\ge1$; this sum is $8003151/8000000$.
+
+\textbf{Balanced step.} If a boundary puts weight at least $r_*W$ on each side, ask it. The disagreeing side is multiplied by $b$, so the new total is at most $xW$.
+
+\textbf{Concentrated step.} If no such boundary exists, take the first candidate whose left cumulative weight reaches $r_*W$ as a pivot. Each outside side has weight less than $r_*W$. Call the larger side $L$ and the other $R$, so $L\ge R$. Hold this pivot fixed throughout the following episode; $L,R,W$ refer to its initial weights.
+\begin{enumerate}[leftmargin=*,itemsep=2pt]
+\item Ask whether the target is on side $L$. An empty outside side permits a constant comparison.
+\item A reply saying it is \emph{not} on the queried side is inward: multiply that side by $b$ and switch the queried side. A reply saying it \emph{is} on that side is outward: multiply the pivot and the opposite side by $b$, and keep the queried side.
+\item If $k$ inward and $\ell$ outward replies have occurred, end the episode at the first positive time with $2\ell\ge k$, then return to the balanced-step test.
+\end{enumerate}
+
+\textbf{Completed episodes.} If the first reply is outward, the new total is
+$ bW+(1-b)L\le xW$ by \eqref{rational1}. Otherwise the final reply must be outward. Writing $\ell=j\ge1$, the first crossing has $k=2j$ or $k=2j-1$.
+
+If $k=2j$, each outside side is charged $j$ inward mismatches, and the pivot is charged $j$ outward mismatches. The total is at most $b^jW=x^{3j}W$.
+
+If $k=2j-1$, the inward replies charge $L$ exactly $j$ times and $R$ exactly $j-1$ times. If any outward reply queried $L$, it charges $R$ once more, giving total at most $b^jW$. Otherwise all outward replies queried $R$. The charges are then $2j,j,j-1$ for $L$, the pivot and $R$. If $W'$ is the final total,
+\begin{align*}
+\frac{W'}{b^j}
+ &=W-(1-b^j)L+(1/b-1)R\\
+ &\le W+\frac{(1-b)^2}{b}R
+ \le W/x.
+\end{align*}
+Here $L\ge R$, $1-b^j\ge1-b$, and \eqref{rational2} were used. Thus $W'\le x^{3j-1}W$. In every completed episode, one may multiply the previous upper bound on total weight by $x$ for each call.
+
+\newpage
+\textbf{An unfinished episode.} After $t=k+\ell$ calls without a crossing, $k>2\ell$. Each outside side has at least $\lfloor k/2\rfloor$ inward mismatches, and
+\[
+3\lfloor k/2\rfloor\ge t-1.
+\]
+For $k=2j$ this follows from $\ell\le j-1$; for $k=2j+1$ it follows from $\ell\le j$. Each nonpivot candidate therefore has weight at most $r_*W x^{t-1}$. This bound covers a deadline falling inside an episode.
+
+\textbf{Local guarantee.} Let $p$ be the number of initial calls, $W_p$ the subsequent total weight and $M=W_p/x^p$. Choose an integer $C\ge p$ satisfying
+\begin{equation}\label{local}
+ Mx^C<2,\qquad Mr_*x^{C-1}<1.
+\end{equation}
+After $3f+C$ local calls there is at most one candidate with at most $f$ mismatches, for every integer $f\ge0$. At a completed-episode boundary the total is less than $2x^{3f}=2b^f$. Inside an episode every nonpivot weight is less than $x^{3f}=b^f$. A candidate with at most $f$ mismatches has weight at least $b^f$, proving uniqueness in both cases. The strategy is the same for every $f$, and mismatch counts never decrease, so uniqueness remains true after the deadline.
+
+\subsection{Realizing the comparisons by interval readings}
+Split the classes into the inclusive ranges
+\[
+G_0=[0,12],\quad G_1=[13,35],\quad G_2=[36,41].
+\]
+Fix any of the 14 repertoires of Section 4. Every truth block of every installed query lies wholly inside one $G_g$. Thus each registered answer identifies a range. For each of the $12+22+5=39$ internal boundaries, the table in Section 4 gives an installed query whose blocks do not cross it. Mapping its answer to left or right realizes the comparison. At an empty side, label 90 gives range information and the local comparison is constant. No further query is required. The routine \code{install} in \code{uniform119.py} restricts the maps used by \code{uniform117.Local} to the chosen repertoire.
+
+For $G_0$ and $G_2$, use no initial phase: $M=13$ or $6$, and $C=8$ satisfies \eqref{local}. For the central range begin with $I_{2477}$, splitting $[13,23]$ from $[24,35]$. Only after the latter answer, ask $I_{3893}$, splitting $[13,27]$ from $[28,35]$. Candidates disagreeing with an initial answer retain their reduced weight. For the three possible initial paths,
+\begin{equation}\label{centralM}
+ M\le\max\left\{\frac{11+12b}{x},\frac{4+19b}{x^2},
+ \frac{8+4b+11b^2}{x^2}\right\}
+ =\frac{32328853}{1510000}.
+\end{equation}
+The three numerators can also be read off from the following mismatch counts. The columns headed Zero, One and Two give the numbers of candidates with each mismatch count.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Initial replies & Zero & One & Two & Calls $p$\\\midrule
+Left & 11 & 12 & 0 & 1\\
+Right, left & 4 & 19 & 0 & 2\\
+Right, right & 8 & 4 & 11 & 2\\\bottomrule
+\end{tabular}
+\end{center}
+For example, on the last path the eleven labels in $[13,23]$ disagree twice and the four in $[24,27]$ disagree once. Both strict inequalities in \eqref{local} hold with $C=9$.
+
+\newpage
+\subsection{Accounting for switches between ranges}
+Keep an independent local strategy in each range. Initially focus on $G_1$. Thereafter focus on the range named by the preceding ordinary reply. Ask the interval requested by the currently focused local strategy. Advance that local strategy only if the new reply names the same range; otherwise leave it unchanged. Normalize an unregistered ordinary reply to the first registered value of that question.
+
+Fix any candidate consistent with a normalized transcript of $3e+9$ ordinary replies, and let its range be $G_g$. If $z$ replies name another range, all of them are mismatches, so $z\le e$. Among replies naming $G_g$, at most $z+\one_{g\ne1}$ occur while a different range is focused: except possibly on the first call, each such call immediately follows a reply naming a different range. Thus the local strategy for $G_g$ advances at least
+\begin{equation}\label{switch}
+ 3e+9-2z-\one_{g\ne1}\ \ge\ 3(e-z)+C_g
+\end{equation}
+times, where $(C_0,C_1,C_2)=(8,9,8)$. These local replies have at most $e-z$ comparison mismatches; mapping a true interval answer to a side cannot introduce a mismatch. The local guarantee leaves at most one candidate in this range.
+
+Every feasible candidate's range is named at least $2e+9$ times, strictly more than half of $3e+9$. Hence there is at most one such range, and at most one feasible class in total. The true class survives the normalization, so there is exactly one. The implementation also tracks mismatches against the normalized interval symbols for all 42 classes and stops as soon as only one remains. This proves the inherited interval-only upper bound $3e+9$; erasure additivity completes the result.
+

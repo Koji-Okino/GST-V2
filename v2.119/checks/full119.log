@@ -1,0 +1,279 @@
+RUN python -B optimal119.py
+PASS: 22 constraints, 17 disjoint witnesses, all equality cases, 14 generators, 12824 enumerated schedules.
+[
+  {
+    "k": 1,
+    "length": 17,
+    "count": 14,
+    "support17_to21": [
+      14,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "k": 2,
+    "length": 34,
+    "count": 69,
+    "support17_to21": [
+      14,
+      25,
+      21,
+      8,
+      1
+    ]
+  },
+  {
+    "k": 3,
+    "length": 51,
+    "count": 216,
+    "support17_to21": [
+      14,
+      50,
+      78,
+      58,
+      16
+    ]
+  },
+  {
+    "k": 4,
+    "length": 68,
+    "count": 525,
+    "support17_to21": [
+      14,
+      75,
+      171,
+      187,
+      78
+    ]
+  },
+  {
+    "k": 5,
+    "length": 85,
+    "count": 1086,
+    "support17_to21": [
+      14,
+      100,
+      300,
+      432,
+      240
+    ]
+  },
+  {
+    "k": 6,
+    "length": 102,
+    "count": 2009,
+    "support17_to21": [
+      14,
+      125,
+      465,
+      830,
+      575
+    ]
+  },
+  {
+    "k": 7,
+    "length": 119,
+    "count": 3424,
+    "support17_to21": [
+      14,
+      150,
+      666,
+      1418,
+      1176
+    ]
+  },
+  {
+    "k": 8,
+    "length": 136,
+    "count": 5481,
+    "support17_to21": [
+      14,
+      175,
+      903,
+      2233,
+      2156
+    ]
+  }
+]
+DONE seconds 1.068
+RUN python -B uniform119.py
+PASS: all 14 minimum repertoires; 546 cut witnesses; no-error optima all 5; 10584 seeded simulations.
+Observed maximum calls (two erasures): {'0': 9, '1': 12, '2': 14, '3': 17, '8': 26, '20': 56}
+DONE seconds 7.513
+RUN python -B lower117.py
+e 0 excluded 4 states 1 checks 36 {'volume': 36}
+e 1 excluded 7 states 1 checks 36 {'volume': 36}
+e 2 excluded 11 states 496 checks 17856 {'triple': 10109, 'constant': 1452, 'volume': 5302, 'earlier': 993}
+DONE seconds 0.762
+RUN python -B weights173.py
+PASS: 2,547,621 timing integers, 29,583 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	342	171	14792	1264630
+forward	14535	170	54360900	14535
+interior	14365	169	52504075	1235390
+single	340	170	445910	826030
+double	1	1	86	3655
+DONE seconds 2.14
+RUN python -B checks/check119.py
+PASS: 256 deliberate invalid designs/repertoire deletions rejected; formula and residue controls; document and stream checks.
+DONE seconds 0.567
+RUN python -B rank69.py
+(2487, 69, 2415, 70, 69, 68) 2483
+(2489, 69, 2417, 70, 69, 68) 2485
+(2491, 69, 2419, 70, 69, 68) 2487
+(2493, 69, 2421, 70, 69, 68) 2489
+(2495, 69, 2423, 69, 70, 69) 2491
+(2497, 69, 2425, 69, 70, 69) 2493
+(2499, 69, 2427, 69, 70, 69) 2495
+spans 17423
+DONE seconds 11.711
+RUN node pool173.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 29583 681 110670003 107325763 3344240 2547621
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 173,
+  distinctInteriorWeights173: 169,
+  interiorArcs173: 14365
+}
+DONE seconds 15.953
+RUN node ray69.mjs
+Infinite ray PASS
+RUN node expanded173.mjs
+{
+  lines_excluding_header: 110670003,
+  size_bytes: 31754487553,
+  sha256: '7911723d9ac740b057a90fb9c72610c21b86444ba98438915518072c6c6baf8f',
+  parts: [
+    [
+      0,
+      8,
+      1506122360,
+      '25c3213f5fb3c1f333efd5ee1bda12901c6b531261ad96ff85b2d85e28396ccb'
+    ],
+    [
+      9,
+      17,
+      1684921976,
+      '0f54e83c824be70e182dd3734edae46c7ad9a1bd535f0cac4c52996053c97f67'
+    ],
+    [
+      18,
+      26,
+      1682668884,
+      'c191afacbdaf0e9c24de7d556e5bad87ae60720edc76d32a49fa39d983d1f036'
+    ],
+    [
+      27,
+      35,
+      1679850335,
+      '9c09e4ea74d07dcdcab418ad1d1392090c929f4518019280553de18109dc084b'
+    ],
+    [
+      36,
+      44,
+      1677127942,
+      '851ef840f401e4483121bba1d786e87979232293c948588429265786839ea0f6'
+    ],
+    [
+      45,
+      53,
+      1674461825,
+      '821cd32c4f44e01bebb069932adddd02f5cccf63540744aabb94fba85f1d5ca9'
+    ],
+    [
+      54,
+      62,
+      1671876875,
+      'dbd2e13ba378cb77b7ef0440e2f1d5e8f8e36d66aa2de9c3ba9bb457e20e8a20'
+    ],
+    [
+      63,
+      71,
+      1669341474,
+      '9a6ba27f851126c8c9daff5272883cf5af4e595e978739842d21660c2c80be8a'
+    ],
+    [
+      72,
+      80,
+      1666876290,
+      'b743d9d8b7eac5f2f1605247bee68effbd4a388472cc40e6c903800addb2ff7a'
+    ],
+    [
+      81,
+      89,
+      1664455993,
+      'b046cdb1fcc4ac7d77dde5ec86ad806fac64c4a2ac70a45cbd4764314f531a2d'
+    ],
+    [
+      90,
+      98,
+      1662097639,
+      'c256fd71def77682cc63d727f973af70c0859a83530ddf78d66fb7ff471d6248'
+    ],
+    [
+      99,
+      107,
+      1664834882,
+      '6c1bcc9775c8568d692bbd505c2d72f61b82d22d6241df5544476c1bc42ffc85'
+    ],
+    [
+      108,
+      116,
+      1663210346,
+      'ab584bf3ae1f8b93d55825529de58cea5fc27064982927fff5570094a3fcf24d'
+    ],
+    [
+      117,
+      125,
+      1660989320,
+      '0ea2aafc9248c5ac8e305ff1b44ebe72d808909e043b15472d4317350d8712d1'
+    ],
+    [
+      126,
+      134,
+      1658819865,
+      '81917f79b9f3857f8fa203ab12670273c4d7d0bdab305adac4f80eb6cf175167'
+    ],
+    [
+      135,
+      143,
+      1656690564,
+      '814bfdcc33e210149d47e49f7f36094e409759661908db6895cec0a448eeec64'
+    ],
+    [
+      144,
+      152,
+      1654609760,
+      '6c479108e8b1aa86e233114d17955d90a9d4e4a78cfe878546c1ade3f1a09a62'
+    ],
+    [
+      153,
+      161,
+      1652571216,
+      '8852ba2c6d82d81ae086f9773d0e448a6faf7c57b7c606ddbd416d96929de5fa'
+    ],
+    [
+      162,
+      170,
+      1650580514,
+      'd8435b0b767cb4c8640f73597342358a7f71826f6f39fa8769186c8ad569075f'
+    ],
+    [
+      171,
+      172,
+      252379493,
+      '91c2a6c84996ab65320f0bf47c90a9c999e72e337cfc5784215b60eaa4c30600'
+    ]
+  ]
+}
+DONE seconds 73.611
+RUN python -B decode173.py
+Decoded 2547621 integers
+{'lines_excluding_header': 110670003, 'size_bytes': 31754487553, 'sha256': '7911723d9ac740b057a90fb9c72610c21b86444ba98438915518072c6c6baf8f', 'parts': [[0, 8, 1506122360, '25c3213f5fb3c1f333efd5ee1bda12901c6b531261ad96ff85b2d85e28396ccb'], [9, 17, 1684921976, '0f54e83c824be70e182dd3734edae46c7ad9a1bd535f0cac4c52996053c97f67'], [18, 26, 1682668884, 'c191afacbdaf0e9c24de7d556e5bad87ae60720edc76d32a49fa39d983d1f036'], [27, 35, 1679850335, '9c09e4ea74d07dcdcab418ad1d1392090c929f4518019280553de18109dc084b'], [36, 44, 1677127942, '851ef840f401e4483121bba1d786e87979232293c948588429265786839ea0f6'], [45, 53, 1674461825, '821cd32c4f44e01bebb069932adddd02f5cccf63540744aabb94fba85f1d5ca9'], [54, 62, 1671876875, 'dbd2e13ba378cb77b7ef0440e2f1d5e8f8e36d66aa2de9c3ba9bb457e20e8a20'], [63, 71, 1669341474, '9a6ba27f851126c8c9daff5272883cf5af4e595e978739842d21660c2c80be8a'], [72, 80, 1666876290, 'b743d9d8b7eac5f2f1605247bee68effbd4a388472cc40e6c903800addb2ff7a'], [81, 89, 1664455993, 'b046cdb1fcc4ac7d77dde5ec86ad806fac64c4a2ac70a45cbd4764314f531a2d'], [90, 98, 1662097639, 'c256fd71def77682cc63d727f973af70c0859a83530ddf78d66fb7ff471d6248'], [99, 107, 1664834882, '6c1bcc9775c8568d692bbd505c2d72f61b82d22d6241df5544476c1bc42ffc85'], [108, 116, 1663210346, 'ab584bf3ae1f8b93d55825529de58cea5fc27064982927fff5570094a3fcf24d'], [117, 125, 1660989320, '0ea2aafc9248c5ac8e305ff1b44ebe72d808909e043b15472d4317350d8712d1'], [126, 134, 1658819865, '81917f79b9f3857f8fa203ab12670273c4d7d0bdab305adac4f80eb6cf175167'], [135, 143, 1656690564, '814bfdcc33e210149d47e49f7f36094e409759661908db6895cec0a448eeec64'], [144, 152, 1654609760, '6c479108e8b1aa86e233114d17955d90a9d4e4a78cfe878546c1ade3f1a09a62'], [153, 161, 1652571216, '8852ba2c6d82d81ae086f9773d0e448a6faf7c57b7c606ddbd416d96929de5fa'], [162, 170, 1650580514, 'd8435b0b767cb4c8640f73597342358a7f71826f6f39fa8769186c8ad569075f'], [171, 172, 252379493, '91c2a6c84996ab65320f0bf47c90a9c999e72e337cfc5784215b60eaa4c30600']]}
+DONE seconds 45.1
+Largest child peak RSS bytes 1413779456
+PASS full seconds 425.794

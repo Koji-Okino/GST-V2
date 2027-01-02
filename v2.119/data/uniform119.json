@@ -1,0 +1,3370 @@
+{
+  "structural": [
+    {
+      "palette": 0,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        99,
+        101,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5177,
+        5413,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 104
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 99
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 101
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 1,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        99,
+        102,
+        103,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5177,
+        5663,
+        5860,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 102
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 99
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 103
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 2,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        99,
+        102,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5177,
+        5663,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 102
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 99
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 3,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        100,
+        101,
+        103,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5309,
+        5413,
+        5860,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 101
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 103
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 4,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        100,
+        101,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5309,
+        5413,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 101
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 5,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        100,
+        102,
+        103,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5309,
+        5663,
+        5860,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 103
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 6,
+      "queries": [
+        86,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        100,
+        102,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3539,
+        3893,
+        4601,
+        5309,
+        5663,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 93
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 110
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 92
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 7,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        99,
+        101,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5177,
+        5413,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 104
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 99
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 101
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 8,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        99,
+        102,
+        103,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5177,
+        5663,
+        5860,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 102
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 99
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 103
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 9,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        99,
+        102,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5177,
+        5663,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 102
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 99
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 10,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        101,
+        103,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5309,
+        5413,
+        5860,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 101
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 103
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 11,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        101,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5309,
+        5413,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 101
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 12,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        102,
+        103,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5309,
+        5663,
+        5860,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 103
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    },
+    {
+      "palette": 13,
+      "queries": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        102,
+        104,
+        106,
+        108,
+        110,
+        113,
+        117,
+        120
+      ],
+      "indices": [
+        705,
+        1060,
+        2123,
+        2477,
+        2831,
+        3185,
+        3893,
+        4601,
+        5309,
+        5663,
+        6017,
+        6725,
+        7433,
+        8849,
+        13451,
+        23009,
+        63011
+      ],
+      "no_error_optimum": 5,
+      "cuts": [
+        {
+          "group": 0,
+          "boundary": 1,
+          "query": 89
+        },
+        {
+          "group": 0,
+          "boundary": 2,
+          "query": 90
+        },
+        {
+          "group": 0,
+          "boundary": 3,
+          "query": 86
+        },
+        {
+          "group": 0,
+          "boundary": 4,
+          "query": 92
+        },
+        {
+          "group": 0,
+          "boundary": 5,
+          "query": 85
+        },
+        {
+          "group": 0,
+          "boundary": 6,
+          "query": 94
+        },
+        {
+          "group": 0,
+          "boundary": 7,
+          "query": 97
+        },
+        {
+          "group": 0,
+          "boundary": 8,
+          "query": 100
+        },
+        {
+          "group": 0,
+          "boundary": 9,
+          "query": 108
+        },
+        {
+          "group": 0,
+          "boundary": 10,
+          "query": 110
+        },
+        {
+          "group": 0,
+          "boundary": 11,
+          "query": 113
+        },
+        {
+          "group": 0,
+          "boundary": 12,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 14,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 15,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 16,
+          "query": 102
+        },
+        {
+          "group": 1,
+          "boundary": 17,
+          "query": 104
+        },
+        {
+          "group": 1,
+          "boundary": 18,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 19,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 20,
+          "query": 113
+        },
+        {
+          "group": 1,
+          "boundary": 21,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 22,
+          "query": 120
+        },
+        {
+          "group": 1,
+          "boundary": 23,
+          "query": 89
+        },
+        {
+          "group": 1,
+          "boundary": 24,
+          "query": 90
+        },
+        {
+          "group": 1,
+          "boundary": 25,
+          "query": 91
+        },
+        {
+          "group": 1,
+          "boundary": 26,
+          "query": 92
+        },
+        {
+          "group": 1,
+          "boundary": 27,
+          "query": 86
+        },
+        {
+          "group": 1,
+          "boundary": 28,
+          "query": 94
+        },
+        {
+          "group": 1,
+          "boundary": 29,
+          "query": 97
+        },
+        {
+          "group": 1,
+          "boundary": 30,
+          "query": 100
+        },
+        {
+          "group": 1,
+          "boundary": 31,
+          "query": 106
+        },
+        {
+          "group": 1,
+          "boundary": 32,
+          "query": 108
+        },
+        {
+          "group": 1,
+          "boundary": 33,
+          "query": 85
+        },
+        {
+          "group": 1,
+          "boundary": 34,
+          "query": 117
+        },
+        {
+          "group": 1,
+          "boundary": 35,
+          "query": 120
+        },
+        {
+          "group": 2,
+          "boundary": 37,
+          "query": 89
+        },
+        {
+          "group": 2,
+          "boundary": 38,
+          "query": 86
+        },
+        {
+          "group": 2,
+          "boundary": 39,
+          "query": 91
+        },
+        {
+          "group": 2,
+          "boundary": 40,
+          "query": 85
+        },
+        {
+          "group": 2,
+          "boundary": 41,
+          "query": 94
+        }
+      ]
+    }
+  ],
+  "simulations": 10584,
+  "seed": 119,
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    20
+  ],
+  "erasures": 2,
+  "worst_calls": {
+    "0": 9,
+    "1": 12,
+    "2": 14,
+    "3": 17,
+    "8": 26,
+    "20": 56
+  },
+  "claim": "Simulations supplement the exact structural certificate and inherited uniform proof."
+}

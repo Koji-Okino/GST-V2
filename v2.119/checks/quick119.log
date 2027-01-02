@@ -1,0 +1,130 @@
+RUN python -B optimal119.py
+PASS: 22 constraints, 17 disjoint witnesses, all equality cases, 14 generators, 12824 enumerated schedules.
+[
+  {
+    "k": 1,
+    "length": 17,
+    "count": 14,
+    "support17_to21": [
+      14,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "k": 2,
+    "length": 34,
+    "count": 69,
+    "support17_to21": [
+      14,
+      25,
+      21,
+      8,
+      1
+    ]
+  },
+  {
+    "k": 3,
+    "length": 51,
+    "count": 216,
+    "support17_to21": [
+      14,
+      50,
+      78,
+      58,
+      16
+    ]
+  },
+  {
+    "k": 4,
+    "length": 68,
+    "count": 525,
+    "support17_to21": [
+      14,
+      75,
+      171,
+      187,
+      78
+    ]
+  },
+  {
+    "k": 5,
+    "length": 85,
+    "count": 1086,
+    "support17_to21": [
+      14,
+      100,
+      300,
+      432,
+      240
+    ]
+  },
+  {
+    "k": 6,
+    "length": 102,
+    "count": 2009,
+    "support17_to21": [
+      14,
+      125,
+      465,
+      830,
+      575
+    ]
+  },
+  {
+    "k": 7,
+    "length": 119,
+    "count": 3424,
+    "support17_to21": [
+      14,
+      150,
+      666,
+      1418,
+      1176
+    ]
+  },
+  {
+    "k": 8,
+    "length": 136,
+    "count": 5481,
+    "support17_to21": [
+      14,
+      175,
+      903,
+      2233,
+      2156
+    ]
+  }
+]
+DONE seconds 0.972
+RUN python -B uniform119.py
+PASS: all 14 minimum repertoires; 546 cut witnesses; no-error optima all 5; 10584 seeded simulations.
+Observed maximum calls (two erasures): {'0': 9, '1': 12, '2': 14, '3': 17, '8': 26, '20': 56}
+DONE seconds 7.049
+RUN python -B lower117.py
+e 0 excluded 4 states 1 checks 36 {'volume': 36}
+e 1 excluded 7 states 1 checks 36 {'volume': 36}
+e 2 excluded 11 states 496 checks 17856 {'triple': 10109, 'constant': 1452, 'volume': 5302, 'earlier': 993}
+DONE seconds 0.741
+RUN python -B weights173.py
+PASS: 2,547,621 timing integers, 29,583 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	342	171	14792	1264630
+forward	14535	170	54360900	14535
+interior	14365	169	52504075	1235390
+single	340	170	445910	826030
+double	1	1	86	3655
+DONE seconds 2.275
+RUN python -B checks/check119.py
+PASS: 256 deliberate invalid designs/repertoire deletions rejected; formula and residue controls; document and stream checks.
+DONE seconds 0.544
+RUN python -B checks/paper119.py
+PASS: 70 histories from the phase inequality, 70 phase checks, 8540 representative answers.
+PASS: 546 printed cut witnesses; differences from first-valid choice only at 33 and 40.
+Pairs at distance one in repertoire order: [30, 30, 29, 30, 29, 29, 29, 31, 31, 30, 31, 30, 30, 30]
+PASS: index and support tables, parity examples, rotation, fixed factor and DOI.
+DONE seconds 0.582
+Largest child peak RSS bytes 52563968
+PASS quick seconds 12.164
