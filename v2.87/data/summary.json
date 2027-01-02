@@ -1,0 +1,103 @@
+{
+  "version": "2.87",
+  "stage": "final",
+  "date": "2026-12-01",
+  "doi": "10.5281/zenodo.24702835",
+  "preceding_distribution_sha256": "bf4254c6d52d1d28e3f7c009211389f1228c3b9bef9a8c4b8aa5282167e40d98",
+  "preceding_rankings_sha256": "f834aff2214828b03f0157dc46269b9e7c59c7f69be6ac56bdaeacaaa3ad4bb9",
+  "rank": {
+    "threshold_arms": 1331,
+    "ranks_36_to_38": {
+      "1329": [
+        1290,
+        2,
+        1289
+      ],
+      "1331": [
+        1292,
+        1291,
+        2
+      ]
+    },
+    "full_span_sorts": 372,
+    "common_rows_with_v286": 342,
+    "common_rows_at_or_above_threshold": 341,
+    "quadrants": [
+      [
+        0,
+        600
+      ],
+      [
+        1200,
+        -82
+      ]
+    ],
+    "small": {
+      "signRows": 4788,
+      "translated": 621,
+      "zeroBase": [
+        0,
+        552
+      ],
+      "posBase": [
+        2394,
+        1842
+      ],
+      "neg": 0,
+      "fail": [],
+      "endpointZero": 552,
+      "minLinearOK": 552
+    }
+  },
+  "gaps": {
+    "threshold_arms": 2071,
+    "negative_sizes_in_rank_regime": 370,
+    "probe_arms": [
+      2067,
+      2069,
+      2071,
+      2073
+    ],
+    "probe_signs": [
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "positive_power_coefficients": [
+      46,
+      50
+    ],
+    "main_matches": 24,
+    "293_over_10_matches": 19,
+    "323_over_11_matches": 20,
+    "gap_counts_scored": [
+      13,
+      36
+    ],
+    "common_denominator_degree": 182,
+    "higher_signed_differences": 595,
+    "positive_newton_coefficients": 11936
+  },
+  "pool": {
+    "arms": 109,
+    "steps": 55,
+    "optional_arcs": 11663,
+    "time_pairs": 1485,
+    "profiles": 425,
+    "total_bins": 17319555,
+    "positive_bins": 16498691,
+    "zero_bins": 820864,
+    "full_over_C": [
+      "4006467075548171841984234109648848775808069381812417",
+      "523848693123491280483575506067215424870279216400"
+    ],
+    "expanded_tsv_bytes": 2774982141
+  },
+  "checks": {
+    "physicalFiveArmBins": 45,
+    "emptyFive": "18",
+    "distinctInteriorWeights109": 105,
+    "interiorArcs109": 5565
+  }
+}

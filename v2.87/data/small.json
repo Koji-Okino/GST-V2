@@ -1,0 +1,16 @@
+{
+  "signRows": 4788,
+  "translated": 621,
+  "zeroBase": [
+    0,
+    552
+  ],
+  "posBase": [
+    2394,
+    1842
+  ],
+  "neg": 0,
+  "fail": [],
+  "endpointZero": 552,
+  "minLinearOK": 552
+}
