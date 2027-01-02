@@ -1,0 +1,34 @@
+Title
+Generative Structural Theory v2.93 — Increments and Error Distribution of the Least Stabilization Threshold and Shortest-Chain Counts for Every 121-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.93
+
+Publication date
+2026-12-02
+
+DOI
+10.5281/zenodo.24715504
+
+Description
+For all sufficiently large ranks r, the least odd arm count K(r) from which the r longest interior backward-chord spans permanently occupy the top r places increases by either 36 or 38 arms at the next rank. The limiting frequencies are 81.0033% and 18.9967%, respectively, to four decimal places. The errors K(r) − λr are uniformly distributed on [c, c + 2], where λ = 36.3799337236384… and c = −17.0235492504…. The linear prediction exceeds the threshold by 16.02355 arms on average. Exact comparisons and a certificate for all larger odd sizes give K(43) = 1,549, a 38-arm increase from rank 42.
+
+On 121 unit arms, every fixed pool and prescribed starting leaf has shortest distance 61. The weights of 14,399 optional arcs and 473 timing profiles determine the shortest-chain count for each of the 2^14399 fixed pools. Of the 26,350,170 labelled introduction–removal bins, 25,221,559 have positive counts and 1,128,611 have count zero.
+
+Keywords
+Generative Structural Theory, digraph reconfiguration, interior backward chords, least stabilization thresholds, threshold increments, uniform distribution modulo one, shortest-chain enumeration
+
+References
+
+[1] Okino, K. (2026). Generative Structural Theory v2.92. Bounded Error in the Least Stabilization Threshold and Shortest-Chain Counts for Every 119-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715488.
+
+[2] Weyl, H. (1916). Über die Gleichverteilung von Zahlen mod. Eins. Mathematische Annalen, 77, 313–352. DOI 10.1007/BF01475864.
+
+[3] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408.
+
+[4] Okino, K. (2026). Generative Structural Theory v2.91. The Asymptotic Growth of the Least Stabilization Threshold and Shortest-Chain Counts for Every 117-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715440.
