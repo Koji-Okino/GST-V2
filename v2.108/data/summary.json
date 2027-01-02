@@ -1,0 +1,65 @@
+[
+  {
+    "N": 2710,
+    "blocks": 8,
+    "qualifying": 1,
+    "starts": 6,
+    "windows": 6582,
+    "max_starts": 6,
+    "preceding_start_blocks": []
+  },
+  {
+    "N": 10154449,
+    "blocks": 16,
+    "qualifying": 1,
+    "starts": 6,
+    "windows": 6582,
+    "max_starts": 6,
+    "preceding_start_blocks": []
+  },
+  {
+    "N": 1000000000000,
+    "blocks": 23,
+    "qualifying": 1,
+    "starts": 6,
+    "windows": 6582,
+    "max_starts": 6,
+    "preceding_start_blocks": []
+  },
+  {
+    "N": 100000000000000000000,
+    "blocks": 38,
+    "qualifying": 2,
+    "starts": 46,
+    "windows": 72340242432559538422,
+    "max_starts": 40,
+    "preceding_start_blocks": []
+  },
+  {
+    "N": 1000000000000000000000000000000,
+    "blocks": 60,
+    "qualifying": 5,
+    "starts": 54,
+    "windows": 28357065577147227707265992,
+    "max_starts": 40,
+    "preceding_start_blocks": []
+  },
+  {
+    "N": 100000000000000000000000000000000000000000000000000,
+    "blocks": 112,
+    "qualifying": 17,
+    "starts": 351,
+    "windows": 922805607156905660041232000735062301982488353787795,
+    "max_starts": 141,
+    "preceding_start_blocks": []
+  },
+  {
+    "N": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+    "blocks": 223,
+    "qualifying": 33,
+    "starts": 1040,
+    "windows": 522745095388870790824334625598341874559570684333139795292094064017203465402167992486103751692,
+    "max_starts": 417,
+    "preceding_start_blocks": []
+  }
+]

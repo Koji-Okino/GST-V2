@@ -1,0 +1,152 @@
+GST v2.108 | 5 December 2026 | DOI 10.5281/zenodo.24802331
+Author-side replay on Linux. Input ZIPs and their SHA-256 digests follow.
+
+GST_v2.108_proposal.zip | 597423 bytes | 32/32 manifest checks
+b98088aa0ae004e6e5cb17a2ac00ac8f80bffa3622c5801a18dae2c2cbd5a022
+GST_v2.107_distribution.zip | 5734716 bytes | 47/47 manifest checks
+836fc4b5f72b3e173f6c6777c5a796f9627037483d9559d46da815f0c5fd5ca8
+
+The extracted proposal completed python -B verify.py, including the ray
+and both expanded streams. The two 149-arm tables were also compared with
+the extracted v2.107 files using node pool151.mjs --old <previous-data>.
+The release includes those same two tables for offline byte comparisons.
+
+Below is the output of python -B verify.py --calculations-only for v2.108.
+The figure's label styling was refined afterward. The endpoint and figure
+tests are repeated during the quick verification of the packaged copy.
+The printed logs are historical records, not numerical inputs.
+
+Linux 3.12.16 v24.22.3
+RUN rectangles.py
+{'N': 2710, 'blocks': 8, 'qualifying': 1, 'starts': 6, 'windows': 6582, 'max_starts': 6, 'preceding_start_blocks': []}
+{'N': 10154449, 'blocks': 16, 'qualifying': 1, 'starts': 6, 'windows': 6582, 'max_starts': 6, 'preceding_start_blocks': []}
+{'N': 1000000000000, 'blocks': 23, 'qualifying': 1, 'starts': 6, 'windows': 6582, 'max_starts': 6, 'preceding_start_blocks': []}
+{'N': 100000000000000000000, 'blocks': 38, 'qualifying': 2, 'starts': 46, 'windows': 72340242432559538422, 'max_starts': 40, 'preceding_start_blocks': []}
+{'N': 1000000000000000000000000000000, 'blocks': 60, 'qualifying': 5, 'starts': 54, 'windows': 28357065577147227707265992, 'max_starts': 40, 'preceding_start_blocks': []}
+{'N': 100000000000000000000000000000000000000000000000000, 'blocks': 112, 'qualifying': 17, 'starts': 351, 'windows': 922805607156905660041232000735062301982488353787795, 'max_starts': 141, 'preceding_start_blocks': []}
+{'N': 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, 'blocks': 223, 'qualifying': 33, 'starts': 1040, 'windows': 522745095388870790824334625598341874559570684333139795292094064017203465402167992486103751692, 'max_starts': 417, 'preceding_start_blocks': []}
+{'p': 279, 'q': 1216, 'Q': 2711, 'T': 1886775, 'a': 2, 'L_min': 1487, 'L_max': 1492, 'R_min': 1614, 'R_max': 2710, 'starts': 6, 'ends': 1097, 'windows': 6582, 'first_peak': 1493, 'junction': 1494, 'second_high_from': 1501, 'second_high_to': 1552, 'valley_at': 1494}
+{'p': 46506303014166592, 'q': 1838327483975211197, 'Q': 3723161270964588986, 'T': 4983862138575326201222425992182558102, 'a': 2, 'L_min': 1884833786989377747, 'L_max': 1884833786989377786, 'R_min': 1914655210150600690, 'R_max': 3723161270964588985, 'starts': 40, 'ends': 1808506060813988296, 'windows': 72340242432559531840, 'first_peak': 1884833786989377787, 'junction': 1884833786989377788, 'second_high_from': 1884833786989377829, 'second_high_to': 1899627467400793836, 'valley_at': 1884833786989377788}
+{'p': 202749517207020516665, 'q': 318074504000894442047, 'Q': 1156973029209703842806, 'T': 102840760880917873566437326520055836152396, 'a': 3, 'L_min': 520824021207914958706, 'L_max': 520824021207914958709, 'R_min': 573332568449853487753, 'R_max': 1156973029209703842805, 'starts': 4, 'ends': 583640460759850355053, 'windows': 2334561843039401420212, 'first_peak': 520824021207914958710, 'junction': 520824021207914958711, 'second_high_from': 520824021207914958716, 'second_high_to': 545818352897573790749, 'valley_at': 520824021207914958711}
+{'p': 4945966620839709813271, 'q': 8734960212469715783736, 'Q': 31150847258248857164479, 'T': 79396961782307838024326539021738666793363988, 'a': 3, 'L_min': 13680926833309425597003, 'L_max': 13680926833309425597004, 'R_min': 16170018202371827228732, 'R_max': 31150847258248857164478, 'starts': 2, 'ends': 14980829055877029935747, 'windows': 29961658111754059871494, 'first_peak': 13680926833309425597005, 'junction': 13680926833309425597006, 'second_high_from': 13680926833309425597009, 'second_high_to': 14821697313468783540249, 'valley_at': 13680926833309425597006}
+{'p': 944735425493146029002959, 'q': 1095543695163550605012083, 'Q': 16282347157782854499172121, 'T': 1509577226442871252117102228809756311042393144432, 'a': 14, 'L_min': 2040279120656696634015038, 'L_max': 2040279120656696634015039, 'R_min': 2119998649307853655954189, 'R_max': 16282347157782854499172120, 'starts': 2, 'ends': 14162348508475000843217932, 'windows': 28324697016950001686435864, 'first_peak': 2040279120656696634015040, 'junction': 2040279120656696634015041, 'second_high_from': 2040279120656696634015044, 'second_high_to': 2079375089437871291636753, 'valley_at': 2040279120656696634015041}
+{'p': 6908263950461074877866348720864, 'q': 27296111313119597109254217972971, 'Q': 61500486576700269096374784666806, 'T': 948438485944970620200361749964538976630446527671596961572264718, 'a': 2, 'L_min': 34204375263580671987120566693825, 'L_max': 34204375263580671987120566693832, 'R_min': 36405889965384151881051280299181, 'R_max': 61500486576700269096374784666805, 'starts': 8, 'ends': 25094596611316117215323504367625, 'windows': 200756772890528937722588034941000, 'first_peak': 34204375263580671987120566693833, 'junction': 34204375263580671987120566693834, 'second_high_from': 34204375263580671987120566693843, 'second_high_to': 35270812767597962558316145561050, 'valley_at': 34204375263580671987120566693834}
+RUN check.py
+Generic 2988 5308185 162
+{'N': 2710, 'boxes': 1, 'start_count': 6, 'inside': 6582, 'all_windows': 6582}
+{'N': 10154449, 'boxes': 1, 'start_count': 6, 'inside': 6582, 'all_windows': 60917016}
+{'N': 1000000000000, 'boxes': 1, 'start_count': 6, 'inside': 6582, 'all_windows': 5999999990322}
+{'N': 100000000000000000000, 'boxes': 2, 'start_count': 46, 'inside': 72340242432559538422, 'all_windows': 4523413791593975962762}
+{'N': 1000000000000000000000000000000, 'boxes': 5, 'start_count': 54, 'inside': 28357065577147227707265992, 'all_windows': 53999995725292748497343595645916}
+{'N': 100000000000000000000000000000000000000000000000000, 'boxes': 17, 'start_count': 351, 'inside': 922805607156905660041232000735062301982488353787795, 'all_windows': 21660644773762487167124442809344997652069209039416288}
+{'N': 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, 'boxes': 33, 'start_count': 1040, 'inside': 522745095388870790824334625598341874559570684333139795292094064017203465402167992486103751692, 'all_windows': 10399999999161732846166989896093737451864828615769430610624912169705706335495517375281408220915829294658}
+Direct {'N': 3000, 'pairs': 4498500, 'qualifying': 8322}
+RUN endpoints.py
+Block decisions {'shape_or_length': 101, 'no_final_rise': 28, 'no_start_above_valley': 61, 'qualifies': 33} corner and exterior checks 264
+First qualifying block: 1116765 pairs, 6582 hits.
+RUN rank58.py
+(2087, 58, 2026, 59, 58, 57) 2083
+(2089, 58, 2028, 59, 58, 57) 2085
+(2091, 58, 2030, 59, 58, 57) 2087
+(2093, 58, 2032, 59, 58, 57) 2089
+(2095, 58, 2034, 58, 59, 58) 2091
+(2097, 58, 2036, 58, 59, 58) 2093
+spans 12528
+RUN weights.py
+PASS: 1,690,050 timing integers, 22,499 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	298	149	11250	838050
+forward	11026	148	31413074	11026
+interior	10878	147	30186450	815850
+single	296	148	297850	545750
+double	1	1	75	2775
+RUN ray58.mjs
+Rank 58 certificate agrees. {
+  "q": 57,
+  "base": 1048,
+  "adjacentPairs": 57,
+  "degreeBound": 126,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 53298,
+          "zero": 21007,
+          "first": null,
+          "edgeMin": 57,
+          "edgeMax": 380
+        },
+        {
+          "neg": 0,
+          "pos": 52972,
+          "zero": 21333,
+          "first": null,
+          "edgeMin": 58,
+          "edgeMax": 380
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -126
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 71118,
+          "zero": 3187,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 71060,
+          "zero": 3245,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 984,
+    "zeroBase": [
+      0,
+      180
+    ],
+    "posBase": [
+      2394,
+      2214
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 180,
+    "minLinearOK": 180
+  }
+}
+RUN pool151.mjs --old baseline107/data
+Arcs, profiles, bins, positive, zero, profile entries: 22499 593 64122150 61908699 2213451 1690050
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 151,
+  distinctInteriorWeights151: 147,
+  interiorArcs151: 10878
+}
+149 arms arcs.tsv BYTE_EQUAL
+149 arms timing_profiles.tsv BYTE_EQUAL
+RUN expanded151.mjs
+{
+  lines_excluding_header: 64122150,
+  size_bytes: 15520191219,
+  sha256: '9f688cd3897579268057bf54120dc73746615cdc18aff53931c6d2ae11910a9d'
+}
+RUN decode151.py
+Decoded 1690050 integers
+{'lines_excluding_header': 64122150, 'size_bytes': 15520191219, 'sha256': '9f688cd3897579268057bf54120dc73746615cdc18aff53931c6d2ae11910a9d'}
+PASS: GST v2.108 calculations.

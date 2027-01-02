@@ -1,0 +1,52 @@
+Title
+Generative Structural Theory v2.108 — Classification and Rarity of Observation Windows Attaining Both Two-Interval Record Bounds for Quadratically Normalized Cumulative Counts of Full Collection Processes, and Shortest-Chain Counts for Every 151-Arm Pool
+
+DOI
+10.5281/zenodo.24802331
+
+Version
+v2.108
+
+Publication date
+2026-12-05
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+Let A(H) count distinct first-arrival vectors of positive limiting frequency, summed over pattern lengths through H in the increments of the least stabilization threshold K(r). Within a block between consecutive convergent denominators, the strict upper and lower records of A(H)/H² each form at most two runs. We classify every observation window attaining both bounds in the same block. The start must lie in that block. The admissible endpoint pairs form one integer rectangle whenever they exist.
+
+Fewer than 2√N starts and fewer than 2N^(3/2) windows qualify through N. The proportion among all windows tends to zero. The first qualifying block contains exactly 6,582 such windows, with starts from 1,487 to 1,492 and ends from 1,614 to 2,710. Allowing later endpoints gives 8,322 windows through 3,000. An exact search through 10^100 finds 33 qualifying blocks out of 223 and 1,040 distinct starts.
+
+An integer certificate establishes K(58) = 2,095, an increase of 38 arms. On 151 unit arms every one of the 2^22499 fixed optional-arc pools has shortest distance 76. The archive gives all 22,499 arc weights, 593 timing profiles covering 64,122,150 bins, proofs and verification programs.
+
+Keywords
+Generative Structural Theory, least stabilization threshold, Sturmian words, continued fractions, first-arrival times, quadratic normalization, record values, observation windows, natural density, shortest chains, minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.107 — A Sharp Two-Interval Bound for Upper and Lower Records of Quadratically Normalized Cumulative Counts of Full Collection Processes, and Shortest-Chain Counts for Every 149-Arm Pool. Zenodo. DOI 10.5281/zenodo.24784830
+
+[2] Okino, K. (2026). Generative Structural Theory v2.104 — Extrema, Growth and Cumulative Counts of Full Collection Processes for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 143-Arm Pool. Zenodo. DOI 10.5281/zenodo.24763604
+
+[3] Okino, K. (2026). Generative Structural Theory v2.105 — The Growth Exponent of Cumulative Counts of Full Collection Processes, Oscillation after Quadratic Normalization, and Shortest-Chain Counts for Every 145-Arm Pool. Zenodo. DOI 10.5281/zenodo.24784789
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707377
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+[7] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715546
+
+[8] Okino, K. (2026). Generative Structural Theory v2.106 — Exact Extrema and Record Values of Quadratically Normalized Cumulative Counts of Full Collection Processes, and Shortest-Chain Counts for Every 147-Arm Pool. Zenodo. DOI 10.5281/zenodo.24784807
