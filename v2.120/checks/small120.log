@@ -1,0 +1,17 @@
+palette 0 no errors [86, 89, 90, 91, 92, 93, 94, 97, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 1 no errors [86, 89, 90, 91, 92, 93, 94, 97, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 2 no errors [86, 89, 90, 91, 92, 93, 94, 97, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 3 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 106, 108, 110, 113, 117, 120] one error [91]
+palette 4 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 5 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 6 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 7 no errors [86, 89, 90, 91, 92, 94, 97, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 8 no errors [86, 89, 90, 91, 92, 94, 97, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 9 no errors [86, 89, 90, 91, 92, 94, 97, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 10 no errors [86, 89, 90, 91, 92, 94, 97, 100, 106, 108, 110, 113, 117, 120] one error [91]
+palette 11 no errors [86, 89, 90, 91, 92, 94, 97, 100, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 12 no errors [86, 89, 90, 91, 92, 94, 97, 100, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 13 no errors [86, 89, 90, 91, 92, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+Ordered binary comparisons, one error: 13 labels, exact depth 8
+Ordered binary comparisons, one error: 23 labels, exact depth 9
+PASS: all 14 repertoires, local forced first questions at depths 5 and 8.

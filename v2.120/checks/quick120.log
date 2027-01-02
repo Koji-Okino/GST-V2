@@ -1,0 +1,175 @@
+RUN python -B optimal119.py
+PASS: 22 constraints, 17 disjoint witnesses, all equality cases, 14 generators, 12824 enumerated schedules.
+[
+  {
+    "k": 1,
+    "length": 17,
+    "count": 14,
+    "support17_to21": [
+      14,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "k": 2,
+    "length": 34,
+    "count": 69,
+    "support17_to21": [
+      14,
+      25,
+      21,
+      8,
+      1
+    ]
+  },
+  {
+    "k": 3,
+    "length": 51,
+    "count": 216,
+    "support17_to21": [
+      14,
+      50,
+      78,
+      58,
+      16
+    ]
+  },
+  {
+    "k": 4,
+    "length": 68,
+    "count": 525,
+    "support17_to21": [
+      14,
+      75,
+      171,
+      187,
+      78
+    ]
+  },
+  {
+    "k": 5,
+    "length": 85,
+    "count": 1086,
+    "support17_to21": [
+      14,
+      100,
+      300,
+      432,
+      240
+    ]
+  },
+  {
+    "k": 6,
+    "length": 102,
+    "count": 2009,
+    "support17_to21": [
+      14,
+      125,
+      465,
+      830,
+      575
+    ]
+  },
+  {
+    "k": 7,
+    "length": 119,
+    "count": 3424,
+    "support17_to21": [
+      14,
+      150,
+      666,
+      1418,
+      1176
+    ]
+  },
+  {
+    "k": 8,
+    "length": 136,
+    "count": 5481,
+    "support17_to21": [
+      14,
+      175,
+      903,
+      2233,
+      2156
+    ]
+  }
+]
+DONE seconds 1.063
+RUN python -B lower117.py
+e 0 excluded 4 states 1 checks 36 {'volume': 36}
+e 1 excluded 7 states 1 checks 36 {'volume': 36}
+e 2 excluded 11 states 496 checks 17856 {'triple': 10109, 'constant': 1452, 'volume': 5302, 'earlier': 993}
+DONE seconds 0.768
+RUN python -B certify120.py
+[
+  {
+    "n": 13,
+    "rows": 218,
+    "distinct_weighted_tails": 192,
+    "pivot": 207,
+    "row_edges": 225,
+    "cut": 11,
+    "tail_edges": 211
+  },
+  {
+    "n": 23,
+    "rows": 21268,
+    "distinct_weighted_tails": 15554,
+    "cut": 2500,
+    "row_edges": 24502,
+    "tail_edges": 18034,
+    "pivot": 18768
+  }
+]
+Rejected corrupted certificates: 10
+PASS: all explicit successor bounds, depth-zero cases and exact weighted tails.
+DONE seconds 1.874
+RUN python -B small120.py
+palette 0 no errors [86, 89, 90, 91, 92, 93, 94, 97, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 1 no errors [86, 89, 90, 91, 92, 93, 94, 97, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 2 no errors [86, 89, 90, 91, 92, 93, 94, 97, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 3 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 106, 108, 110, 113, 117, 120] one error [91]
+palette 4 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 5 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 6 no errors [86, 89, 90, 91, 92, 93, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 7 no errors [86, 89, 90, 91, 92, 94, 97, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 8 no errors [86, 89, 90, 91, 92, 94, 97, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 9 no errors [86, 89, 90, 91, 92, 94, 97, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 10 no errors [86, 89, 90, 91, 92, 94, 97, 100, 106, 108, 110, 113, 117, 120] one error [91]
+palette 11 no errors [86, 89, 90, 91, 92, 94, 97, 100, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 12 no errors [86, 89, 90, 91, 92, 94, 97, 100, 102, 106, 108, 110, 113, 117, 120] one error [90, 91]
+palette 13 no errors [86, 89, 90, 91, 92, 94, 97, 100, 102, 104, 106, 108, 110, 113, 117, 120] one error [90, 91]
+Ordered binary comparisons, one error: 13 labels, exact depth 8
+Ordered binary comparisons, one error: 23 labels, exact depth 9
+PASS: all 14 repertoires, local forced first questions at depths 5 and 8.
+DONE seconds 9.578
+RUN python -B play120.py
+All 14112 seeded trials and 7 stress trials passed. Observed maxima with two erasures: {'0': 7, '1': 10, '2': 14, '3': 17, '8': 31, '9': 35, '12': 43, '25': 73}
+Observed transitions: {'table_cut': 63004, 'odd_transfer': 6535, 'out': 10271, 'even_restart': 1692, 'weighted_pivot': 1248, 'unfinished': 9, 'weighted_balanced': 618, 'odd_restart': 23}
+DONE seconds 2.609
+RUN python -B checks/cross120.py
+13 budget replay: {'stored': 225, 'weighted': 211}
+23 budget replay: {'stored': 24502, 'weighted': 18034}
+Pivot prefixes to length 18: {'unfinished': 7203, 'out': 1, 'odd_transfer': 65, 'even': 911, 'odd_restart': 280}
+DONE seconds 0.63
+RUN python -B weights175.py
+PASS: 2,637,492 timing integers, 30,275 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	346	173	15138	1309350
+forward	14878	172	56938106	14878
+interior	14706	171	55015146	1279422
+single	344	172	461390	855442
+double	1	1	87	3741
+DONE seconds 2.176
+RUN python -B checks/check120.py
+PASS: 70 histories from the phase inequality, 70 phase checks, 8540 representative answers.
+PASS: 546 cut witnesses, range blocks, first-call classifications and central cuts.
+PASS: saved ray and boundary reports, 418612 differences and signed small rows.
+PASS: both saved 175-arm stream reports, 20 parts, rotation and factorial checks.
+DONE seconds 0.746
+Largest child peak RSS bytes 98844672
+PASS quick seconds 19.443

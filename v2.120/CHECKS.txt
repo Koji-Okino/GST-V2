@@ -1,0 +1,68 @@
+GST v2.120  |  Calculation record  |  6 December 2026
+
+Scope
+Author-side calculations in a Linux workspace, Python 3.12.16 and Node.js v24.22.3.
+The input archive passed all 81 SHA-256 checks before assembly.
+These records cover computational reproducibility. No independent review is claimed.
+
+Upper certificate and implementation
+* 218 rows on 13 labels and 21,268 rows on 23 labels. Both tables were
+  regenerated and compared as bytes. The local verifier checks 42,972
+  explicit edges including the weighted continuations by exact arithmetic.
+  A second checker replays each edge from integer budgets and enumerates
+  pivot-episode prefixes up to length 18. Ten corrupted tables were rejected.
+* The 115,280 binary paths in checks/cross120.log use all targets and all
+  subsets of positions up to the specified budget at (n,e) = (13,0..3)
+  and (23,2..4). Each experiment checks disjoint binary response words.
+* 14 minimum repertoires, three local games per repertoire and both e=0,1
+  were used for the forced first-query minimax check. The small binary games
+  were computed separately. All 546 cut witnesses passed.
+* The seeded implementation tests used 14 x 42 x 8 x 3 = 14,112 trials,
+  e in {0,1,2,3,8,9,12,25}, up to two erasures, plus seven trials at
+  e=100 with up to three erasures. Early decisions are allowed.
+* The separate command python -B checks/interval_paths120.py --two follows
+  all reachable registered ordinary replies until the decoder stops, for
+  each true label. For each transcript it extends the error list at any
+  later position by every registered alternative and follows the true
+  answers elsewhere. At e=0 all 14 repertoires total 588 traces. At e=1
+  all 14 total 19,234 traces. At e=2 repertoire 3 alone totals 41,886.
+  This supplemental run is recorded in checks/interval_paths120.log.
+* checks/example120.json is one reproducible early-stop example. A
+  20-call trace with bound 35 provides no lower bound on worst-case cost.
+
+Inputs and lower certificate
+* The trusted-tail reduction and rank degree lemmas are prior results.
+  The 70 histories were reconstructed with 70 phase checks and 8,540
+  representative replies. The full infinite index reduction is inherited.
+* The lower verifier checks 36 maximal partitions, 6 binary zones and
+  the 496-row obstruction at e=2. The excluded depths are 4, 7 and 11.
+  The proof of lifting in PROOF_en.md explains why the e=2 obstruction
+  also excludes 11+3h calls for every nonnegative h.
+
+Rank and timing
+* 17,675 exact span values in seven rows. Last failure 2529, threshold
+  2531. Infinite ray from m=1265 with 69 adjacent comparisons, 418,612
+  mixed forward differences and 4,788 signed small rows.
+* 689 timing profiles, 2,637,492 integers, 30,275 optional arcs.
+  The labelled streams have 115,892,700 data rows and 33,735,203,656
+  bytes including the header. Two complete runs, one using direct timing
+  formulas and one decoding compressed profiles, agree on all 20 parts
+  and whole SHA-256 9c8a13c0fa7843670ccfd05bba66fca75f7b54eba8198aca5248f617a69850ca.
+  The 33.74 GB stream is a cumulative byte count, never a memory allocation.
+
+Execution and file integrity
+The full run started from the input archive with its original 81-entry
+manifest. The executable programs, numerical data and certificates in
+this distribution are byte-identical to those inputs. The included full
+log begins with that input count. The short assembly run skipped manifest
+checking so that both logs could be hashed. The delivered manifest also
+covers the English PDF, its XeLaTeX source and the revised proof notes.
+Every entry except SHA256SUMS.txt itself is included.
+
+The supplemental interval-path log and decoder example were regenerated
+and compared byte for byte. The full and quick logs record this replay.
+Individual stage logs are retained as reference outputs. Stage timings
+and peak memory depend on the platform. On this Linux run the largest
+child peak RSS was 1,227,083,776 bytes. It is a per-child maximum.
+The Windows launcher applies the 27,500,000,000-byte Job Object ceiling.
+The full run took 489.471 seconds and the quick run took 19.443 seconds.

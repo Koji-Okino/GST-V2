@@ -1,0 +1,484 @@
+% XeLaTeX. Run twice. Requires the Open Sans, Liberation Serif, DejaVu Sans Mono and Latin Modern Math fonts.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=23mm,bottom=22mm,headheight=22pt,headsep=12pt,footskip=27pt]{geometry}
+\usepackage{fontspec,amsmath,unicode-math,booktabs,tabularx,enumitem,fancyhdr,xcolor,hyperref}
+\setmainfont{Liberation Serif}
+\setsansfont{Open Sans}
+\setmonofont[Scale=.83]{DejaVu Sans Mono}
+\setmathfont{Latin Modern Math}
+\definecolor{ink}{HTML}{192D42}
+\definecolor{sea}{HTML}{006965}
+\definecolor{mute}{HTML}{465D70}
+\definecolor{rule}{HTML}{B5C6CA}
+\hypersetup{unicode,colorlinks=true,urlcolor=sea,linkcolor=sea,pdfauthor={Koji Okino},pdftitle={Generative Structural Theory v2.120 — Exact Adaptive Identification for Every Error Budget with Each Minimum Interval Repertoire, a Common Optimal First Query, and Shortest-Chain Counts for Every 175-Arm Pool},pdfsubject={Adaptive identification with errors and erasures, stabilization thresholds and shortest chains}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\bfseries\fontsize{8.4}{10}\selectfont\color{ink}GENERATIVE STRUCTURAL THEORY\quad\textcolor{sea}{v2.120}}
+\fancyhead[R]{\sffamily\fontsize{8.5}{10}\selectfont\color{mute}Koji Okino\quad / \quad SD Lab LLC}
+\fancyfoot[L]{\sffamily\fontsize{8.5}{10}\selectfont\href{https://doi.org/10.5281/zenodo.24860233}{DOI 10.5281/zenodo.24860233}}
+\fancyfoot[R]{\sffamily\fontsize{8.5}{10}\selectfont\color{mute}6 December 2026\qquad\textcolor{ink}{\bfseries\thepage\ / \pageref*{end}}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rule}\leaders\hrule height .6pt\hfill}}
+\renewcommand{\footrulewidth}{.35pt}
+\newcommand{\hd}[2]{\par\pdfbookmark[1]{#1 #2}{sec#1}\noindent{\sffamily\bfseries\color{ink}\fontsize{16}{19}\selectfont\textcolor{sea}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\subh}[1]{\par\addvspace{7pt}{\sffamily\bfseries\color{sea}\fontsize{11.4}{14}\selectfont #1\par}\nobreak}
+\newcommand{\lead}[1]{\textcolor{ink}{\textbf{#1}}\enspace}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\qedm}{\unskip\nobreak\hfill\(\mdlgwhtsquare\)}
+\newcommand{\tbl}{\fontsize{10.6}{13}\selectfont\renewcommand{\arraystretch}{1.14}}
+\newcommand{\thd}[1]{\textcolor{sea}{\sffamily\bfseries\small #1}}
+\newcommand{\ff}[2]{(#1)_{\underline{#2}}}
+\newcommand{\cc}{\symbf{c}}
+\newcommand{\bb}{\symbf{b}}
+\newcommand{\secpage}[2]{\newpage\hd{#1}{#2}}
+\setlength{\parskip}{5.0pt}\setlength{\parindent}{0pt}\setlength{\emergencystretch}{1.5em}
+\setlength{\tabcolsep}{6pt}\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlist[enumerate]{leftmargin=18pt,itemsep=3pt,topsep=2pt,parsep=0pt}
+\raggedbottom
+\begin{document}
+\fontsize{11.7}{14.65}\selectfont
+\pdfbookmark[0]{Generative Structural Theory v2.120}{title}
+{\sffamily\bfseries\fontsize{12}{15}\selectfont\color{sea}Generative Structural Theory v2.120\par}
+{\sffamily\bfseries\fontsize{18.2}{22.5}\selectfont\color{ink}\raggedright
+Exact Adaptive Identification for Every Error Budget with Each Minimum Interval Repertoire, a Common Optimal First Query, and Shortest-Chain Counts for Every 175-Arm Pool\par}
+\vspace{3pt}
+{\sffamily\small\textbf{Koji Okino}\quad SD Lab LLC\hfill\href{https://orcid.org/0009-0003-9273-9813}{ORCID 0009-0003-9273-9813}\par
+6 December 2026\hfill DOI 10.5281/zenodo.24860233\par}
+\vspace{3pt}
+\lead{Abstract.}How many interval readings suffice to identify a class when some replies may be wrong or missing? In a fixed continued-fraction experiment, each of the 14 smallest separating sets of 17 interval types attains the optimum for the full mixed query family. With at most \(e\) substitutions, the exact worst-case cost is 5 at \(e=0\), 8 at \(e=1\) and \(3e+6\) at \(e\ge2\). Each marked erasure adds one call. The only first type common to all repertoires and budgets is represented by \(I_{2831}\). We combine three local strategies and prove, by induction on the remaining calls, that two finite tables cover unbounded error budgets. We also obtain \(K(70)=2{,}531\) and exact shortest-chain counts for all fixed pools on 175 arms.
+
+\hd{1}{The experiment and the exact cost}
+As in [1,2], the indexed eventual increment tail \((B,a,j)=(354,1,0)\) is given and trusted. It fixes the denominator at \(1{,}003{,}944\). The 70 compatible continued-fraction histories beginning with 5 fall into 42 observational classes. Our target is the class, numbered from 0 to 41 as in \file{data/design115.json}. Acquiring the tail is outside the cost.
+
+Each trial appends \(c,1\) to the same prefix. The interval \(I_c\) contains the next partial quotients permitting two runs each of strict upper and lower records of \(A(H)/H^2\) in one convergent-denominator block. Here \(A(H)\) sums, over pattern lengths through \(H\), the numbers of first-arrival vectors of positive limiting frequency for increments of the least stabilization threshold. One interval reply gives both endpoints. Mixed queries may also ask for \(|I_c|\) or \(|I_{c+1}|-|I_c|\).
+
+Queries may repeat. Each substituted reply costs one error, including a substituted repeat. The known nonnegative integers \(e,u\) bound substitutions and marked erasures, respectively. Map any unregistered ordinary value to a fixed registered reply of that query. This cannot increase its disagreement with any truth.
+
+\lead{Theorem 1.}Let \(T_M,T_I,T_P\) denote the minimum worst-case call counts for all mixed queries, all intervals and any one minimum separating interval repertoire \(P\), respectively. Then
+\[
+\boxed{T_M(e,u)=T_I(e,u)=T_P(e,u)=u+D(e)},\qquad
+D(e)=\begin{cases}5&e=0,\\8&e=1,\\3e+6&e\ge2.\end{cases}
+\]
+This settles the positive-error question for every minimum repertoire and the unrestricted interval question for \(e\ge9\) left open in [1]. The result concerns this fixed experiment.
+
+\secpage{2}{The common first query}
+Two indices of the same modality define one type if their reply equality partitions coincide. We use the finite reduction in [1,2], with the zero-based ordering of \file{mix116.py}. There are 37 increment types, 44 count types and 41 interval types. We recalculate the \(70\times122=8{,}540\) representative replies. Completeness over all indices is an inherited hypothesis of the calculation.
+
+\subh{The fourteen repertoires}
+By [1], 17 types are necessary and sufficient to separate all classes using intervals. Each minimum repertoire contains the following 13 types, shown with their representative indices \(c\).
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}\toprule
+\thd{Type}&86&89&90&91&92&94&97\\
+\thd{Index}&1060&2123&2477&2831&3185&3893&4601\\\midrule
+\thd{Type}&106&108&110&113&117&120&\\
+\thd{Index}&6725&7433&8849&13451&23009&63011&\\\bottomrule
+\end{tabular*}
+\end{center}
+Choose one type from each pair below, including at least one of \(100,102,104\). This leaves \(2(2^3-1)=14\) choices.
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+\thd{Type pair}&(85, 93)&(99, 100)&(101, 102)&(103, 104)\\
+\thd{Indices}&(705, 3539)&(5177, 5309)&(5413, 5663)&(5860, 6017)\\\bottomrule
+\end{tabular*}
+\end{center}
+
+\lead{Theorem 2.}Type 91, represented by \(I_{2831}\), is the unique type that can start an optimal strategy for every one of the 14 repertoires and every pair \((e,u)\). For a given \(P\), the following statements hold for every \(u\).
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}\toprule
+\thd{Condition}&\thd{Optimal first types}\\\midrule
+\(e=0\)&Exactly \(P\setminus\{85,99,101,103\}\)\\
+\(e=1,\ \{100,101,103\}\subseteq P\)&Only 91\\
+\(e=1\), other twelve repertoires&Exactly 90 and 91\\
+\(e\ge2\)&Both 90 and 91 work. Other types are unclassified.\\\bottomrule
+\end{tabular*}
+\end{center}
+Uniqueness concerns the intersection over both repertoires and budgets. For example, \(I_{2477}\) works for every repertoire once \(e\ge2\), but fails in two repertoires at one error. The recorded index run for type 91 is \([2831,2831]\).
+
+\subh{Fixed and adaptive costs}
+The fixed interval optimum is \(17(2e+u+1)\) by [1]. For \(u=0\) the difference is already substantial at one substitution.
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+\thd{Substitutions allowed}&0&1&2&8&9&100\\\midrule
+Optimal fixed interval design&17&51&85&289&323&3,417\\
+Optimal adaptive strategy&5&8&12&30&33&306\\\bottomrule
+\end{tabular*}
+\end{center}
+Rivest et al.\ [5] study comparison search with errors. Spencer and Winkler [6] study thresholds for binary questions with a prescribed fraction of lies. Here the repertoire is restricted, and a single interval reply can have more than two values.
+
+\secpage{3}{Combining three local strategies}
+Partition the classes into the inclusive ranges
+\[
+G_0=[0,12],\qquad G_1=[13,35],\qquad G_2=[36,41].
+\]
+For each \(P\), every reply block of every type in \(P\) lies within a single range. Also, for each internal boundary of each range, some query in \(P\) has no block straddling that boundary. Its reply therefore determines a side. The program \file{checks/check120.py} verifies all \(14(12+22+5)=546\) choices of repertoire and boundary. A constant test may use any permitted query and ignore its reply.
+
+In \(G_1\), the two central types cut after 11 and 12 labels, respectively. The following table gives their truthful endpoint pairs on that range.
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrlr@{}}\toprule
+\thd{Type}&\thd{Left classes}&\thd{Reply}&\thd{Right classes}&\thd{Reply}\\\midrule
+90 \(\ (I_{2477})\)&13--23&\((4959,7430)\)&24--35&\((4960,7430)\)\\
+91 \(\ (I_{2831})\)&13--24&\((5668,8492)\)&25--35&\((5669,8492)\)\\\bottomrule
+\end{tabular*}
+\end{center}
+
+\lead{Lemma 1 (prescribed first query).}Suppose that each reply block of every allowed query names one range. Let \(D\ge2e+1\). A prescribed first query \(q\) works globally in \(D\) ordinary calls if and only if it works separately on each range with the same \(D,e\).
+
+\lead{Proof.}Necessity follows by restriction. A local strategy may map an out-of-range reply to a fixed local symbol. For sufficiency, pad early leaves to depth \(D\). First observe that after any local prefix of length at least \(D-2z\), at most one candidate can have at most \(e-z\) mismatches, for \(0\le z\le e\). Otherwise, in the remaining at most \(2z\) calls, return a shared truth when possible and alternate which of the two candidates to charge when their truths differ. Both survive, contradicting the local guarantee.
+
+Keep one state per range. Ask \(q\) once and advance only the strategy of the range named by the reply. Then ask the next question of the range named by the preceding reply. If the new reply names that same range, advance its strategy. If the range changes, switch focus without advancing any strategy. Count global mismatches on every ordinary reply, including switches.
+
+For a feasible candidate, let \(z\) replies name other ranges. All \(z\) are errors. At most \(z\) additional replies name its own range just after a foreign reply. Thus its local strategy has advanced at least \(D-2z\) times with at most \(e-z\) mismatches. The prefix property gives uniqueness in that range. A feasible range must be named at least \(D-e>D/2\) times, so at most one range is feasible. The true candidate survives.\qedm
+
+\lead{Lemma 2 (marked erasures).}The unrestricted and prescribed-first costs both increase by exactly \(u\). In particular the set of optimal first types is independent of \(u\).
+
+\lead{Proof.}Repeat an erased query until an ordinary answer arrives. Conversely, erasing the first \(u\) calls gives the unrestricted lower bound. For a prescribed start, keep the first call ordinary and simulate \(u\) consecutive erasures immediately afterwards. An algorithm of depth \(N\) then yields an ordinary strategy of depth at most \(N-u\) with the same first query. A branch ending during those erasures takes only one ordinary call, and \(N-u\ge1\) by the unrestricted bound for this nontrivial game.\qedm
+
+\secpage{4}{The small budgets and the certificate roots}
+\subh{Exact minimax recursion at zero and one error}
+Let \(s,t\) be disjoint masks of candidates with one and zero substitutions left. Start with all labels in \(s\) for \(e=1\) or in \(t\) for \(e=0\). If the returned value has truth block \(B\), the child is
+\[
+ (s',t')=\bigl(s\cap B,\ (t\cap B)\cup(s\setminus B)\bigr).
+\]
+At most one live candidate means success. With more candidates and zero remaining calls, the state fails. Otherwise some query must have every child succeed in one fewer call.
+
+Equal restricted partitions need only be tried once. A constant question can be omitted by contracting its truthful branch, except when testing a prescribed first question. A reply missing all live labels may be mapped to any active block, since it disagrees with all of them. This can only increase the candidates' remaining budgets.
+
+The program \file{small120.py} intersects the three local lists of successful starts using Lemma 1. At depth 5 with no errors, respectively 3, 6, 4 and 1 repertoires admit 14, 15, 16 and 17 starts. At depth 8 with one error, exactly repertoires 3 and 10 (zero-based) force type 91. The middle range alone fails at depths 4 and 7, respectively. All 28 lists and their local components appear in \file{data/small120.json}.
+
+Let \(B_n(e)\) denote the optimum with just ordered binary comparisons on \(n\) labels. Delete dead labels and try every nontrivial cut in the surviving order. The volume bound in Section 7 prunes impossible states. The recurrence gives \(B_{13}(1)=8\) and \(B_{23}(1)=9\). On 23 labels with one error, full interval replies save one call over binary cuts and give depth 8.
+
+\subh{A finite description of infinitely many deadlines}
+\lead{Lemma 3.}Ordered comparisons suffice on 13 labels in \(3e+5\) calls for all \(e\ge0\), and on 23 labels in \(3e+6\) calls for all \(e\ge2\). On 23 labels the first cut may follow position 11 or, by reflection, position 12.
+
+For a candidate with remaining error budget \(b_i\), negative means eliminated. At deadline \(d\) (calls remaining) put \(c_i=3b_i-d\). A row \((\ell,\cc)\) asserts that for \emph{every} integer \(h\ge0\), at most one label can be left alive starting with
+\[
+ d=\ell+3h,\qquad b_i=(d+c_i)/3 .
+\]
+Each \(c_i\) is congruent to \(-\ell\) modulo three. A match increases \(c_i\) by 1. A mismatch decreases it by 2. Rows in \file{data/rules13.tsv} and \file{data/rules23.tsv} store \(\ell\), an action code, then the vector \(\cc\).
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+\thd{Labels}&\thd{Root \(\ell\)}&\thd{All \(c_i\)}&\thd{Choice of \(h\)}&\thd{Deadline}\\\midrule
+13&2&\(-5\)&\(e+1\)&\(3e+5\)\\
+23&12&\(-6\)&\(e-2\)&\(3e+6\)\\\bottomrule
+\end{tabular*}
+\end{center}
+At the 13-label root, \(d=2\) gives all budgets \(-1\), and \(d=5\) is the first nonnegative-budget case. The 23-label root has action 11 and excludes \(e=1\).
+
+\secpage{5}{Induction on the remaining calls}
+We prove all row assertions simultaneously by strong induction on the actual deadline \(d\). At \(d=0\), at most one component may be nonnegative. For an explicit edge costing \(t\) calls let \(\ell'\) be the least nonnegative term of \(\ell-t+3h\), \(h\ge0\). For the updated vector \(\cc'\) set
+\[
+ v_i=\max\{c'_i,-18+((-\ell')\bmod3)\},\qquad
+ \widehat{\cc}=\min_{\rm lex}\{\symbf v,\operatorname{rev}(\symbf v)\}.
+\]
+Both terms in the maximum are congruent to \(-\ell'\) modulo three. Rounding increases budgets by nonnegative integers, possibly reviving labels. Solving the larger problem suffices, and reflection preserves ordered comparisons. The checker requires the normalized successor to be stored or to pass Section 6's weighted test. Even a return to the same row uses fewer actual calls.
+
+\subh{Actions and stopping rule}
+An action \(1\le a<n\) asks whether the label is among the first \(a\). Check both one-step successors. An action \(n+2j+s\), with \(s\in\{0,1\}\), fixes pivot \(j\) (zero-based), starting on the left for \(s=0\) or right for \(s=1\). Write \(L\) for the initial outside side and \(R\) for the other. Require \(\ell\le2\) and \(c_i\le-2\) at every nonpivot.
+
+Ask whether the label lies on the current outside side. An inward reply (no) charges that side and switches sides. An outward reply (yes) charges the pivot and opposite side and keeps the same side. With \(k\) inward and \(m\) outward replies, stop at the first positive time with \(2m\ge k\), or when the deadline interrupts the episode. Only two successors need to be stored or tested.
+\begin{center}\tbl
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+\thd{Path}&\thd{Calls}&\thd{Change on \(L\)}&\thd{Pivot}&\thd{Change on \(R\)}\\\midrule
+Outward&1&\( +1\)&\(-2\)&\(-2\)\\
+Inward, outward&2&\(-4\)&\(-1\)&\( +2\)\\\bottomrule
+\end{tabular*}
+\end{center}
+
+\lead{Unfinished episode.}If \(k>2m\) at the deadline then \(3\lfloor k/2\rfloor\ge k+m-1=d-1\). Each nonpivot takes at least \(\lfloor k/2\rfloor\) charges, exceeding its budget of at most \((d-2)/3\). Only the pivot can survive.
+
+\lead{Even restart.}After an initial inward reply, crossing must be outward. Immediately before crossing \(2(m-1)<k\), so \(k=2m\) or \(2m-1\). If \(k=2m\), each label takes at least \(m\) charges in \(3m\) calls. Restart the same row at \(d-3m\). Since \(0\le\ell\le2\), its progression contains every nonnegative deadline of that residue.
+
+\lead{Odd restart.}When \(k=2m-1\), inward charges on \(L,R\) are \(m,m-1\). If any outward reply queried \(L\), every label takes at least \(m\) charges. Ignore one further call if available, then restart at \(d-3m\). If no call remains, \(d=3m-1\) and nonpivots began with at most \(m-1\) errors each.
+
+\lead{Odd transfer.}Otherwise all outward replies queried \(R\). The charges \((2m,m,m-1)\) in \(3m-1\) calls change \(\cc\) by \((-3m-1,-1,+2)\), componentwise at most the two-call change above. The remaining \(d-3m+1\) is nonnegative and congruent to \(d-2\). Since \(\ell-2\le0\), the progression \(\ell-2+3h\) starts at or below zero and includes that deadline. Thus the two-call successor applies. An empty outside side uses a constant test.
+
+The condition \(\ell\le2\) matters here. If \(\ell=d=5\) and \(m=2\), an odd transfer would leave zero calls. The two-call successor would start at \(\ell-2=3\) and would certify no such deadline.
+
+\secpage{6}{Weighted continuation and certificate checks}
+The following argument adapts the weighted comparisons of [1,2] to unequal signed budgets. It handles any row satisfying the strict inequality
+\[
+ \sum_i x^{-c_i}<\frac74,\qquad
+ x=\frac{151}{200},\qquad \beta=x^3,\qquad r=\frac1{1+x+x^2}.
+\]
+Keep even eliminated candidates, giving label \(i\) weight \(\beta^{-b_i}\). The entering total is \(W=x^{-d}\sum_i x^{-c_i}\). A mismatch multiplies the corresponding weight by \(\beta\). Direct rational calculation gives
+\[
+\begin{gathered}
+r<\tfrac12,\qquad 1-r(1-\beta)=x,\qquad \beta+r(1-\beta)\le x,\\
+1+r(1-\beta)^2/\beta\le1/x,\qquad (7/4)r<x .
+\end{gathered}
+\]
+
+\lead{Balanced cut.}If both sides of some cut have weight at least \(rW\), ask it. Each reply charges at least \(rW\), leaving at most \(xW\).
+
+\lead{Heavy pivot.}Otherwise take the first pivot where the cumulative weight reaches \(rW\). Each outside side has weight below \(rW\). Use Section 5's episode starting with the heavier side, writing \(L\ge R\) for the initial outside weights. An immediate outward reply leaves \(\beta W+(1-\beta)L\le xW\). In both restart cases each label incurs at least \(m\) charges, leaving at most \(\beta^m W\) in \(3m\) or \(3m-1\) calls. Here a new test starts immediately upon crossing.
+
+In the remaining odd case the charge counts give
+\[
+\begin{aligned}
+W'/\beta^m&=W-(1-\beta^m)L+(\beta^{-1}-1)R\\
+ &\le W+(1-\beta)^2R/\beta\le W/x.
+\end{aligned}
+\]
+Thus \(W'\le x^{3m-1}W\). Every completed episode of length \(t\) leaves weight at most \(x^t W\).
+
+\lead{At the deadline.}If the last episode is complete, the total is below \(7/4\), while two live labels require at least 2. If it is interrupted after \(t\) calls, each outside label has at least \(\lfloor k/2\rfloor\) charges. Since \(3\lfloor k/2\rfloor\ge t-1\), its final weight is at most \(r x^{t-1}\) times the episode's entering weight. That entering weight is below \((7/4)x^{-t}\), giving a final weight below \((7/4)r/x<1\). Only the pivot can survive. This proves the weighted test and completes Lemma 3.\qedm
+
+\subh{What the finite verifier checks}
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}\toprule
+\thd{Labels}&\thd{Rows}&\thd{Cuts}&\thd{Pivots}&\thd{To rows}&\thd{To weights}&\thd{Distinct tails}\\\midrule
+13&218&11&207&225&211&192\\
+23&21,268&2,500&18,768&24,502&18,034&15,554\\\bottomrule
+\end{tabular*}
+\end{center}
+The program \file{certify120.py} checks reachability, congruences, deadline-zero cases and all 42,972 explicit edges. The separate \file{checks/cross120.py} replays each edge at its least eligible deadline using budgets directly. Adding three calls increases all budgets by one and preserves the normalized vector. The construction heuristic in \file{build120.py} is dispensable for the proof.
+
+\secpage{7}{The mixed-query lower bound}
+We recall the obstruction of [2, Appendix A] and [3]. A subset is binary if each query has at most two truthful symbols on it. Remaining budgets in a live subset are nonnegative.
+
+\lead{Pairs and triples.}For two distinguishable candidates with budgets \(a,b\), exactly \(a+b+1\) calls are needed. An adversary agrees with both whenever possible and otherwise charges one with credit left. Repeating a separating question gives the matching upper bound. On a binary triple with budgets \(a,b,c\), the majority reply charges at most one label. If the third is eliminated first, at least \(c+1+(a-a')+(b-b')\) calls have elapsed, with \(a',b'\) the surviving budgets. The pair bound gives at least \(a+b+c+2\) calls in total.
+
+\lead{Lifting a binary obstruction.}If a binary set of at least three live labels is impossible in \(d\) calls, raising all budgets by \(h\ge0\) preserves impossibility in \(d+3h\) calls. Fix \(h>0\) and induct on \(d\). At zero any triple suffices. Otherwise each first query has a losing child at \(d-1\). If at least three labels survive there, apply induction. With exactly two, their budgets \(a,b\) satisfy \(a+b+1>d-1\). A third label just eliminated had budget zero. After raising budgets, these three have \(a+h,b+h,h-1\) in that child. They require at least \(a+b+1+3h\) further calls, which proves the claim.
+
+\lead{Volume test.}A binary subset is impossible if
+\[
+ \sum_i\sum_{j=0}^{b_i}\binom dj>2^d.
+\]
+Restrict each node to two replies including all truths on the subset, adding a spare reply for a constant question or contracting it. Pad early leaves to the full depth. For each target, distinct sets of error positions give distinct words. Words for different targets must be disjoint.
+
+\subh{The obstruction on the middle range}
+The mixed game on \(G_1\) itself can have more than two replies. The 122 types give 117 distinct global partitions, of which 36 are maximal under refinement. A finer query simulates a coarser one by merging replies without increasing errors. Each of the following inclusive subranges is binary for every query.
+\[
+ [13,28],\quad[14,29],\quad[17,30],\quad[19,32],\quad[21,34],\quad[22,35].
+\]
+A row of \file{data/lower117.json} specifies depth \(d\) and masks \(S_i\) of labels with \(i\) substitutions left. On reply block \(B\) the new mask is
+\[
+ S'_i=(S_i\cap B)\cup(S_{i+1}\setminus B),
+\]
+with missing masks empty. Each row asserts impossibility for every common budget increase \(h\) and depth \(d+3h\). Process rows in increasing \(d\). A constant query contracts on its truthful branch in a shortest successful strategy. For each other maximal query a reply gives a binary triple obstruction, a binary volume obstruction on at least three labels, or an earlier certified row. The binary obstructions lift as above. Additional survivors can be ignored in a lower bound.
+
+The verifier \file{lower117.py} checks 36 branches at each of depths 4 and 7 for \(e=0,1\). For \(e=2\), its 496 rows give 17,856 decisions. Of these, 10,109 use triples, 5,302 use volume, 993 use earlier rows and 1,452 are constant. The root excludes \(11+3h\) calls at \(e=2+h\). Hence \(T_M(e,0)\ge D(e)\).
+
+\secpage{8}{Assembly of the optimum}
+\lead{Proof of Theorems 1 and 2.}For \(e\ge2\), use Lemma 3 on the 23 middle labels, reflecting the order to start with the cut after 12. The query \(I_{2831}\) realizes that cut. Without reflection the cut after 11 gives the alternative start \(I_{2477}\).
+
+On both outer ranges spend the same first call, ignore its local value and use the 13-label strategy in the remaining \(D(e)-1=3e+5\) calls. Pad the six-label range by appending seven dummy labels. Cuts beyond the real labels have constant truth. For each internal cut, take an interval from the repertoire whose blocks respect that cut. Mapping its reply to a side cannot turn a truthful reply into an error.
+
+The three local strategies now have the same first query and deadline. Lemma 1 applies since \(D(e)\ge2e+1\). For \(e=0,1\) use Section 4 instead. Together with Section 7 this gives
+\[
+ D(e)\le T_M(e,0)\le T_I(e,0)\le T_P(e,0)\le D(e).
+\]
+Lemma 2 adds \(u\) throughout. Type 91 works in every case. At one substitution, repertoires 3 and 10 each admit only type 91, proving uniqueness in the intersection.\qedm
+
+\subh{Ordered binary comparisons}
+\lead{Corollary 3.}The exact worst-case costs with no erasures are
+\[
+\begin{aligned}
+B_{13}(0)&=4, & B_{13}(e)&=3e+5 &&(e\ge1),\\
+B_{23}(0)&=5, & B_{23}(1)&=9,\qquad B_{23}(e)=3e+6 &&(e\ge2).
+\end{aligned}
+\]
+Ordinary binary search gives the zero-error values. For 13 labels lift the impossibility at \(e=1,d=7\) and apply Lemma 3. For 23 labels use the one-error recurrence and then the lower bound on \(G_1\) itself. Every ordered cut on \(G_1\) is implementable by an interval. A cheaper binary strategy would therefore violate the mixed lower bound on that range.\qedm
+
+\subh{Finite checks of the strategy}
+The binary tests enumerate every target and every subset of at most \(e\) error positions. Within each case they check disjointness of all resulting response words, padding early leaves to the indicated depth.
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}\toprule
+\thd{Labels}&13&13&13&13&23&23&23\\
+\thd{Error budget}&0&1&2&3&2&3&4\\
+\thd{Test depth}&5&8&11&14&12&15&18\\\midrule
+\thd{Words}&13&117&871&6,110&1,817&13,248&93,104\\\bottomrule
+\end{tabular*}
+\end{center}
+The 115,280 words test the specified strategies. The depth 5 used at \((13,0)\) is the uniform construction of Lemma 3, while ordinary binary search needs only four calls in that case.
+
+The interval decoder also passed 14,112 seeded trials and seven trials at \(e=100\). In the archived example with repertoire 3, target 26, \(e=9\) and \(u=2\), it stops after 20 calls against a worst-case bound of 35. The proof for arbitrary budgets rests on the induction and lower certificate.
+
+\secpage{9}{The rank-70 threshold}
+Order the interior backward spans of an odd unit-arm star by decreasing absolute error. Let \(K(r)\) be the least odd arm count from which the \(r\) longest spans permanently occupy the first \(r\) places in strict order, longest first.
+
+\lead{Theorem 4.}The least stabilization threshold is \(K(70)=2{,}531\), an increase of 36 from \(K(69)=2{,}495\).
+
+\subh{Exact boundary calculation}
+With \(2m+1\) arms, set \(z=2m\), \(1\le d\le 2m-3\), \(s=d+3\), \(p=2m-s\) and \(w=4m-s\). Here \(d\) denotes span, and \(p=0\) denotes the longest one. In the normalization of [2, Section 6], the signed error is
+\[
+\begin{aligned}
+ E_p&=\frac{U}{4mw^4}-\frac{N}{B},\qquad B=s(s-1)(s-2)\binom{2m}{s},\\
+ U&=4ms^2w^2-s(48z^3-44sz^2+6s^2z-s^3)-2\mathbf{1}_{s=4}w^4 .
+\end{aligned}
+\]
+For clarity, write \(N=\sum_j N_{s,j}\binom mj\). Put \(a=2j-s,\ b=s-j\). For \(s\ge9\) and \(\lceil s/2\rceil\le j\le s\), the row of [2, Section 6.2] is
+\[
+\begin{aligned}
+N_{s,j}=2^a j(s-2)\bigg[&(a+5b-10)\binom{j-4}{a-2}+8(b-2)\binom{j-4}{a-1}\\
+&+(4b-11)\binom{j-4}{a}\bigg].
+\end{aligned}
+\]
+Other entries and out-of-range binomial coefficients vanish. For \(s=4,\ldots,8\) the nonzero pairs \((j,N_{s,j})\) are as follows.
+\begin{center}\tbl
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}rlrl@{}}\toprule
+\(s\)&\thd{Nonzero pairs}&\(s\)&\thd{Nonzero pairs}\\\midrule
+4&\((2,-12),(3,-48)\)&7&\((4,320),(5,600)\)\\
+5&\((3,54)\)&8&\((4,120),(5,1800),(6,2304)\)\\
+6&\((3,12),(4,128)\)&&\\\bottomrule
+\end{tabular*}
+\end{center}
+Direct summation and binomial moments agree on all 17,675 spans below. The candidate has offset \(q=69\). The strict prefix counts the longest spans already in the required order.
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}\toprule
+\thd{Arms}&\thd{Candidate span}&\thd{Candidate rank}&\thd{Span-two rank}&\thd{Strict prefix}\\\midrule
+2,523&2,450&71&70&69\\
+2,525&2,452&71&70&69\\
+2,527&2,454&71&70&69\\
+2,529&2,456&71&70&69\\\midrule
+2,531&2,458&70&71&70\\
+2,533&2,460&70&71&70\\
+2,535&2,462&70&71&70\\\bottomrule
+\end{tabular*}
+\end{center}
+The failure at 2,529 excludes every smaller permanent threshold. It remains to prove strict ordering for all \(m\ge1265\).
+
+\secpage{10}{Certification for all larger arm counts}
+\subh{Adjacent offsets}
+Write \(\ff{y}{k}\) for a falling factorial. For \(m\ge1265\) set
+\[
+ L_p=(2m+p)^4\ff{2m}{p+3},\qquad P_p=4mL_p E_p .
+\]
+By [2, Section 6.1], \(\deg P_p\le p+8\), so 78 evaluations determine \(P_{69}\). For \(0\le p<69\), clear \(E_p-E_{p+1}\) with the positive factor \(4m\ff{2m}{p+4}(2m+p)^4(2m+p+1)^4\). After cancellation, all 69 numerators and denominators have nonnegative coefficients in \(m-1265\) and positive constants. Hence \(E_0>\cdots>E_{69}\).
+
+\subh{Both comparison signs}
+For \(q=69\) expand
+\[
+ \ff{2m-s}{q}\big[P_qw^4B\ \pm\ L_q(UB-4mw^4N)\big]
+   =\sum_j c_j^\pm(s)\binom mj .
+\]
+This is a positive multiple of \(E_q\pm E_{2m-s}\) when \(2m-s\ge q\). In the binomial basis, \(B\) has entries \(s(s-1)(s-2)2^a\binom jb\) for \(\lceil s/2\rceil\le j\le s\). Multiplication by \(m\) takes a coefficient row \(v_j\) to \(j(v_j+v_{j-1})\).
+
+With \(a=2j-s,\ b=s-j\) and \(\nu=2q+12=150\), the multiplier degree is at most \(\nu\). The normalization lemma in [2, Section 6.2] makes
+\[
+ c_j^\pm(s)\,\frac{2^{2\nu}(b+\nu)!\,a!\,\ff{j-1}{\nu+3}}{2^a j!}
+\]
+a polynomial of total degree at most \(3\nu+6=456\) on each quadrant below. The factor is positive there. For each base and sign, \file{ray70.mjs} computes \(\binom{458}{2}=104{,}653\) mixed forward differences through this degree.
+\begin{center}\tbl
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+\thd{Base \((a,b)\)}&\thd{Sign}&\thd{Positive}&\thd{Zero}&\thd{Negative}\\\midrule
+\((0,600)\)&\(+\)&74,688&29,965&0\\
+\((0,600)\)&\(-\)&74,302&30,351&0\\
+\((1200,-150)\)&\(+\)&100,416&4,237&0\\
+\((1200,-150)\)&\(-\)&100,346&4,307&0\\\bottomrule
+\end{tabular*}
+\end{center}
+The Newton expansion gives nonnegativity. For \(s=a+2b\ge2398\), the support \(a\ge0,\ b\ge-150\) has \(b\ge600\) or \(a\ge1200\). At the first base the first positive horizontal differences have orders 69 and 70 for plus and minus. For even \(s\) take \(a=70\) for both signs. For odd \(s\) take 69 for plus and 71 for minus. Then \(b\ge600\) and \(j=(s+a)/2\le m\) by parity for \(p\ge69\) in plus and \(p>69\) in minus. This supplies a positive term. Plus at \(p=69\) gives \(E_{69}>0\).
+
+For \(4\le s\le2397\) all 4,788 signed rows pass. In 1,191 rows translate to \(m_0=\max(1265,\lceil(s+69)/2\rceil)\) by binomial addition. All resulting coefficients are nonnegative and the base values are positive. Thus \(E_{69}>|E_p|\) for every \(p>69\). The boundary failure proves minimality.\qedm
+
+\secpage{11}{Every fixed pool on 175 arms}
+Number the leaves \(0,\ldots,174\) cyclically. The base arcs are the directed rim \(u\to u+1\bmod175\) and both directions between each leaf and the centre. Optional arcs join distinct leaves and exclude the rim. A pool \(S\) is any subset of these \(175\cdot173=30{,}275\) optional arcs.
+
+A state is an inclusion-minimal strongly connected spanning subgraph. At a step at most two arcs may be deleted, and permitted arcs may be added simultaneously. Count sequences of states from the rim with both centre arcs at the starting leaf \(b\) to the bidirectional star.
+
+\lead{Theorem 5.}For every starting leaf and each of the \(2^{30275}\) pools, the shortest length is 88. With \(C=174!/2^{87}\), the number of shortest chains is
+\[
+ \boxed{N_b(S)=3C+\sum_{(u,v)\in S}w\big((u-b)\bmod175,(v-b)\bmod175\big).}
+\]
+The table \file{data/arcs.tsv} gives all the integer weights at start zero. Section 12 gives the formulas that determine them.
+
+\lead{Proof.}Removing 175 rim arcs takes at least 88 steps. The empty pool attains this bound [4], hence so does every pool. Of the 176 available deletion slots only one can be spent on anything beyond the required rim deletions. An introduced optional arc must be absent at the target, so a shortest chain can use at most one optional arc, introduced at most once.
+
+The chains using no optional arc contribute \(3C\) by [4]. Partition all remaining chains by their unique optional arc. Rotating both endpoints by \(-b\) maps the starting leaf to zero. The count for each arc is the sum over its introduction and removal times, using the timing rules of [2,4]. Summing these disjoint contributions proves the formula.\qedm
+
+\subh{A single optional arc}
+For \(S=\{(b,b+2\bmod175)\}\) only introduction at step 1 and removal at step 2 contribute. The resulting increase over the empty pool is
+\[
+  w(0,2)=\frac{2\cdot172!}{2^{87}}=\frac{C}{15{,}051},
+  \qquad N_b(S)=\left(3+\frac1{15{,}051}\right)C .
+\]
+The same table evaluates a pool of any size by rotating each arc and adding its weight once.
+
+\subh{Counts by family}
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+\thd{Family}&\thd{Arcs}&\thd{Profiles}&\thd{Positive bins}&\thd{Zero bins}\\\midrule
+Start-incident&346&173&15,138&1,309,350\\
+Forward&14,878&172&56,938,106&14,878\\
+Interior backward&14,706&171&55,015,146&1,279,422\\
+One boundary contact&344&172&461,390&855,442\\
+Both boundary contacts&1&1&87&3,741\\\midrule
+\textbf{Total}&30,275&689&112,429,867&3,462,833\\\bottomrule
+\end{tabular*}
+\end{center}
+Each profile describes one family and span. Each labelled bin specifies the arc and its two times. There are \(\binom{88}{2}=3{,}828\) time pairs per arc.
+
+\secpage{12}{Exact timing formulas}
+For start zero and an optional arc \((u,v)\), let \(1\le i<j\le88\) be its introduction and removal steps. Use \(L_t=176-2t\) and \(f(n,r)=\ff{n}{r}\) for \(0\le r\le n\), with \(f(n,r)=0\) otherwise. Empty sums and all unlisted cases are zero. The contribution of \((i,j)\) is \(x_{ij}/2^{87}\), so
+\[
+ w(u,v)=2^{-87}\sum_{1\le i<j\le88}x_{ij}.
+\]
+For an arc incident with zero put \(d=(v-u)\bmod175\). For every other arc put \(d=|v-u|\). Among the latter, \(u<v\) means forward. For a backward arc the number of boundary contacts is the number of true conditions among \(u=174\) and \(v=1\).
+
+\lead{Start-incident.}Only \(i=1\) and \(k=2(j-2)\le d-2\) contribute, with
+\[
+ x_{1j}=2(172-k)!\,f(d-2,k).
+\]
+\lead{Forward.}The first sum runs over integers \(0\le t\le j-3\) with \(2t\le d-2\).
+\[
+ x_{1j}=4\sum_t f(d-2,2t)(171-2t)!,\qquad
+ x_{ij}=(16(88-i)-4)\,171!\quad(i>1).
+\]
+\lead{Both boundary contacts.}Only \(i=1\) contributes, with \(x_{1j}=4\cdot173!\).
+
+\lead{One boundary contact.}Define
+\[
+ U_j=f(L_j,d-1),\qquad V_t=f(L_t,d)+2(t-2)(d-1)f(L_t-1,d-2).
+\]
+Then
+\[
+\begin{aligned}
+ x_{1j}&=2d(172-d)!\left[(173-d)U_j+2\sum_{t=2}^{j-1}V_t\right],\\
+ x_{ij}&=4d(172-d)!\,U_j\qquad(i>1).
+\end{aligned}
+\]
+
+\lead{Interior backward.}The first row vanishes. For \(i>1\) set \(z=L_i-1,\ P=f(171,d)\) and use the same \(U_j\) as above. Then
+\[
+\begin{aligned}
+ B_i&=4(P-f(z,d))+8z(P-f(z-1,d)),\\
+ T_{it}&=2f(L_t,d)+(d-1)(4(t-i)-3)f(L_t-1,d-2),\\
+ x_{ij}&=(171-d)!\left[B_i+8d(172-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
+\end{aligned}
+\]
+\subh{Labelled stream comparison}
+The 689 profiles contain 2,637,492 integers. The direct formula stream and the profile decoder agree on all 20 part hashes and on the entire 115,892,700-row stream. Its 33,735,203,656 bytes include the header. The last part covers tail labels 171--174. Both programs hash successive chunks. The SHA-256 digest is
+
+{\centering\small\file{9c8a13c0fa7843670ccfd05bba66fca75f7b54eba8198aca5248f617a69850ca}\par}
+
+\secpage{13}{Scope and reproducibility}
+The trusted tail, class partition and completeness of the finite query reduction come from the preceding GST results [1,2]. The cost excludes discovering or validating that tail. Theorems 1 and 2 give no conclusion about other denominators, corrupted tails or noise models outside the stated budgets. For an individual repertoire with \(e\ge2\), classification of possible first types beyond 90 and 91 remains open.
+
+\subh{Replaying the computation}
+Extract the distribution into a clean directory. Use 64-bit Python 3.10 or later with assertions enabled, and Node.js 18 or later for the full run. From the directory containing the launcher, run
+\begin{center}\tbl
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}\toprule
+\thd{Command}&\thd{Scope}\\\midrule
+\file{python -B verify120.py --manifest-only}&Check the file set and SHA-256 digests\\
+\file{python -B verify120.py --quick}&Replay certificates and check stored summaries\\
+\file{python -B verify120.py}&Regenerate tables, rank proof and both streams\\\bottomrule
+\end{tabular*}
+\end{center}
+The full command includes the short checks and the binary path enumeration. The supplemental script \file{checks/interval_paths120.py --two} explores the registered ordinary replies of the interval decoder. It gives 588 traces at zero errors and 19,234 at one error for all 14 repertoires, and 41,886 at two errors for repertoire 3 alone. These checks concern the implementation. The extension to unbounded budgets follows from Sections 5--8.
+
+For a specific pool, supply a tab-separated file with columns \file{tail} and \file{head}. The command \file{python -B weights175.py --pool pool.tsv --start 0} includes the empty-pool contribution. Duplicate arcs count once. Further details are in \file{README.md} and \file{CHECKS.txt}.
+
+\subh{References}
+\begingroup\fontsize{10.9}{13.35}\selectfont
+\begin{enumerate}[label={[\arabic*]},leftmargin=20pt,itemsep=5pt]
+\item Okino, K. (2026). Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860215
+\item Okino, K. (2026). Generative Structural Theory v2.118 — Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860206
+\item Okino, K. (2026). Generative Structural Theory v2.117 — Repeated Readings with Multiple Errors, Adaptive Query Counts with Slope Three and Uniform Bounds, and Shortest-Chain Counts for Every 169-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850361
+\item Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+\item Rivest, R. L., Meyer, A. R., Kleitman, D. J., Winklmann, K., and Spencer, J. (1980). Coping with errors in binary search procedures. \emph{Journal of Computer and System Sciences}, 20(3), 396--404.\newline \url{https://doi.org/10.1016/0022-0000(80)90014-8}
+\item Spencer, J., and Winkler, P. (1992). Three Thresholds for a Liar. \emph{Combinatorics, Probability and Computing}, 1(1), 81--93.\newline \url{https://doi.org/10.1017/S0963548300000080}
+\end{enumerate}
+\endgroup
+\vfill
+{\sffamily\footnotesize\color{mute}© 2026 Koji Okino\hfill\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International}}
+\label{end}
+\end{document}

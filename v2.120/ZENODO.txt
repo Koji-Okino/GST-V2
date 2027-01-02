@@ -1,0 +1,45 @@
+TITLE
+Generative Structural Theory v2.120 — Exact Adaptive Identification for Every Error Budget with Each Minimum Interval Repertoire, a Common Optimal First Query, and Shortest-Chain Counts for Every 175-Arm Pool
+
+DOI
+10.5281/zenodo.24860233
+
+VERSION
+v2.120
+
+DATE
+2026-12-06
+
+RESOURCE TYPE
+Preprint
+
+LANGUAGE
+English
+
+CREATOR
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+LICENSE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+DESCRIPTION
+How many interval readings are needed to identify a class when replies can be wrong or missing? In a fixed continued-fraction experiment, a trusted indexed increment tail fixes the denominator at 1,003,944. The 70 compatible histories form 42 observational classes. Each interval reading returns both endpoints as one symbol.
+
+With at most e substitutions and u marked erasures, the optimum is 5 + u for e = 0, 8 + u for e = 1 and 3e + 6 + u for every e ≥ 2. All 14 minimum separating repertoires of 17 interval types attain this optimum. Allowing all interval, count and increment observations gives the same value. The interval at index 2831 represents the only optimal first query type common to all 14 repertoires and all budgets. With two or more substitutions allowed, the interval at index 2477 is also an optimal start for every repertoire.
+
+We combine three local strategies with a prescribed first query. Induction on the remaining number of calls extends two finite certificates for ordered comparisons to arbitrarily large error budgets. With nine substitutions and no erasures, the optimal adaptive strategy needs 33 readings in the worst case, compared with 323 for an optimal fixed interval design.
+
+The least stabilization threshold is K(70) = 2,531, an increase of 36. Every fixed pool on 175 arms has shortest length 88. Exact arc weights determine the number of shortest chains for all 2^30275 pools. Two streamed computations agree on 115,892,700 labelled timing bins.
+
+KEYWORDS
+Generative Structural Theory, adaptive identification, search with lies, ordered comparisons, optimal first queries, admissible intervals, adversarial substitutions, marked erasures, continued fractions, finite certificates, stabilization thresholds, shortest chains
+
+REFERENCES
+1. Okino, K. (2026). Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860215
+2. Okino, K. (2026). Generative Structural Theory v2.118 — Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860206
+3. Okino, K. (2026). Generative Structural Theory v2.117 — Repeated Readings with Multiple Errors, Adaptive Query Counts with Slope Three and Uniform Bounds, and Shortest-Chain Counts for Every 169-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850361
+4. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+5. Rivest, R. L., Meyer, A. R., Kleitman, D. J., Winklmann, K., and Spencer, J. (1980). Coping with errors in binary search procedures. Journal of Computer and System Sciences, 20(3), 396–404. https://doi.org/10.1016/0022-0000(80)90014-8
+6. Spencer, J., and Winkler, P. (1992). Three Thresholds for a Liar. Combinatorics, Probability and Computing, 1(1), 81–93. https://doi.org/10.1017/S0963548300000080
