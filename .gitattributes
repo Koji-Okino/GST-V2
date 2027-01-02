@@ -1,3 +1,8 @@
 # Preserve every byte of versioned research distributions, including original CRLF.
 # For files requiring Git LFS, append their specific LFS rules after this rule.
 v2.*/** -text
+v2.80/data/timing.tsv filter=lfs diff=lfs merge=lfs -text
+v2.81/data/timing.tsv filter=lfs diff=lfs merge=lfs -text
+v2.82/data/timing.tsv filter=lfs diff=lfs merge=lfs -text
+v2.83/data/timing.tsv filter=lfs diff=lfs merge=lfs -text
+v2.84/data/timing.tsv filter=lfs diff=lfs merge=lfs -text

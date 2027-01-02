@@ -39,6 +39,8 @@ jobs:
       has_targets: ${{ steps.detect.outputs.has_targets }}
     steps:
       - uses: actions/checkout@v6
+        env:
+          GIT_LFS_SKIP_SMUDGE: "1"
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -64,6 +66,8 @@ jobs:
       matrix: ${{ fromJSON(needs.detect.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v6
+        env:
+          GIT_LFS_SKIP_SMUDGE: "1"
         with:
           persist-credentials: false
       - uses: actions/setup-python@v6
@@ -72,6 +76,23 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: ${{ matrix.node }}
+      - name: Fetch Git LFS data for selected version
+        env:
+          GST_VERSION: ${{ matrix.version }}
+        run: |
+          set -euo pipefail
+          lfs_files="$(git lfs ls-files --name-only)"
+          if printf '%s\n' "$lfs_files" | awk -v prefix="$GST_VERSION/" 'index($0,prefix)==1 { found=1 } END { exit !found }'; then
+            git lfs install --local
+            git lfs pull --include="$GST_VERSION/**" --exclude="" origin
+          else
+            echo "No Git LFS objects for $GST_VERSION"
+          fi
+      - name: Install GMP headers for historical graph checks
+        if: ${{ matrix.mode == 'full' && (matrix.version == 'v2.80' || matrix.version == 'v2.81' || matrix.version == 'v2.82' || matrix.version == 'v2.83' || matrix.version == 'v2.84') }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y g++ libgmp-dev
       - name: Runtime versions
         run: |
           python --version
