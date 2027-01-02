@@ -1,0 +1,51 @@
+GST v2.99 | Calculation record | 4 December 2026
+
+Author-side computational reproduction. The calculation used the supplied
+scripts and compared both regenerated 131-arm tables with GST v2.98.
+This records a numerical check and carries no claim of independent review.
+
+Environment
+Linux, Python 3.12.16, Node.js v24.22.3, assertions enabled.
+The Windows job memory limit was not exercised on this host.
+
+Command in the calculation directory
+PYTHONDONTWRITEBYTECODE=1 python -u scripts/verify.py --previous-data ../old/.98/data
+
+The path refers to the extracted v2.98 data folder. The run manifest covered
+the main scripts and data. Those hashes were checked again before packaging.
+The archive manifest also covers the additional explicit-word check, proofs,
+paper, metadata, README and this record.
+
+Process exit status 0
+Captured output
+
+PASS: 1657730 phase cells, 656730 CDF and mass pairs, 1000 means and 3000 quantiles.
+PASS: all 5328 v2.98 rows and all 17 v2.97 lengths through 1000. Enhanced lengths: 5 10 15 20 36 57 78 99 178 278 378 657 936
+All-span scan verified. Last failure at 1765 arms, success at 1767 and 1769.
+1763 arms: direct sum and moments agree on all 1759 spans.
+1765 arms: direct sum and moments agree on all 1761 spans.
+1767 arms: direct sum and moments agree on all 1763 spans.
+1769 arms: direct sum and moments agree on all 1765 spans.
+Rank 49 verified at every odd size from 1769 onwards.
+131 arms: arcs.tsv | 3711928 bytes | c7b17d68edd978b2234a2d7661827db02650627fded5703f55a89505ff673c7e | BYTE_EQUAL
+131 arms: timing_profiles.tsv | 868040 bytes | fe2e519a57f8d54f0d3ff3c461f298b75096fe0b90fbba9a67479a669391f0c3 | BYTE_EQUAL
+133-arm formula replay complete. All 131-arm weights and timing profiles reproduce the preceding release.
+{
+  lines_excluding_header: 38522253,
+  size_bytes: 7941507840,
+  sha256: 'a42943b90a4760c8a5a2906f6b1c4be122cfe6ab35a0697ab33baa0b80f71571'
+}
+Verified member hashes, 521 timing profiles, 17,423 arc weights and 38,522,253 bins.
+All 1,151,931 profile entries match the direct formula exactly.
+Expanded TSV: 7941507840 bytes, SHA-256 a42943b90a4760c8a5a2906f6b1c4be122cfe6ab35a0697ab33baa0b80f71571
+PASS: numerical enclosures, K(49) = 1767, and 133-arm enumeration.
+
+Additional command
+python -B scripts/word_check.py
+
+h=5 | 26 binary words | 16 first-completion masses | PASS
+h=10 | 31 binary words | 11 first-completion masses | PASS
+h=20 | 57 binary words | 17 first-completion masses | PASS
+h=21 | 121 binary words | 79 first-completion masses | PASS
+h=100 | 479 binary words | 279 first-completion masses | PASS
+h=1000 | 2495 binary words | 495 first-completion masses | PASS

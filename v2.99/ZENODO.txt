@@ -1,0 +1,45 @@
+Title
+Generative Structural Theory v2.99 — The Distribution of Observation Lengths Needed to See All Increment Patterns of the Least Stabilization Threshold and Shortest-Chain Counts for Every 133-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.99
+
+Publication date
+2026-12-04
+
+DOI
+10.5281/zenodo.24751060
+
+Description
+For every fixed positive integer h, we determine the limiting distribution over starting ranks of the number of consecutive increments needed to see all h + 1 recurring patterns of length h. A piecewise formula gives the completion probability at every observation length, from the earliest possible completion at 2h to the Morse–Hedlund guarantee. For h = 100, the mean is 285.6695 increments, the median is 275, and the 95th percentile is 412. Every sufficiently late window of 478 increments contains all 101 patterns.
+
+For h ≥ 5, completion at 2h has limiting probability greater than 2‖qα‖ exactly when the pattern frequencies take two distinct values. Here α = (λ − 36)/2, λ ≈ 36.3799337236384, and q is the largest convergent denominator of α at most h. Direct circle partitions agree with the formula in all 656,730 cases for 1 ≤ h ≤ 1,000.
+
+Exact comparisons and an integer certificate give K(49) = 1,767, an increase of 36 arms. On 133 unit arms, every prescribed starting leaf and every one of the 2^17423 fixed pools has shortest distance 67. The 17,423 arc weights determine the count for any pool. All 1,151,931 decoded timing entries agree with the direct formulas. The 38,522,253 labelled timing bins comprise 37,017,243 positive counts and 1,505,010 zeros.
+
+Keywords
+Generative Structural Theory, least stabilization thresholds, threshold increments, Sturmian words, appearance function, recurrence function, continued fractions, interior backward chords, digraph reconfiguration, shortest-chain enumeration
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.98. Return Gaps and Shortest Complete Windows for Increment Patterns of the Least Stabilization Threshold and Shortest-Chain Counts for Every 131-Arm Pool. Zenodo. DOI 10.5281/zenodo.24732952.
+
+[2] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715546.
+
+[3] Morse, M. and Hedlund, G. A. (1940). Symbolic Dynamics II. Sturmian Trajectories. American Journal of Mathematics, 62(1), 1–42. DOI 10.2307/2371431.
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707377.
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408.
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476.
+
+[7] Okino, K. (2026). Generative Structural Theory v2.97. Lengths with Exactly Two Pattern Frequencies for Increments of the Least Stabilization Threshold and Shortest-Chain Counts for Every 129-Arm Pool. Zenodo. DOI 10.5281/zenodo.24717287.
+
+[8] Allouche, J.-P. and Shallit, J. (2003). Automatic Sequences. Theory, Applications, Generalizations. Cambridge University Press, §10.10, Appearance. DOI 10.1017/CBO9780511546563.
+
+[9] Rotondo, P. and Vallée, B. (2017). The Recurrence Function of a Random Sturmian Word. Proceedings of ANALCO 2017, 100–114. DOI 10.1137/1.9781611974775.10.
