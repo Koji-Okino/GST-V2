@@ -1,0 +1,32 @@
+Title
+Generative Structural Theory v2.86 — The Exact 1,293-Arm Threshold for the Thirty-Sixth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 107-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Version
+v2.86
+
+DOI
+10.5281/zenodo.24702820
+
+Description
+At 1,291 arms, span two ranks thirty-sixth by the absolute error of the corrected approximation for interior backward chords. At 1,293 arms, span 1,254 overtakes it. For every odd star with at least 1,293 arms, the 36 longest spans occupy the first 36 places in descending order. Their 35 adjacent gaps first increase strictly at 2,011 arms. At this threshold, all 45 numerator coefficients and all 49 denominator coefficients of the translated final gap difference are positive. The recorded main gap formula agrees at all 23 gap counts from 13 through 35. On 107 unit arms, every fixed pool and prescribed starting leaf has distance 54. Exact weights for 11,235 optional arcs determine the number of shortest chains for each pool. The 16,077,285 introduction–removal bins include 15,301,523 positive counts and 775,762 zeros.
+
+Keywords
+Generative Structural Theory; digraph reconfiguration; minimally strongly connected digraphs; unit-arm stars; backward chords; exact error bounds; finite differences; shortest-chain enumeration
+
+References
+Okino, K. (2026). Generative Structural Theory v2.85 — The Exact 1,257-Arm Threshold for the Thirty-Fifth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 105-Arm Pool. Zenodo. 10.5281/zenodo.24699796.
+
+Okino, K. (2026). Generative Structural Theory v2.49 — A Sharp Uniform Correction for Interior Backward-Chord Errors and Shortest-Chain Counts for Every Thirty-Three-Arm Pool. Zenodo. 10.5281/zenodo.24584642.
+
+Okino, K. (2026). Generative Structural Theory v2.42 — A Single Sum and a Mixed-Difference Formula for Interior Backward Chords, with Counts for Every Nineteen-Arm Pool. Zenodo. 10.5281/zenodo.24581466.
+
+Okino, K. (2026). Generative Structural Theory v2.41 — Timing Formulas for Backward Chords with One Boundary Contact and Shortest-Chain Counts for Every Seventeen-Arm Pool. Zenodo. 10.5281/zenodo.24581213.
+
+Okino, K. (2026). Generative Structural Theory v2.40 — A Finite Sum for Backward-Chord Weights and Shortest-Chain Counts for Every Pool on Odd Unit-Arm Stars. Zenodo. 10.5281/zenodo.24579558.
+
+Okino, K. (2026). Generative Structural Theory v2.37 — Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. 10.5281/zenodo.24575476.
