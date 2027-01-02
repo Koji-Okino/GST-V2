@@ -1,0 +1,2 @@
+v2.80 distribution: all 60 payloads match the supplied MANIFEST.sha256.
+v2.80 data/rankings.tsv SHA-256: a7173a71d3d44d13e22e1048f788f857e422dbcaf0272c6020f657cfb1b1f805

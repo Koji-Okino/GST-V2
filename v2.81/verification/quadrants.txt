@@ -1,0 +1,4 @@
+quadrant 0 430 + checked
+quadrant 0 430 - checked
+quadrant 860 -70 + checked
+quadrant 860 -70 - checked
