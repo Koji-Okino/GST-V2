@@ -1,0 +1,112 @@
+GST v2.112 | DOI 10.5281/zenodo.24833138 | 5 December 2026
+Linux, Python 3.12.16, Node.js 24.22.3. Optional algebra check with SymPy 1.14.0.
+These are author-side reproducibility checks. Several routines share formulas.
+
+First full run on the unmodified proposal, python -B verify.py, exit 0.
+Input SHA-256 c4b77094b3dc2128c31373a1e5a0dbe9f98e5f5723247b5570a074c24198a767
+The proposal's 47 manifest entries passed. All its data files remain byte-identical.
+Selected lines of the first run follow.
+PASS manifest 47
+PASS test112.py 23.344 s
+PASS period112.py 0.1 s
+PASS rank62.py 7.408 s
+PASS: 1,975,000 timing integers, 24,963 weights, five family subtotals, singleton and reduced ratio.
+PASS weights.py 1.694 s
+PASS census112.py 30.732 s
+PASS audit112.py 61.244 s
+PASS ray62.mjs 215.221 s
+PASS pool159.mjs 16.326 s
+PASS expanded159.mjs 34.92 s
+PASS decode159.py 17.761 s
+PASS full.
+Total elapsed seconds 408.866
+
+Previous distribution SHA-256 86178b9ce30b0b404997017001758f797de12148d2601e0c5fbf526fc5648bd6
+The 16 unchanged files at the same paths and the renamed census agree byte for byte.
+Separate comparison using node pool159.mjs --old with the extracted v2.111 data directory.
+157 arms arcs.tsv BYTE_EQUAL
+157 arms timing157_profiles.tsv BYTE_EQUAL
+
+Additional symbolic checks. Run python -B identity112.py.
+OK g
+OK R
+OK g at c=1
+OK valley
+OK valley slope
+OK recovery threshold
+OK next history
+OK limiting difference
+OK b at least two
+OK seven polynomials in the shifted monomial basis and all 42 Newton coefficients
+
+Second full numerical run using the release arithmetic driver, python -B calculations.py.
+Exit 0. Standard error empty. This same driver runs in the default verification command.
+Document and packaging checks are separate from the numerical timer.
+Prefix [5, 200000] sufficient c 34359738368 period 2824006257 shift 2816013115
+Prefix [5, 200000, 1] sufficient c 34359738368 period 2824020387 shift 2816027225
+Prefix [5, 200000, 2] sufficient c 68719476736 period 1598406397 shift 1595207991
+Prefix [5, 5, 40000] sufficient c 34359738368 period 2995217929 shift 2986904947
+PASS cutoff112.py 0.065 s
+Last failure 22765084406 first permanent c 22765084407 widths 22700649509 25516662625
+PASS sharp112.py 0.072 s
+{'prefixes': 6220, 'bounds': 74640, 'one_test': 49760, 'individual': 93300, 'one_unit': 6220}
+{'prefixes': 6220, 'bounds': 74640, 'one_test': 49760, 'individual': 93300, 'one_unit': 6220, 'tree_trials': 62952, 'nodes': 16104, 'words': 14641}
+{'prefixes': 6220, 'bounds': 74640, 'one_test': 49760, 'individual': 93300, 'one_unit': 6220, 'tree_trials': 62952, 'nodes': 16104, 'words': 14641, 'periodic': 120, 'examples': 40, 'obstruction': 480, 'gst_checked': 3306, 'mismatches': 0}
+PASS test112.py 23.258 s
+Translation trials 156 780
+PASS period112.py 0.115 s
+(2231, 62, 2166, 63, 62, 61) 2227
+(2233, 62, 2168, 63, 62, 61) 2229
+(2235, 62, 2170, 63, 62, 61) 2231
+(2237, 62, 2172, 63, 62, 61) 2233
+(2239, 62, 2174, 62, 63, 62) 2235
+(2241, 62, 2176, 62, 63, 62) 2237
+spans 13392
+PASS rank62.py 6.998 s
+PASS: 1,975,000 timing integers, 24,963 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	314	157	12482	979758
+forward	12246	156	38685114	12246
+interior	12090	155	37249290	955110
+single	312	156	347126	638794
+double	1	1	79	3081
+PASS weights.py 1.682 s
+{"symbol": 1, "digits": [2, 2, 3], "interval": [2, 2]}
+{"symbol": 3, "digits": [90000, 2, 1], "interval": [3, 5]}
+{"symbol": 5, "digits": [3, 4, 1], "interval": [7, 11]}
+{"symbol": 2, "digits": [5, 1, 1], "interval": [2, 3]}
+{"symbol": 0, "digits": [2, 2, 6808570463150522], "interval": null}
+{"symbol": 10, "digits": [1000000, 10, 1], "interval": [18, 27]}
+{"symbol": 1000000, "digits": [10000000000000000, 1000000, 1], "interval": [1999998, 2999997]}
+PASS count_code.py 0.044 s
+100 {'blocks': 223, 'hits': 33, 'choices': 842, 'zero': 5, 'empty_1': 1, 'empty_5': 1, 'empty_16': 1, 'empty_21': 1, 'empty_79': 1, 'several': 109, 'maximum': 144, 'max_index': 214, 'max_actual': 50, 'max_low': 285, 'max_high': 428, 'max_c': 143, 'one': 109, 'eligible': 205, 'b3': 73, 'b3_hits': 12, 'b3_choices': 73, 'b1': 92, 'b1_hits': 13, 'b1_choices': 697, 'plus_1': 69, 'plus_1_hits': 11, 'sum_c': 598, 'explicit_bound': 92, 'plus_2': 15, 'plus_2_hits': 1, 'b2': 40, 'b2_hits': 7, 'b2_choices': 51, 'b2_width_1': 29, 'b2_width_2': 11, 'plus_0': 8, 'plus_0_hits': 1}
+500 {'blocks': 992, 'hits': 133, 'choices': 8878, 'zero': 5, 'empty_1': 1, 'empty_5': 1, 'empty_16': 1, 'empty_21': 1, 'empty_79': 1, 'several': 467, 'maximum': 3153, 'max_index': 921, 'max_actual': 5, 'max_low': 6303, 'max_high': 9455, 'max_c': 3152, 'one': 520, 'eligible': 974, 'b3': 394, 'b3_hits': 56, 'b3_choices': 394, 'b1': 414, 'b1_hits': 47, 'b1_choices': 8250, 'plus_1': 327, 'plus_1_hits': 37, 'sum_c': 7815, 'explicit_bound': 414, 'plus_2': 54, 'plus_2_hits': 8, 'b2': 166, 'b2_hits': 29, 'b2_choices': 213, 'b2_width_1': 119, 'b2_width_2': 47, 'plus_0': 33, 'plus_0_hits': 2}
+1000 {'blocks': 1976, 'hits': 270, 'choices': 23758, 'zero': 5, 'empty_1': 1, 'empty_5': 1, 'empty_16': 1, 'empty_21': 1, 'empty_79': 1, 'several': 952, 'maximum': 4107, 'max_index': 1060, 'max_actual': 1, 'max_low': 8211, 'max_high': 12317, 'max_c': 4106, 'one': 1019, 'eligible': 1958, 'b3': 794, 'b3_hits': 119, 'b3_choices': 794, 'b1': 850, 'b1_hits': 96, 'b1_choices': 22533, 'plus_1': 683, 'plus_1_hits': 75, 'sum_c': 21630, 'explicit_bound': 850, 'plus_2': 110, 'plus_2_hits': 19, 'b2': 314, 'b2_hits': 54, 'b2_choices': 410, 'b2_width_1': 218, 'b2_width_2': 96, 'plus_0': 57, 'plus_0_hits': 2}
+2000 {'blocks': 3900, 'hits': 558, 'choices': 102209, 'zero': 5, 'empty_1': 1, 'empty_5': 1, 'empty_16': 1, 'empty_21': 1, 'empty_79': 1, 'several': 1886, 'maximum': 46238, 'max_index': 2445, 'max_actual': 1, 'max_low': 92473, 'max_high': 138710, 'max_c': 46237, 'one': 2009, 'eligible': 3882, 'b3': 1560, 'b3_hits': 233, 'b3_choices': 1560, 'b1': 1682, 'b1_hits': 206, 'b1_choices': 99790, 'plus_1': 1343, 'plus_1_hits': 160, 'sum_c': 98023, 'explicit_bound': 1682, 'plus_2': 212, 'plus_2_hits': 36, 'b2': 640, 'b2_hits': 118, 'b2_choices': 838, 'b2_width_1': 442, 'b2_width_2': 198, 'plus_0': 127, 'plus_0_hits': 10}
+3000 {'blocks': 5794, 'hits': 845, 'choices': 135513, 'zero': 5, 'empty_1': 1, 'empty_5': 1, 'empty_16': 1, 'empty_21': 1, 'empty_79': 1, 'several': 2779, 'maximum': 46238, 'max_index': 2445, 'max_actual': 1, 'max_low': 92473, 'max_high': 138710, 'max_c': 46237, 'one': 3010, 'eligible': 5776, 'b3': 2354, 'b3_hits': 366, 'b3_choices': 2354, 'b1': 2472, 'b1_hits': 314, 'b1_choices': 131887, 'plus_1': 1965, 'plus_1_hits': 241, 'sum_c': 129308, 'explicit_bound': 2472, 'plus_2': 307, 'plus_2_hits': 59, 'b2': 950, 'b2_hits': 164, 'b2_choices': 1251, 'b2_width_1': 649, 'b2_width_2': 301, 'plus_0': 200, 'plus_0_hits': 14}
+4000 {'blocks': 7738, 'hits': 1153, 'choices': 176654, 'zero': 5, 'empty_1': 1, 'empty_5': 1, 'empty_16': 1, 'empty_21': 1, 'empty_79': 1, 'several': 3706, 'maximum': 46238, 'max_index': 2445, 'max_actual': 1, 'max_low': 92473, 'max_high': 138710, 'max_c': 46237, 'one': 4027, 'eligible': 7720, 'b3': 3153, 'b3_hits': 487, 'b3_choices': 3153, 'b1': 3306, 'b1_hits': 443, 'b1_choices': 171825, 'plus_1': 2622, 'plus_1_hits': 344, 'sum_c': 168361, 'explicit_bound': 3306, 'plus_2': 421, 'plus_2_hits': 82, 'b2': 1261, 'b2_hits': 222, 'b2_choices': 1655, 'b2_width_1': 867, 'b2_width_2': 394, 'plus_0': 263, 'plus_0_hits': 17}
+PASS census112.py 28.599 s
+{'actual': 7738, 'hits': 1153, 'unit_blocks': 3306, 'boundary_trials': 13224, 'mismatches': 0}
+PASS audit112.py 61.149 s
+PASS ray62.mjs 218.264 s
+Arcs, profiles, bins, positive, zero, profile entries: 24963 625 78883080 76294091 2588989 1975000
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 159,
+  distinctInteriorWeights159: 155,
+  interiorArcs159: 12090
+}
+157 arms arcs.tsv SHA256_EQUAL
+157 arms timing157_profiles.tsv SHA256_EQUAL
+PASS pool159.mjs 16.843 s
+{
+  lines_excluding_header: 78883080,
+  size_bytes: 20354991930,
+  sha256: '695e4a019c4857ad95c1151b16f2370e2244e1cc39fa09049ebc6a6f5aff78d1'
+}
+PASS expanded159.mjs 34.903 s
+Decoded 1975000 integers
+{'lines_excluding_header': 78883080, 'size_bytes': 20354991930, 'sha256': '695e4a019c4857ad95c1151b16f2370e2244e1cc39fa09049ebc6a6f5aff78d1'}
+PASS decode159.py 17.605 s
+PASS full arithmetic. Elapsed seconds 409.598

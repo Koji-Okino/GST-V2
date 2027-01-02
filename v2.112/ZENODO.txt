@@ -1,0 +1,48 @@
+Title
+Generative Structural Theory v2.112 — Admissible Counts after Partial Quotient One, Optimal Three-Digit Coding of Arbitrary Nonnegative Integer Sequences, and Shortest-Chain Counts for Every 159-Arm Pool
+
+DOI
+10.5281/zenodo.24833138
+
+Version
+v2.112
+
+Publication date
+2026-12-05
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+Every sequence of nonnegative integers can be realized by appending three partial quotients per symbol to a continued fraction beginning with 5. Each output counts the next digits that allow two runs each of strict upper and lower records of A(H)/H² in one window. Here A(H) counts first-arrival vectors of positive limiting frequency across pattern lengths through H. Positive symbols have fixed codewords. The codeword for zero uses the current denominator. From any common prefix, two digits per observation cannot realize every positive sequence, even with advance knowledge of the sequence.
+
+After c, 1, the count w_c belongs to {c, c + 1, c + 2} if the denominator r before c satisfies r ≥ 10^6 and r ≥ 1024(c + 1)². One quadratic irrational attains all three differences infinitely often. With the history fixed and c increasing, the increments of w_c are eventually periodic. For [0; 5, 200000], their least eventual period is 2,824,006,257. The corresponding translation law holds for every c ≥ 22,765,084,407 and fails one step earlier.
+
+For the fixed algebraic GST slope, 7,733 of 7,738 blocks with left denominator q ≤ 10^4000 admit a choice and 1,153 admit the actual digit. Unboundedness of the counts for this slope remains open.
+
+An integer certificate establishes K(62) = 2,239. Every fixed pool on 159 unit arms has shortest distance 80. The archive gives 24,963 arc weights and 625 timing profiles covering 78,883,080 labelled bins.
+
+Keywords
+Generative Structural Theory, continued fractions, partial quotients, record values, first-arrival times, fixed-length coding, countable alphabets, eventual periodicity, Diophantine approximation, least stabilization threshold, shortest chains, minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.111 — Admissible Continuations after Partial Quotient Two, the Sharp Threshold 3/32, Realization of Arbitrary Five-Symbol Sequences, and Shortest-Chain Counts for Every 157-Arm Pool. Zenodo. DOI 10.5281/zenodo.24833092
+
+[2] Okino, K. (2026). Generative Structural Theory v2.110 — Two Successive Partial Quotients for Simultaneous Record Runs, Eventual Admissibility at Algebraic Slopes, Binary Coding, and Shortest-Chain Counts for Every 155-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802417
+
+[3] Okino, K. (2026). Generative Structural Theory v2.109 — Admissible Next Partial Quotients for Simultaneous Upper and Lower Record Runs, a Sharp Asymptotic Bound on Their Number, and Shortest-Chain Counts for Every 153-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802373
+
+[4] Roth, K. F. (1955). Rational approximations to algebraic numbers. Mathematika, 2(1), 1–20. https://doi.org/10.1112/S0025579300000644
+
+[5] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

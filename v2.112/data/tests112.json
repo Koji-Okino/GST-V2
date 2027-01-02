@@ -1,0 +1,15 @@
+{
+  "prefixes": 6220,
+  "bounds": 74640,
+  "one_test": 49760,
+  "individual": 93300,
+  "one_unit": 6220,
+  "tree_trials": 62952,
+  "nodes": 16104,
+  "words": 14641,
+  "periodic": 120,
+  "examples": 40,
+  "obstruction": 480,
+  "gst_checked": 3306,
+  "mismatches": 0
+}
