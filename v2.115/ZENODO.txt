@@ -1,0 +1,50 @@
+Title
+Generative Structural Theory v2.115 — Counting Exceptional Denominators, Moments of Indistinguishable History Counts, Optimal Fixed and Adaptive Observations, and Shortest-Chain Counts for Every 165-Arm Pool
+
+DOI
+10.5281/zenodo.24850341
+
+Version
+v2.115
+
+Publication date
+2026-12-06
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+How often can different continued-fraction histories give the same observations? For prefixes beginning with 5, the number of exceptional integer denominators up to X has growth exponent 1/2. This holds for complete admissible intervals, their counts, their increments and eventual agreement of indexed increments. Each trial appends c, 1 to the same prefix and counts the next digits that allow two runs each of strict upper and lower records of A(H)/H² in one window. Here A(H) sums the numbers of first-arrival vectors of positive limiting frequency over pattern lengths through H.
+
+Let Z be the largest class size at a denominator minus one. For each fixed real t > 0, the sum of Z^t through X has order X^((t+1)/2). Denominators of the form 2u(u+1) account for an asymptotic fraction one of this sum. For indexed increment tails, exactly 45,803 of the 9,000,001 denominators from 1,000,000 through 10,000,000 admit a collision. The other 8,954,198 permit unique recovery.
+
+At r = 1,003,944, a specified indexed tail leaves 70 histories in 42 distinguishable classes. Identifying the class requires 26,548 consecutive increment observations, 24 fixed observations at freely chosen indices or 7 adaptive observations in the worst case. Two specified increments suffice to test membership in a particular class of four.
+
+An integer certificate gives K(65) = 2,349. Every fixed pool on 165 unit arms has shortest distance 83. The archive supplies 26,895 arc weights and 649 timing profiles covering 91,523,685 labelled bins.
+
+Keywords
+Generative Structural Theory, continued fractions, inverse problems, admissible intervals, indexed increments, exceptional denominators, moment bounds, test cover, adaptive observations, decision trees, least stabilization threshold, shortest chains, minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.114 — Recovering Continued-Fraction Histories from Indexed Increments, a Square-Root Law for Indistinguishable Histories, and Shortest-Chain Counts for Every 163-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850287
+
+[2] Okino, K. (2026). Generative Structural Theory v2.112 — Admissible Counts after Partial Quotient One, Optimal Three-Digit Coding of Arbitrary Nonnegative Integer Sequences, and Shortest-Chain Counts for Every 159-Arm Pool. Zenodo. DOI 10.5281/zenodo.24833138
+
+[3] Okino, K. (2026). Generative Structural Theory v2.109 — Admissible Next Partial Quotients for Simultaneous Upper and Lower Record Runs, a Sharp Asymptotic Bound on Their Number, and Shortest-Chain Counts for Every 153-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802373
+
+[4] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+[5] De Bontridder, K. M. J., Halldórsson, B. V., Halldórsson, M. M., Hurkens, C. A. J., Lenstra, J. K., Ravi, R., and Stougie, L. (2003). Approximation algorithms for the test cover problem. Mathematical Programming, 98, 477–491. https://doi.org/10.1007/s10107-003-0414-6
+
+[6] Hyafil, L., and Rivest, R. L. (1976). Constructing optimal binary decision trees is NP-complete. Information Processing Letters, 5(1), 15–17. https://doi.org/10.1016/0020-0190(76)90095-8

@@ -1,0 +1,47 @@
+{
+  "outcomes": {
+    "collision": 45803,
+    "parity": 17175,
+    "inverse": 1265,
+    "period_units": 118
+  },
+  "inverse_pair_checks": 788777,
+  "census": [
+    {
+      "through": 1100000,
+      "denominators": 100001,
+      "undecided_before": 1178,
+      "unique_recovered": 360,
+      "ambiguous": 818,
+      "unique": 99183,
+      "central_collisions": 35
+    },
+    {
+      "through": 2000000,
+      "denominators": 1000001,
+      "undecided_before": 10693,
+      "unique_recovered": 3269,
+      "ambiguous": 7424,
+      "unique": 992577,
+      "central_collisions": 293
+    },
+    {
+      "through": 5000000,
+      "denominators": 4000001,
+      "undecided_before": 34587,
+      "unique_recovered": 10216,
+      "ambiguous": 24371,
+      "unique": 3975630,
+      "central_collisions": 874
+    },
+    {
+      "through": 10000000,
+      "denominators": 9000001,
+      "undecided_before": 64361,
+      "unique_recovered": 18558,
+      "ambiguous": 45803,
+      "unique": 8954198,
+      "central_collisions": 1529
+    }
+  ]
+}

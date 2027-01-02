@@ -1,0 +1,78 @@
+GST v2.115   |   2026-12-06   |   DOI 10.5281/zenodo.24850341
+Author-side numerical replay. Elapsed times in seconds. Linux peak RSS in KiB.
+Linux x86_64 3.12.16 v24.22.3 g++ (Debian 14.2.0-19) 14.2.0
+GST_OLD_DATA=<v2.114 data directory> GST_CPP=1 python -B verify.py
+Manifest count applies to the numerical snapshot before typesetting and adding this log.
+Manifest 52 OK
+{'outcomes': {'collision': 45803, 'parity': 17175, 'inverse': 1265, 'period_units': 118}, 'inverse_pair_checks': 788777, 'census': [{'through': 1100000, 'denominators': 100001, 'undecided_before': 1178, 'unique_recovered': 360, 'ambiguous': 818, 'unique': 99183, 'central_collisions': 35}, {'through': 2000000, 'denominators': 1000001, 'undecided_before': 10693, 'unique_recovered': 3269, 'ambiguous': 7424, 'unique': 992577, 'central_collisions': 293}, {'through': 5000000, 'denominators': 4000001, 'undecided_before': 34587, 'unique_recovered': 10216, 'ambiguous': 24371, 'unique': 3975630, 'central_collisions': 874}, {'through': 10000000, 'denominators': 9000001, 'undecided_before': 64361, 'unique_recovered': 18558, 'ambiguous': 45803, 'unique': 8954198, 'central_collisions': 1529}]}
+PASS audit115.py 2.33 s
+{'checks': 35889, 'matches': [485, 493, 517, 575], 'exclusions_by_index': {1: 16, 2: 22, 3: 9, 348: 1, 705: 9, 1060: 6, 2123: 3}}
+PASS full115.py 0.717 s
+sets [('offsets', 42), ('count_offsets', 42), ('increment_exceptions', 42)]
+cols 2712 477191
+max changes 2694
+PASS probes115.py 24.228 s
+Covering modulo 601: 300 residues, 600 multipliers, maximum circular gap 16.
+Quadratic and upper-bound checks: 1331200 intervals across 70 histories.
+PASS cross115.py 5.187 s
+1500 1542 1055 4761040 425
+1800 7030 4875 27999016 1897
+2100 12725 8869 49971121 3432
+2400 18681 13083 93307803 5009
+2700 24814 17415 133202212 6674
+3000 31164 21916 192403098 8389
+3300 37685 26579 255740363 10128
+3600 44396 31365 341353666 11950
+3900 51065 36207 435843426 13674
+4200 58092 41269 518316275 15528
+FINAL 64361 45803 631981201 17175
+PASS C++ census 64361 output rows (LF)
+increment_exceptions 37 {'minimum': 24, 'optimal_partition_sets': 216, 'example': (1, 348, 704, 1059, 1413, 1768, 2122, 2476, 2830, 3184, 3892, 4518, 4600, 5176, 5412, 5859, 6502, 6724, 7432, 8848, 9202, 13331, 20124, 26548), 'essential_constraints': 78, 'states': 142, 'optimal_index_sets': 581330534400} adaptive 7 60131
+count_offsets 44 {'minimum': 18, 'optimal_partition_sets': 76, 'example': (1, 705, 1060, 1414, 2123, 2477, 2831, 3185, 3893, 4601, 5177, 5413, 6017, 6725, 7433, 8849, 13451, 26549), 'essential_constraints': 25, 'states': 298} adaptive 5 1280
+offsets 41 {'minimum': 17, 'optimal_partition_sets': 14, 'example': (705, 1060, 2123, 2477, 2831, 3185, 3893, 4601, 5177, 5413, 6017, 6725, 7433, 8849, 13451, 23009, 63011), 'essential_constraints': 22, 'states': 46} adaptive 5 370
+{'global_minimum_window': [1, 26548], 'nonconstant_indices': 2712, 'last': 477191, 'first_mismatch_histogram': {1: 38, 2: 9, 347: 1, 704: 9, 1059: 6, 2122: 3}, 'optimal_pairs': [(2, 2122), (2, 2123), (4, 2122), (4, 2123), (9, 2122), (9, 2123)], 'minimum_prefix': 2122, 'minimum_window': [9, 2122], 'witness_719': [2122, 2123], 'witness_1002899': [1, 2, 3, 4, 7, 9]}
+PASS design115.py 1.433 s
+delta 70 histories, 42 leaves, worst 7 fixed 24
+count 70 histories, 42 leaves, worst 5 fixed 18
+interval 70 histories, 42 leaves, worst 5 fixed 17
+PASS query115.py 0.176 s
+(2341, 65, 2273, 66, 65, 64) 2337
+(2343, 65, 2275, 66, 65, 64) 2339
+(2345, 65, 2277, 66, 65, 64) 2341
+(2347, 65, 2279, 66, 65, 64) 2343
+(2349, 65, 2281, 65, 66, 65) 2345
+(2351, 65, 2283, 65, 66, 65) 2347
+(2353, 65, 2285, 65, 66, 65) 2349
+spans 16401
+PASS rank65.py 10.163 s
+PASS: 2,208,547 timing integers, 26,895 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	326	163	13448	1095930
+forward	13203	162	44916606	13203
+interior	13041	161	43309161	1069362
+single	324	162	387450	715122
+double	1	1	82	3321
+PASS weights.py 1.784 s
+PASS ray65.mjs 235.86 s
+Arcs, profiles, bins, positive, zero, profile entries: 26895 649 91523685 88626747 2896938 2208547
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 165,
+  distinctInteriorWeights165: 161,
+  interiorArcs165: 13041
+}
+163 arms arcs.tsv BYTE_EQUAL
+163 arms timing163_profiles.tsv BYTE_EQUAL
+PASS pool165.mjs 19.388 s
+{
+  lines_excluding_header: 91523685,
+  size_bytes: 24777351651,
+  sha256: 'd96fa3d16422e0715367e76b4fe2d4571486ad6cad510cc66fad618763519b68'
+}
+PASS expanded165.mjs 42.817 s
+Decoded 2208547 integers
+{'lines_excluding_header': 91523685, 'size_bytes': 24777351651, 'sha256': 'd96fa3d16422e0715367e76b4fe2d4571486ad6cad510cc66fad618763519b68'}
+PASS decode165.py 23.38 s
+PASS ['full'] 374.847 s
+Peak child RSS (KiB): 983700
