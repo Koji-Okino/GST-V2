@@ -1,0 +1,12 @@
+PASS source hash, patch application and destination hash rank76.py
+PASS source hash, patch application and destination hash ray76.mjs
+PASS source hash, patch application and destination hash pool187.mjs
+PASS source hash, patch application and destination hash expanded187.mjs
+PASS source hash, patch application and destination hash decode187.py
+PASS source hash, patch application and destination hash weights187.py
+PASS source hash, patch application and destination hash generate126.py
+PASS source hash, patch application and destination hash TIMING187.md
+PASS source hash, patch application and destination hash paper/build_pdf.py
+PASS source hash, patch application and destination hash paper/preamble.tex
+PASS source hash, patch application and destination hash copycheck126.py
+PASS all 11 inherited source patches; 20 unchanged hashes verified against v2.125 release

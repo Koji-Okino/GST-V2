@@ -1,0 +1,35 @@
+{
+  "physical_pairs": 861,
+  "distinct_rows": 318,
+  "minimal_rows": 22,
+  "closure_families": [
+    3,
+    51,
+    3,
+    7,
+    155
+  ],
+  "family_dp_cases": 1106,
+  "restricted_local_repertoires": 394,
+  "rational_restriction_dp_cases": 1182,
+  "global_families": 498015,
+  "polynomial_classes": 245,
+  "max_degree": 14,
+  "E_difference_shifted_newton": [
+    3,
+    16,
+    35,
+    40,
+    25,
+    8,
+    1
+  ],
+  "maximal_family_counts": [
+    1,
+    2,
+    1,
+    1,
+    2
+  ],
+  "all_passed": true
+}

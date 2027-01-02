@@ -1,0 +1,5 @@
+PASS six pages and twelve bookmarks
+PASS all 4 distinct fonts embedded
+PASS external reference URI and two link rectangles
+PASS no missing glyph or overfull-box build messages
+PASS visual inspection of all six rendered pages: no clipping or overlapping text found

@@ -1,0 +1,60 @@
+PASS catalogue, examples, rank certificate, 187-arm profiles and all 21 stream digests
+RUN weighted126.py
+PASS ternary vectors 26361
+PASS local families [3, 51, 3, 7, 155]
+PASS families 498015 polynomials 245
+Degree frequencies {0: 1080, 1: 7680, 2: 26370, 3: 57670, 4: 89411, 5: 103634, 6: 92364, 7: 64162, 8: 34848, 9: 14707, 10: 4744, 11: 1134, 12: 190, 13: 20, 14: 1}
+RUN verify_weighted126.py
+PASS physical pair rows 861, distinct 318, minimal 22
+PASS A closure families 3 DP cases cumulative 10
+PASS B closure families 51 DP cases cumulative 236
+PASS C closure families 3 DP cases cumulative 246
+PASS D closure families 7 DP cases cumulative 272
+PASS E closure families 155 DP cases cumulative 1106
+{
+  "physical_pairs": 861,
+  "distinct_rows": 318,
+  "minimal_rows": 22,
+  "closure_families": [
+    3,
+    51,
+    3,
+    7,
+    155
+  ],
+  "family_dp_cases": 1106,
+  "restricted_local_repertoires": 394,
+  "rational_restriction_dp_cases": 1182,
+  "global_families": 498015,
+  "polynomial_classes": 245,
+  "max_degree": 14,
+  "E_difference_shifted_newton": [
+    3,
+    16,
+    35,
+    40,
+    25,
+    8,
+    1
+  ],
+  "maximal_family_counts": [
+    1,
+    2,
+    1,
+    1,
+    2
+  ],
+  "all_passed": true
+}
+RUN weights187.py
+PASS: 3,221,427 timing integers, 34,595 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	370	185	17298	1599972
+forward	17020	184	74377400	17020
+interior	16836	183	72024408	1565748
+single	368	184	561844	1046684
+double	1	1	93	4278
+RUN ray76.mjs --edge-only
+{"leastPositive":[75,76],"checkedThrough":77}
+Largest child peak RSS bytes 60444672
+PASS quick seconds 9.375

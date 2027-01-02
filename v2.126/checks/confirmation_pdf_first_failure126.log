@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<redacted>", line 30, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<redacted>", line 26, in main
+    if result.returncode:raise RuntimeError('XeLaTeX failed; inspect external build log')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: XeLaTeX failed; inspect external build log

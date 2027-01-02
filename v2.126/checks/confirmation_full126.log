@@ -1,0 +1,216 @@
+PASS catalogue, examples, rank certificate, 187-arm profiles and all 21 stream digests
+RUN weighted126.py
+PASS ternary vectors 26361
+PASS local families [3, 51, 3, 7, 155]
+PASS families 498015 polynomials 245
+Degree frequencies {0: 1080, 1: 7680, 2: 26370, 3: 57670, 4: 89411, 5: 103634, 6: 92364, 7: 64162, 8: 34848, 9: 14707, 10: 4744, 11: 1134, 12: 190, 13: 20, 14: 1}
+RUN verify_weighted126.py
+PASS physical pair rows 861, distinct 318, minimal 22
+PASS A closure families 3 DP cases cumulative 10
+PASS B closure families 51 DP cases cumulative 236
+PASS C closure families 3 DP cases cumulative 246
+PASS D closure families 7 DP cases cumulative 272
+PASS E closure families 155 DP cases cumulative 1106
+{
+  "physical_pairs": 861,
+  "distinct_rows": 318,
+  "minimal_rows": 22,
+  "closure_families": [
+    3,
+    51,
+    3,
+    7,
+    155
+  ],
+  "family_dp_cases": 1106,
+  "restricted_local_repertoires": 394,
+  "rational_restriction_dp_cases": 1182,
+  "global_families": 498015,
+  "polynomial_classes": 245,
+  "max_degree": 14,
+  "E_difference_shifted_newton": [
+    3,
+    16,
+    35,
+    40,
+    25,
+    8,
+    1
+  ],
+  "maximal_family_counts": [
+    1,
+    2,
+    1,
+    1,
+    2
+  ],
+  "all_passed": true
+}
+RUN weights187.py
+PASS: 3,221,427 timing integers, 34,595 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	370	185	17298	1599972
+forward	17020	184	74377400	17020
+interior	16836	183	72024408	1565748
+single	368	184	561844	1046684
+double	1	1	93	4278
+RUN ray76.mjs --edge-only
+{"leastPositive":[75,76],"checkedThrough":77}
+RUN rank76.py
+(2741, 76, 2662, 77, 76, 75) 2737
+(2743, 76, 2664, 77, 76, 75) 2739
+(2745, 76, 2666, 77, 76, 75) 2741
+(2747, 76, 2668, 77, 76, 75) 2743
+(2749, 76, 2670, 76, 77, 76) 2745
+(2751, 76, 2672, 76, 77, 76) 2747
+(2753, 76, 2674, 76, 77, 76) 2749
+spans 19201
+RUN pool187.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 34595 737 151214745 146981043 4233702 3221427
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 187,
+  distinctInteriorWeights187: 183,
+  interiorArcs187: 16836
+}
+PASS infinite rank recomputation
+RUN expanded187.mjs
+{
+  lines_excluding_header: 151214745,
+  size_bytes: 47863064561,
+  sha256: 'd129b5184b333caba913832e559b4b79bf27882e50d0ed21f3c40aa93eea747f',
+  parts: [
+    [
+      0,
+      8,
+      2096253847,
+      '3f68308f387213552dd0cd4599a0968af55b071907351ea276b50afbbe6a8d0b'
+    ],
+    [
+      9,
+      17,
+      2346376753,
+      'b146a900b3b9bd0f1f009962b239e6bedd503ac5c793d3276e94cf5ff9036e54'
+    ],
+    [
+      18,
+      26,
+      2343714757,
+      '73eeff50b5b8bd7910912d826db3bbfbb6abadeaed2a8802175cb2cc9f51f9ac'
+    ],
+    [
+      27,
+      35,
+      2340319907,
+      'b7da7b4256b93312c5c55f84e02e96797913891d90e0f20c90423ee0ff981bc9'
+    ],
+    [
+      36,
+      44,
+      2337035820,
+      '26a7addcdfdb18a308ce19b93cd192735249d2dd6ad6471c9758a3ddf07a2d45'
+    ],
+    [
+      45,
+      53,
+      2333812692,
+      '0887624057b07b039f1df36e9757367f1b5bc4a35b5b809814bfcbf033d385f7'
+    ],
+    [
+      54,
+      62,
+      2330688255,
+      'ddfd3ce073a311bfa9a8558acf546cbd5fcd8e8a8ab051a8cf58731793dbc3ce'
+    ],
+    [
+      63,
+      71,
+      2327621279,
+      '3deccf4785158c75adf8a3c2cd1cd999f0d1634ef78f403bfc3a658895f172f7'
+    ],
+    [
+      72,
+      80,
+      2324636191,
+      '9b3dc56acfdc990422b22e005512ffc392315cfeaae985f03924858e6e3ceb8d'
+    ],
+    [
+      81,
+      89,
+      2321699571,
+      '9868216cc50f41a82d0c1560ee53963036684d47c0a6f25e0d8871b2e886c79d'
+    ],
+    [
+      90,
+      98,
+      2318836484,
+      'cb1e41df2012e35c88ecbf8cf1da0421ef79c94c72b1dd32fa46116960edc15c'
+    ],
+    [
+      99,
+      107,
+      2322413723,
+      'f54d0db5cb01a6caebcef94374cdd1c219f46b92bfb7fa195152bcb62776d28e'
+    ],
+    [
+      108,
+      116,
+      2320465805,
+      '6dec12339e6a94d2d80908a9a24b5ea7eab334cbeb0fc62c34ba3b76c1667fbe'
+    ],
+    [
+      117,
+      125,
+      2317757753,
+      '894ed78d1b518a3f121e7123ff169ea5cffa0f33d043ed329c52a304c9a03502'
+    ],
+    [
+      126,
+      134,
+      2315109549,
+      'a7df47a2704ab43d63072486f8d1b60c3d13bd991b4150e0cba4e15092e14122'
+    ],
+    [
+      135,
+      143,
+      2312504494,
+      'f491d7eec690678a96f87d5ae08fd105f7152abd69f0e2304dad8514e57de7f1'
+    ],
+    [
+      144,
+      152,
+      2309955764,
+      '31b50252fc51888226bf242c27ee10219a63aa4d56633dab4972f4cafdcb4adc'
+    ],
+    [
+      153,
+      161,
+      2307451502,
+      '2a20e71d80074d5b77c693d1f5d65efb65bb9224d9310bbc262202fc8a39fbda'
+    ],
+    [
+      162,
+      170,
+      2305000704,
+      '137b60c38df221f0e831989f75053e4c68109efdeb2cefb795812d36dca83a85'
+    ],
+    [
+      171,
+      179,
+      2302597827,
+      'ef5d7bcca052ff80845cab50e80f2cd93c927bca4c33c0123873f5066d360bf5'
+    ],
+    [
+      180,
+      186,
+      1628811884,
+      '22c093fa36f0465f1f0e60f74d0f0bf483a606f28e065efba6da79d21cccf69b'
+    ]
+  ]
+}
+RUN decode187.py
+Decoded 3221427 integers
+{'lines_excluding_header': 151214745, 'size_bytes': 47863064561, 'sha256': 'd129b5184b333caba913832e559b4b79bf27882e50d0ed21f3c40aa93eea747f', 'parts': [[0, 8, 2096253847, '3f68308f387213552dd0cd4599a0968af55b071907351ea276b50afbbe6a8d0b'], [9, 17, 2346376753, 'b146a900b3b9bd0f1f009962b239e6bedd503ac5c793d3276e94cf5ff9036e54'], [18, 26, 2343714757, '73eeff50b5b8bd7910912d826db3bbfbb6abadeaed2a8802175cb2cc9f51f9ac'], [27, 35, 2340319907, 'b7da7b4256b93312c5c55f84e02e96797913891d90e0f20c90423ee0ff981bc9'], [36, 44, 2337035820, '26a7addcdfdb18a308ce19b93cd192735249d2dd6ad6471c9758a3ddf07a2d45'], [45, 53, 2333812692, '0887624057b07b039f1df36e9757367f1b5bc4a35b5b809814bfcbf033d385f7'], [54, 62, 2330688255, 'ddfd3ce073a311bfa9a8558acf546cbd5fcd8e8a8ab051a8cf58731793dbc3ce'], [63, 71, 2327621279, '3deccf4785158c75adf8a3c2cd1cd999f0d1634ef78f403bfc3a658895f172f7'], [72, 80, 2324636191, '9b3dc56acfdc990422b22e005512ffc392315cfeaae985f03924858e6e3ceb8d'], [81, 89, 2321699571, '9868216cc50f41a82d0c1560ee53963036684d47c0a6f25e0d8871b2e886c79d'], [90, 98, 2318836484, 'cb1e41df2012e35c88ecbf8cf1da0421ef79c94c72b1dd32fa46116960edc15c'], [99, 107, 2322413723, 'f54d0db5cb01a6caebcef94374cdd1c219f46b92bfb7fa195152bcb62776d28e'], [108, 116, 2320465805, '6dec12339e6a94d2d80908a9a24b5ea7eab334cbeb0fc62c34ba3b76c1667fbe'], [117, 125, 2317757753, '894ed78d1b518a3f121e7123ff169ea5cffa0f33d043ed329c52a304c9a03502'], [126, 134, 2315109549, 'a7df47a2704ab43d63072486f8d1b60c3d13bd991b4150e0cba4e15092e14122'], [135, 143, 2312504494, 'f491d7eec690678a96f87d5ae08fd105f7152abd69f0e2304dad8514e57de7f1'], [144, 152, 2309955764, '31b50252fc51888226bf242c27ee10219a63aa4d56633dab4972f4cafdcb4adc'], [153, 161, 2307451502, '2a20e71d80074d5b77c693d1f5d65efb65bb9224d9310bbc262202fc8a39fbda'], [162, 170, 2305000704, '137b60c38df221f0e831989f75053e4c68109efdeb2cefb795812d36dca83a85'], [171, 179, 2302597827, 'ef5d7bcca052ff80845cab50e80f2cd93c927bca4c33c0123873f5066d360bf5'], [180, 186, 1628811884, '22c093fa36f0465f1f0e60f74d0f0bf483a606f28e065efba6da79d21cccf69b']]}
+Largest child peak RSS bytes 1750298624
+PASS full seconds 535.422

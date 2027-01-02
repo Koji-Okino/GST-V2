@@ -1,0 +1,26 @@
+Reference checks, 2026-12-07 (Asia/Tokyo)
+
+References 1, 2, 4 and 5: titles and DOI strings copied from the locally
+available v2.125 distribution and its metadata/references. Zenodo landing
+pages were not independently checked in this run. The new DOI
+10.5281/zenodo.24891431 was supplied by the author; publication is not asserted.
+
+Reference 3: Springer publisher catalogue checked at
+https://link.springer.com/book/10.1007/978-1-4939-2969-6
+Authors Matthias Beck and Sinai Robins, second edition, 2015, Springer New
+York, and DOI 10.1007/978-1-4939-2969-6 agree. Chapter 3 is listed at pp.59-88.
+The author-hosted draft linked from https://matthbeck.github.io/ccd.html
+was opened at https://matthbeck.github.io/papers/ccd.pdf (June 19, 2020 draft).
+Theorem 3.8 and the start of its proof were read: for an integral convex
+d-polytope, the lattice-point count under integer dilation is a polynomial
+of degree d. This is the only external theorem newly used here; it supplies
+the degree bound before interpolation. The complete book was not reviewed.
+The author-hosted draft is not redistributed. Draft pagination is not used
+as a claim about the printed book's theorem page.
+
+Confirmation recheck, 2026-12-07 (Asia/Tokyo):
+The publisher page above and author-hosted draft were opened again.
+Theorem 3.8 is on PDF page 84 (printed draft page 68); its proof is on
+PDF pages 86-87. The statement and proof support the integral-polytope
+polynomial degree used in Section 5. This is an author-side reference check,
+not independent verification of this paper or a review of the whole book.

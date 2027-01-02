@@ -1,0 +1,125 @@
+{
+  "scope": "Received proposal versus checked release; self and manifest excluded",
+  "added": [
+    {
+      "path": "CONFIRMATION126.txt",
+      "sha256": "bc5c5f5cacb64e6130185f4491924e5b6dbfb01afcf7b74ca3c6fe573ce72bf1"
+    },
+    {
+      "path": "FINALIZATION126.txt",
+      "sha256": "5eb02c4f1a5fb13a1165ec4716ef09d758442fdb3694ddc686d81a186521463a"
+    },
+    {
+      "path": "budget_check126.py",
+      "sha256": "897aec4e56a291fa980d9ee84d9013f72833830efa4f643dcb3a647dc29ddcd1"
+    },
+    {
+      "path": "checks/confirmation_budget126.log",
+      "sha256": "2b524181cc3b4a51b1bba7b1205b568a6c89dccf8fd83c3c2ebff1b09aef9641"
+    },
+    {
+      "path": "checks/confirmation_document126.log",
+      "sha256": "9a1ce4b00c493f53339796bedb3dd38e1bd0be87bf594f14482b68fba6d4d0b6"
+    },
+    {
+      "path": "checks/confirmation_environment126.json",
+      "sha256": "c8fd52444dc8bbf6cf6fa0a5e88d47b0c55a07d9b511128bbb5c6d904bf487e1"
+    },
+    {
+      "path": "checks/confirmation_full126.log",
+      "sha256": "ff29dbbab2c5b3d948be975c814a274c62df80df64dfacd652ba54718a6c2292"
+    },
+    {
+      "path": "checks/confirmation_lineage126.log",
+      "sha256": "fa8680a9e411cf67e0459ceddc48ba3711b81f11b7fe6eae1146b1828435eca4"
+    },
+    {
+      "path": "checks/confirmation_pdf126.log",
+      "sha256": "fc0a5030eac77abe42d365873009c3d71f52eb72f1199c3e8c18471156de617f"
+    },
+    {
+      "path": "checks/confirmation_pdf_build126.log",
+      "sha256": "a417200be3f09ece6b172c11f98f90351270e93f441b623664aa30eebf483267"
+    },
+    {
+      "path": "checks/confirmation_pdf_delivery126.log",
+      "sha256": "35288e6037dab06518b6571d9ac6a93e9cfaf2ed6d59642459da585c5326efaa"
+    },
+    {
+      "path": "checks/confirmation_pdf_first_failure126.log",
+      "sha256": "5ec2d6ab23a4b5556cad636d22c84084205136f1d7dcdd6e07d75da15fef59bd"
+    },
+    {
+      "path": "checks/revision02_document126.log",
+      "sha256": "70b93170d50156714fba092faadbe42b47cc1d11f171bf702f1afa6a1c14f101"
+    },
+    {
+      "path": "checks/revision02_text126.log",
+      "sha256": "efaf3e66b2864bf6a30c6f455bbe3c66e8b72c87723849197c3a37ac98bf3a85"
+    }
+  ],
+  "changed": [
+    {
+      "path": "CHECKS.txt",
+      "before": "17dbcfe89a0aa8a8816b6f890da5b4e72901ee94bacecaae44d4296e5320f595",
+      "after": "9f9263c2449b5af24ed43286bf8ca0bf4863927068de544f997b80b99708f799"
+    },
+    {
+      "path": "GST_v2.126_EN.pdf",
+      "before": "da3b1ec10a727d98fec871333f5ffb46843f1a379670c792592f056ffca3a9f9",
+      "after": "1060459434ebd35deb43a8c79771a1c48a7ee26238aecf03fd7603869ffe9bbd"
+    },
+    {
+      "path": "INHERITED126.json",
+      "before": "759bd0f24bf1dda0fa6a8eb4593cbf7bd028f67c0127b14bcc40535360e69e04",
+      "after": "0bfbe5257a16a236c1480ef4f4bcb5b9d29f455efcc1bedba9a4aef8fa562da9"
+    },
+    {
+      "path": "PROOF_en.md",
+      "before": "d4a267c81ba329be5dfdc6bc440a2a45540b508295c9a6c2d67a8e178b8d2148",
+      "after": "b7fe69000d8eef3a18d471bcd32e206dbe9a817bd38b3f4232e96555fc3b9a4b"
+    },
+    {
+      "path": "PROOF_ja.md",
+      "before": "d362707526e9b7e00dcb3025546e251aa1d522215fdfaa44d12026896b73e9a3",
+      "after": "09f01913b0187e3bcf8e628f2c6caca81d84bb856c3a12ffcca780acf70d9732"
+    },
+    {
+      "path": "README.md",
+      "before": "0b78835eed2863ccb7de71fd4998277501983767acae00cf4a8d2abdd114bba3",
+      "after": "da9c270d4be41aa38a0288e6e3aab3878681c01fff77fee65d99db89c060e048"
+    },
+    {
+      "path": "REFERENCE_CHECK126.txt",
+      "before": "f5a29f9e7454007b3617f9a5d8d48545124e511e039d2166bd70f519eeac5fa4",
+      "after": "8d2e9c5fb07b3ac49dbd2fcf4f22e9dc15231d89dc689b69589fee5a79d0ff4d"
+    },
+    {
+      "path": "REVIEW126.md",
+      "before": "d56b5d9f162f2a97af600faf1933d224772027226133e1155ace3a044ea78555",
+      "after": "bfa0aedb4240b2602608f5812ecee91c9a1bd74b1ae40c8c9f246c1e9616c352"
+    },
+    {
+      "path": "SOURCE_DIFF126.patch",
+      "before": "9c737e0d71768c736de1cd7c06f4061b0a8417d7a2af9d8473f477338bb79fd3",
+      "after": "79dd3ce2cd112a77ff75f7ec5e1dab9f87f52aa71c0529f5b346639adc44be20"
+    },
+    {
+      "path": "ZENODO.txt",
+      "before": "5ee0182776bcab00c25ba8838f2c4ef99d4282ae7457b22a61fe934a46d21181",
+      "after": "28120161d9a99e83e052693c1843fde1443f8ea60bb33acb7c16cce0d8f15596"
+    },
+    {
+      "path": "generate126.py",
+      "before": "41c660fd1a2ea3ced7aa407c250e00d79f5c81e44a00ddeca1ea88a80e7a3d7e",
+      "after": "a2197d47accfcdf7432ba752c92e908edf6e2d44635e69d13a98300a8fc61160"
+    },
+    {
+      "path": "paper/metadata126.json",
+      "before": "b740cc63f2167e822eac6c940feece1db3f233c4070c0a53dd15d2dd44941103",
+      "after": "066ca279f2895ca8a47fff21850a0659b07ba10eff46691b5975be4af566c1de"
+    }
+  ],
+  "removed": [],
+  "unchanged_count": 66
+}

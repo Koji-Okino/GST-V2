@@ -1,0 +1,9 @@
+before bytes 80215 SHA256 6eff891a4bf27f48a7f881c9446c6910df82523b725597c30db0e243e46414cc
+after bytes 112897 SHA256 1060459434ebd35deb43a8c79771a1c48a7ee26238aecf03fd7603869ffe9bbd
+PASS page 1 text, rendered pixels at 108 dpi and URI links identical
+PASS page 2 text, rendered pixels at 108 dpi and URI links identical
+PASS page 3 text, rendered pixels at 108 dpi and URI links identical
+PASS page 4 text, rendered pixels at 108 dpi and URI links identical
+PASS page 5 text, rendered pixels at 108 dpi and URI links identical
+PASS page 6 text, rendered pixels at 108 dpi and URI links identical
+PASS PDF content and rendering comparison 6 pages

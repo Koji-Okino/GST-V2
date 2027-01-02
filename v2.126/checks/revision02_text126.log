@@ -1,0 +1,7 @@
+PASS reported reviewer name: zero occurrences in all package file bytes
+PASS broader model-name search: zero occurrences in text files, PDF page text, bookmarks, document information and XMP
+SCOPE PDF binary C2PA provenance retains platform/service identifiers; not claimed to be identifier-free
+PASS 54 protected files byte-identical to prior checked release
+PASS 27 prior check records byte-identical
+PASS English PDF unchanged: 112897 bytes, SHA-256 1060459434ebd35deb43a8c79771a1c48a7ee26238aecf03fd7603869ffe9bbd
+PASS both delivery documents use the same requested destination folder spelling

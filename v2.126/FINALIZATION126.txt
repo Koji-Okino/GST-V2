@@ -1,0 +1,55 @@
+GST v2.126: text correction following review v2126b
+DOI 10.5281/zenodo.24891431
+Date: December 7, 2026 (Asia/Tokyo)
+Author-side checking; independent verification remains pending.
+
+BASIS
+The supplied v2126b summary reports 88 checks: PASS 83, FAIL 1, OPEN 4.
+The previous memory-limit failure was resolved. The remaining reported FAIL
+concerned a named reviewing system in five distributed text files.
+The incoming checked ZIP was verified as 6,006,007 bytes with SHA-256
+e62cc8f9632df8545ce1cec9dfb646bc8e56131c77b9f7f95c91d29971339451.
+That ZIP and its records were preserved outside this revision.
+
+CHANGES
+The five occurrences in README.md, REVIEW126.md, CHECKS.txt,
+CONFIRMATION126.txt and PROOF_ja.md were replaced with neutral author-side
+or follow-up-review wording. This changes no mathematical claim.
+The destination folder spelling in CONFIRMATION126.txt now agrees with
+README.md and the requested folder. FINAL_CHANGES126.json and SHA256SUMS.txt
+were regenerated. New checks are recorded separately from earlier logs.
+FINAL_CHANGES126.json continues to compare against the original proposal;
+its own file and SHA256SUMS.txt are excluded from that comparison.
+
+UNCHANGED CONTENT
+The English proof, English PDF, all numerical source files, every data/ file,
+the inherited-source record and patch, publication metadata and references
+are byte-identical to the preceding checked release. All 27 previous check
+records are also byte-identical. The limit remains 27,500,000,000 bytes.
+The English PDF remains six pages, 112,897 bytes, with SHA-256
+1060459434ebd35deb43a8c79771a1c48a7ee26238aecf03fd7603869ffe9bbd.
+The same already-delivered standalone PDF is used without re-uploading.
+
+CHECKS AND SCOPE
+The reported reviewer name has zero occurrences in all packaged file bytes.
+A broader name search was performed on all text files and on the PDF page
+text, bookmarks, document information and XMP; none were found there.
+An initial broader raw-byte scan also matched platform/service identifiers
+inside the PDF's binary C2PA provenance. That provenance is retained intact.
+No claim is made that the entire PDF binary is free of such identifiers.
+This distinction is recorded rather than treating provenance as paper text.
+
+document126.py was rerun for the updated package. The final manifest was
+regenerated and verified; the ZIP was reopened and its members checked.
+The embedded PDF must equal the already-delivered standalone PDF exactly.
+The numerical sources and data are unchanged, so the expensive numerical
+stages were not rerun for this text-only correction. Their earlier full-run
+log remains in checks/confirmation_full126.log with its original bytes.
+
+The external v2126b checker and its controls were not rerun here. Its reported
+83/1/4 counts remain historical; no new external PASS count is asserted.
+The four reported OPEN items are not relabelled by this text correction.
+No PC drive was accessed and no Zenodo upload was performed in this revision.
+Copy both final deliverables to the two destinations stated in README.md,
+then read them back and compare sizes and SHA-256. The English PDF should
+be named GST_v2.126_EN.pdf at those destinations.

@@ -1,0 +1,14 @@
+Historical first document-check failure; absolute execution path prefixes replaced by <redacted>/.
+PASS title equals structured metadata
+PASS DOI equals supplied DOI
+PASS all ten keyword strings agree in order
+Traceback (most recent call last):
+  File "<redacted>/document126.py", line 74, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<redacted>/document126.py", line 32, in main
+    check(block(changed,'Keywords').splitlines()!=keywords,'changed keyword is detected')
+  File "<redacted>/document126.py", line 10, in check
+    if not ok:raise AssertionError(label)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: changed keyword is detected

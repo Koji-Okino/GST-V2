@@ -1,0 +1,528 @@
+--- v2.125/rank75.py
++++ v2.126/rank76.py
+@@ -15,19 +15,19 @@
+     limit_pc()
+     assert sys.argv[1:] in ([],['--write'])
+     rows=[];check=[]
+-    for m in range(1352,1359):
++    for m in range(1370,1377):
+         d=list(direct(m));e=list(errors(m))
+         assert len(d)==2*m-3 and d==e
+-        z=window(m,75)
+-        assert z[3:6]==((76,75,74) if m<1356 else (75,76,75))
+-        assert (z[6]<0 if m<1356 else z[6]>0) and z[7]>0
++        z=window(m,76)
++        assert z[3:6]==((77,76,75) if m<1374 else (76,77,76))
++        assert (z[6]<0 if m<1374 else z[6]>0) and z[7]>0
+         rows.append(dict(zip(HEADER,z)))
+         check.append(dict(arms=2*m+1,spans=len(d),first_span=1,last_span=len(d),direct_sha256=digest(d),moments_sha256=digest(e)))
+         print(z[:6],len(d),flush=True)
+     total=sum(r['spans'] for r in check)
+-    assert total==18949
++    assert total==19201
+     print('spans',total)
+-    for name,obj in [('rank75',rows),('spans75',dict(total=total,mismatches=0,rows=check))]:
++    for name,obj in [('rank76',rows),('spans76',dict(total=total,mismatches=0,rows=check))]:
+         data=(json.dumps(obj,indent=2)+'\n').encode('ascii')
+         path=ROOT/'data'/(name+'.json')
+         if sys.argv[1:]==['--write']:path.write_bytes(data)
+--- v2.125/ray75.mjs
++++ v2.126/ray76.mjs
+@@ -1,6 +1,6 @@
+ // Quadrant certificate adapted from GST v2.90 and v2.88, CC BY 4.0, Koji Okino.
+ import assert from 'node:assert/strict';
+-const q=74, base=1356, degreeBound=2*q+12;
++const q=75, base=1374, degreeBound=2*q+12;
+ function gcd(a,b){a=a<0n?-a:a;b=b<0n?-b:b;while(b){[a,b]=[b,a%b]}return a}
+ function rat(n,d=1n){if(d===0n)throw Error("zero denominator");let g=gcd(n,d)*(d<0n?-1n:1n);return [n/g,d/g]}
+ function add(a,b,sign=1n){let g=gcd(a[1],b[1]);return rat(a[0]*(b[1]/g)+sign*b[0]*(a[1]/g),a[1]*(b[1]/g))}
+--- v2.125/pool185.mjs
++++ v2.126/pool187.mjs
+@@ -2,24 +2,24 @@
+ import assert from 'node:assert/strict';
+ import {createHash} from 'node:crypto';
+ import {count,encodeTiming,timingChecks} from './baseline107/scripts/timing.mjs';
+-const {weights,...summary}=count(185);
+-const checks=timingChecks(185);
+-const profiles=encodeTiming(185);
+-assert.equal(summary.nArcs,33855);
+-assert.equal(summary.profiles,729);
+-assert.equal(summary.nBins,33855*4278);
+-assert.equal(checks.checkedArms,185);
+-assert.equal(checks.distinctInteriorWeights185,181);
+-assert.equal(checks.interiorArcs185,16471);
+-const output={summary,checks,integerEntries:729*4278,zero:summary.nBins-summary.nonzero,
++const {weights,...summary}=count(187);
++const checks=timingChecks(187);
++const profiles=encodeTiming(187);
++assert.equal(summary.nArcs,34595);
++assert.equal(summary.profiles,737);
++assert.equal(summary.nBins,34595*4371);
++assert.equal(checks.checkedArms,187);
++assert.equal(checks.distinctInteriorWeights187,183);
++assert.equal(checks.interiorArcs187,16836);
++const output={summary,checks,integerEntries:737*4371,zero:summary.nBins-summary.nonzero,
+   compressed_sha256:createHash('sha256').update(profiles).digest('hex'),
+-  affine_reconstruction_checked:true,decoder_report:'decoded185.json',direct_stream_report:'expanded185.json'};
++  affine_reconstruction_checked:true,decoder_report:'decoded187.json',direct_stream_report:'expanded187.json'};
+ function put(name,x){
+  const u=new URL('./data/'+name,import.meta.url);
+  if(process.argv.includes('--write'))fs.writeFileSync(u,x);
+  else assert.ok(fs.readFileSync(u).equals(Buffer.from(x)),name);
+ }
+-put('pool185.json',JSON.stringify(output,(_,x)=>typeof x==='bigint'?x.toString():x,2)+'\n');
+-put('timing185_profiles.tsv',profiles);
++put('pool187.json',JSON.stringify(output,(_,x)=>typeof x==='bigint'?x.toString():x,2)+'\n');
++put('timing187_profiles.tsv',profiles);
+ console.log('Arcs, profiles, bins, positive, zero, profile entries:',summary.nArcs,summary.profiles,summary.nBins,summary.nonzero,output.zero,output.integerEntries);
+ console.log(checks);
+--- v2.125/expanded185.mjs
++++ v2.126/expanded187.mjs
+@@ -4,12 +4,12 @@
+ import assert from 'node:assert/strict';
+ import { count } from './baseline107/scripts/timing.mjs';
+ 
+-const profiles = count(185, true);
++const profiles = count(187, true);
+ const suffixes = new Map();
+ for (const [key, profile] of profiles) {
+   const suffix = [];
+-  for (let i = 1; i < 93; i++) {
+-    for (let j = i + 1; j <= 93; j++) {
++  for (let i = 1; i < 94; i++) {
++    for (let j = i + 1; j <= 94; j++) {
+       suffix.push(i+'\t'+j+'\t'+profile.bins[suffix.length]+'\n');
+     }
+   }
+@@ -28,18 +28,18 @@
+   size += ascii.length;
+ }
+ consume('tail\thead\tintroduced\tremoved\tcount\n');
+-for (let u = 0; u < 185; u++) {
+-  for (let v = 0; v < 185; v++) {
+-    if (v === u || v === (u + 1) % 185) continue;
++for (let u = 0; u < 187; u++) {
++  for (let v = 0; v < 187; v++) {
++    if (v === u || v === (u + 1) % 187) continue;
+     const family = !u || !v ? 'incident' : u < v ? 'forward' :
+-      (u === 184 && v === 1) ? 'double' : u === 184 || v === 1 ? 'single' : 'interior';
+-    const span = family === 'incident' ? (u === 0 ? v : 185-u) : Math.abs(v-u);
++      (u === 186 && v === 1) ? 'double' : u === 186 || v === 1 ? 'single' : 'interior';
++    const span = family === 'incident' ? (u === 0 ? v : 187-u) : Math.abs(v-u);
+     const records = suffixes.get(family+'_'+span);
+     const prefix = u+'\t'+v+'\t';
+     consume(prefix+records.join(prefix));
+     lines += records.length;
+   }
+-  if ((u+1)%9===0 || u===184){
++  if ((u+1)%9===0 || u===186){
+     assert.ok(bytes<27500000000);
+     parts.push([start0,u,bytes,part.digest('hex')]);
+     part=createHash('sha256');bytes=0;start0=u+1;
+@@ -47,8 +47,8 @@
+ }
+ assert.equal(parts.length,21);
+ const result = {lines_excluding_header: lines, size_bytes: size, sha256: hash.digest('hex'),parts};
+-assert.equal(lines, 144831690);
+-const file = new URL('./data/expanded185.json', import.meta.url);
++assert.equal(lines, 151214745);
++const file = new URL('./data/expanded187.json', import.meta.url);
+ if (process.argv.includes('--write')) writeFileSync(file, JSON.stringify(result,null,2)+'\n');
+ else assert.deepEqual(JSON.parse(readFileSync(file, 'utf8')),result);
+ console.log(result);
+--- v2.125/decode185.py
++++ v2.126/decode187.py
+@@ -16,46 +16,46 @@
+ def main():
+     if not __debug__:raise RuntimeError('Enable assertions')
+     limit_pc();lookup={};d=ROOT/'data'
+-    inp=d/'timing185_profiles.tsv';obj=json.loads((d/'pool185.json').read_bytes())
++    inp=d/'timing187_profiles.tsv';obj=json.loads((d/'pool187.json').read_bytes())
+     assert sha256(inp.read_bytes()).hexdigest()==obj['compressed_sha256']
+     for r in csv.DictReader(inp.read_text(encoding='ascii').splitlines(),delimiter='\t'):
+         scale=int(r['gcd']);key=r['family'],int(r['span'])
+-        bins=vector(r['first_row'],92,scale);diag=vector(r['diagonal'],91,scale)
+-        slope=vector(r['slope_by_i'],90,scale);delta=vector(r['changes_at_i2'],90,scale)
+-        for i in range(2,93):
++        bins=vector(r['first_row'],93,scale);diag=vector(r['diagonal'],92,scale)
++        slope=vector(r['slope_by_i'],91,scale);delta=vector(r['changes_at_i2'],91,scale)
++        for i in range(2,94):
+             b=diag[i-2]
+-            for j in range(i+1,94):
++            for j in range(i+1,95):
+                 bins.append(b)
+-                if j<93:b+=delta[j-3]+(i-2)*slope[j-3]
+-        assert len(bins)==4278 and min(bins)>=0 and key not in lookup
++                if j<94:b+=delta[j-3]+(i-2)*slope[j-3]
++        assert len(bins)==4371 and min(bins)>=0 and key not in lookup
+         lookup[key]=bins
+-    assert len(lookup)==729
++    assert len(lookup)==737
+     print('Decoded',sum(map(len,lookup.values())),'integers',flush=True)
+-    pairs=[(i,j) for i in range(1,93) for j in range(i+1,94)]
++    pairs=[(i,j) for i in range(1,94) for j in range(i+1,95)]
+     suffix={k:[f'{i}\t{j}\t{x}\n'.encode('ascii') for (i,j),x in zip(pairs,bins)] for k,bins in lookup.items()}
+     totals={k:(sum(b),sum(x>0 for x in b)) for k,b in lookup.items()}
+     header=b'tail\thead\tintroduced\tremoved\tcount\n';h=sha256(header);size=len(header)
+-    C=factorial(184)//2**92;full=3*C;positive=0;lines=0;members=set()
++    C=factorial(186)//2**93;full=3*C;positive=0;lines=0;members=set()
+     parts=[];part=sha256(header);size0=0;start0=0
+-    for u in range(185):
+-        for v in range(185):
+-            if u==v or v==(u+1)%185:continue
+-            if u==0 or v==0:key=('incident',(v-u)%185)
++    for u in range(187):
++        for v in range(187):
++            if u==v or v==(u+1)%187:continue
++            if u==0 or v==0:key=('incident',(v-u)%187)
+             elif u<v:key=('forward',v-u)
+-            else:key=(('interior','single','double')[(u==184)+(v==1)],u-v)
++            else:key=(('interior','single','double')[(u==186)+(v==1)],u-v)
+             members.add(key)
+             prefix=f'{u}\t{v}\t'.encode('ascii');chunk=prefix+prefix.join(suffix[key])
+-            part.update(chunk);h.update(chunk);size+=len(chunk);lines+=4278
++            part.update(chunk);h.update(chunk);size+=len(chunk);lines+=4371
+             weight,nz=totals[key];full+=weight;positive+=nz
+-        if u%9==8 or u==184:
++        if u%9==8 or u==186:
+             assert size-size0<27500000000
+             parts.append([start0,u,size-size0,part.hexdigest()])
+             part=sha256();size0=size;start0=u+1
+     assert len(parts)==21
+     assert members==lookup.keys() and full==int(obj['summary']['full'])
+-    assert positive==int(obj["summary"]["nonzero"]) and lines-positive==int(obj["zero"]) and lines==144831690
++    assert positive==int(obj["summary"]["nonzero"]) and lines-positive==int(obj["zero"]) and lines==151214745
+     result=dict(lines_excluding_header=lines,size_bytes=size,sha256=h.hexdigest(),parts=parts)
+-    if sys.argv[1:]==['--write']:(d/'decoded185.json').write_bytes((json.dumps(result,indent=2)+'\n').encode('ascii'))
+-    else:assert result==json.loads((d/'decoded185.json').read_bytes())==json.loads((d/'expanded185.json').read_bytes())
++    if sys.argv[1:]==['--write']:(d/'decoded187.json').write_bytes((json.dumps(result,indent=2)+'\n').encode('ascii'))
++    else:assert result==json.loads((d/'decoded187.json').read_bytes())==json.loads((d/'expanded187.json').read_bytes())
+     print(result,flush=True)
+ if __name__=='__main__':main()
+--- v2.125/weights185.py
++++ v2.126/weights187.py
+@@ -1,6 +1,6 @@
+ """Recompute per-family counts and compare all profile entries with the timing formulas."""
+ from rectangles import ROOT,limit_pc
+-from decode185 import vector
++from decode187 import vector
+ from math import factorial
+ from fractions import Fraction
+ import csv,json,sys,argparse
+@@ -8,80 +8,80 @@
+ from functools import lru_cache
+ 
+ D=ROOT/'data'
+-fac=[factorial(i) for i in range(185)]
+-C=fac[184]>>92
++fac=[factorial(i) for i in range(187)]
++C=fac[186]>>93
+ @lru_cache(None)
+ def f(n,r):
+     return fac[n]//fac[n-r] if 0<=r<=n else 0
+ 
+ def formula(family,d):
+     # Undivided counts for a fixed i, in order of increasing j.
+-    def L(t):return 186-2*t
+-    for i in range(1,93):
++    def L(t):return 188-2*t
++    for i in range(1,94):
+         partial=0
+         if family=='interior' and i>1:
+             a=L(i)-1
+-            base=4*(f(181,d)-f(a,d))+8*a*(f(181,d)-f(a-1,d))
+-        for j in range(i+1,94):
++            base=4*(f(183,d)-f(a,d))+8*a*(f(183,d)-f(a-1,d))
++        for j in range(i+1,95):
+             x=0;t=j-1
+             if family=='incident':
+                 k=2*(j-2)
+-                if i==1 and k<=d-2:x=2*fac[182-k]*f(d-2,k)
++                if i==1 and k<=d-2:x=2*fac[184-k]*f(d-2,k)
+             elif family=='forward':
+                 k=2*(j-3)
+-                if i>1:x=(16*(93-i)-4)*fac[181]
++                if i>1:x=(16*(94-i)-4)*fac[183]
+                 else:
+-                    if 0<=k<=d-2:partial+=4*f(d-2,k)*fac[181-k]
++                    if 0<=k<=d-2:partial+=4*f(d-2,k)*fac[183-k]
+                     x=partial
+             elif family=='double':
+-                if i==1:x=4*fac[183]
++                if i==1:x=4*fac[185]
+             elif family=='single':
+                 u=f(L(j),d-1)
+                 if i==1:
+                     if t>=2:partial+=f(L(t),d)+2*(t-2)*(d-1)*f(L(t)-1,d-2)
+-                    x=2*d*fac[182-d]*((183-d)*u+2*partial)
+-                else:x=4*d*fac[182-d]*u
++                    x=2*d*fac[184-d]*((185-d)*u+2*partial)
++                else:x=4*d*fac[184-d]*u
+             elif family=='interior':
+                 if i>1:
+                     if t>i:partial+=8*d*(2*f(L(t),d)+(d-1)*(4*(t-i)-3)*f(L(t)-1,d-2))
+-                    x=fac[181-d]*(base+8*d*(182-d)*f(L(j),d-1)+partial)
++                    x=fac[183-d]*(base+8*d*(184-d)*f(L(j),d-1)+partial)
+             else:raise ValueError(family)
+-            assert x>=0 and x%(1<<92)==0
+-            yield x>>92
++            assert x>=0 and x%(1<<93)==0
++            yield x>>93
+ 
+ def profile(row):
+     def vec(name,n):return vector(row[name],n,int(row['gcd']))
+-    yield from vec('first_row',92)
+-    start,change,step=vec('diagonal',91),vec('changes_at_i2',90),vec('slope_by_i',90)
++    yield from vec('first_row',93)
++    start,change,step=vec('diagonal',92),vec('changes_at_i2',91),vec('slope_by_i',91)
+     for i,v in enumerate(start,2):
+         yield v
+-        for j in range(i+1,93):
++        for j in range(i+1,94):
+             v+=change[j-3]+(i-2)*step[j-3]
+             yield v
+ 
+ def label(u,v):
+-    if u*v==0:return 'incident',(v-u)%185
++    if u*v==0:return 'incident',(v-u)%187
+     if v>u:return 'forward',v-u
+-    return ('interior','single','double')[(u==184)+(v==1)],u-v
++    return ('interior','single','double')[(u==186)+(v==1)],u-v
+ 
+ def make(write=False):
+-    db=json.loads((D/'pool185.json').read_bytes());data=db['summary']
++    db=json.loads((D/'pool187.json').read_bytes());data=db['summary']
+     values={};tot=0
+-    for row in csv.DictReader((D/'timing185_profiles.tsv').read_text().splitlines(),delimiter='\t'):
++    for row in csv.DictReader((D/'timing187_profiles.tsv').read_text().splitlines(),delimiter='\t'):
+         key=row['family'],int(row['span'])
+-        a=list(profile(row));assert len(a)==4278 and a==list(formula(*key)) and key not in values,key
++        a=list(profile(row));assert len(a)==4371 and a==list(formula(*key)) and key not in values,key
+         values[key]=sum(a),sum(x>0 for x in a);tot+=len(a)
+-    assert tot==3118662 and len(values)==729
++    assert tot==3221427 and len(values)==737
+     groups=defaultdict(lambda:[0,set(),0,0,0]);weights={}
+     out=['tail\thead\tfamily\tspan\tweight']
+-    for u in range(185):
+-        for v in range(185):
+-            if v in (u,(u+1)%185):continue
++    for u in range(187):
++        for v in range(187):
++            if v in (u,(u+1)%187):continue
+             k,d=label(u,v);w,nz=values[k,d];weights[u,v]=w
+-            g=groups[k];g[0]+=1;g[1].add(d);g[2]+=nz;g[3]+=4278-nz;g[4]+=w
++            g=groups[k];g[0]+=1;g[1].add(d);g[2]+=nz;g[3]+=4371-nz;g[4]+=w
+             out.append(f'{u}\t{v}\t{k}\t{d}\t{w}')
+-    assert len(weights)==33855 and len(set(map(lambda e:label(*e),weights)))==len(values)
+-    assert weights[0,2]*16836==C
++    assert len(weights)==34595 and len(set(map(lambda e:label(*e),weights)))==len(values)
++    assert weights[0,2]*17205==C
+     total=3*C+sum(weights.values());ratio=Fraction(total,C)
+     assert [C,3*C,total]==[int(data[k]) for k in ('C','empty','full')]
+     assert list(map(int,data['ratio']))==[ratio.numerator,ratio.denominator]
+@@ -95,7 +95,7 @@
+         value=('\n'.join(table)+'\n').encode('ascii')
+         if write:(D/name).write_bytes(value)
+         else:assert value==(D/name).read_bytes(),name
+-    print('PASS: 3,118,662 timing integers, 33,855 weights, five family subtotals, singleton and reduced ratio.')
++    print(f'PASS: {tot:,} timing integers, {len(weights):,} weights, five family subtotals, singleton and reduced ratio.')
+     print('\n'.join(lines))
+ 
+ def query(path,b):
+@@ -106,13 +106,13 @@
+         if not {'tail','head'}<=set(inp.fieldnames or []):raise ValueError('Missing tail or head')
+         edges={(int(r['tail']),int(r['head'])) for r in inp}
+     if not edges<=weights.keys():raise ValueError('Invalid optional arc')
+-    return 3*C+sum(weights[(u-b)%185,(v-b)%185] for u,v in edges)
++    return 3*C+sum(weights[(u-b)%187,(v-b)%187] for u,v in edges)
+ if __name__=='__main__':
+     if not __debug__:raise RuntimeError('Enable assertions')
+     limit_pc()
+     ap=argparse.ArgumentParser(description=__doc__)
+     ap.add_argument('--write',action='store_true');ap.add_argument('--pool')
+-    ap.add_argument('--start',default=0,type=int,choices=range(185),metavar='0..184')
++    ap.add_argument('--start',default=0,type=int,choices=range(187),metavar='0..186')
+     args=ap.parse_args()
+     if args.pool:print(query(args.pool,args.start))
+     else:make(args.write)
+--- v2.125/generate125.py
++++ v2.126/generate126.py
+@@ -1,4 +1,4 @@
+-"""Regenerate rank-75 and 185-arm numerical data sequentially in a working copy."""
++"""Regenerate rank-76 and 187-arm numerical data sequentially in a working copy."""
+ from pathlib import Path
+ import subprocess,sys,time,json
+ from rectangles import limit_pc
+@@ -15,10 +15,10 @@
+ if __name__=='__main__':
+     if not __debug__:raise RuntimeError('Enable assertions')
+     cap();start=time.monotonic()
+-    stages=[('rank75',['rank75.py','--write']),('pool185',['pool185.mjs','--write']),
+-            ('weights185',['weights185.py','--write']),('edge75',['ray75.mjs','--edge-only']),
+-            ('ray75',['ray75.mjs']),('expanded185',['expanded185.mjs','--write']),
+-            ('decode185',['decode185.py','--write'])]
++    stages=[('rank76',['rank76.py','--write']),('pool187',['pool187.mjs','--write']),
++            ('weights187',['weights187.py','--write']),('edge76',['ray76.mjs','--edge-only']),
++            ('ray76',['ray76.mjs']),('expanded187',['expanded187.mjs','--write']),
++            ('decode187',['decode187.py','--write'])]
+     for name,args in stages:
+         cmd=([sys.executable,'-B'] if args[0].endswith('.py') else ['node'])+args
+         t=time.monotonic();print('RUN',*(['python3','-B'] if args[0].endswith('.py') else ['node']),*args,flush=True)
+@@ -27,9 +27,9 @@
+         if result.returncode:
+             print(result.stdout.decode(errors='replace'),flush=True)
+             raise SystemExit(result.returncode)
+-        if name=='ray75':
++        if name=='ray76':
+             obj=json.loads(result.stdout)
+-            (ROOT/'data'/'ray75.json').write_text(json.dumps(obj,indent=2)+'\n')
++            (ROOT/'data'/'ray76.json').write_text(json.dumps(obj,indent=2)+'\n')
+         print('PASS',name,round(time.monotonic()-t,3),flush=True)
+     if sys.platform.startswith('linux'):
+         import resource
+--- v2.125/TIMING185.md
++++ v2.126/TIMING187.md
+@@ -1,23 +1,23 @@
+-# Exact timing formulas for 185 arms
++# Exact timing formulas for 187 arms
+ 
+-Let C=184!/2^92, h=93, and L_t=186−2t. Write f(n,r)=(n)_r for 0≤r≤n and zero otherwise. Empty sums vanish. A single optional arc is introduced at i and removed at j, with 1≤i<j≤93. Its contribution at these times is x_ij/2^92. Sum over times to obtain its weight. The code computes these integers without rounding.
++Let C=186!/2^93, h=94, and L_t=188−2t. Write f(n,r)=(n)_r for 0≤r≤n and zero otherwise. Empty sums vanish. A single optional arc is introduced at i and removed at j, with 1≤i<j≤94. Its contribution at these times is x_ij/2^93. Sum over times to obtain its weight. The code computes these integers without rounding.
+ 
+-Arcs incident with the starting leaf zero have span d=(v−u) mod 185. All others have d=|v−u|. A forward arc has u<v. A backward arc has one boundary contact for each true condition u=184, v=1.
++Arcs incident with the starting leaf zero have span d=(v−u) mod 187. All others have d=|v−u|. A forward arc has u<v. A backward arc has one boundary contact for each true condition u=186, v=1.
+ 
+ **Start-incident.** Only i=1 and k=2(j−2)≤d−2 contribute:
+ 
+ \[
+-x_{1j}=2(182-k)!f(d-2,k).
++x_{1j}=2(184-k)!f(d-2,k).
+ \]
+ 
+ **Forward.** In the first sum, 0≤t≤j−3 and 2t≤d−2:
+ 
+ \[
+-x_{1j}=4\sum_t f(d-2,2t)(181-2t)!,\qquad
+-x_{ij}=(16(93-i)-4)181!\quad(i>1).
++x_{1j}=4\sum_t f(d-2,2t)(183-2t)!,\qquad
++x_{ij}=(16(94-i)-4)183!\quad(i>1).
+ \]
+ 
+-**Both boundary contacts.** Only i=1 contributes, with x_1j=4·183!.
++**Both boundary contacts.** Only i=1 contributes, with x_1j=4·185!.
+ 
+ **One boundary contact.** Put
+ 
+@@ -29,11 +29,11 @@
+ Then
+ 
+ \[
+-x_{1j}=2d(182-d)![(183-d)U_j+2\sum_{t=2}^{j-1}V_t],
+-\qquad x_{ij}=4d(182-d)!U_j\quad(i>1).
++x_{1j}=2d(184-d)![(185-d)U_j+2\sum_{t=2}^{j-1}V_t],
++\qquad x_{ij}=4d(184-d)!U_j\quad(i>1).
+ \]
+ 
+-**Interior backward.** The first row vanishes. For i>1 put z=L_i−1, P=f(181,d),
++**Interior backward.** The first row vanishes. For i>1 put z=L_i−1, P=f(183,d),
+ 
+ \[
+ B_i=4(P-f(z,d))+8z(P-f(z-1,d)),\qquad
+@@ -43,13 +43,13 @@
+ The timing value is
+ 
+ \[
+-x_{ij}=(181-d)!\left[B_i+8d(182-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
++x_{ij}=(183-d)!\left[B_i+8d(184-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
+ \]
+ 
+-The optional-arc set has 185·183=33855 members. For a pool S and starting leaf b, use both residues modulo 185:
++The optional-arc set has 187·185=34595 members. For a pool S and starting leaf b, use both residues modulo 187:
+ 
+ \[
+-N_b(S)=3C+\sum_{(u,v)\in S}w((u-b)\bmod185,(v-b)\bmod185).
++N_b(S)=3C+\sum_{(u,v)\in S}w((u-b)\bmod187,(v-b)\bmod187).
+ \]
+ 
+-`weights185.py --pool pool.tsv --start b` evaluates a pool; the TSV needs `tail` and `head` columns. Duplicate input arcs are counted once. Invalid arcs are rejected. The table at `data/arcs.tsv` uses starting leaf zero.
++`weights187.py --pool pool.tsv --start b` evaluates a pool; the TSV needs `tail` and `head` columns. Duplicate input arcs are counted once. Invalid arcs are rejected. The table at `data/arcs.tsv` uses starting leaf zero.
+--- v2.125/paper/build_pdf.py
++++ v2.126/paper/build_pdf.py
+@@ -8,7 +8,7 @@
+     parser=argparse.ArgumentParser(description=__doc__)
+     parser.add_argument('--work-dir',type=Path)
+     args=parser.parse_args()
+-    work=(args.work_dir or Path(tempfile.mkdtemp(prefix='gst125_pdf_'))).resolve()
++    work=(args.work_dir or Path(tempfile.mkdtemp(prefix='gst126_pdf_'))).resolve()
+     work.mkdir(parents=True,exist_ok=True)
+     text=subprocess.check_output(['pandoc','--from=markdown+tex_math_single_backslash+autolink_bare_uris',
+                                  '--to=latex',str(ROOT/'PROOF_en.md')],text=True)
+@@ -24,7 +24,7 @@
+                               cwd=work,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+         (work/f'build{run}.log').write_bytes(result.stdout)
+         if result.returncode:raise RuntimeError('XeLaTeX failed; inspect external build log')
+-    shutil.copyfile(work/'paper.pdf',ROOT/'GST_v2.125_EN.pdf')
++    shutil.copyfile(work/'paper.pdf',ROOT/'GST_v2.126_EN.pdf')
+     print('PASS English PDF built from PROOF_en.md; two XeLaTeX passes')
+ 
+ if __name__=='__main__':main()
+--- v2.125/paper/preamble.tex
++++ v2.126/paper/preamble.tex
+@@ -13,7 +13,7 @@
+ \usepackage{fancyvrb}
+ \usepackage{xcolor}
+ \usepackage{hyperref}
+-\hypersetup{hidelinks,pdftitle={Generative Structural Theory v2.125},pdfauthor={Koji Okino},pdfsubject={DOI 10.5281/zenodo.24891397}}
++\hypersetup{hidelinks,pdftitle={Generative Structural Theory v2.126},pdfauthor={Koji Okino},pdfsubject={DOI 10.5281/zenodo.24891431}}
+ \urlstyle{same}
+ \usepackage{titlesec}
+ \titleformat{\section}{\normalfont\large\bfseries}{}{0pt}{}
+@@ -21,7 +21,7 @@
+ \usepackage{fancyhdr}
+ \pagestyle{fancy}
+ \fancyhf{}
+-\fancyhead[L]{\scriptsize GST v2.125}
++\fancyhead[L]{\scriptsize GST v2.126}
+ \fancyhead[R]{\scriptsize Koji Okino $\cdot$ SD Lab LLC}
+ \fancyfoot[C]{\small\thepage}
+ \renewcommand{\headrulewidth}{0.2pt}
+--- v2.125/copycheck125.py
++++ v2.126/copycheck126.py
+@@ -1,7 +1,7 @@
+ """Read-only whole-record SHA-256 verification and optional copy comparison.
+ 
+ Example for a separately supplied matching record:
+-python -B copycheck125.py RECORD --manifest SHA256SUMS_v2125a.txt --compare COPY
++python -B copycheck126.py RECORD --manifest SHA256SUMS_v2125a.txt --compare COPY
+ 
+ For the combined a/b folder, repeat --manifest for SHA256SUMS_v2125b.txt.
+ The union of the named manifests must cover the entire folder.
+@@ -53,7 +53,7 @@
+         try:silent(path,manifests)
+         except ValueError:return
+         raise AssertionError('Invalid record accepted')
+-    with tempfile.TemporaryDirectory(prefix='gst125_copycheck_') as tmp:
++    with tempfile.TemporaryDirectory(prefix='gst126_copycheck_') as tmp:
+         root=Path(tmp);single=root/'single';single.mkdir()
+         (single/'a.txt').write_bytes(b'A')
+         line=digest(single/'a.txt')+'  a.txt\n'
+@@ -80,11 +80,18 @@
+     p.add_argument('--manifest',action='append',help='Repeat to verify a union of records')
+     p.add_argument('--compare',type=Path)
+     p.add_argument('--self-test',action='store_true')
++    p.add_argument('--file',nargs=2,action='append',type=Path,metavar=('SOURCE','COPY'),help='Compare a delivered file pair; may be repeated')
+     a=p.parse_args()
+     if a.self_test:
+         if not __debug__:raise RuntimeError('Enable assertions for self-test')
+         self_test();return
+-    if a.directory is None:p.error('directory is required unless --self-test is given')
++    if a.file:
++        for source,copy in a.file:
++            assert source.is_file() and copy.is_file()
++            if source.stat().st_size!=copy.stat().st_size or digest(source)!=digest(copy):raise ValueError('File copies differ: '+source.name)
++            print('PASS file pair:',source.name,source.stat().st_size,digest(source))
++        if a.directory is None:return
++    if a.directory is None:p.error('directory, --file or --self-test is required')
+     manifests=a.manifest or ['SHA256SUMS.txt']
+     first=verify(a.directory,manifests)
+     if a.compare:

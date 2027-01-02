@@ -1,0 +1,76 @@
+PASS title equals structured metadata
+PASS DOI equals supplied DOI
+PASS all ten keyword strings agree in order
+PASS changed keyword is detected
+PASS five structured references agree
+PASS references agree in English proof and Zenodo text
+PASS entire description agrees
+PASS degree frequencies in PROOF_en.md
+PASS main results and DOI in PROOF_en.md
+PASS no draft placeholder in PROOF_en.md
+PASS degree frequencies in PROOF_ja.md
+PASS main results and DOI in PROOF_ja.md
+PASS no draft placeholder in PROOF_ja.md
+PASS line-anchored timing count in CHECKS
+PASS changed timing count is detected
+PASS duplicate timing count is rejected
+PASS numerical generation completed
+PASS recorded numerical memory matches log
+PASS quick measurements match log
+PASS no bytecode caches
+PASS every supplied file below 400 MB
+PASS only English PDF included
+PASS no absolute execution path in document126.log
+PASS no absolute execution path in weights187.log
+PASS no absolute execution path in weighted126.log
+PASS no absolute execution path in ray76.log
+PASS no absolute execution path in pdf_delivery126.log
+PASS no absolute execution path in example_degree14_k3.log
+PASS no absolute execution path in rank76.log
+PASS no absolute execution path in development_document126_first.log
+PASS no absolute execution path in quick126.log
+PASS no absolute execution path in decode187.log
+PASS no absolute execution path in edge76.log
+PASS no absolute execution path in expanded187.log
+PASS no absolute execution path in example_maximum_k3.log
+PASS no absolute execution path in pool187.log
+PASS no absolute execution path in verify_weighted126.log
+PASS no absolute execution path in pool187_readback.log
+PASS no absolute execution path in copycheck126_selftest.log
+PASS no absolute execution path in generate126.log
+PASS all Python sources parse
+PASS inherited collision113.py
+PASS inherited count_code.py
+PASS inherited cutoff112.py
+PASS inherited mix116.py
+PASS inherited digits.py
+PASS inherited periods113.py
+PASS inherited phase.py
+PASS inherited rectangles.py
+PASS inherited two_digits.py
+PASS inherited data/design115.json
+PASS inherited data/changes115.json
+PASS inherited paper/compare_pdf.py
+PASS inherited baseline107/scripts/records.py
+PASS inherited baseline107/scripts/timing.mjs
+PASS inherited baseline107/baseline106/scripts/exact_rows.py
+PASS inherited baseline107/baseline106/scripts/direct_rows.py
+PASS inherited baseline107/baseline106/scripts/support.py
+PASS inherited baseline107/baseline106/scripts/rank56.py
+PASS inherited baseline107/baseline106/scripts/extrema.py
+PASS inherited baseline107/baseline106/scripts/pc_limit.py
+PASS changed source rank76.py
+PASS changed source ray76.mjs
+PASS changed source pool187.mjs
+PASS changed source expanded187.mjs
+PASS changed source decode187.py
+PASS changed source weights187.py
+PASS changed source generate126.py
+PASS changed source TIMING187.md
+PASS changed source paper/build_pdf.py
+PASS changed source paper/preamble.tex
+PASS changed source copycheck126.py
+PASS PDF title DOI and numerical markers
+PASS PDF external reference DOI
+PASS PDF verification status
+PASS current document checks
