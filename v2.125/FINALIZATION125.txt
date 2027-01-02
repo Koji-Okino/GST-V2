@@ -1,0 +1,45 @@
+GST v2.125 DOI finalization, 7 December 2026.
+DOI 10.5281/zenodo.24891397 supplied by Koji Okino.
+
+Source: GST_v2.125_distribution_DOI_pending.zip, 5,809,334 bytes.
+SHA-256: 74a9d4cb4b8a62b08bafdccd3431c9594c1e1dd4f46ae56657e3f5f67f99ba77
+Source PDF: 114,234 bytes.
+SHA-256: 59f9030f3d121533036233005b7909b0aa956940ae1adfa589b697b298a2c530
+Source manifest verified: 86/86 entries, 87 members including manifest.
+
+The DOI is reflected in the English paper, Japanese companion, README,
+Zenodo metadata, document checks and PDF metadata. Final filenames omit
+the DOI-pending suffix. The README comma is removed and the old review
+request in the Japanese companion is put in the past tense.
+The mathematical body, formulas, numerical data and computational kernels
+are unchanged. The numerical verification launcher is also unchanged.
+
+The supplied v2125b report is attributed in REVIEW125.md and PROOF_ja.md:
+90 checks, 86 PASS, zero FAIL, four OPEN. It is not a new execution here.
+Its external checker and matching records were not inspected. The full
+556.158-second confirmation replay remains historical; finalization uses
+a fresh quick replay and document/integrity checks. No second full replay
+or PC-drive access is claimed during DOI finalization.
+
+The read-only copy checker now accepts multiple manifests, because the
+reported a and b records coexist in one folder. A single manifest would
+otherwise reject the other record as extra files. Tests use synthetic
+records only; actual PC and cloud-sync locations remain unaccessed.
+
+The old document and PDF-delivery logs are retained with confirmation
+suffixes. FILE_CHANGES125.json and SOURCE_DIFF125.patch remain historical
+proposal-to-confirmation records. FINAL_CHANGES125.json and
+FINAL_SOURCE_DIFF125.patch describe this DOI-finalization change instead.
+The new PDF is generated from the English source. All numerical data and
+all mathematical programs are compared with the confirmed source ZIP.
+Only PROOF_ja.md contains Japanese; no Japanese PDF is supplied.
+
+The DOI is supplied metadata, not a statement that Zenodo publication or
+upload has occurred. Koji Okino performs the Zenodo upload. After final
+review, copy the final ZIP and English PDF to both prescribed PC locations
+and verify size, SHA-256 and MD5 from the destination copies.
+
+Final PDF delivery: 81310 bytes before delivery and
+114293 bytes after delivery. Text, 108-dpi pixels, URI
+links and bookmarks agree. The received PDF is embedded unchanged in the
+ZIP. Its SHA-256 is e7cc66df0611613dd5cd14ff5de0c4346b5bbc859d565fe3a6b166646e0ec217.

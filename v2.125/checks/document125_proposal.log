@@ -1,0 +1,5 @@
+PASS no PDF, no bytecode caches, every supplied file below 400,000,000 bytes
+PASS Japanese text confined to PROOF_ja.md; all Python sources parse
+PASS source v2.124 archive size and SHA-256
+PASS 26 byte-identical inherited files: baseline107/baseline106/scripts/direct_rows.py, baseline107/baseline106/scripts/exact_rows.py, baseline107/baseline106/scripts/extrema.py, baseline107/baseline106/scripts/pc_limit.py, baseline107/baseline106/scripts/rank56.py, baseline107/baseline106/scripts/support.py, baseline107/data/expanded.json, baseline107/data/pools.json, baseline107/data/rank57.json, baseline107/data/ray57.json, baseline107/scripts/records.py, baseline107/scripts/timing.mjs, collision113.py, count_code.py, cutoff112.py, data/changes115.json, data/design115.json, data/optimal119.json, data/repertoires123.json, digits.py, mix116.py, periods113.py, phase.py, rectangles.py, repertoires123.py, two_digits.py
+PASS both proof documents contain every cost and degree histogram count; final quick log passes

@@ -1,0 +1,19 @@
+{
+  "minimal_clauses": 22,
+  "distinct_pair_clauses": 318,
+  "checked_square_minors": 1242,
+  "local_repertoires": 394,
+  "unit_cost": {
+    "dp_cases": 1970,
+    "monoid_vectors": 7690,
+    "whole_decompositions": 197
+  },
+  "positive_prices": {
+    "dp_cases": 2364,
+    "monoid_vectors": 2688
+  },
+  "all_repertoires": 302818560,
+  "polynomial_classes": 59,
+  "cost_polynomial_classes": 194,
+  "max_degree": 10
+}

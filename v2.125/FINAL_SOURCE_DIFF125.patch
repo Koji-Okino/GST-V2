@@ -1,0 +1,202 @@
+--- doi_pending/document125.py
++++ final/document125.py
+@@ -8,7 +8,8 @@
+ import argparse,ast,hashlib,json,re,subprocess,sys,zipfile
+ 
+ ROOT=Path(__file__).resolve().parent
+-PDF='GST_v2.125_EN_DOI_pending.pdf'
++PDF='GST_v2.125_EN.pdf'
++DOI='10.5281/zenodo.24891397'
+ 
+ def check(condition,label):
+     if not condition:raise AssertionError(label)
+@@ -42,7 +43,7 @@
+     else:raise AssertionError('Duplicate labelled line accepted')
+     print('PASS CHECKS: correct labelled integer, changed-count rejection and duplicate-line rejection')
+ 
+-def main(proposal=None):
++def main(proposal=None,confirmation=None):
+     files=[p for p in ROOT.rglob('*') if p.is_file()]
+     check(not any('__pycache__' in p.parts or p.suffix=='.pyc' for p in files),'no bytecode caches')
+     check(all(p.stat().st_size<=400000000 for p in files),'every supplied file at most 400,000,000 bytes')
+@@ -80,20 +81,40 @@
+     zenodo=(ROOT/'ZENODO.txt').read_text();proof=(ROOT/'PROOF_en.md').read_text()
+     check(all(x in zenodo and x in proof for x in refs),'same five references in proof and metadata')
+     pdftext=subprocess.check_output(['pdftotext','-layout',str(ROOT/PDF),'-'],text=True)
+-    check(all(s in pdftext for s in ['Generative Structural Theory v2.125','DOI pending','References','3,118,662','48,384']),'PDF text contains title, status and numerical markers')
++    check(all(s in pdftext for s in ['Generative Structural Theory v2.125',DOI,'References','3,118,662','48,384']),'PDF text contains title, status and numerical markers')
+     check('10.1007/978-3-540-68279-0_3' in pdftext,'PDF includes external DOI URL')
++    for name in ['PROOF_en.md','PROOF_ja.md','README.md','ZENODO.txt','paper/preamble.tex']:
++        current=(ROOT/name).read_text()
++        check(DOI in current,'final DOI in '+name)
++        check('DOI pending' not in current,'no current DOI placeholder in '+name)
++    check('DOI pending' not in pdftext,'no DOI placeholder in final PDF')
+     if proposal:
+         with zipfile.ZipFile(proposal) as z:
+             check(hashlib.sha256(Path(proposal).read_bytes()).hexdigest()=='229b346023d4198bd1fda2ce6e8d7f704bdd9219afcfdc403b0d1de9fcb85228','input proposal digest')
+             names=[n for n in z.namelist() if n.startswith('data/')]
+             check(all((ROOT/n).read_bytes()==z.read(n) for n in names),'all '+str(len(names))+' mathematical data files byte-identical to proposal')
++    if confirmation:
++        check(hashlib.sha256(Path(confirmation).read_bytes()).hexdigest()=='74a9d4cb4b8a62b08bafdccd3431c9594c1e1dd4f46ae56657e3f5f67f99ba77','input confirmation digest')
++        with zipfile.ZipFile(confirmation) as z:
++            data=[n for n in z.namelist() if n.startswith('data/')]
++            check(len(data)==15 and all((ROOT/n).read_bytes()==z.read(n) for n in data),'all 15 data files byte-identical to confirmation')
++            allowed={'document125.py','copycheck125.py','paper/build_pdf.py'}
++            programs=[n for n in z.namelist() if n.endswith(('.py','.mjs')) and n not in allowed]
++            check(all((ROOT/n).read_bytes()==z.read(n) for n in programs),'all '+str(len(programs))+' other programs unchanged from confirmation')
++            a=z.read('PROOF_en.md').decode();b=(ROOT/'PROOF_en.md').read_text()
++            check(a[a.index('### Abstract'):a.index('## 9.')]==b[b.index('### Abstract'):b.index('## 9.')],'English abstract and mathematical sections unchanged')
++            a=z.read('PROOF_ja.md').decode();b=(ROOT/'PROOF_ja.md').read_text()
++            # Unicode escapes keep Japanese text confined to PROOF_ja.md.
++            start='## 1\u3000';stop='## 9\u3000'
++            check(a[a.index(start):a.index(stop)]==b[b.index(start):b.index(stop)],'Japanese mathematical sections unchanged')
+     print('PASS current document checks')
+ 
+ if __name__=='__main__':
+     ap=argparse.ArgumentParser(description=__doc__)
+     ap.add_argument('--proposal',type=Path)
++    ap.add_argument('--confirmation',type=Path)
+     ap.add_argument('--self-test',action='store_true')
+     args=ap.parse_args()
+     if not __debug__:raise RuntimeError('Enable assertions')
+     if args.self_test:self_test()
+-    else:main(args.proposal)
++    else:main(args.proposal,args.confirmation)
+--- doi_pending/copycheck125.py
++++ final/copycheck125.py
+@@ -2,6 +2,9 @@
+ 
+ Example for a separately supplied matching record:
+ python -B copycheck125.py RECORD --manifest SHA256SUMS_v2125a.txt --compare COPY
++
++For the combined a/b folder, repeat --manifest for SHA256SUMS_v2125b.txt.
++The union of the named manifests must cover the entire folder.
+ 
+ The script checks every file, including the manifest in the copy comparison.
+ It does not copy files, modify a record, or assume access to a PC drive.
+@@ -18,31 +21,74 @@
+ 
+ def verify(directory,manifest):
+     directory=directory.resolve()
+-    if Path(manifest).name!=manifest:raise ValueError('Manifest must be a file name')
++    manifests=[manifest] if isinstance(manifest,str) else list(manifest)
++    if not manifests or len(manifests)!=len(set(manifests)):raise ValueError('Empty or duplicate manifest selection')
++    if any(Path(m).name!=m or '\\' in m or ':' in m for m in manifests):raise ValueError('Manifest must be a file name')
++    if any(p.is_symlink() for p in directory.rglob('*')):raise ValueError('Symbolic links are not accepted')
+     entries={}
+-    for line in (directory/manifest).read_text(encoding='utf-8-sig').splitlines():
+-        match=re.fullmatch(r'([0-9a-fA-F]{64}) [ *](.+)',line)
+-        if not match:raise ValueError('Malformed manifest line')
+-        sha,name=match.groups();p=PurePosixPath(name)
+-        if p.is_absolute() or '..' in p.parts or '\\' in name or ':' in name:raise ValueError('Unsafe manifest path')
+-        if name in entries:raise ValueError('Duplicate manifest entry')
+-        entries[name]=sha.lower()
++    for selected in manifests:
++        seen=set()
++        for line in (directory/selected).read_text(encoding='utf-8-sig').splitlines():
++            match=re.fullmatch(r'([0-9a-fA-F]{64}) [ *](.+)',line)
++            if not match:raise ValueError('Malformed manifest line')
++            sha,name=match.groups();p=PurePosixPath(name)
++            if p.is_absolute() or '..' in p.parts or '\\' in name or ':' in name:raise ValueError('Unsafe manifest path')
++            if name in seen:raise ValueError('Duplicate manifest entry')
++            if name in manifests:raise ValueError('Selected manifests must not hash each other')
++            if name in entries and entries[name]!=sha.lower():raise ValueError('Conflicting manifest entries')
++            seen.add(name);entries[name]=sha.lower()
+     actual={p.relative_to(directory).as_posix() for p in directory.rglob('*') if p.is_file()}
+-    if any(p.is_symlink() for p in directory.rglob('*')):raise ValueError('Symbolic links are not accepted')
+-    if set(entries)!=(actual-{manifest}):raise ValueError('Manifest and complete file inventory differ')
++    if set(entries)!=(actual-set(manifests)):raise ValueError('Manifest and complete file inventory differ')
++    hashes={name:digest(directory/name) for name in sorted(actual)}
+     for name,sha in entries.items():
+-        if digest(directory/name)!=sha:raise ValueError('Digest mismatch: '+name)
+-    print('PASS complete manifest:',len(entries),'entries;',len(actual),'total files')
+-    return {name:digest(directory/name) for name in sorted(actual)}
++        if hashes[name]!=sha:raise ValueError('Digest mismatch: '+name)
++    print('PASS complete manifest union:',len(manifests),'manifests;',len(entries),'entries;',len(actual),'total files')
++    return hashes
++
++def self_test():
++    import contextlib,io,shutil,tempfile
++    def silent(path,manifests):
++        with contextlib.redirect_stdout(io.StringIO()):return verify(path,manifests)
++    def rejects(path,manifests):
++        try:silent(path,manifests)
++        except ValueError:return
++        raise AssertionError('Invalid record accepted')
++    with tempfile.TemporaryDirectory(prefix='gst125_copycheck_') as tmp:
++        root=Path(tmp);single=root/'single';single.mkdir()
++        (single/'a.txt').write_bytes(b'A')
++        line=digest(single/'a.txt')+'  a.txt\n'
++        (single/'SHA256SUMS.txt').write_text(line)
++        assert len(silent(single,'SHA256SUMS.txt'))==2
++        combined=root/'combined';combined.mkdir()
++        (combined/'a.txt').write_bytes(b'A');(combined/'b.txt').write_bytes(b'B')
++        (combined/'a.sha').write_text(line)
++        (combined/'b.sha').write_text(digest(combined/'b.txt')+'  b.txt\n')
++        names=['a.sha','b.sha'];valid=silent(combined,names);assert len(valid)==4
++        rejects(combined,['a.sha'])
++        copy=root/'copy';shutil.copytree(combined,copy)
++        assert silent(copy,names)==valid
++        (copy/'a.sha').write_text(line.upper().replace('A.TXT','a.txt'))
++        assert silent(copy,names)!=valid  # content hashes agree, manifest bytes differ
++        (combined/'a.txt').write_bytes(b'changed');rejects(combined,names)
++        (combined/'a.txt').write_bytes(b'A');(combined/'extra').write_bytes(b'extra');rejects(combined,names)
++        (combined/'extra').unlink();(combined/'b.txt').unlink();rejects(combined,names)
++        print('PASS single and combined records; identical copies; partial selection, changed bytes, extra/missing files and manifest-byte differences detected')
+ 
+ def main():
+     p=argparse.ArgumentParser(description=__doc__)
+-    p.add_argument('directory',type=Path)
+-    p.add_argument('--manifest',default='SHA256SUMS.txt')
++    p.add_argument('directory',type=Path,nargs='?')
++    p.add_argument('--manifest',action='append',help='Repeat to verify a union of records')
+     p.add_argument('--compare',type=Path)
+-    a=p.parse_args();first=verify(a.directory,a.manifest)
++    p.add_argument('--self-test',action='store_true')
++    a=p.parse_args()
++    if a.self_test:
++        if not __debug__:raise RuntimeError('Enable assertions for self-test')
++        self_test();return
++    if a.directory is None:p.error('directory is required unless --self-test is given')
++    manifests=a.manifest or ['SHA256SUMS.txt']
++    first=verify(a.directory,manifests)
+     if a.compare:
+-        second=verify(a.compare,a.manifest)
++        second=verify(a.compare,manifests)
+         if first!=second:raise ValueError('Copies differ, including manifest')
+         print('PASS copy comparison:',len(first),'files including manifest')
+ 
+--- doi_pending/paper/build_pdf.py
++++ final/paper/build_pdf.py
+@@ -12,7 +12,10 @@
+     work.mkdir(parents=True,exist_ok=True)
+     text=subprocess.check_output(['pandoc','--from=markdown+tex_math_single_backslash+autolink_bare_uris',
+                                  '--to=latex',str(ROOT/'PROOF_en.md')],text=True)
+-    text=re.sub(r'DOI 10\.5281/zenodo\.\d+',lambda m:r'\newline\mbox{'+m.group()+'}',text)
++    references=re.search(r'\\(?:sub)*section\{References\}',text)
++    if references is None:raise ValueError('References heading missing')
++    start=references.start()
++    text=text[:start]+re.sub(r'DOI 10\.5281/zenodo\.\d+',lambda m:r'\newline\mbox{'+m.group()+'}',text[start:])
+     preamble=(ROOT/'paper/preamble.tex').read_text()
+     (work/'paper.tex').write_text(preamble+'\n\\begin{document}\n'+text+'\n\\end{document}\n')
+     env=dict(os.environ);env['TEXMFVAR']=str(work/'texmf-var')
+@@ -21,7 +24,7 @@
+                               cwd=work,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+         (work/f'build{run}.log').write_bytes(result.stdout)
+         if result.returncode:raise RuntimeError('XeLaTeX failed; inspect external build log')
+-    shutil.copyfile(work/'paper.pdf',ROOT/'GST_v2.125_EN_DOI_pending.pdf')
++    shutil.copyfile(work/'paper.pdf',ROOT/'GST_v2.125_EN.pdf')
+     print('PASS English PDF built from PROOF_en.md; two XeLaTeX passes')
+ 
+ if __name__=='__main__':main()
+--- doi_pending/paper/preamble.tex
++++ final/paper/preamble.tex
+@@ -13,7 +13,7 @@
+ \usepackage{fancyvrb}
+ \usepackage{xcolor}
+ \usepackage{hyperref}
+-\hypersetup{hidelinks,pdftitle={Generative Structural Theory v2.125},pdfauthor={Koji Okino},pdfsubject={DOI pending}}
++\hypersetup{hidelinks,pdftitle={Generative Structural Theory v2.125},pdfauthor={Koji Okino},pdfsubject={DOI 10.5281/zenodo.24891397}}
+ \urlstyle{same}
+ \usepackage{titlesec}
+ \titleformat{\section}{\normalfont\large\bfseries}{}{0pt}{}

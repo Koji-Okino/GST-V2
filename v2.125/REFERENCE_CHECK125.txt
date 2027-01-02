@@ -1,0 +1,15 @@
+Bibliographic check, 7 December 2026.
+
+Hoffman, A. J., and Kruskal, J. B. (2010), Integral Boundary Points of
+Convex Polyhedra, in 50 Years of Integer Programming 1958-2008, pp. 49-76.
+DOI URL: https://doi.org/10.1007/978-3-540-68279-0_3
+Primary-volume copy consulted:
+https://sites.math.washington.edu/~thomas/teaching/m514_web/50YearsIP.pdf
+
+The chapter opening gives the title, authors, printed page 49 and DOI.
+The extracted running headers continue through printed page 76; the next
+chapter starts on printed page 77. This confirms the cited page span and
+bibliographic identity from the volume itself. The introduction states
+the integer-right-hand-side / total-unimodularity vertex principle.
+This is not a claim of checking every proof in the historical chapter.
+The book PDF is not redistributed in this package.

@@ -1,0 +1,20 @@
+PASS saved catalogue, boundary and infinite rank certificate, 185-arm profiles and all 21 stream digests
+RUN repertoires123.py
+PASS all 302818560 strong 289259520 forced81 13559040
+Minimal sizes {17: 14, 18: 172, 19: 454, 20: 368, 21: 72} cut witnesses 33696
+Incidences [('all', 8510739200), ('strong', 8142748160)]
+RUN fixed125.py
+Traceback (most recent call last):
+  File "<redacted>/fixed125.py", line 150, in <module>
+    else:assert json.loads(path.read_text())==obj
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "<redacted>/verify125.py", line 55, in <module>
+    run('repertoires123.py');run('fixed125.py');run('verify_fixed125.py')
+                             ^^^^^^^^^^^^^^^^^^
+  File "<redacted>/verify125.py", line 54, in run
+    subprocess.run(cmd,cwd=ROOT,check=True)
+  File "<redacted>/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['<redacted>/python3', '-B', 'fixed125.py']' returned non-zero exit status 1.

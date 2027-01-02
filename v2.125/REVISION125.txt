@@ -1,0 +1,59 @@
+Historical GST v2.125 DOI-pending confirmation revision, 7 December 2026.
+For final DOI 10.5281/zenodo.24891397, see FINALIZATION125.txt.
+
+Input proposal ZIP: 5,692,366 bytes.
+SHA-256: 229b346023d4198bd1fda2ce6e8d7f704bdd9219afcfdc403b0d1de9fcb85228
+Input manifest: 69/69 entries verified, 70 members including the manifest.
+
+The theorem formulas and all data/ files are unchanged. The timing-count
+display in weights185.py is corrected to 3,118,662. Its assertion and
+calculations are unchanged. generate125.py now prints a portable Python
+label while still invoking the same executable. verify125.py receives
+only a distribution-description docstring change.
+
+Historical-log sanitization counts:
+  checks/development_fixed125_first.log: 6 absolute-path replacements.
+  checks/development_quick125_first.log: 5 absolute-path replacements.
+  checks/generate125.log: 3 absolute-path replacements.
+
+No complete original absolute path is reproduced in this revision record
+or the distributed source diff. The two historical successful logs
+weights185.log and quick125.log also receive the display-text correction.
+All other historical-log bytes are unchanged. These are declared edited
+historical records, not untouched originals. The proposal document log
+is renamed document125_proposal.log; its producer remains unavailable.
+
+The new document125.py includes multiline keyword normalization and
+line-anchored extraction of named CHECKS quantities. It is a new checker,
+not a reconstruction of the unavailable chk2125a_v1 or document producer.
+Its source is distributed. The new verify_high_degree125.py supplements
+the unchanged original fixed-design verifier. The English PDF is built
+from the English proof; only PROOF_ja.md contains Japanese text.
+
+The supplied review report, the unresolved review scope, and two reported
+procedural deviations are preserved in REVIEW125.md and PROOF_ja.md.
+No claim is made of accessing or verifying the PC L: or G: copies.
+No Zenodo upload is performed. A separate confirmation run record follows
+in CHECKS.txt after actual execution. SOURCE_DIFF125.patch contains the
+changes to existing Python programs only, with relative file labels.
+
+PDF formatting: comma spacing in the component table permits line wraps;
+the type sets and all mathematical statements are unchanged. The first
+local PDF build stopped because the XeLaTeX format cache was unavailable;
+providing the existing local format cache allowed the build to finish.
+
+copycheck125.py is a new read-only complete-inventory verifier. It accepts
+an external matching manifest and compares all files, including that
+manifest, across two supplied directories. No PC matching record is
+bundled or claimed as verified here.
+
+Final PDF byte reconciliation:
+Delivery reserialized the standalone PDF from 81,299 to 114,234 bytes.
+The received standalone PDF is now the canonical distributed PDF, also
+embedded byte-for-byte in the ZIP. The source-built and received PDFs
+have identical extracted text, rendered pixels at 108 dpi and URI links
+on all seven pages. No mathematical or visual content changed.
+See checks/pdf_delivery125_confirmation.log and paper/compare_pdf.py (PyMuPDF).
+The current document check and archive manifest were rerun/refreshed
+after this reconciliation. The source build remains reproducible in
+content; exact PDF bytes can depend on serialization and build metadata.

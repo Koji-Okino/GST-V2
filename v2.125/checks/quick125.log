@@ -1,0 +1,31 @@
+PASS saved catalogue, boundary and infinite rank certificate, 185-arm profiles and all 21 stream digests
+RUN repertoires123.py
+PASS all 302818560 strong 289259520 forced81 13559040
+Minimal sizes {17: 14, 18: 172, 19: 454, 20: 368, 21: 72} cut witnesses 33696
+Incidences [('all', 8510739200), ('strong', 8142748160)]
+RUN fixed125.py
+PASS repertoires 302818560 costs {17: 81788928, 18: 142934016, 19: 67633152, 20: 10220544, 21: 241920}
+Degrees {0: 45427200, 1: 80446720, 2: 79811200, 3: 52754880, 4: 26434880, 5: 11820160, 6: 4512000, 7: 1318080, 8: 262720, 9: 29440, 10: 1280}
+Distinct count polynomials 59 cost-polynomial pairs 194
+Examples [{'name': 'all_types', 'repertoire': [81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121], 'minimum_size': 17, 'counts': [1, 14, 69, 216, 525, 1086, 2009, 3424, 5481, 8350, 12221, 17304], 'degree': 4}, {'name': 'degree_ten', 'repertoire': [81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 114, 115, 116, 118, 119, 120, 121], 'minimum_size': 19, 'counts': [1, 168, 4347, 48384, 330750, 1642032, 6497106, 21694464, 63486423, 167167000, 403696293, 907006464], 'degree': 10}, {'name': 'degree_ten_cost_twenty', 'repertoire': [81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 107, 108, 109, 110, 111, 112, 114, 115, 116, 118, 119, 120, 121], 'minimum_size': 20, 'counts': [1, 168, 4347, 48384, 330750, 1642032, 6497106, 21694464, 63486423, 167167000, 403696293, 907006464], 'degree': 10}]
+RUN verify_fixed125.py
+PASS 861 physical pairs, 318 distinct clauses, 22 minimal clauses, bipartite signs and 1242 square minors
+PASS local group 0 menus 3 unit-cost and positive-price DP
+PASS local group 1 menus 107 unit-cost and positive-price DP
+PASS local group 2 menus 5 unit-cost and positive-price DP
+PASS local group 3 menus 11 unit-cost and positive-price DP
+PASS local group 4 menus 268 unit-cost and positive-price DP
+PASS {"all_repertoires": 302818560, "checked_square_minors": 1242, "cost_polynomial_classes": 194, "distinct_pair_clauses": 318, "local_repertoires": 394, "max_degree": 10, "minimal_clauses": 22, "polynomial_classes": 59, "positive_prices": {"dp_cases": 2364, "monoid_vectors": 2688}, "unit_cost": {"dp_cases": 1970, "monoid_vectors": 7690, "whole_decompositions": 197}}
+PASS fixed-design checks seconds 38.72
+RUN weights185.py
+PASS: 3,118,662 timing integers, 33,855 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	366	183	16928	1548820
+forward	16653	182	71224881	16653
+interior	16471	181	68947606	1515332
+single	364	182	544180	1013012
+double	1	1	92	4186
+RUN ray75.mjs --edge-only
+{"leastPositive":[74,75],"checkedThrough":76}
+Largest child peak RSS bytes 59322368
+PASS quick seconds 43.896

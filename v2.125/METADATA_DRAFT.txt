@@ -1,0 +1,29 @@
+Historical proposal metadata; DOI pending. Use ZENODO.txt for current submission metadata.
+
+Title
+Generative Structural Theory v2.125 — Shortest Fixed Interval Designs in All 302,818,560 Separating Repertoires, Decomposition into Minimum Repertoires, and Shortest-Chain Counts for Every 185-Arm Pool
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Description
+How does restricting the available interval queries change an optimal fixed observation schedule? In the continued-fraction experiment at denominator 1,003,944, the 70 compatible histories form 42 observational classes and the 41 interval types have 302,818,560 separating repertoires. For each such repertoire P, with at most e substitutions and u marked erasures, we determine the minimum fixed length as m(P)(2e+u+1). Four absence conditions give m(P) in {17,18,19,20,21}; the respective repertoire counts are 81,788,928, 142,934,016, 67,633,152, 10,220,544 and 241,920.
+
+Every shortest multiplicity vector is a sum of 2e+u+1 incidence vectors of minimum-cardinality separating subsets of P. More generally, for arbitrary strictly positive per-type prices, minimum cost scales by the same factor and every optimum decomposes into minimum-price separating subsets. The argument uses the forest incidence structure of the 22 minimal pair-separation constraints and total unimodularity.
+
+Explicit formulas count all shortest fixed designs, ignoring call order and equivalent representative indices. Exactly 59 counting polynomials and 194 pairs of minimum size and counting polynomial occur. The degrees range from zero to ten; exactly 1,280 repertoires attain degree ten. The full-repertoire formula of v2.119 is recovered. The adaptive optimum from v2.124 remains the same across all these repertoires.
+
+The proposal also establishes K(75)=2,713 and gives the shortest length, 93, and an additive shortest-chain count for each of the 2^33855 fixed optional-arc pools on 185 arms. It includes proofs, exact reproduction programs, the polynomial catalogue, finite and infinite rank certificates, timing profiles and streamed checks covering 144,831,690 labelled bins. The included checks are author-side; independent validation has not been performed.
+
+Keywords
+fixed query design; adversarial substitutions; marked erasures;
+separating repertoire; total unimodularity; integer decomposition;
+minimum cost; counting polynomial; adaptive identification;
+continued fractions; stabilization threshold; shortest chains
+
+Resource type: Publication / Preprint
+Language: English
+License: Creative Commons Attribution 4.0 International
+References: See REFERENCES.txt (five entries).

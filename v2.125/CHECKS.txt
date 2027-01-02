@@ -1,0 +1,191 @@
+GST v2.125 finalized distribution: executed checks and scope
+DOI 10.5281/zenodo.24891397.
+
+HISTORICAL PROPOSAL RUNS (not the current confirmation replay)
+7 December 2026. Author-side checks; independent validation not performed.
+
+Environment: Linux, 64-bit Python 3.12.16, Node.js v24.22.3.
+Memory ceiling: 27,500,000,000 bytes. Numerical stages run sequentially.
+The reported RSS is bytes, converted from Linux ru_maxrss using 1024.
+
+Source: finalized GST_v2.124_distribution.zip, 12,362,187 bytes.
+SHA-256: 13dedcd71ca8301f29b9f07dfa06b410484ef3233f5cd6f93123a93749eca26a
+The inherited experiment kernels and baseline files are included.
+
+Fixed-design generation and verification:
+  python -B fixed125.py --write
+  python -B verify_fixed125.py --write
+Final fixed-design verification: PASS; 38.571 seconds.
+  Physical class pairs: 861; distinct pair clauses: 318; minimal rows: 22.
+  Square minors in the small incidence blocks: 1,242, all in {-1,0,1}.
+  Separating local repertoires: 394, in groups of 3,107,5,11,268.
+  Unit-cost DP cases at k=0,...,4: 1,970.
+  Distinct-sum vectors counted across those cases: 7,690.
+  Two seeded positive integer price assignments per local repertoire:
+    2,364 DP cases at k=1,2,3; 2,688 distinct-sum vectors across cases.
+  Whole-repertoire decomposition examples: 197.
+  All repertoires: 302,818,560; distinct count polynomials: 59.
+  Distinct (minimum size, count polynomial) pairs: 194.
+  Maximum degree: 10, attained in 1,280 repertoires.
+  The all-budget and all-price claims use the proofs, not extrapolation
+  from these finite DP checks.
+
+Numerical generation actually executed:
+  python -B generate125.py
+  rank75.py --write:         PASS, 13.901 seconds
+  pool185.mjs --write:       PASS, 21.773 seconds
+  weights185.py --write:     PASS, 2.681 seconds
+  ray75.mjs --edge-only:     PASS, 0.308 seconds
+  ray75.mjs:                 PASS, 315.637 seconds
+  expanded185.mjs --write:   PASS, 107.221 seconds
+  decode185.py --write:     PASS, 70.593 seconds
+  Total launcher time: 532.114 seconds.
+  Largest child peak RSS: 1,765,171,200 bytes.
+
+Rank: K(75)=2,713, with 18,949 finite spans checked by direct sums and
+moments. Four triangular tables have 475,312 mixed differences in total,
+none negative. The small-s comparison has 4,788 sign rows and 1,277
+translated rows, with no negative coefficient or failed base comparison.
+
+185 arms: shortest length 93, with 33,855 optional arcs.
+729 timing profiles, 4,278 time pairs, 3,118,662 timing integers.
+144,831,690 labelled bins: 140,733,687 positive and 4,098,003 zero.
+Both streamed methods produce 45,185,097,910 cumulative bytes.
+All 21 part digests and the complete digest agree.
+Complete SHA-256:
+250e81b1cb58bf9caa50571324e6d2140c1feb58431908c3a38cbdec4722789a
+The final part covers tails 180 through 184, with 1,066,562,971 bytes.
+Neither full stream is saved as a file. No file over 400 MB is supplied.
+
+Pre-manifest quick replay:
+  python -B verify125.py --quick --skip-manifest
+See checks/quick125.log for its final result, elapsed time and RSS.
+Final result: PASS; 43.896 seconds; largest child RSS 59,322,368 bytes.
+This runs the repertoire, catalogue, independent DP, weight and horizontal
+rank checks, and compares saved numerical summaries. It does not replay
+the complete streams or infinite Newton calculation; those were executed
+by the generation command recorded above. The full no-flag verify125.py
+launcher is provided for review but is not claimed as a separate executed
+full replay. The quick log is included before SHA256SUMS.txt is assembled.
+
+Development corrections before packaging:
+1. The decomposition API initially accessed an unavailable type in a
+   constraint row. Each row is now intersected with the supplied P.
+   See checks/development_fixed125_first.log.
+2. The initial quick launcher compared a native catalogue's tuples and
+   integer keys against JSON lists and string keys. Both sides now use
+   identical JSON conversion. See checks/development_quick125_first.log.
+These were implementation/checker corrections. The theorem formulas and
+saved mathematical data were not changed by them. Final logs are separate.
+
+Integrity:
+SHA256SUMS.txt covers all supplied files except itself. The distribution ZIP
+is assembled only after the included logs and documents are closed, then
+extracted into a fresh directory for manifest-only verification. The
+archive's final byte size and SHA-256 are reported with the handoff; they
+are not embedded in a circular self-hash. Packaging checks do not replace
+independent mathematical review.
+
+Historical-log edits in this confirmation:
+Absolute paths in the two initial failure logs and generate125.log were
+replaced by redacted relative labels: 14 replacements in total. Failure
+types, line numbers, statements, results and recorded measurements are
+preserved. The timing-count display was corrected in weights185.log and
+quick125.log. These logs are edited historical records, not untouched
+originals and not new executions. See REVISION125.txt for per-file counts.
+The original document125.log is retained as document125_proposal.log;
+its producer is still unavailable. document125.py is a new reproducible
+current checker, with a separately generated document125.log.
+
+HISTORICAL DOI-PENDING CONFIRMATION RUN (7 December 2026; author-side)
+Environment: Linux, 64-bit Python 3.12.16, Node.js v24.22.3.
+Command: python -B verify125.py --skip-manifest
+Result: PASS full; 556.158 seconds.
+Largest child peak RSS: 1655857152 bytes, below 27,500,000,000 bytes.
+Log: checks/confirmation_full125.log.
+This replays the fixed-design checks, weights, rank boundary rows,
+timing profiles, infinite Newton calculation, direct labelled expansion
+and separate decoding. All numerical stages are sequential. This is a
+new full replay with the manifest skipped before package closure, not a
+claim that the final archive manifest existed at replay time.
+The fixed-design diagnostics remain 1,970 unit-cost cases, 7,690 summed
+vectors, 2,364 positive-price cases, 2,688 summed vectors and 197 whole
+decomposition examples. All 475,312 Newton differences and 144,831,690
+stream bins are recomputed; all 21 parts and the full digest match.
+
+Supplemental command: python -B verify_high_degree125.py
+Result: PASS, six local choices and 12 DP cases at k=5,6.
+Log: checks/high_degree125.log.
+Parser command: python -B document125.py --self-test
+Result: PASS, wrapped keywords, label-anchored CHECKS parsing and mutation
+controls. Log: checks/parsing125.log.
+
+Current document checker: python -B document125.py
+For the input-byte comparison, supply --proposal followed by the original
+proposal ZIP path. Log now retained as checks/document125_confirmation.log. The 15 files below data/
+are byte-identical to the received proposal. The English PDF has seven
+pages; rendered pages were inspected, and the final TeX build has no
+overfull boxes or missing-character warnings. The external reference DOI
+is clickable; the author's DOI identifiers are not split by hyphenation.
+
+The reference page-span check is recorded in REFERENCE_CHECK125.txt.
+No original reviewer-side OPEN result is retrospectively changed. The
+original review checker, 54-file record, historical execution measurements
+and historical document-log producer were not recovered. No formal
+machine proof or independent validation is claimed. L: and G: were not
+accessed here. The prescribed copy and read-back commands are instructions.
+
+Historical DOI-pending PDF byte reconciliation:
+Delivery reserialized the standalone PDF from 81,299 to 114,234 bytes.
+The received standalone PDF is now the canonical distributed PDF, also
+embedded byte-for-byte in the ZIP. The source-built and received PDFs
+have identical extracted text, rendered pixels at 108 dpi and URI links
+on all seven pages. No mathematical or visual content changed.
+See checks/pdf_delivery125_confirmation.log and paper/compare_pdf.py (PyMuPDF).
+The current document check and archive manifest were rerun/refreshed
+after this reconciliation. The source build remains reproducible in
+content; exact PDF bytes can depend on serialization and build metadata.
+
+DOI FINALIZATION CHECKS (7 December 2026; author-side)
+DOI 10.5281/zenodo.24891397.
+Command: python -B verify125.py --quick --skip-manifest
+Result: PASS quick; 43.191 seconds.
+Largest child peak RSS: 60588032 bytes.
+Log: checks/final_quick125.log.
+The full replay recorded above remains a prior confirmation run. It was
+not repeated during DOI finalization; the mathematical programs and data
+are unchanged. No new reviewer-side 90-check execution is claimed.
+
+python -B document125.py --self-test: PASS.
+Log: checks/final_parsing125.log.
+python -B copycheck125.py --self-test: PASS.
+Log: checks/final_copycheck125.log. Cases cover single and combined records,
+identical copies, partial-manifest selection, changed data, extra/missing
+files and different manifest bytes. Only synthetic records are used.
+
+The English PDF was rebuilt with Pandoc and two XeLaTeX passes. Its seven
+rendered pages were inspected; no overfull box or missing glyph warning
+remains. All four fonts are embedded; 13 bookmarks and the single DOI
+URI link are preserved. The DOI is present in text and PDF metadata.
+
+For final delivery, the built PDF (81310 bytes) and received PDF
+(114293 bytes) have identical page text, 108-dpi pixels,
+URI links and bookmarks. See checks/pdf_delivery125.log. The received
+standalone PDF is the exact PDF embedded in the final ZIP. This final log
+is separate from pdf_delivery125_confirmation.log for the prior version.
+
+Final document checks are in checks/document125.log. Optional --confirmation
+accepts the original DOI-pending confirmation ZIP and checks its digest,
+all 15 data files, the 30 other Python/JavaScript programs, the English
+abstract and mathematical sections, and Japanese mathematical sections.
+Only the document checker, copy checker, PDF builder and PDF preamble have
+changed among program/build sources. The numerical launcher is unchanged.
+FINAL_SOURCE_DIFF125.patch records these changes; FINAL_CHANGES125.json
+records the file-level changes. The manifest is closed after these logs.
+Archive extraction and byte integrity are checked after assembly and again
+on the delivered ZIP. Final archive hashes are reported with the handoff.
+
+The supplied v2125b result (86 PASS, zero FAIL, four OPEN) is attributed in
+REVIEW125.md. Its four OPEN items are preserved as that report's scope.
+No independent validation, new full replay, actual PC L:/G: read-back,
+Zenodo upload or publication is claimed by this finalization.

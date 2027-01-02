@@ -1,0 +1,46 @@
+Title
+Generative Structural Theory v2.125 — Shortest Fixed Interval Designs in All 302,818,560 Separating Repertoires, Decomposition into Minimum Repertoires, and Shortest-Chain Counts for Every 185-Arm Pool
+
+DOI
+10.5281/zenodo.24891397
+
+Version
+v2.125
+
+Publication date
+2026-12-07 (prepared date; confirm the publication date at upload).
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Description
+How does restricting the available interval queries change an optimal fixed observation schedule? In the continued-fraction experiment at denominator 1,003,944, the 70 compatible histories form 42 observational classes and the 41 interval types have 302,818,560 separating repertoires. For each such repertoire P, with at most e substitutions and u marked erasures, we determine the minimum fixed length as m(P)(2e+u+1). Four absence conditions give m(P) in {17,18,19,20,21}; the respective repertoire counts are 81,788,928, 142,934,016, 67,633,152, 10,220,544 and 241,920.
+
+Every shortest multiplicity vector is a sum of 2e+u+1 incidence vectors of minimum-cardinality separating subsets of P. More generally, for arbitrary strictly positive per-type prices, minimum cost scales by the same factor and every optimum decomposes into minimum-price separating subsets. The argument uses the forest incidence structure of the 22 minimal pair-separation constraints and total unimodularity.
+
+Explicit formulas count all shortest fixed designs, ignoring call order and equivalent representative indices. Exactly 59 counting polynomials and 194 pairs of minimum size and counting polynomial occur. The degrees range from zero to ten; exactly 1,280 repertoires attain degree ten. The full-repertoire formula of v2.119 is recovered. The adaptive optimum from v2.124 remains the same across all these repertoires.
+
+The paper also establishes K(75)=2,713 and gives the shortest length, 93, and an additive shortest-chain count for each of the 2^33855 fixed optional-arc pools on 185 arms. It includes proofs, exact reproduction programs, the polynomial catalogue, finite and infinite rank certificates, timing profiles and streamed checks covering 144,831,690 labelled bins. The included checks are author-side; independent validation has not been performed.
+
+Keywords
+fixed query design; adversarial substitutions; marked erasures;
+separating repertoire; total unimodularity; integer decomposition;
+minimum cost; counting polynomial; adaptive identification;
+continued fractions; stabilization threshold; shortest chains
+
+Resource type: Publication / Preprint
+Language: English
+License: Creative Commons Attribution 4.0 International
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.124 — Optimal First Queries at Every Error Budget in All 302,818,560 Separating Interval Repertoires, a Three-Block Reduction, and Shortest-Chain Counts for Every 183-Arm Pool. Zenodo. DOI 10.5281/zenodo.24891378
+2. Okino, K. (2026). Generative Structural Theory v2.123 — All 302,818,560 Separating Interval Repertoires, Optimal First Queries in 289,259,520 Repertoires at Every Error Budget, and Shortest-Chain Counts for Every 181-Arm Pool. Zenodo. DOI 10.5281/zenodo.24863839
+3. Okino, K. (2026). Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860215
+4. Hoffman, A. J., and Kruskal, J. B. (2010). Integral Boundary Points of Convex Polyhedra. In M. Jünger et al. (eds.), 50 Years of Integer Programming 1958–2008, pp. 49–76. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-540-68279-0_3
+5. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+Files
+GST_v2.125_EN.pdf
+GST_v2.125_distribution.zip

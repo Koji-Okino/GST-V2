@@ -1,0 +1,126 @@
+PASS no bytecode caches
+PASS every supplied file at most 400,000,000 bytes
+PASS English PDF is the only PDF
+PASS language boundary rectangles.py
+PASS language boundary METADATA_DRAFT.txt
+PASS language boundary phase.py
+PASS language boundary PROOF_en.md
+PASS language boundary weights185.py
+PASS language boundary ZENODO.txt
+PASS language boundary REVIEW125.md
+PASS language boundary PROOF_ja.md
+PASS language boundary count_code.py
+PASS language boundary periods113.py
+PASS language boundary document125.py
+PASS language boundary cutoff112.py
+PASS language boundary fixed125.py
+PASS language boundary ray75.mjs
+PASS language boundary verify125.py
+PASS language boundary two_digits.py
+PASS language boundary copycheck125.py
+PASS language boundary SHA256SUMS.txt
+PASS language boundary mix116.py
+PASS language boundary REFERENCES.txt
+PASS language boundary CHECKS.txt
+PASS language boundary SOURCE_DIFF125.patch
+PASS language boundary rank75.py
+PASS language boundary decode185.py
+PASS language boundary verify_high_degree125.py
+PASS language boundary collision113.py
+PASS language boundary digits.py
+PASS language boundary repertoires123.py
+PASS language boundary FILE_CHANGES125.json
+PASS language boundary TIMING185.md
+PASS language boundary verify_fixed125.py
+PASS language boundary generate125.py
+PASS language boundary README.md
+PASS language boundary pool185.mjs
+PASS language boundary REFERENCE_CHECK125.txt
+PASS language boundary expanded185.mjs
+PASS language boundary REVISION125.txt
+PASS language boundary data/fixed125.json
+PASS language boundary data/timing185_profiles.tsv
+PASS language boundary data/rank75.json
+PASS language boundary data/families.tsv
+PASS language boundary data/optimal119.json
+PASS language boundary data/design115.json
+PASS language boundary data/expanded185.json
+PASS language boundary data/pool185.json
+PASS language boundary data/ray75.json
+PASS language boundary data/decoded185.json
+PASS language boundary data/arcs.tsv
+PASS language boundary data/repertoires123.json
+PASS language boundary data/spans75.json
+PASS language boundary data/changes115.json
+PASS language boundary data/verification125.json
+PASS language boundary checks/quick125.log
+PASS language boundary checks/expanded185.log
+PASS language boundary checks/generate125.log
+PASS language boundary checks/weights185.log
+PASS language boundary checks/pdf_delivery125.log
+PASS language boundary checks/document125_proposal.log
+PASS language boundary checks/verify_fixed125.log
+PASS language boundary checks/parsing125.log
+PASS language boundary checks/ray75.log
+PASS language boundary checks/fixed125.log
+PASS language boundary checks/pool185.log
+PASS language boundary checks/confirmation_full125.log
+PASS language boundary checks/development_quick125_first.log
+PASS language boundary checks/high_degree125.log
+PASS language boundary checks/document125.log
+PASS language boundary checks/development_fixed125_first.log
+PASS language boundary checks/rank75.log
+PASS language boundary checks/edge75.log
+PASS language boundary checks/decode185.log
+PASS language boundary paper/preamble.tex
+PASS language boundary paper/build_pdf.py
+PASS language boundary paper/compare_pdf.py
+PASS language boundary baseline107/data/expanded.json
+PASS language boundary baseline107/data/pools.json
+PASS language boundary baseline107/data/rank57.json
+PASS language boundary baseline107/data/ray57.json
+PASS language boundary baseline107/scripts/records.py
+PASS language boundary baseline107/scripts/timing.mjs
+PASS language boundary baseline107/baseline106/scripts/exact_rows.py
+PASS language boundary baseline107/baseline106/scripts/direct_rows.py
+PASS language boundary baseline107/baseline106/scripts/support.py
+PASS language boundary baseline107/baseline106/scripts/rank56.py
+PASS language boundary baseline107/baseline106/scripts/extrema.py
+PASS language boundary baseline107/baseline106/scripts/pc_limit.py
+PASS all Python sources parse
+PASS no absolute execution path in quick125.log
+PASS no absolute execution path in expanded185.log
+PASS no absolute execution path in generate125.log
+PASS no absolute execution path in weights185.log
+PASS no absolute execution path in pdf_delivery125.log
+PASS no absolute execution path in document125_proposal.log
+PASS no absolute execution path in verify_fixed125.log
+PASS no absolute execution path in parsing125.log
+PASS no absolute execution path in ray75.log
+PASS no absolute execution path in fixed125.log
+PASS no absolute execution path in pool185.log
+PASS no absolute execution path in confirmation_full125.log
+PASS no absolute execution path in development_quick125_first.log
+PASS no absolute execution path in high_degree125.log
+PASS no absolute execution path in document125.log
+PASS no absolute execution path in development_fixed125_first.log
+PASS no absolute execution path in rank75.log
+PASS no absolute execution path in edge75.log
+PASS no absolute execution path in decode185.log
+PASS twelve README keywords
+PASS multiline keywords agree with ZENODO
+PASS multiline keywords agree with historical draft
+PASS both histograms in PROOF_en.md
+PASS both histograms in PROOF_ja.md
+PASS line-anchored CHECKS timing count
+PASS line-anchored CHECKS repertoire count
+PASS corrected display matches timing count
+PASS original numerical assertion retained
+PASS confirmation full replay completed
+PASS confirmation rank recomputation completed
+PASS same five references in proof and metadata
+PASS PDF text contains title, status and numerical markers
+PASS PDF includes external DOI URL
+PASS input proposal digest
+PASS all 15 mathematical data files byte-identical to proposal
+PASS current document checks

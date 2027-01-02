@@ -1,0 +1,30 @@
+--- proposal/weights185.py
++++ confirmation/weights185.py
+@@ -95,7 +95,7 @@
+         value=('\n'.join(table)+'\n').encode('ascii')
+         if write:(D/name).write_bytes(value)
+         else:assert value==(D/name).read_bytes(),name
+-    print('PASS: 3,18,106 timing integers, 33,855 weights, five family subtotals, singleton and reduced ratio.')
++    print('PASS: 3,118,662 timing integers, 33,855 weights, five family subtotals, singleton and reduced ratio.')
+     print('\n'.join(lines))
+ 
+ def query(path,b):
+--- proposal/generate125.py
++++ confirmation/generate125.py
+@@ -21,7 +21,7 @@
+             ('decode185',['decode185.py','--write'])]
+     for name,args in stages:
+         cmd=([sys.executable,'-B'] if args[0].endswith('.py') else ['node'])+args
+-        t=time.monotonic();print('RUN',*cmd,flush=True)
++        t=time.monotonic();print('RUN',*(['python3','-B'] if args[0].endswith('.py') else ['node']),*args,flush=True)
+         result=subprocess.run(cmd,cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
+         (ROOT/'checks'/f'{name}.log').write_bytes(result.stdout)
+         if result.returncode:
+--- proposal/verify125.py
++++ confirmation/verify125.py
+@@ -1,4 +1,4 @@
+-"""Sequential verification of the GST v2.125 research proposal."""
++"""Sequential verification of the GST v2.125 confirmation distribution."""
+ from pathlib import Path
+ import argparse,hashlib,json,subprocess,sys,time
+ from generate125 import cap

@@ -1,0 +1,2 @@
+PASS multiline keywords: matching, whitespace normalization and changed-keyword rejection
+PASS CHECKS: correct labelled integer, changed-count rejection and duplicate-line rejection

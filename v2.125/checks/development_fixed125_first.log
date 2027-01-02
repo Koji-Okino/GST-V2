@@ -1,0 +1,26 @@
+PASS 861 physical pairs, 318 distinct clauses, 22 minimal clauses, bipartite signs and 1242 square minors
+PASS local group 0 menus 3 unit-cost and positive-price DP
+PASS local group 1 menus 107 unit-cost and positive-price DP
+PASS local group 2 menus 5 unit-cost and positive-price DP
+PASS local group 3 menus 11 unit-cost and positive-price DP
+PASS local group 4 menus 268 unit-cost and positive-price DP
+Traceback (most recent call last):
+  File "<redacted>/verify_fixed125.py", line 171, in <module>
+    cap();t=time.monotonic();result=main()
+                                    ^^^^^^
+  File "<redacted>/verify_fixed125.py", line 153, in main
+    answer=decompose(p,k,dict(x),prices)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<redacted>/fixed125.py", line 82, in decompose
+    y=next((s for s in covers if all(x[q]>0 for q in s) and
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<redacted>/fixed125.py", line 83, in <genexpr>
+    all(sum(x[q] for q in c)-len(c&s)>=level-1 for c in rows)),None)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<redacted>/fixed125.py", line 83, in <genexpr>
+    all(sum(x[q] for q in c)-len(c&s)>=level-1 for c in rows)),None)
+        ^^^^^^^^^^^^^^^^^^^^
+  File "<redacted>/fixed125.py", line 83, in <genexpr>
+    all(sum(x[q] for q in c)-len(c&s)>=level-1 for c in rows)),None)
+            ~^^^
+KeyError: 113

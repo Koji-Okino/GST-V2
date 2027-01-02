@@ -1,0 +1,8 @@
+PASS 861 physical pairs, 318 distinct clauses, 22 minimal clauses, bipartite signs and 1242 square minors
+PASS local group 0 menus 3 unit-cost and positive-price DP
+PASS local group 1 menus 107 unit-cost and positive-price DP
+PASS local group 2 menus 5 unit-cost and positive-price DP
+PASS local group 3 menus 11 unit-cost and positive-price DP
+PASS local group 4 menus 268 unit-cost and positive-price DP
+PASS {"all_repertoires": 302818560, "checked_square_minors": 1242, "cost_polynomial_classes": 194, "distinct_pair_clauses": 318, "local_repertoires": 394, "max_degree": 10, "minimal_clauses": 22, "polynomial_classes": 59, "positive_prices": {"dp_cases": 2364, "monoid_vectors": 2688}, "unit_cost": {"dp_cases": 1970, "monoid_vectors": 7690, "whole_decompositions": 197}}
+PASS fixed-design checks seconds 38.571
