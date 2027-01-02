@@ -1,0 +1,41 @@
+GST v2.101 | Calculation record | 4 December 2026
+Koji Okino | SD Lab LLC | DOI 10.5281/zenodo.24751088
+
+Author-side computational replay, without independent review.
+Linux, Python 3.12.16 and Node.js v24.22.3, assertions enabled.
+The Windows process-tree limit was not exercised on this host.
+
+Command
+PYTHONDONTWRITEBYTECODE=1 python -u scripts/verify.py --previous-data ../old/data
+
+The optional data path points to the extracted v2.100 distribution.
+The run manifest covered the 22 scripts and data files. Their hashes were
+rechecked before packaging. The package manifest adds the English paper,
+both proofs, the README, metadata and this record.
+
+Exit status 0
+Captured output
+
+v2.99 coverage.tsv and v2.100 jumps.tsv regenerated, both SHA-256 matched.
+h=1..1000. Cells, waits tested, positive masses: 1657730 656730 6431
+Cells with wait > 1, all at earliest penultimate time: 7601
+Closed mass law matched for all 1000 lengths. Positive joint masses verified: 660668
+All-span scan verified. Last failure at 1837 arms, success at 1839, 1841 and 1843.
+1835 arms: direct sum and moments agree on all 1831 spans.
+1837 arms: direct sum and moments agree on all 1833 spans.
+1839 arms: direct sum and moments agree on all 1835 spans.
+1841 arms: direct sum and moments agree on all 1837 spans.
+1843 arms: direct sum and moments agree on all 1839 spans.
+Rank 51 verified at every odd size from 1841 onwards.
+135 arms: arcs.tsv | 4071692 bytes | 3c1f26199830e679a8e7355fb0d27ecb8b206e460f862a7332b2a2ca946658f7 | BYTE_EQUAL
+135 arms: timing_profiles.tsv | 943041 bytes | 13edf69af571e8eee04c96e572a5910710bb378bbf095961a2c0448bf5e4695c | BYTE_EQUAL
+137-arm formula replay complete. All 135-arm weights and timing profiles reproduce the preceding release.
+{
+  lines_excluding_header: 43389270,
+  size_bytes: 9290331352,
+  sha256: 'f70fd66335b21a53c68a40a0af91236c0ec0346b0379dc32bd95b3a02aa52fb2'
+}
+Verified member hashes, 537 timing profiles, 18,495 arc weights and 43,389,270 bins.
+All 1,259,802 profile entries match the direct formula exactly.
+Expanded TSV: 9290331352 bytes, SHA-256 f70fd66335b21a53c68a40a0af91236c0ec0346b0379dc32bd95b3a02aa52fb2
+PASS: same-start waits, K(51) = 1839, and 137-arm enumeration.
