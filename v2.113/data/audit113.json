@@ -1,0 +1,30 @@
+{
+  "prefixes": 156,
+  "endpoint_pairs": 7020,
+  "zero_positions": 3120,
+  "previous_cutoff_checks": 5,
+  "sharp": 1005,
+  "residue_pairs": 1517885,
+  "prime_powers": 26,
+  "density_G1": {
+    "scale": 1000000000000000000000000,
+    "limit": 1000000,
+    "low": 322633497404460524834435,
+    "high": 322634142672745870404673
+  },
+  "census": {
+    "limit": 10000000,
+    "n": 9000001,
+    "central": 1529,
+    "full": 2902482,
+    "G3": 645242,
+    "G4": 2176794,
+    "G5": 222299,
+    "G8": 362828,
+    "max_B": 89400010159,
+    "max_r": 10000000,
+    "min_other_B": 35564,
+    "min_other_r": 1279011
+  },
+  "mismatches": 0
+}

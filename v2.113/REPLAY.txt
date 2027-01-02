@@ -1,0 +1,223 @@
+GST v2.113 | 5 December 2026 | DOI 10.5281/zenodo.24833170
+
+Linux x86_64, Python 3.12.16, Node.js 24.22.3. Author-side replay, shared mathematical inputs.
+
+All streams were hashed incrementally. No expanded file was retained.
+
+Wall times are observations for these runs. They are not time limits.
+
+1. Original proposal extracted from the supplied ZIP | python -B verify.py
+
+PASS manifest 44
+{'prefixes': 156, 'endpoint_pairs': 7020, 'zero_positions': 3120, 'previous_cutoff_checks': 5, 'sharp': 1005, 'residue_pairs': 1517885, 'prime_powers': 26, 'density_G1': {'scale': 1000000000000000000000000, 'limit': 1000000, 'low': 322633497404460524834435, 'high': 322634142672745870404673}, 'census': {'limit': 10000000, 'n': 9000001, 'central': 1529, 'full': 2902482, 'G3': 645242, 'G4': 2176794, 'G5': 222299, 'G8': 362828, 'max_B': 89400010159, 'max_r': 10000000, 'min_other_B': 35564, 'min_other_r': 1279011}, 'mismatches': 0}
+PASS audit113.py
+7 round trips, 5082 widths plus 2500 previous-prefix widths
+[22765084759, 22765085112, 22765085465, 22765085819, 22765086172, 22765086525, 22765086879]
+PASS inverse113.py
+(2267, 63, 2201, 64, 63, 62) 2263
+(2269, 63, 2203, 64, 63, 62) 2265
+(2271, 63, 2205, 64, 63, 62) 2267
+(2273, 63, 2207, 64, 63, 62) 2269
+(2275, 63, 2209, 63, 64, 63) 2271
+(2277, 63, 2211, 63, 64, 63) 2273
+(2279, 63, 2213, 63, 64, 63) 2275
+spans 15883
+PASS rank63.py
+PASS: 2,050,920 timing integers, 25,599 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	318	159	12800	1017520
+forward	12561	158	40685079	12561
+interior	12403	157	39193480	992240
+single	316	158	360240	663600
+double	1	1	80	3160
+PASS weights.py
+PASS ray63.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 25599 633 82940760 80251679 2689081 2050920
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 161,
+  distinctInteriorWeights161: 157,
+  interiorArcs161: 12403
+}
+159 arms arcs.tsv SHA256_EQUAL
+159 arms timing159_profiles.tsv SHA256_EQUAL
+PASS pool161.mjs
+{
+  lines_excluding_header: 82940760,
+  size_bytes: 21758131922,
+  sha256: 'ec02c9b5555b5f80de8348ebc490574c7773703e1288cf73ae7174bea2e889c4'
+}
+PASS expanded161.mjs
+Decoded 2050920 integers
+{'lines_excluding_header': 82940760, 'size_bytes': 21758131922, 'sha256': 'ec02c9b5555b5f80de8348ebc490574c7773703e1288cf73ae7174bea2e889c4'}
+PASS decode161.py
+PASS ['full'] 321.648 s
+
+2. Numerical suite with the additional inverse, collision, cutoff and rank checks | python -B calculations.py
+
+GST v2.113 numerical replay Linux x86_64 3.12.16
+Exact inverse and both equality criteria: 9000001 integer denominators
+{'prefixes': 156, 'endpoint_pairs': 7020, 'zero_positions': 3120, 'previous_cutoff_checks': 5, 'sharp': 1005, 'residue_pairs': 1517885, 'prime_powers': 26, 'density_G1': {'scale': 1000000000000000000000000, 'limit': 1000000, 'low': 322633497404460524834435, 'high': 322634142672745870404673}, 'census': {'limit': 10000000, 'n': 9000001, 'central': 1529, 'full': 2902482, 'G3': 645242, 'G4': 2176794, 'G5': 222299, 'G8': 362828, 'max_B': 89400010159, 'max_r': 10000000, 'min_other_B': 35564, 'min_other_r': 1279011}, 'mismatches': 0}
+PASS audit113.py
+7 round trips, 5082 widths plus 2500 previous-prefix widths
+[22765084759, 22765085112, 22765085465, 22765085819, 22765086172, 22765086525, 22765086879]
+PASS inverse113.py
+Last failure 22765084406 first permanent c 22765084407 widths 22700649509 25516662625
+PASS sharp112.py
+Same intervals: 4095 paired indices, 32760 rectangle tests, two tail certificates from 4096.
+PASS collision113.py
+(2267, 63, 2201, 64, 63, 62) 2263
+(2269, 63, 2203, 64, 63, 62) 2265
+(2271, 63, 2205, 64, 63, 62) 2267
+(2273, 63, 2207, 64, 63, 62) 2269
+(2275, 63, 2209, 63, 64, 63) 2271
+(2277, 63, 2211, 63, 64, 63) 2273
+(2279, 63, 2213, 63, 64, 63) 2275
+spans 15883
+PASS rank63.py
+PASS: 2,050,920 timing integers, 25,599 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	318	159	12800	1017520
+forward	12561	158	40685079	12561
+interior	12403	157	39193480	992240
+single	316	158	360240	663600
+double	1	1	80	3160
+PASS weights.py
+{
+  "q": 62,
+  "base": 1138,
+  "adjacentPairs": 62,
+  "degreeBound": 136,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 61773,
+          "zero": 24547,
+          "first": null,
+          "edgeMin": 62,
+          "edgeMax": 410
+        },
+        {
+          "neg": 0,
+          "pos": 61422,
+          "zero": 24898,
+          "first": null,
+          "edgeMin": 63,
+          "edgeMax": 410
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -136
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 82713,
+          "zero": 3607,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 82650,
+          "zero": 3670,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 1070,
+    "zeroBase": [
+      0,
+      92
+    ],
+    "posBase": [
+      2394,
+      2302
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 92,
+    "minLinearOK": 92
+  }
+}
+
+62 adjacent pairs, 345280 mixed differences and 4788 signed rows regenerated.
+PASS ray63.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 25599 633 82940760 80251679 2689081 2050920
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 161,
+  distinctInteriorWeights161: 157,
+  interiorArcs161: 12403
+}
+159 arms arcs.tsv SHA256_EQUAL
+159 arms timing159_profiles.tsv SHA256_EQUAL
+PASS pool161.mjs
+{
+  lines_excluding_header: 82940760,
+  size_bytes: 21758131922,
+  sha256: 'ec02c9b5555b5f80de8348ebc490574c7773703e1288cf73ae7174bea2e889c4'
+}
+PASS expanded161.mjs
+Decoded 2050920 integers
+{'lines_excluding_header': 82940760, 'size_bytes': 21758131922, 'sha256': 'ec02c9b5555b5f80de8348ebc490574c7773703e1288cf73ae7174bea2e889c4'}
+PASS decode161.py
+PASS ['full'] 333.928 s
+
+3. Direct comparison to the extracted GST v2.112 data | node pool161.mjs --old PATH
+
+Arcs, profiles, bins, positive, zero, profile entries: 25599 633 82940760 80251679 2689081 2050920
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 161,
+  distinctInteriorWeights161: 157,
+  interiorArcs161: 12403
+}
+159 arms arcs.tsv BYTE_EQUAL
+159 arms timing159_profiles.tsv BYTE_EQUAL
+
+4. Numerical checks in quick mode | python -B calculations.py --quick
+
+GST v2.113 numerical replay Linux x86_64 3.12.16
+Exact inverse and both equality criteria: 9000001 integer denominators
+{'prefixes': 156, 'endpoint_pairs': 7020, 'zero_positions': 3120, 'previous_cutoff_checks': 5, 'sharp': 1005, 'residue_pairs': 1517885, 'prime_powers': 26, 'density_G1': {'scale': 1000000000000000000000000, 'limit': 1000000, 'low': 322633497404460524834435, 'high': 322634142672745870404673}, 'census': {'limit': 10000000, 'n': 9000001, 'central': 1529, 'full': 2902482, 'G3': 645242, 'G4': 2176794, 'G5': 222299, 'G8': 362828, 'max_B': 89400010159, 'max_r': 10000000, 'min_other_B': 35564, 'min_other_r': 1279011}, 'mismatches': 0}
+PASS audit113.py
+7 round trips, 5082 widths plus 2500 previous-prefix widths
+[22765084759, 22765085112, 22765085465, 22765085819, 22765086172, 22765086525, 22765086879]
+PASS inverse113.py
+Last failure 22765084406 first permanent c 22765084407 widths 22700649509 25516662625
+PASS sharp112.py
+Same intervals: 4095 paired indices, 32760 rectangle tests, two tail certificates from 4096.
+PASS collision113.py
+(2267, 63, 2201, 64, 63, 62) 2263
+(2269, 63, 2203, 64, 63, 62) 2265
+(2271, 63, 2205, 64, 63, 62) 2267
+(2273, 63, 2207, 64, 63, 62) 2269
+(2275, 63, 2209, 63, 64, 63) 2271
+(2277, 63, 2211, 63, 64, 63) 2273
+(2279, 63, 2213, 63, 64, 63) 2275
+spans 15883
+PASS rank63.py
+PASS: 2,050,920 timing integers, 25,599 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	318	159	12800	1017520
+forward	12561	158	40685079	12561
+interior	12403	157	39193480	992240
+single	316	158	360240	663600
+double	1	1	80	3160
+PASS weights.py
+PASS ['--quick'] 29.343 s

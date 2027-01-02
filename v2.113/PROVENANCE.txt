@@ -1,0 +1,40 @@
+GST v2.113 | 5 December 2026 | DOI 10.5281/zenodo.24833170
+Author-side comparisons by SHA-256 and exact file equality.
+
+Original proposal, before the new counterexample and its tests
+ZIP SHA-256  ea3356ec5d5febf5e0c7bd136297698e5d899152a826cac6c521e02131f0fdc1
+45 members, 44 manifest entries verified.
+
+Base release GST v2.112, DOI 10.5281/zenodo.24833138
+ZIP SHA-256  b7cc7294d42e00e2f67886f575bf3648b260866b7a2baed20d390a1b7c067b01
+The next files are identical at the same relative path in v2.112 and v2.113.
+ea1d86c5766d1d84b9e057e58f0c5967d53225ab67f81db5df331d4db1a83f55  baseline107/baseline106/scripts/direct_rows.py
+9d464f74a5a5c59ca270b252f9ca10bdb8343d54c931701061a3c2dfb80e0160  baseline107/baseline106/scripts/exact_rows.py
+d2c24de4f409919efa877678c30ab979c89c166d0c1dcfe607345abce209267f  baseline107/baseline106/scripts/extrema.py
+3043b0ede80e9485f8a6c343d2448f3ef160623df34e09c00dbe5a2a7390ffff  baseline107/baseline106/scripts/pc_limit.py
+f032941f1d6268edf10278b44934c2f8abe57e3866579cffccbb8ee58c1d42f3  baseline107/baseline106/scripts/rank56.py
+4c9d359c4b5b6332f1962ac164e464ce9df9cc0d3a523eae39858b2a34415109  baseline107/baseline106/scripts/support.py
+8f68887653cdc19074a5b2d455a09e2fc5a0da7136c7f87b4a26bd89bf735447  baseline107/data/expanded.json
+e2e848f08e51329b82dcc0680d13a00a6c684829a289601ff58d84cb35414160  baseline107/data/pools.json
+3548e1f1da3733c80470390455215cbec069ade85a0c6281d3bd0115385a8e76  baseline107/data/rank57.json
+0e7b5161153792d68eede2f73545af97e327c752ebf34b4c1788a7e2f91201d6  baseline107/data/ray57.json
+481496f50008c0da9867e68ad6f3df74773511b9e952d25294450e3ebd7a22ea  baseline107/scripts/records.py
+f2e1e514c09d8e77bfcfdecc94b27e64bef5ef8bfee42f10ff52ca72076b0921  baseline107/scripts/timing.mjs
+47ffce784ad6afe7fdd4d0435d19e5dad608b106d48bc5cd8bd4def3dc9abad8  count_code.py
+12725f1bb08ff8f1491392da2ad7a8af961b527426f4c84ecc9dc8e40644153e  cutoff112.py
+3ff1eb43d0d2f9b71671458fb3d4dff9e8f54e015025eb72bebef4631345d844  data/sharp112.json
+46abc76c5a3be923d02f921677f348305a6bd723123168b9111537528e04f063  digits.py
+3ec6714ff27468dea45caa71cb2e649b3bec3d54e332aa419e5a0fada2a3b090  phase.py
+f691fd7c284f28e05a32b398166c237ef43923685046a65fdc0ddc488fb57707  rectangles.py
+cb15ea71576ddd780c53f19d61653f329e88e5a125e7b9a50119671039b2f6a2  sharp112.py
+f79906265639059a815019d81b8323d5eb40d306c2477341d7307bb73e67386d  two_digits.py
+
+Reference tables regenerated in memory and matched byte for byte to GST v2.112
+3dca1ebc53179bcf1f1b44c7752bd42d4b709d6256e044f7cc608224817c1e1c  data/arcs.tsv
+02a5b92b52b94c685137c57c3dc9771180d83db5f42072537dec0db2adcef08b  data/timing159_profiles.tsv
+
+All 14 original proposal data files are retained unchanged. New numerical evidence:
+data/sharp112.json, data/collision113.json, data/collision113.tsv and data/spans63.json.
+The rank, profile and stream programs adapt earlier versions. The paper adapts the model,
+rank certificate and counting sections of v2.112. See README.md and REPLAY.txt.
+Copyright 2026 Koji Okino, CC BY 4.0.

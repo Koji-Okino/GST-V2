@@ -1,0 +1,48 @@
+Title
+Generative Structural Theory v2.113 — Recovering the Denominator from Admissible-Count Increments, Sharp Bounds and the Distribution of Least Eventual Periods, and Shortest-Chain Counts for Every 161-Arm Pool
+
+DOI
+10.5281/zenodo.24833170
+
+Version
+v2.113
+
+Publication date
+2026-12-05
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+The least eventual period of a binary increment sequence and the number of zeros in one period uniquely determine a continued-fraction denominator r ≥ 10⁶. Fix a prefix beginning with 5 and ending at r. For each positive integer c, append c, 1 to that same prefix. Count the next partial quotients that allow two runs each of strict upper and lower records of A(H)/H² in one window. Here A(H) counts first-arrival vectors of positive limiting frequency across pattern lengths through H.
+
+We give an exact floor formula for the eventual counts and an explicit inverse. Two distinct prefixes ending at r = 1,003,944 yield identical admissible intervals for every c ≥ 1. Even the complete sequence of intervals therefore fails to identify the full history.
+
+The least period B has order √r on the family r = 2u(u + 1). Outside this family the lower limit of B/r^(3/4) is 2^(3/4)/√6. Counting integer denominators once each gives a discrete limiting distribution for B/(2r)^(3/2). The density of denominators with no cancellation is about 32.2634%. The corresponding distribution along the convergents of the fixed GST slope remains open.
+
+An integer certificate establishes K(63) = 2,275. Every fixed pool on 161 unit arms has shortest distance 81. The archive gives 25,599 arc weights and 633 timing profiles covering 82,940,760 labelled bins.
+
+Keywords
+Generative Structural Theory, continued fractions, partial quotients, record values, inverse problems, eventual periodicity, mechanical words, natural density, greatest common divisors, least stabilization threshold, shortest chains, minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.112 — Admissible Counts after Partial Quotient One, Optimal Three-Digit Coding of Arbitrary Nonnegative Integer Sequences, and Shortest-Chain Counts for Every 159-Arm Pool. Zenodo. DOI 10.5281/zenodo.24833138
+
+[2] Okino, K. (2026). Generative Structural Theory v2.111 — Admissible Continuations after Partial Quotient Two, the Sharp Threshold 3/32, Realization of Arbitrary Five-Symbol Sequences, and Shortest-Chain Counts for Every 157-Arm Pool. Zenodo. DOI 10.5281/zenodo.24833092
+
+[3] Okino, K. (2026). Generative Structural Theory v2.110 — Two Successive Partial Quotients for Simultaneous Record Runs, Eventual Admissibility at Algebraic Slopes, Binary Coding, and Shortest-Chain Counts for Every 155-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802417
+
+[4] Okino, K. (2026). Generative Structural Theory v2.109 — Admissible Next Partial Quotients for Simultaneous Upper and Lower Record Runs, a Sharp Asymptotic Bound on Their Number, and Shortest-Chain Counts for Every 153-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802373
+
+[5] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

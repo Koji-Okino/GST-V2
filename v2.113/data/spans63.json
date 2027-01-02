@@ -1,0 +1,62 @@
+{
+  "total": 15883,
+  "mismatches": 0,
+  "rows": [
+    {
+      "arms": 2267,
+      "spans": 2263,
+      "first_span": 1,
+      "last_span": 2263,
+      "direct_sha256": "e038efecbf1f8da7d31f28a902d50354f1a19bfdfeffb3cbef155e8737ab2afe",
+      "moments_sha256": "e038efecbf1f8da7d31f28a902d50354f1a19bfdfeffb3cbef155e8737ab2afe"
+    },
+    {
+      "arms": 2269,
+      "spans": 2265,
+      "first_span": 1,
+      "last_span": 2265,
+      "direct_sha256": "a00f7989ae7368f53036d8e34a7ef2f5c8ed7e2f7f8e52b5cbe2f2432eb36f21",
+      "moments_sha256": "a00f7989ae7368f53036d8e34a7ef2f5c8ed7e2f7f8e52b5cbe2f2432eb36f21"
+    },
+    {
+      "arms": 2271,
+      "spans": 2267,
+      "first_span": 1,
+      "last_span": 2267,
+      "direct_sha256": "c700494d5eab76afba615ba4f06b06ad95bcca8469e458668c08bf4efaac7ffe",
+      "moments_sha256": "c700494d5eab76afba615ba4f06b06ad95bcca8469e458668c08bf4efaac7ffe"
+    },
+    {
+      "arms": 2273,
+      "spans": 2269,
+      "first_span": 1,
+      "last_span": 2269,
+      "direct_sha256": "7b76e181ae891c765025066028bc27df8660618d60d233f2760a4968bf1aa30d",
+      "moments_sha256": "7b76e181ae891c765025066028bc27df8660618d60d233f2760a4968bf1aa30d"
+    },
+    {
+      "arms": 2275,
+      "spans": 2271,
+      "first_span": 1,
+      "last_span": 2271,
+      "direct_sha256": "f91c3ed88fd3675929e2d7dde4aed01cf8edcf61871393474df5c685dc14284f",
+      "moments_sha256": "f91c3ed88fd3675929e2d7dde4aed01cf8edcf61871393474df5c685dc14284f"
+    },
+    {
+      "arms": 2277,
+      "spans": 2273,
+      "first_span": 1,
+      "last_span": 2273,
+      "direct_sha256": "eccdcd48c4891e24bebc0da570625bf70871cb4b6a34984b11a57a5ca6a4b594",
+      "moments_sha256": "eccdcd48c4891e24bebc0da570625bf70871cb4b6a34984b11a57a5ca6a4b594"
+    },
+    {
+      "arms": 2279,
+      "spans": 2275,
+      "first_span": 1,
+      "last_span": 2275,
+      "direct_sha256": "6a25661a8a492e800c176cb19efaf747bf1aec9189450273334403c4a3e9e25b",
+      "moments_sha256": "6a25661a8a492e800c176cb19efaf747bf1aec9189450273334403c4a3e9e25b"
+    }
+  ]
+}
