@@ -1,0 +1,37 @@
+PASS saved rank, quadrants, stream digests
+RUN classify122.py
+PASS 41 interval types, 14 minimum menus, 78 cores, 20 optional types, 546 cuts.
+Repertoires 81788928 incidences (all, 0,1,2,3,4+) [2320498688, 1819279360, 239075328, 2226126848, 2150629376, 2103443456]
+All 41, optimal counts [30, 4, 39, 38, 36]
+All 41, exclusions or inclusions [[82, 83, 84, 85, 87, 88, 96, 99, 101, 103, 105], [90, 91, 107, 116], [82, 83], [82, 83, 96], [82, 83, 87, 96, 99]]
+PASS small budget 0 mixed exclusions and interval constructions.
+PASS small budget 1 mixed exclusions and interval constructions.
+PASS 90 1 ternary options (97, 100, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) children [107, -1]
+PASS 96 2 ternary options (97, 100, 102, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) children [107, -1]
+PASS 96 2 ternary options (97, 106, 108, 110, 113, 117, 120, 104) children [104, 12]
+Positive states 922
+PASS 87 3 ternary options (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 116, 118) children [-1, 116]
+PASS 87 3 ternary options (107,) children [11, 107]
+Positive states 3026
+PASS 99 3 ternary options (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 107, 118) children [107, -1]
+PASS 99 3 ternary options (116,) children [116, 13]
+Positive states 3048
+PASS 87 2 ternary options (108,) children [11, 108]
+Positive states 789
+PASS 99 2 ternary options (117,) children [117, 13]
+Positive states 817
+RUN verify_lower.py
+PASS 3 [96] partitions 59 maximal 28 zones 6 rows 1850 checks 51800 {'triple': 39239, 'constant': 1113, 'volume': 8075, 'earlier': 3373}
+PASS 4 [99, 87] partitions 59 maximal 28 zones 6 rows 10157 checks 284396 {'constant': 9824, 'triple': 239367, 'volume': 15247, 'earlier': 19958}
+RUN verify81.py
+13 labels {'n': 13, 'rows': 218, 'distinct_weighted_tails': 192, 'pivot': 207, 'row_edges': 225, 'cut': 11, 'tail_edges': 211}
+PASS after 81 then 94 15313 rows 30626 edges {'cut': 1408, 'table': 17637, 'weighted': 12989, 'pivot': 13905}
+RUN weights179.py
+PASS: 2,823,525 timing integers, 31,683 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	354	177	15842	1401928
+forward	15576	176	62366304	15576
+interior	15400	175	60306400	1370600
+single	352	176	493416	916344
+double	1	1	89	3916
+PASS quick seconds 9.005

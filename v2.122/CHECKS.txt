@@ -1,0 +1,99 @@
+Generative Structural Theory v2.122
+7 December 2026    DOI 10.5281/zenodo.24860251
+Koji Okino    SD Lab LLC    ORCID 0009-0003-9273-9813
+
+Author-side computation record; not independent verification.
+Python 3.12.16, Node.js v24.22.3, Linux.
+
+Source receipt
+GST_v2.122_proposal.zip: 5,309,572 bytes, 70 archive members.
+SHA-256 f51b23babd121a7763943d1e263701f7c414727deca7879f0bb5bbd21b99e48f
+MD5 3ebe6548cefe17d7979733af9b4445eb
+All 69 manifest entries matched before full replay.
+
+Fresh full execution
+python -B verify122.py
+PASS full; see checks/full122.log.
+Measured elapsed seconds: 463.645
+Largest child peak RSS bytes: 1635979264
+Exit code: 0.
+The launcher set the 27,500,000,000-byte address-space ceiling or a
+tighter inherited limit. Windows uses a process-tree Job Object.
+The reported peak is child-process RSS, not cumulative processed bytes.
+
+This full replay ran on the unchanged proposal extraction before the
+editorial release was assembled. Its manifest count is therefore 69.
+Every mathematical data and certificate file in the release remains
+byte-identical to that extraction. All computation source files are
+unchanged except classify122.py (two assertions for the stated common
+virtual-root witnesses) and verify122.py (description and RSS reporting).
+
+Release quick execution
+python -B verify122.py --quick --skip-manifest
+PASS quick seconds 8.670; see checks/quick122.log.
+Largest child peak RSS bytes: 56,565,760.
+This replay checks the added type-120 assertions and the same finite
+classifications and certificates. The release manifest is generated
+only after its files are complete, then replayed in a fresh extraction.
+The full numerical work is not represented as having rerun twice.
+
+Classification
+* 41 interval types, 14 minimum menus, 78 cores and 20 optional types.
+* 546 internal-cut witnesses across the minimum menus.
+* 81,788,928 repertoires; 2,320,498,688 repertoire-and-start pairs.
+* Optimal pair counts for e = 0,1,2,3,at least 4:
+  1,819,279,360; 239,075,328; 2,226,126,848; 2,150,629,376; 2,103,443,456.
+* Full-set optimal-start counts: 30, 4, 39, 38, 36.
+* Exact helper necessity and sufficiency: 96/104 at e=2,
+  87/107 and 99/116 at e=3. These necessity tests are interval-only.
+* Successful-tree counts 3,026 and 3,048 are implementation diagnostics,
+  not invariants of the theorem. See REVIEW_NOTES.md.
+
+Upper and lower certificates
+* New upper table: 15,313 reachable rows, 30,626 explicit branches,
+  1,408 cuts, 13,905 pivots, 17,637 table edges, 12,989 weighted exits.
+* The inherited 13-label table has 218 rows.
+* Lower certificates: 12,007 rows, 336,196 action checks over
+  59 middle partitions and 28 maximal partitions; six binary ranges.
+* The first lower table has 1,850 rows and 51,800 checks; the second
+  has 10,157 rows and 284,396 checks. Every check passes.
+
+Rank 72 and 179 arms
+* Seven sizes, 2,595 through 2,607 arms; direct sums and moments agree
+  on all 18,179 spans. Last failure 2,601; K(72) = 2,603.
+* Infinite certificate: 71 adjacent comparisons, 440,860 mixed forward
+  differences, no negative coefficients, 4,788 signed small rows,
+  of which 1,225 are translated. The saved JSON matches recalculation.
+* 31,683 arcs, 705 profiles and 2,823,525 exact timing integers.
+* 126,890,415 labelled timing bins: 123,182,051 positive, 3,708,364 zero.
+* Direct expansion and separate decoding match all 20 parts and overall.
+* Each stream processes 38,033,595,604 bytes including the header.
+  No expanded file is stored. The final part covers tails 171 to 178.
+* Both stream SHA-256 values:
+  620994596a4a9acce232d861c89367b7a009749ad05acc06e9accb9771762ebc
+
+Editorial release
+DOI assigned as supplied by the author. The type-81 return rule now
+specifies type 120 (index 63011), merged to cut 9 in the middle, and
+type 94, merged to a constant in an outer range. Both are common to all
+minimum repertoires. Search-tree counts are expressly non-invariant.
+The English PDF includes the exact timing formulas as Appendix A.
+The Japanese proof is PROOF_ja.md; no Japanese PDF is included.
+
+The original optional-search and stage logs remain under checks for
+provenance. They are not claimed as new external verification. The
+supplied Claude summary is treated separately in REVIEW_NOTES.md.
+The prior references and assigned DOI were taken from the source files
+and the author's message; online resolution was unavailable in this
+session and is not claimed as confirmed.
+
+Final document and archive validation
+English PDF: 11 pages; all pages visually reviewed. No overfull boxes,
+missing glyphs or content outside the page bounds remain. DOI, title,
+author and main numerical results match the release metadata.
+The final manifest contains 76 entries, excluding itself.
+
+The delivered PDF has the same extracted text and the same rendered
+pixels on all 11 pages as the compiler output. Its PDF container
+serialization differs. The archive includes the exact delivered PDF
+bytes and the manifest hashes that delivered version.

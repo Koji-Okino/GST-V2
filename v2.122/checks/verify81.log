@@ -1,0 +1,2 @@
+13 labels {'n': 13, 'rows': 218, 'distinct_weighted_tails': 192, 'pivot': 207, 'row_edges': 225, 'cut': 11, 'tail_edges': 211}
+PASS after 81 then 94 15313 rows 30626 edges {'cut': 1408, 'table': 17637, 'weighted': 12989, 'pivot': 13905}

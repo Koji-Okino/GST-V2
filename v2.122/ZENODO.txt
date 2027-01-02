@@ -1,0 +1,46 @@
+TITLE
+Generative Structural Theory v2.122 — Optimal First Queries in 81,788,928 Interval Repertoires, Necessary and Sufficient Additional Types at Three Errors, and Shortest-Chain Counts for Every 179-Arm Pool
+
+DOI
+10.5281/zenodo.24860251
+
+VERSION
+v2.122
+
+DATE
+2026-12-07
+
+RESOURCE TYPE
+Preprint
+
+LANGUAGE
+English
+
+CREATOR
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+LICENSE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+DESCRIPTION
+With three substitutions, an interval reading at index 5177 can be an optimal first query if and only if type 116, represented by index 20177, is available within the stated interval repertoires. Its worst-case cost then falls from 16 to 15 calls. At four or more substitutions even unrestricted mixed continuations still require one extra call after this start.
+
+A trusted indexed increment tail at denominator 1,003,944 leaves 70 continued-fraction histories in 42 observational classes. Each interval reading returns both endpoints as one symbol. We classify every prescribed first query in all 81,788,928 subsets of the 41 interval types that contain at least one of the 14 minimum repertoires of 17 types. This covers 2,320,498,688 repertoire-and-start pairs. Repertoires containing no such minimum set are outside the classification.
+
+For substitution budget e, the unrestricted optimum is D_0 = 5, D_1 = 8 and D_e = 3e + 6 for e at least two. A prescribed start costs D_e or D_e + 1. Each marked erasure adds exactly one call and leaves the optimal starts unchanged. With all 41 interval types, the numbers of optimal starts are 30, 4, 39, 38 and 36 at budgets zero, one, two, three and at least four. The actual lists remain unchanged if all 122 mixed types are allowed after the first interval query.
+
+Within the interval model, the necessary-and-sufficient helper types are 104 for start 96 at two errors, 107 for start 87 at three errors and 116 for start 99 at three errors. Repeated use of the helper is allowed. The proofs include a strategy certificate for the range-crossing initial interval and lower certificates valid with arbitrary mixed continuations.
+
+The least stabilization threshold is K(72) = 2,603, an increase of 36 arms. For every starting leaf and each of the 2^31683 fixed pools on 179 arms, the shortest length is 90. Exact arc weights give the number of shortest chains. Direct expansion and separate decoding agree on 126,890,415 labelled timing bins.
+
+KEYWORDS
+Generative Structural Theory, optimal first queries, adaptive identification, interval repertoires, necessary and sufficient conditions, ordered comparisons, search with lies, continued fractions, adversarial substitutions, marked erasures, finite certificates, stabilization thresholds, shortest chains
+
+REFERENCES
+1. Okino, K. (2026). Generative Structural Theory v2.121 — Optimal First Queries for All Error Budgets in 78 Interval Repertoires, a Single Ternary Node at Two Errors, and Shortest-Chain Counts for Every 177-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860240
+2. Okino, K. (2026). Generative Structural Theory v2.120 — Exact Adaptive Identification for Every Error Budget with Each Minimum Interval Repertoire, a Common Optimal First Query, and Shortest-Chain Counts for Every 175-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860233
+3. Okino, K. (2026). Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860215
+4. Okino, K. (2026). Generative Structural Theory v2.118 — Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860206
+5. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476

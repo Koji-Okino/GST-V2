@@ -1,0 +1,2 @@
+PASS 3 [96] partitions 59 maximal 28 zones 6 rows 1850 checks 51800 {'triple': 39239, 'constant': 1113, 'volume': 8075, 'earlier': 3373}
+PASS 4 [99, 87] partitions 59 maximal 28 zones 6 rows 10157 checks 284396 {'constant': 9824, 'triple': 239367, 'volume': 15247, 'earlier': 19958}
