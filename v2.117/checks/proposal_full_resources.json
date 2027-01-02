@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "seconds": 634.0522481020001,
+  "max_child_rss_kib": 1484936,
+  "python": "3.12.16",
+  "node": "24.22.3"
+}

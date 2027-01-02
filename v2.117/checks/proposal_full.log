@@ -1,0 +1,153 @@
+Manifest 65 OK
+{'checks': 35889, 'matches': [485, 493, 517, 575], 'exclusions_by_index': {1: 16, 2: 22, 3: 9, 348: 1, 705: 9, 1060: 6, 2123: 3}}
+PASS full115.py 0.981 s
+sets [('offsets', 42), ('count_offsets', 42), ('increment_exceptions', 42)]
+cols 2712 477191
+max changes 2694
+PASS probes115.py 32.03 s
+Covering modulo 601: 300 residues, 600 multipliers, maximum circular gap 16.
+Quadratic and upper-bound checks: 1331200 intervals across 70 histories.
+PASS cross115.py 6.61 s
+increment_exceptions 37 {'minimum': 24, 'optimal_partition_sets': 216, 'example': (1, 348, 704, 1059, 1413, 1768, 2122, 2476, 2830, 3184, 3892, 4518, 4600, 5176, 5412, 5859, 6502, 6724, 7432, 8848, 9202, 13331, 20124, 26548), 'essential_constraints': 78, 'states': 142, 'optimal_index_sets': 581330534400} adaptive 7 60131
+count_offsets 44 {'minimum': 18, 'optimal_partition_sets': 76, 'example': (1, 705, 1060, 1414, 2123, 2477, 2831, 3185, 3893, 4601, 5177, 5413, 6017, 6725, 7433, 8849, 13451, 26549), 'essential_constraints': 25, 'states': 298} adaptive 5 1280
+offsets 41 {'minimum': 17, 'optimal_partition_sets': 14, 'example': (705, 1060, 2123, 2477, 2831, 3185, 3893, 4601, 5177, 5413, 6017, 6725, 7433, 8849, 13451, 23009, 63011), 'essential_constraints': 22, 'states': 46} adaptive 5 370
+{'global_minimum_window': [1, 26548], 'nonconstant_indices': 2712, 'last': 477191, 'first_mismatch_histogram': {1: 38, 2: 9, 347: 1, 704: 9, 1059: 6, 2122: 3}, 'optimal_pairs': [(2, 2122), (2, 2123), (4, 2122), (4, 2123), (9, 2122), (9, 2123)], 'minimum_prefix': 2122, 'minimum_window': [9, 2122], 'witness_719': [2122, 2123], 'witness_1002899': [1, 2, 3, 4, 7, 9]}
+PASS design115.py 1.742 s
+e 0 excluded 4 states 1 checks 36 {'volume': 36}
+e 1 excluded 7 states 1 checks 36 {'volume': 36}
+e 2 excluded 11 states 496 checks 17856 {'triple': 10109, 'constant': 1452, 'volume': 5302, 'earlier': 993}
+PASS lower117.py 0.986 s
+{'e': 0, 'depth': 5, 'nodes': 37, 'edges': 78, 'types': {'I': 29, 'D': 8}, 'paths': 70, 'depths': {'2': 15, '3': 7, '4': 20, '5': 28}}
+{'e': 1, 'depth': 8, 'nodes': 358, 'edges': 778, 'types': {'I': 292, 'D': 66}, 'paths': 1075, 'depths': {'3': 41, '4': 86, '5': 281, '6': 338, '7': 150, '8': 179}}
+{'e': 2, 'depth': 12, 'nodes': 2042, 'edges': 4795, 'types': {'I': 1744, 'D': 298}, 'paths': 13969, 'depths': {'4': 71, '5': 785, '6': 2319, '7': 3637, '8': 2549, '9': 2754, '10': 1016, '11': 801, '12': 37}}
+{'e': 3, 'depth': 15, 'nodes': 9838, 'edges': 25340, 'types': {'I': 8710, 'D': 1128}, 'paths': 173307, 'depths': {'5': 381, '6': 4756, '7': 18301, '8': 33786, '9': 34261, '10': 33788, '11': 20412, '12': 17415, '13': 7165, '14': 2968, '15': 74}}
+{'e': 4, 'depth': 18, 'nodes': 50883, 'edges': 145850, 'types': {'I': 46283, 'D': 4600}, 'paths': 2026004, 'depths': {'6': 953, '7': 25403, '8': 132489, '9': 297053, '10': 359469, '11': 374159, '12': 295028, '13': 253428, '14': 152689, '15': 91596, '16': 34281, '17': 9185, '18': 271}}
+{'e': 5, 'depth': 21, 'nodes': 217304, 'edges': 684586, 'types': {'I': 201651, 'D': 15653}, 'paths': 23572788, 'depths': {'7': 2097, '8': 115910, '9': 889228, '10': 2508531, '11': 3616844, '12': 4044075, '13': 3604947, '14': 3277256, '15': 2348889, '16': 1664497, '17': 910880, '18': 431765, '19': 133615, '20': 23783, '21': 471}}
+{'e': 6, 'depth': 24, 'nodes': 994442, 'edges': 3419530, 'types': {'I': 936822, 'D': 57620}, 'paths': 268048730, 'depths': {'8': 4066, '9': 423107, '10': 5378375, '11': 19736060, '12': 34141989, '13': 41259443, '14': 40499528, '15': 38739135, '16': 31271249, '17': 24415761, '18': 15970869, '19': 9517878, '20': 4477964, '21': 1724980, '22': 434553, '23': 53137, '24': 636}}
+PASS plans117.py 14.611 s
+group 0 size 13 C 8 max normalized mass 13 13.0
+group 1 size 23 C 9 max normalized mass 32328853/1510000 21.40983642384106
+group 2 size 6 C 8 max normalized mass 6 6.0
+All 39 internal cuts and the three-way identification by every selected interval checked.
+PASS uniform117.py 0.345 s
+Simulation checks 2520
+PASS query117.py 2.576 s
+(2413, 67, 2343, 68, 67, 66) 2409
+(2415, 67, 2345, 68, 67, 66) 2411
+(2417, 67, 2347, 68, 67, 66) 2413
+(2419, 67, 2349, 68, 67, 66) 2415
+(2421, 67, 2351, 67, 68, 67) 2417
+(2423, 67, 2353, 67, 68, 67) 2419
+(2425, 67, 2355, 67, 68, 67) 2421
+spans 16905
+PASS rank67.py 13.15 s
+PASS: 2,374,050 timing integers, 28,223 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	334	167	14112	1178268
+forward	13861	166	49469909	13861
+interior	13695	165	47740770	1150380
+single	332	166	415996	769244
+double	1	1	84	3486
+PASS weights.py 2.614 s
+PASS ray67.mjs 359.374 s
+Arcs, profiles, bins, positive, zero, profile entries: 28223 665 100756110 97640871 3115239 2374050
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 169,
+  distinctInteriorWeights169: 165,
+  interiorArcs169: 13695
+}
+167 arms arcs.tsv SHA256_EQUAL
+167 arms timing167_profiles.tsv SHA256_EQUAL
+PASS pool169.mjs 27.793 s
+{
+  lines_excluding_header: 100756110,
+  size_bytes: 28099822246,
+  sha256: 'ac3865c3f534c39bb0afb1de4f1b69bf4d0392795af263296c93cdf4df9ae541',
+  parts: [
+    [
+      0,
+      12,
+      2043783156,
+      '2ce3135be29d87dd1e51acd133dead2cc3a9167189374b22fe582fe68f5a3c79'
+    ],
+    [
+      13,
+      25,
+      2203776273,
+      'a144e4566ae1d003f838c373ab29b7057b115e5094a76ddd75187fc62f0326c3'
+    ],
+    [
+      26,
+      38,
+      2198216687,
+      '407c5d81272a3d307c32f8f75e748b3689c0ef5f9430ea3fcbf11fcb5f800dc8'
+    ],
+    [
+      39,
+      51,
+      2192868472,
+      '298d72854b631349d16ef3d998565ce25187de7336026c1cd9724255bd5da75b'
+    ],
+    [
+      52,
+      64,
+      2187734548,
+      'ffd885487ebb39011fa8acf3db52cb8f46da09cd746d2467b3cf7f75a07896c6'
+    ],
+    [
+      65,
+      77,
+      2182769946,
+      '572758bb3c42d687f3a46eea41185e979c1d43fa74fe907f28fb75feec2001a0'
+    ],
+    [
+      78,
+      90,
+      2177981416,
+      '867d7c047783c25d11962a933014402111d18e5c8aa84a9f08d1d2c63b3170a1'
+    ],
+    [
+      91,
+      103,
+      2175689087,
+      '5bea19024217483843233bc8a73d51635d5a3c34e9566eef17d60a1a8a0a007a'
+    ],
+    [
+      104,
+      116,
+      2176500347,
+      '0925cf4c648db4e99ac26ef4f73a0fddeeb821356479ba618d5c5fe2a5d78bc2'
+    ],
+    [
+      117,
+      129,
+      2172136857,
+      '523672859a83ef12f9c32be0177f5e3cdaebb2efc4bcc987bbe533764b1982b6'
+    ],
+    [
+      130,
+      142,
+      2167910481,
+      '98effb31c67d322fddde238c78b9c33472aae97f84f6a4570a9ec01a1d2f1d31'
+    ],
+    [
+      143,
+      155,
+      2163811446,
+      'af2d0f089a3aa32e5e769da165acbb92883bd586878b5ce8a9c8b1664fff04af'
+    ],
+    [
+      156,
+      168,
+      2056643530,
+      '370336358d6516ada3ec52f069828fa56adc2d2944ba92ff00173c67fd5481ea'
+    ]
+  ]
+}
+PASS expanded169.mjs 103.332 s
+Decoded 2374050 integers
+{'lines_excluding_header': 100756110, 'size_bytes': 28099822246, 'sha256': 'ac3865c3f534c39bb0afb1de4f1b69bf4d0392795af263296c93cdf4df9ae541', 'parts': [[0, 12, 2043783156, '2ce3135be29d87dd1e51acd133dead2cc3a9167189374b22fe582fe68f5a3c79'], [13, 25, 2203776273, 'a144e4566ae1d003f838c373ab29b7057b115e5094a76ddd75187fc62f0326c3'], [26, 38, 2198216687, '407c5d81272a3d307c32f8f75e748b3689c0ef5f9430ea3fcbf11fcb5f800dc8'], [39, 51, 2192868472, '298d72854b631349d16ef3d998565ce25187de7336026c1cd9724255bd5da75b'], [52, 64, 2187734548, 'ffd885487ebb39011fa8acf3db52cb8f46da09cd746d2467b3cf7f75a07896c6'], [65, 77, 2182769946, '572758bb3c42d687f3a46eea41185e979c1d43fa74fe907f28fb75feec2001a0'], [78, 90, 2177981416, '867d7c047783c25d11962a933014402111d18e5c8aa84a9f08d1d2c63b3170a1'], [91, 103, 2175689087, '5bea19024217483843233bc8a73d51635d5a3c34e9566eef17d60a1a8a0a007a'], [104, 116, 2176500347, '0925cf4c648db4e99ac26ef4f73a0fddeeb821356479ba618d5c5fe2a5d78bc2'], [117, 129, 2172136857, '523672859a83ef12f9c32be0177f5e3cdaebb2efc4bcc987bbe533764b1982b6'], [130, 142, 2167910481, '98effb31c67d322fddde238c78b9c33472aae97f84f6a4570a9ec01a1d2f1d31'], [143, 155, 2163811446, 'af2d0f089a3aa32e5e769da165acbb92883bd586878b5ce8a9c8b1664fff04af'], [156, 168, 2056643530, '370336358d6516ada3ec52f069828fa56adc2d2944ba92ff00173c67fd5481ea']]}
+PASS decode169.py 67.707 s
+PASS full 633.917 s

@@ -1,0 +1,8 @@
+{
+  "pages": 13,
+  "key_numbers": true,
+  "all_page_dois": true,
+  "reference_links": true,
+  "page_bounds": true,
+  "overfull_boxes": false
+}

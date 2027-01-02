@@ -1,0 +1,49 @@
+TITLE
+Generative Structural Theory v2.117 — Repeated Readings with Multiple Errors, Adaptive Query Counts with Slope Three and Uniform Bounds, and Shortest-Chain Counts for Every 169-Arm Pool
+
+DOI
+10.5281/zenodo.24850361
+
+VERSION
+v2.117
+
+PUBLICATION DATE
+2026-12-06
+
+RESOURCE TYPE
+Preprint
+
+LANGUAGE
+English
+
+CREATOR
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+LICENSE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+DESCRIPTION
+With two erroneous replies, 12 adaptive readings identify the correct observational class, while an optimal fixed schedule needs 81. The experiment starts from a known indexed increment tail that leaves 70 continued-fraction histories in 42 classes. Each reading returns an increment, a count or an interval; repeated readings of the same coordinate are allowed, and faults are counted separately for every reply.
+
+For zero through six substitutions, the exact minimum adaptive worst-case costs are 5, 8, 12, 15, 18, 21 and 24. For every substitution budget e >= 2, the minimum T(e,0) satisfies 3e+6 <= T(e,0) <= 3e+9. A finite lower-bound certificate extends to arbitrary budgets by a lifting lemma. An interval-only strategy proves the uniform upper bound using weighted comparisons and three class ranges. Marked erasures add exactly their number: T(e,u) = T(e,0)+u.
+
+The optimal fixed cost at distance k is 16k+(k mod 2), inherited from v2.116. Hence the adaptive cost has asymptotic slope 3, and the fixed-to-adaptive ratio tends to 32/3. Whether T(e,0)=3e+6 for every e >= 7 remains open. The classical one-third error-rate threshold is not claimed as new.
+
+The paper also certifies K(67)=2421 and gives shortest-chain counts for all 2^28223 fixed pools on 169 arms, each with shortest length 85. The archive includes proofs, seven optimal decision graphs, an interactive decoder, lower-bound and infinite-rank certificates, and compressed timing tables. Direct and decoded computations agree on 2,374,050 profile values and on the SHA-256 digests of a 100,756,110-row stream processed without writing an expanded file.
+
+KEYWORDS
+Generative Structural Theory; adaptive query complexity; search with lies; repeated observations; adversarial errors; marked erasures; continued fractions; observational equivalence; decision graphs; finite certificates; shortest chains; minimal strong digraphs
+
+REFERENCES
+1. Okino, K. (2026). Generative Structural Theory v2.116 — Mixed Observations with Errors and Erasures, a Parity Law for Optimal Fixed Query Counts at Every Distance, and Shortest-Chain Counts for Every 167-Arm Pool. Zenodo. DOI 10.5281/zenodo.24850351
+
+2. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+3. Rivest, R. L., Meyer, A. R., Kleitman, D. J., Winklmann, K., and Spencer, J. (1980). Coping with errors in binary search procedures. Journal of Computer and System Sciences, 20(3), 396–404. https://doi.org/10.1016/0022-0000(80)90014-8
+
+4. Spencer, J., and Winkler, P. (1992). Three Thresholds for a Liar. Combinatorics, Probability and Computing, 1(1), 81–93. https://doi.org/10.1017/S0963548300000080
+
+5. Dhagat, A., Gács, P., and Winkler, P. (1992). On playing “Twenty Questions” with a liar. Proceedings of the Third Annual ACM–SIAM Symposium on Discrete Algorithms, 16–22. Author’s full report: BUCS TR 91-006, revised 23 November 2004. DOI not verified. https://cs-web.bu.edu/faculty/gacs/papers/liars.pdf
+

@@ -1,0 +1,82 @@
+GST v2.117 confirmation-version checks
+Date: 2026-12-06
+DOI: 10.5281/zenodo.24850361
+
+SCOPE
+These are author-side checks, not independent validation. The supplied
+chk2117a_v2 report is summarized in REVIEW117.md. Its L:/G: record files
+were not inspected here.
+
+INPUT
+GST_v2.117_proposal.zip (attachment name included a copy suffix)
+14,446,898 bytes; 66 members; 65 manifest entries.
+SHA-256 47a94040ab13058daeb12c4128b3c3939647cea55d27cd812e443eeb5ca9202d
+
+FULL COMPUTATIONAL REPLAY
+Command: python -B verify.py
+Exit status: 0
+Internal elapsed time: 633.917 seconds
+Wrapper elapsed time: 634.052 seconds
+Python 3.12.16; Node.js 24.22.3; Linux.
+Maximum child-process resident-set high-water mark: 1,484,936 KiB
+Equivalent: 1,520,574,464 bytes. This is a per-process child high-water statistic,
+not a simultaneous process-tree peak. The Windows launcher retains the
+27,500,000,000-byte calculation limit for the process tree.
+The full run used the supplied computational sources and data, which are
+byte-identical in the confirmation version. Only the README, Japanese
+exposition and manifest were revised; publication files and check records
+were added. See checks/input_equivalence.json for the original-file list.
+The original full-replay manifest is preserved separately.
+
+RESULTS
+- Lower witness: e=2, 496 states, 17,856 partition checks.
+  Triple 10,109; volume 5,302; earlier row 993; constant 1,452.
+- Seven graphs: depths 5, 8, 12, 15, 18, 21, 24.
+  1,274,904 internal nodes; 4,280,957 edges;
+  293,835,943 input-history/registered-response-path pairs.
+- Interval-only strategy: 27 maximal partitions, 39 internal cuts,
+  three initial central paths and all rational inequalities.
+- Fixed-seed simulations: 2,520.
+- Input reconstruction: 1,331,200 intervals across 70 histories.
+- Rank boundary: all 16,905 spans at 2,413 through 2,425 arms.
+- Infinite ray: 386,320 mixed differences, none negative;
+  66 adjacent comparisons; 4,788 small signed rows, 1,139 translated.
+  ray67.mjs elapsed: 359.374 seconds.
+- Timing: 665 profiles, 2,374,050 decoded values, 28,223 arc weights,
+  five family subtotals, singleton contribution and full-pool reduced ratio.
+- Direct and decoded expanded streams: all 13 part digests and full digest
+  agree. 100,756,110 data rows; 28,099,822,246 bytes including header.
+  Largest streamed part: 2,203,776,273 bytes. No expanded file was created.
+  SHA-256 ac3865c3f534c39bb0afb1de4f1b69bf4d0392795af263296c93cdf4df9ae541
+- Additional old-table replay: node pool169.mjs --old <v2.116 data>
+  arcs.tsv and timing167_profiles.tsv both BYTE_EQUAL to the materialized
+  v2.116 distribution, whose ZIP SHA-256 is
+  aece5bb27deaef998ff83fbfd1b337e5af5ed11e2f2608ad14c32c6cb1388a48.
+
+RELEASE INTEGRITY
+SHA256SUMS.txt covers every delivered file except itself. The English PDF
+and its source are included. Japanese text appears only in PROOF_ja.md;
+there is no Japanese PDF. Each delivered file is below 400 MB.
+A quick verification is run on the final extracted package before delivery.
+Its per-run output is not embedded in its own input manifest.
+
+OPEN MATHEMATICAL QUESTION
+Whether T(e,0)=3e+6 for every e >= 7. The proven uniform interval is
+3e+6 <= T(e,0) <= 3e+9. Tail errors and other denominators are outside scope.
+
+LITERATURE
+The one-third threshold is classical. The relevant comparison-query
+paper by Dhagat, Gacs and Winkler is added using its verified author URL;
+its DOI was not verified. No guessed DOI is published.
+
+AFTER VERSION CONFIRMATION
+Copy GST_v2.117_EN.pdf and GST_v2.117_distribution.zip to the PC V2/v2.117
+folder and the corresponding AI/V2/v2.117 Google Drive folder. Do not copy
+files over 400 MB to Google Drive. Zenodo upload is performed by the user.
+
+PDF REPRESENTATION CHECK
+The delivered standalone PDF was normalized during transfer. All 13 pages
+have identical extracted text, rendered pixels at 72 dpi and link targets
+to the compiled source output. The canonical 202,510-byte PDF is included
+in the archive, byte-identical to the standalone deliverable. See
+checks/pdf_transfer_comparison.json for both hashes.
