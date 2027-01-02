@@ -1,0 +1,12 @@
+{
+  "prefixes": 3110,
+  "lower_two": 8,
+  "near_accept": 1497,
+  "choices": 52870,
+  "rectangle_tests": 21762,
+  "near_reject": 1613,
+  "lower_one": 3102,
+  "schedule_positions": 2048,
+  "schedules": 256,
+  "mismatches": 0
+}

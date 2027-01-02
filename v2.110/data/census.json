@@ -1,0 +1,98 @@
+[
+  {
+    "power": 100,
+    "blocks": 223,
+    "applicable": 206,
+    "empty_q": [
+      1,
+      5,
+      16,
+      21,
+      79
+    ],
+    "largest_count": 144,
+    "largest_index": 214,
+    "empty": 5,
+    "hits": 33,
+    "pairs": 842,
+    "other": 38,
+    "multiple": 109,
+    "below": 124,
+    "one": 109,
+    "above": 61,
+    "nearest_out": 100,
+    "nearest_in": 106
+  },
+  {
+    "power": 200,
+    "blocks": 404,
+    "applicable": 387,
+    "empty_q": [
+      1,
+      5,
+      16,
+      21,
+      79
+    ],
+    "largest_count": 383,
+    "largest_index": 341,
+    "empty": 5,
+    "hits": 56,
+    "pairs": 1913,
+    "other": 61,
+    "multiple": 186,
+    "below": 217,
+    "one": 213,
+    "above": 126,
+    "nearest_out": 186,
+    "nearest_in": 201
+  },
+  {
+    "power": 500,
+    "blocks": 992,
+    "applicable": 975,
+    "empty_q": [
+      1,
+      5,
+      16,
+      21,
+      79
+    ],
+    "largest_count": 3153,
+    "largest_index": 921,
+    "empty": 5,
+    "hits": 133,
+    "pairs": 8878,
+    "other": 138,
+    "multiple": 467,
+    "below": 559,
+    "one": 520,
+    "above": 295,
+    "nearest_out": 496,
+    "nearest_in": 479
+  },
+  {
+    "power": 1000,
+    "blocks": 1976,
+    "applicable": 1959,
+    "empty_q": [
+      1,
+      5,
+      16,
+      21,
+      79
+    ],
+    "largest_count": 4107,
+    "largest_index": 1060,
+    "empty": 5,
+    "hits": 270,
+    "pairs": 23758,
+    "other": 275,
+    "multiple": 952,
+    "below": 1122,
+    "one": 1019,
+    "above": 579,
+    "nearest_out": 995,
+    "nearest_in": 964
+  }
+]

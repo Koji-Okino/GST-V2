@@ -1,0 +1,8 @@
+{
+  "bounded_prefixes": 32768,
+  "next_digits": 65536,
+  "mixed_prefixes": 160,
+  "actual_digits": 1976,
+  "actual_hits": 270,
+  "mismatches": 0
+}

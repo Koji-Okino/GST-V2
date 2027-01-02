@@ -1,0 +1,228 @@
+GST v2.110 | 5 December 2026 | DOI 10.5281/zenodo.24802417
+Koji Okino | SD Lab LLC | ORCID 0009-0003-9273-9813
+Linux | Python 3.12.16 | Node.js 24.22.3
+Calculation budget on Windows: 27,500,000,000 bytes for the job.
+
+Preparation record
+==================
+The numerical programs use common mathematical inputs. This is a reproduction
+record, not an external review. The numerical checks and document checks are
+separate from the mathematical arguments.
+
+Input GST_v2.110_proposal.zip (4,227,381 bytes, 43 members, manifest 42/42)
+SHA-256 4b7bf3a5704f4a47ad414608984b25a85cfa6760fbb343d6234505a6846a0e12
+Prior GST_v2.109_distribution.zip
+SHA-256 ad760761ce6593655562917292e3d46db5ecc0cea359d7eb743df5b11b36bf97
+
+A. Integrated replay from a fresh extraction of the proposal
+============================================================
+Command: python -B verify.py
+The following manifest count belongs to the input archive. The distribution
+has its own manifest. Every original result file in data/ was preserved.
+
+Manifest verified 42
+RUN two_digits.py
+{'power': 100, 'blocks': 223, 'applicable': 206, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 144, 'largest_index': 214, 'empty': 5, 'hits': 33, 'pairs': 842, 'other': 38, 'multiple': 109, 'below': 124, 'one': 109, 'above': 61, 'nearest_out': 100, 'nearest_in': 106}
+{'power': 200, 'blocks': 404, 'applicable': 387, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 383, 'largest_index': 341, 'empty': 5, 'hits': 56, 'pairs': 1913, 'other': 61, 'multiple': 186, 'below': 217, 'one': 213, 'above': 126, 'nearest_out': 186, 'nearest_in': 201}
+{'power': 500, 'blocks': 992, 'applicable': 975, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 3153, 'largest_index': 921, 'empty': 5, 'hits': 133, 'pairs': 8878, 'other': 138, 'multiple': 467, 'below': 559, 'one': 520, 'above': 295, 'nearest_out': 496, 'nearest_in': 479}
+{'power': 1000, 'blocks': 1976, 'applicable': 1959, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 4107, 'largest_index': 1060, 'empty': 5, 'hits': 270, 'pairs': 23758, 'other': 275, 'multiple': 952, 'below': 1122, 'one': 1019, 'above': 579, 'nearest_out': 995, 'nearest_in': 964}
+RUN check110.py
+{'prefixes': 3110, 'lower_two': 8, 'near_accept': 1497, 'choices': 52870, 'rectangle_tests': 21762, 'near_reject': 1613, 'lower_one': 3102, 'schedule_positions': 2048, 'schedules': 256, 'mismatches': 0}
+RUN coding.py
+{'bounded_prefixes': 32768, 'next_digits': 65536, 'mixed_prefixes': 160, 'actual_digits': 1976, 'actual_hits': 270, 'mismatches': 0}
+RUN rank60.py
+(2159, 60, 2096, 61, 60, 59) 2155
+(2161, 60, 2098, 61, 60, 59) 2157
+(2163, 60, 2100, 61, 60, 59) 2159
+(2165, 60, 2102, 61, 60, 59) 2161
+(2167, 60, 2104, 60, 61, 60) 2163
+(2169, 60, 2106, 60, 61, 60) 2165
+spans 12960
+RUN weights.py
+PASS: 1,828,827 timing integers, 23,715 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	306	153	11858	907060
+forward	11628	152	34907256	11628
+interior	11476	151	33578776	883652
+single	304	152	321860	591052
+double	1	1	77	2926
+RUN ray60.mjs
+RUN pool155.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 23715 609 71216145 68819827 2396318 1828827
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 155,
+  distinctInteriorWeights155: 151,
+  interiorArcs155: 11476
+}
+153 arms arcs.tsv SHA256_EQUAL
+153 arms timing153_profiles.tsv SHA256_EQUAL
+RUN expanded155.mjs
+{
+  lines_excluding_header: 71216145,
+  size_bytes: 17806326952,
+  sha256: 'c84f97480486b621d95d5b66574df8d4b47f61913dd04097adebd4653dd352e2'
+}
+RUN decode155.py
+Decoded 1828827 integers
+{'lines_excluding_header': 71216145, 'size_bytes': 17806326952, 'sha256': 'c84f97480486b621d95d5b66574df8d4b47f61913dd04097adebd4653dd352e2'}
+PASS full.
+
+B. Extended census, direct enumeration and former tables
+========================================================
+Commands: python -B audit110.py --write
+          node pool155.mjs --old <v2.109 data directory>
+The dense first-digit audit covers 1 through j+2 inclusive on five prefixes.
+The 67,001 second-digit tests include the first failed valley test per history.
+
+{'digit_tests': 67001, 'accepted': 23758, 'histories': 1974}
+{'digit_tests': 67001, 'accepted': 23758, 'histories': 1974, 'small_blocks': 696, 'windows': 16155384, 'dense_b_tests': 839995, 'mismatches': 0}
+Arcs, profiles, bins, positive, zero, profile entries: 23715 609 71216145 68819827 2396318 1828827
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 155,
+  distinctInteriorWeights155: 151,
+  interiorArcs155: 11476
+}
+153 arms arcs.tsv BYTE_EQUAL
+153 arms timing153_profiles.tsv BYTE_EQUAL
+
+C. Certificate report compared as a complete parsed JSON object
+===============================================================
+The Node.js program computes all four sets of 79,003 differences in memory.
+The launcher compares its entire output with data/ray60.json.
+
+{
+  "q": 59,
+  "base": 1084,
+  "adjacentPairs": 59,
+  "degreeBound": 130,
+  "quadrants": [
+    {
+      "pos": [
+        0,
+        600
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 56613,
+          "zero": 22390,
+          "first": null,
+          "edgeMin": 59,
+          "edgeMax": 392
+        },
+        {
+          "neg": 0,
+          "pos": 56277,
+          "zero": 22726,
+          "first": null,
+          "edgeMin": 60,
+          "edgeMax": 392
+        }
+      ]
+    },
+    {
+      "pos": [
+        1200,
+        -130
+      ],
+      "signs": [
+        {
+          "neg": 0,
+          "pos": 75651,
+          "zero": 3352,
+          "first": null
+        },
+        {
+          "neg": 0,
+          "pos": 75591,
+          "zero": 3412,
+          "first": null
+        }
+      ]
+    }
+  ],
+  "small": {
+    "signRows": 4788,
+    "translated": 1018,
+    "zeroBase": [
+      0,
+      145
+    ],
+    "posBase": [
+      2394,
+      2249
+    ],
+    "neg": 0,
+    "fail": [],
+    "endpointZero": 145,
+    "minLinearOK": 145
+  }
+}
+
+D. File comparisons and document checks
+========================================
+v2.109 arcs.tsv SHA-256 86b11802722270b6abd1117aa10de85caa811dfbbc87d1d89d36f2d1f66e2939
+v2.109 timing153_profiles.tsv SHA-256 4bcbd1bbab760fdb4d59954771addf5783f075814b3480596b3f11a276fc7df7
+All input result files in data/ were retained byte for byte.
+The 12-page English PDF was typeset with XeLaTeX. Its metadata, pagination,
+embedded links and rendered pages were checked separately from documents.py.
+PASS documents, tables, two-digit queries, rotated pools, duplicates and invalid arcs.
+
+E. Complete numerical sequence in the distribution
+==================================================
+Command: python -B verify.py --calculations-only
+
+RUN two_digits.py
+{'power': 100, 'blocks': 223, 'applicable': 206, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 144, 'largest_index': 214, 'empty': 5, 'hits': 33, 'pairs': 842, 'other': 38, 'multiple': 109, 'below': 124, 'one': 109, 'above': 61, 'nearest_out': 100, 'nearest_in': 106}
+{'power': 200, 'blocks': 404, 'applicable': 387, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 383, 'largest_index': 341, 'empty': 5, 'hits': 56, 'pairs': 1913, 'other': 61, 'multiple': 186, 'below': 217, 'one': 213, 'above': 126, 'nearest_out': 186, 'nearest_in': 201}
+{'power': 500, 'blocks': 992, 'applicable': 975, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 3153, 'largest_index': 921, 'empty': 5, 'hits': 133, 'pairs': 8878, 'other': 138, 'multiple': 467, 'below': 559, 'one': 520, 'above': 295, 'nearest_out': 496, 'nearest_in': 479}
+{'power': 1000, 'blocks': 1976, 'applicable': 1959, 'empty_q': [1, 5, 16, 21, 79], 'largest_count': 4107, 'largest_index': 1060, 'empty': 5, 'hits': 270, 'pairs': 23758, 'other': 275, 'multiple': 952, 'below': 1122, 'one': 1019, 'above': 579, 'nearest_out': 995, 'nearest_in': 964}
+RUN check110.py
+{'prefixes': 3110, 'lower_two': 8, 'near_accept': 1497, 'choices': 52870, 'rectangle_tests': 21762, 'near_reject': 1613, 'lower_one': 3102, 'schedule_positions': 2048, 'schedules': 256, 'mismatches': 0}
+RUN coding.py
+{'bounded_prefixes': 32768, 'next_digits': 65536, 'mixed_prefixes': 160, 'actual_digits': 1976, 'actual_hits': 270, 'mismatches': 0}
+RUN rank60.py
+(2159, 60, 2096, 61, 60, 59) 2155
+(2161, 60, 2098, 61, 60, 59) 2157
+(2163, 60, 2100, 61, 60, 59) 2159
+(2165, 60, 2102, 61, 60, 59) 2161
+(2167, 60, 2104, 60, 61, 60) 2163
+(2169, 60, 2106, 60, 61, 60) 2165
+spans 12960
+RUN weights.py
+PASS: 1,828,827 timing integers, 23,715 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	306	153	11858	907060
+forward	11628	152	34907256	11628
+interior	11476	151	33578776	883652
+single	304	152	321860	591052
+double	1	1	77	2926
+RUN audit110.py
+{'digit_tests': 67001, 'accepted': 23758, 'histories': 1974}
+{'digit_tests': 67001, 'accepted': 23758, 'histories': 1974, 'small_blocks': 696, 'windows': 16155384, 'dense_b_tests': 839995, 'mismatches': 0}
+RUN ray60.mjs
+RUN pool155.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 23715 609 71216145 68819827 2396318 1828827
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 155,
+  distinctInteriorWeights155: 151,
+  interiorArcs155: 11476
+}
+153 arms arcs.tsv SHA256_EQUAL
+153 arms timing153_profiles.tsv SHA256_EQUAL
+RUN expanded155.mjs
+{
+  lines_excluding_header: 71216145,
+  size_bytes: 17806326952,
+  sha256: 'c84f97480486b621d95d5b66574df8d4b47f61913dd04097adebd4653dd352e2'
+}
+RUN decode155.py
+Decoded 1828827 integers
+{'lines_excluding_header': 71216145, 'size_bytes': 17806326952, 'sha256': 'c84f97480486b621d95d5b66574df8d4b47f61913dd04097adebd4653dd352e2'}
+PASS calculations.
