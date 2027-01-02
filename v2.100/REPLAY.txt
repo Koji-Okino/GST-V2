@@ -1,0 +1,41 @@
+GST v2.100 | Calculation record | 4 December 2026
+Koji Okino | SD Lab LLC | DOI 10.5281/zenodo.24751070
+
+Computational reproduction for this release. This record does not claim
+independent review. Linux, Python 3.12.16, Node.js v24.22.3, assertions
+enabled. The Windows job limit was not exercised on this host.
+
+Command in the calculation directory
+PYTHONDONTWRITEBYTECODE=1 python -u scripts/verify.py --previous-data ../v99/data
+
+The additional path is the extracted data directory of GST v2.99.
+The run manifest covered the 25 calculation scripts and data files.
+The final manifest also covers the paper, both proofs, metadata, README
+and this transcript. The computation members were rechecked before packing.
+
+Exit status 0
+Captured output
+
+Reconstructed v2.99 complete coverage: 656730 rows, SHA-256 matched.
+Guarantees for h=1..1000 verified. Exceptional h>=2: 5 16 21 79 100 279
+R-cells, (h,W), cell-prefixes, CDF comparisons, nonzero masses: 15428 10378 2073593 675629 114243
+All 5150 targets checked at four probabilities against words and v2.99.
+All 32252 v2.98 mass rows agree across 3216 windows (228208 CDF checks included above).
+All-span scan verified. Last failure at 1801 arms, success at 1803 and 1805.
+1799 arms: direct sum and moments agree on all 1795 spans.
+1801 arms: direct sum and moments agree on all 1797 spans.
+1803 arms: direct sum and moments agree on all 1799 spans.
+1805 arms: direct sum and moments agree on all 1801 spans.
+Rank 50 verified at every odd size from 1805 onwards.
+133 arms: arcs.tsv | 3895749 bytes | 1d9feae8bbd20c4dcfc53dcfe35eadeb6cb291fe2c128c286a5c5f5da8bdd20e | BYTE_EQUAL
+133 arms: timing_profiles.tsv | 905391 bytes | 243f335a47fc179f64df7d2a0ebca54e4313684012cf032efe3f5d52f03049eb | BYTE_EQUAL
+135-arm formula replay complete. All 133-arm weights and timing profiles reproduce the preceding release.
+{
+  lines_excluding_header: 40901490,
+  size_bytes: 8594733099,
+  sha256: '3d5d61ce858e9237e46c73733da6ff09d98d43fd009e846e883c3c8dce7bbc36'
+}
+Verified member hashes, 529 timing profiles, 17,955 arc weights and 40,901,490 bins.
+All 1,205,062 profile entries match the direct formula exactly.
+Expanded TSV: 8594733099 bytes, SHA-256 3d5d61ce858e9237e46c73733da6ff09d98d43fd009e846e883c3c8dce7bbc36
+PASS: missing counts and guarantees, K(50) = 1803, and 135-arm enumeration.
