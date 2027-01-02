@@ -89,7 +89,7 @@ jobs:
             echo "No Git LFS objects for $GST_VERSION"
           fi
       - name: Install GMP headers for historical graph checks
-        if: ${{ matrix.mode == 'full' && (matrix.version == 'v2.80' || matrix.version == 'v2.81' || matrix.version == 'v2.82' || matrix.version == 'v2.83' || matrix.version == 'v2.84') }}
+        if: ${{ matrix.mode == 'full' && (matrix.version == 'v2.70' || matrix.version == 'v2.71' || matrix.version == 'v2.72' || matrix.version == 'v2.73' || matrix.version == 'v2.74' || matrix.version == 'v2.75' || matrix.version == 'v2.76' || matrix.version == 'v2.77' || matrix.version == 'v2.78' || matrix.version == 'v2.79' || matrix.version == 'v2.80' || matrix.version == 'v2.81' || matrix.version == 'v2.82' || matrix.version == 'v2.83' || matrix.version == 'v2.84') }}
         run: |
           sudo apt-get update
           sudo apt-get install -y g++ libgmp-dev

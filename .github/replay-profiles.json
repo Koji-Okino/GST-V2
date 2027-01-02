@@ -566,5 +566,85 @@
     "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/verify_manifest.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
     "quick": [["python", "-B", "src/pool.py", "95", "0"], ["python", "-B", "src/pool.py", "95", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
     "manifest_check": []
+  },
+  "v2.79": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "93", "0"], ["python", "-B", "src/pool.py", "93", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.78": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "91", "0"], ["python", "-B", "src/pool.py", "91", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.77": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "89", "0"], ["python", "-B", "src/pool.py", "89", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.76": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "87", "0"], ["python", "-B", "src/pool.py", "87", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.75": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "85", "0"], ["python", "-B", "src/pool.py", "85", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.74": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "83", "0"], ["python", "-B", "src/pool.py", "83", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.73": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "81", "0"], ["python", "-B", "src/pool.py", "81", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.72": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_clearing.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "79", "0"], ["python", "-B", "src/pool.py", "79", "0", "full"], ["python", "-B", "src/audit_clearing.py"]],
+    "manifest_check": []
+  },
+  "v2.71": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "77", "0"], ["python", "-B", "src/pool.py", "77", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
+  },
+  "v2.70": {
+    "python": "3.12.16",
+    "node": "24.22.3",
+    "manifest": "MANIFEST.sha256",
+    "full": [["python", "-m", "pip", "install", "--disable-pip-version-check", "sympy==1.14.0"], ["python", "-B", "src/endpoint.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-rebuild-'); subprocess.run([sys.executable,'-B','src/reproduce.py',str(Path(d.name)/'tables')],check=True); d.cleanup()"], ["python", "-B", "src/audit_certificates.py"], ["python", "-B", "src/check_tables.py"], ["python", "-B", "src/audit_ranks.py"], ["python", "-B", "-c", "import tempfile,subprocess,sys; from pathlib import Path; d=tempfile.TemporaryDirectory(prefix='gst-graph-'); p=str(Path(d.name)/'state_check'); subprocess.run(['g++','-O3','-std=c++17','-D_GLIBCXX_ASSERTIONS','src/state_check.cpp','-lgmpxx','-lgmp','-o',p],check=True); subprocess.run([sys.executable,'-B','src/graph_audit.py',p],check=True); d.cleanup()"]],
+    "quick": [["python", "-B", "src/pool.py", "75", "0"], ["python", "-B", "src/pool.py", "75", "0", "full"], ["python", "-B", "src/audit_certificates.py"]],
+    "manifest_check": []
   }
 }
