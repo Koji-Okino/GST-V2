@@ -1,0 +1,465 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,mathpazo,microtype,booktabs,xcolor,fancyhdr,geometry,hyperref}
+\geometry{left=24mm,right=24mm,top=24mm,bottom=24.5mm,headheight=23pt,headsep=14pt,footskip=29pt}
+\definecolor{ink}{HTML}{183149}
+\definecolor{accent}{HTML}{036B70}
+\definecolor{slate}{HTML}{476176}
+\definecolor{line}{HTML}{B6C7CA}
+\hypersetup{pdftitle={Generative Structural Theory v2.123 --- All 302,818,560 Separating Interval Repertoires, Optimal First Queries in 289,259,520 Repertoires at Every Error Budget, and Shortest-Chain Counts for Every 181-Arm Pool},pdfauthor={Koji Okino},pdfsubject={SD Lab LLC / 7 December 2026 / DOI 10.5281/zenodo.24863839},pdfkeywords={Generative Structural Theory, optimal first queries, adaptive identification, interval repertoires, continued fractions, finite certificates, shortest chains},colorlinks=true,urlcolor=accent,linkcolor=accent,pdfdisplaydoctitle=true}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{ink}GENERATIVE STRUCTURAL THEORY\quad\textcolor{accent}{v2.123}}
+\fancyhead[R]{\sffamily\small\color{slate}Koji Okino\quad / \quad SD Lab LLC}
+\fancyfoot[L]{\sffamily\small\color{slate}DOI 10.5281/zenodo.24863839}
+\fancyfoot[R]{\sffamily\small\color{slate}7 December 2026\qquad\textbf{\thepage\ / \pageref*{last}}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .55pt\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{line}\leaders\hrule height .45pt\hfill}\vskip 5pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.7pt plus .5pt minus .4pt}
+\setlength{\emergencystretch}{1.4em}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\sectionhead}[2]{\pdfbookmark[1]{#1 #2}{sec#1}{\sffamily\bfseries\fontsize{18}{21}\selectfont\color{ink}\textcolor{accent}{#1}\enspace #2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\color{accent}\large\sffamily\bfseries #1\par}\nopagebreak}
+\newcommand{\thm}[1]{{\bfseries\color{ink}#1.}\enspace}
+\newcommand{\code}[1]{{\small\ttfamily #1}}
+\newcommand{\hd}[1]{{\sffamily\bfseries\small\color{ink}#1}}
+\newcommand{\done}{\unskip\nobreak\hfill\ensuremath{\square}}
+\newcommand{\ff}[2]{(#1)_{\underline{#2}}}
+\newcommand{\id}{\mathbf{1}}
+\newcommand{\file}[1]{\texttt{\small #1}}
+\newenvironment{tbl}[1]{\par\begingroup\small\setlength{\tabcolsep}{4pt}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule}{\bottomrule\end{tabular*}\par\endgroup}
+
+\usepackage{longtable,array,calc,etoolbox}
+\setcounter{secnumdepth}{0}
+\newcommand{\tightlist}{\setlength{\itemsep}{3pt}\setlength{\parskip}{2pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\AtBeginEnvironment{longtable}{\small}
+\urlstyle{same}
+
+
+\newcommand{\pg}[2]{\clearpage\sectionhead{#1}{#2}}
+\newcommand{\II}{\mathcal I}
+\newcommand{\qed}{\hfill\(\square\)}
+\newcommand{\emphnum}[1]{{\bfseries\color{accent}#1}}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\linespread{1.085}
+\renewcommand{\arraystretch}{1.26}
+\begin{document}
+\raggedbottom
+\pdfbookmark[0]{Generative Structural Theory v2.123}{gst}
+{\sffamily\large\bfseries\color{accent}Generative Structural Theory v2.123\par}
+\vspace{6pt}
+{\fontsize{20}{24}\selectfont\bfseries\color{ink}\raggedright
+All 302,818,560 Separating Interval\\
+Repertoires, Optimal First Queries in\\
+289,259,520 Repertoires at Every Error\\
+Budget, and Shortest-Chain Counts\\
+for Every 181-Arm Pool\par}
+\vspace{9pt}
+{\sffamily\textbf{Koji Okino}\quad SD Lab LLC\\[4pt]
+\href{https://orcid.org/0009-0003-9273-9813}{ORCID 0009-0003-9273-9813}\\[4pt]
+7 December 2026\hfill DOI 10.5281/zenodo.24863839\par}
+\vspace{7pt}{\color{line}\hrule}\vspace{9pt}
+\thm{Abstract}
+Which subsets of 41 interval queries distinguish all 42 classes in a fixed continued-fraction experiment? We reduce the 861 class pairs to 22 irredundant conditions. Exactly 302,818,560 repertoires satisfy them. Of their 1,080 inclusion-minimal members, only 14 have minimum size. We classify every prescribed first query when replies can be erased but never substituted. For the 289,259,520 repertoires that still separate after removal of type 81, we give the exact cost at every substitution and erasure budget. At two substitutions, the cost of starting with type 96 or 99 can fall from 13 calls to 12 when a single further type becomes available. We determine precisely which additions suffice. We also establish \(K(73)=2{,}639\) and count shortest chains for all \(2^{32399}\) fixed pools on 181 arms.
+
+\sub{Scope of the classification}
+\begin{tbl}{@{}lrr}
+\hd{Separating repertoires}&\hd{Repertoires}&\hd{Available first-query pairs}\\\midrule
+All &302,818,560&8,510,739,200\\
+Still separating without type 81&289,259,520&8,142,748,160\\
+Requiring type 81&13,559,040&367,991,040\\
+\end{tbl}
+The last two rows partition the first. A pair consists of a repertoire and one of its available first queries. The zero-substitution result covers all three rows for every erasure budget. The positive-substitution problem remains open in the last row.
+
+\sub{Two substitutions, no erasures}
+In repertoires that separate without 81, an available type 96 starts a 12-call strategy exactly when 104 and at least one of 113 and 114 are available. For type 99, at least one of 104, 116 and 117 is necessary and sufficient. In either case the cost is 13 if the condition fails. These equivalences concern interval queries.
+\vfill
+{\small\color{slate}Research preprint. The distribution includes the proofs, exact calculations and finite certificates.\par}
+
+\pg{1}{Experiment and notation}
+A trusted indexed increment tail \((354,1,0)\) fixes the denominator at \(1{,}003{,}944\). The cost of acquiring that tail is outside the experiment. Among continued-fraction histories beginning with 5, the 70 compatible histories form 42 observational classes. We use the zero-based order of \file{data/design115.json} and the query numbering of [1--4].
+
+A trial appends \(c,1\) to the same prefix. The admissible next partial quotients form an interval \(I_c\). Admissibility asks for a window in one convergent-denominator block with two runs each of strict upper and lower records of \(A(H)/H^2\). Here \(A(H)\) sums the numbers of positive-frequency first-arrival vectors of increment patterns of \(K\) through length \(H\). Both endpoints of \(I_c\) form one reply symbol.
+
+\sub{Queries and costs}
+A type is an equality partition within a modality. The interval universe is \(\II=\{81,\ldots,121\}\). The full mixed family also includes 37 increment and 44 count types. A repertoire \(P\subseteq\II\) \emph{separates} the classes if each pair has different truthful replies for some type in \(P\). This is exactly the condition for identification without errors. A pair with identical replies can never be distinguished, whereas asking every type once recovers a unique truthful signature whenever the condition holds.
+
+Queries may be chosen adaptively and repeated. An adversary can substitute at most \(e\) ordinary replies and mark at most \(u\) other calls as erased. Both budgets are known nonnegative integers. Map any unregistered ordinary symbol to a registered one. This cannot increase the mismatch count for any target.
+
+For \(q\in P\), let \(T_{P,q}(e,u)\) be the least worst-case number of physical calls that identify the class when the first call must be \(q\), even if that call is erased. Write \(S_e(P)\) for the optimal first types at \(u=0\). We show that erasures leave this set unchanged in the stated domains.
+
+\sub{Earlier results and the extension}
+The interval-only solution through eight substitutions [5] was followed by the minimum-repertoire classification [4] and the all-budget formula [3]. Without erasures the unrestricted mixed optimum is
+\[
+ D_0=5,\qquad D_1=8,\qquad D_e=3e+6\quad(e\ge2).
+\]
+We use the ordered strategies, weighted continuations and mixed lower bounds of [1--3]. The earlier first-query rule [1] covered 81,788,928 repertoires containing a separating set of 17 types. Each such set contains type 120. Our all-budget domain includes those repertoires and \emphnum{207,470,592} further ones with no such subset.
+
+\pg{2}{The 22 conditions for separation}
+\thm{Theorem 1}A repertoire separates all 42 classes if and only if it contains
+\[
+ F_*=\{86,89,90,91,92,94,97,108,110\}
+\]
+and meets each of the thirteen sets in the table. Types \(82,83,88,95,96,109\) are free. The five groups use disjoint sets of types.
+
+\begin{tbl}{@{}clrl}
+\hd{Group}&\hd{Required intersection with}&\hd{Witness pair}&\hd{Choices in group}\\\midrule
+A&\(\{85,93\}\)&\((4,5)\)&3\\\midrule
+B&\(\{99,100\}\)&\((14,15)\)&107\\
+ &\(\{101,102\}\)&\((15,16)\)&\\
+ &\(\{103,104\}\)&\((16,17)\)&\\
+ &\(\{84,98,100,102,104\}\)&\((29,30)\)&\\\midrule
+C&\(\{105,106\}\)&\((17,18)\)&5\\
+ &\(\{106,107\}\)&\((30,31)\)&\\\midrule
+D&\(\{111,113\}\)&\((10,11)\)&11\\
+ &\(\{112,113,114\}\)&\((19,20)\)&\\\midrule
+E&\(\{87,117\}\)&\((33,34)\)&268\\
+ &\(\{115,116,117,118\}\)&\((20,21)\)&\\
+ &\(\{118,120\}\)&\((34,35)\)&\\
+ &\(\{81,119,120,121\}\)&\((21,22)\)&\\
+\end{tbl}
+\textit{Proof.} For classes \(a<b\) let \(C_{ab}\) be the types on which their replies differ. The \(\binom{42}{2}=861\) pairs give 318 distinct sets. Removing strict supersets leaves precisely the thirteen rows above and nine singleton sets. In the displayed order of \(F_*\), the singleton witnesses are the adjacent pairs \((i,i+1)\) with
+\[
+ i=26,\ 0,\ 1,\ 24,\ 3,\ 5,\ 28,\ 31,\ 9.
+\]
+The program \file{repertoires123.py} forms every \(C_{ab}\) from the reply table and records the witnesses in \file{data/repertoires123.json}.
+
+Each original set contains a minimal one. Hitting all 22 therefore hits every original set. For any retained set \(C\), its complement in \(\II\) misses \(C\) and meets every other retained set by incomparability. This proves irredundancy. Multiplying the five assignment counts and the choices of free types gives
+\[
+ 2^6\cdot3\cdot107\cdot5\cdot11\cdot268=302{,}818{,}560.\qquad\square
+\]
+
+\clearpage
+\sectionhead{2a}{Counting by size and by first query}
+Write \(G(x)=\sum_P x^{|P|}\) over separating repertoires. Enumerating each group's choices by size gives \(G=x^9(1+x)^6ABCDE\), where
+\[
+\begin{aligned}
+ A(x)&=2x+x^2,\\
+ B(x)&=7x^3+28x^4+38x^5+25x^6+8x^7+x^8,\\
+ C(x)&=x+3x^2+x^3,\\
+ D(x)&=x+5x^2+4x^3+x^4,\\
+ E(x)&=x^2+16x^3+54x^4+83x^5+70x^6+34x^7+9x^8+x^9.
+\end{aligned}
+\]
+In particular \(G'(1)=8{,}510{,}739{,}200\) counts pairs \((P,q)\) with \(q\in P\). A second recurrence chooses a type. Including it multiplies by \(x\) and drops all clauses met by that type. Excluding it deletes it from every clause. An empty clause gives zero and a free type contributes \(1+x\). The two branches partition the choices, and all 42 coefficients agree with the product.
+
+\sub{Inclusion-minimal repertoires}
+A separating repertoire is inclusion-minimal when deleting any one member destroys separation. The product of the five componentwise minimal-choice polynomials, including the mandatory singletons, is
+\[
+ M(x)=2x^{17}(7+2x)(1+x)(1+2x)(1+9x).
+\]
+Alternatively, start with the empty set. At each new clause keep partial solutions that hit it, extend each remaining one by one member of that clause, and discard strict supersets. Every solution contains a surviving partial solution at each stage. Both enumerations yield the same 1,080 sets, each checked by single deletions. Only the 14 sets of size 17 have minimum cardinality [4].
+
+\begin{tbl}{@{}lrrrrrr}
+\hd{Inclusion-minimal sets}&\hd{17}&\hd{18}&\hd{19}&\hd{20}&\hd{21}&\hd{Total}\\\midrule
+All&14&172&454&368&72&1,080\\
+Separating without 81&14&144&362&288&56&864\\
+Requiring 81&0&28&92&80&16&216\\
+\end{tbl}
+\sub{The effect of removing type 81}
+Only the last clause of group E changes when 81 is deleted from all separators. It becomes \(\{119,120,121\}\). The lost assignments require 81 and 118, forbid 119, 120 and 121, choose a nonempty subset of \(\{87,117\}\) and freely choose 115 and 116. Thus
+\[
+ W(x)=x^2(2x+x^2)(1+x)^2=2x^3+5x^4+4x^5+x^6.
+\]
+Replacing \(E\) by \(E-W\) leaves 256 choices in that group. For minimal sets, replacing \(1+9x\) by \(1+7x\) gives the second row of the table. Subtraction gives the third.
+
+\pg{3}{Zero substitutions on the whole domain}
+\thm{Theorem 2}For every separating \(P\), every \(q\in P\) and every \(u\ge0\),
+\[
+ \begin{aligned}
+ T_{P,q}(0,u)&=5+u+\mathbf1_{\{q\in E_0\}},\\
+ E_0&=\{82,83,84,85,87,88,96,99,101,103,105\}.
+ \end{aligned}
+\]
+Exactly 6,567,034,624 of the 8,510,739,200 available pairs attain \(5+u\).
+
+\sub{Recovering the range}
+\textit{Proof.} Use the global ranges \(G_0=[0,12]\), \(G_1=[13,35]\) and \(G_2=[36,41]\). Within a range, label positions from zero. Cut \(k\) puts the first \(k\) labels on the left. Every interval type except 81 has disjoint reply alphabets across these three ranges. All types have contiguous answer blocks within each range.
+
+At each internal cut, separation gives a type distinguishing the two adjacent labels. Contiguity makes each of its local blocks lie on one side. Merging the blocks on each side thus implements the cut. There are \(12+22+5=39\) internal cuts. All \(1{,}080\cdot39=42{,}120\) witnesses are checked on minimal repertoires, hence suffice for all supersets.
+
+First suppose \(u=0\). For \(q\notin E_0\) with \(q\ne81\), the reply identifies a range. Every remaining block has at most 16 labels. Four ordered comparisons suffice by bisection. Once the range is known, type 81 can implement a local comparison even though one of its global replies crosses a boundary.
+
+\sub{Starting with type 81}
+Type 81 has global blocks \([0,21]\), \([22,35]\) and \([36,41]\). The two pure blocks have 14 and 6 labels, respectively. On \([0,21]\), ask the mandatory type 97. It distinguishes the ranges, splitting the 13 labels of \(G_0\) into 7 and 6, and the first nine of \(G_1\) into 1 and 8. Three further binary calls finish.
+
+For each \(q\in E_0\) the central test in Section 5 fails at depth five even with arbitrary mixed continuations. Ignoring the first call and starting again at 91 costs at most six. The unrestricted lower bound is five. Summing the counts of repertoires containing each eligible type gives the stated total.
+
+\sub{Marked erasures}
+Repeat each erased call until an ordinary reply arrives. Conversely, a strategy with erasures can be simulated without them by inserting \(u\) erasures immediately after the first ordinary call [1, Section 3]. This preserves the prescribed first call. The worst-case budget is at least \(u+1\), since the first \(u\) calls could all be erased. A branch ending during insertion uses only one real call. The simulation therefore saves at least \(u\) calls in the worst case. The argument applies at every substitution budget.\qed
+
+\pg{4}{Optimal starts at every error budget}
+\thm{Theorem 3}Let \(P\) separate the classes. Then \(P\setminus\{81\}\) still separates them if and only if
+\[
+ P\cap\{119,120,121\}\ne\varnothing.
+\]
+There are 289,259,520 such repertoires and 8,142,748,160 available pairs. For every such pair \((P,q)\) and all \(e,u\ge0\),
+\[
+ \boxed{\displaystyle T_{P,q}(e,u)=D_e+u+\mathbf1_{\{q\notin S_e(P)\}}.}
+\]
+The table specifies \(S_e(P)\). Each row starts from the available types in \(P\).
+
+\begin{tbl}{@{}cl}
+\hd{Budget}&\hd{Rule for the optimal first types}\\\midrule
+0&Remove the eleven members of \(E_0\) in Theorem 2.\\
+1&Keep only 91, 107 and 116 when available, plus 90 if 102 or 104 is available.\\
+2&Remove 82 and 83. Apply both conditions below to 96 and 99.\\
+3&Remove 82, 83 and 96. Remove 87 if 107 is absent, and 99 if 116 is absent.\\
+\(\ge4\)&Remove 82, 83, 87, 96 and 99.\\
+\end{tbl}
+
+\sub{The two conditions at budget two}
+\begin{tbl}{@{}lllr}
+\hd{First type}&\hd{Index}&\hd{Condition for retaining the first type}&\hd{Cost if true / false}\\\midrule
+96&4,519&\(104\in P\) and \(P\cap\{113,114\}\ne\varnothing\)&\(12+u\) / \(13+u\)\\
+99&5,177&\(P\cap\{104,116,117\}\ne\varnothing\)&\(12+u\) / \(13+u\)\\
+\end{tbl}
+The conditions are necessary and sufficient within the interval model. In [1] every repertoire contained 113 and 117. The first condition then reduced to availability of 104 and the second held automatically.
+
+\sub{Counting the optimal pairs}
+The equivalence and the number of repertoires follow from Section 2a. Replacing \(E\) by \(E-W\) in \(G\) and differentiating at 1 gives the available pair count.
+
+\begin{tbl}{@{}crr}
+\hd{Substitutions}&\hd{Optimal repertoire and first-type pairs}&\hd{Optimal types in all 41}\\\midrule
+0&6,286,210,048&30\\
+1&871,487,232&4\\
+2&7,788,588,800&39\\
+3&7,539,958,016&38\\
+\(\ge4\)&7,327,093,760&36\\
+\end{tbl}
+For each first type, multiply the group counts conditional on the required memberships. Inclusion--exclusion and direct summation over at most four relevant membership bits give the same totals. Sections 5 through 6 prove the cost formula.
+
+\pg{5}{Local games and the two-error conditions}
+A query is range-separating if its truthful reply determines a single range. In the domain of Theorem 3, every ordered cut has a range-separating implementation. The 864 minimal repertoires give \(864\cdot39=33{,}696\) checked witnesses without 81. The mandatory central ternary types are \(H_*=\{97,108,110\}\).
+
+\sub{A finite decision test}
+Let \(X_i\) be the set of live labels with \(i\) substitutions left. On receiving a reply whose truthful block is \(R\), update the masks by
+\[
+ X'_i=(X_i\cap R)\cup(X_{i+1}\setminus R),\qquad X_{e+1}=\varnothing.
+\]
+At most one live label gives success. With several labels and no calls left the test fails. Otherwise some query must have all children successful with one fewer call. Finer partitions simulate coarser ones, a constant action contracts on its truthful branch, and replies with no live truth can be mapped to a live reply.
+
+On a subset with at most two truths per action, credits \(a,b\) require at least \(a+b+1\) calls by alternating charges. A triple requires \(a+b+c+2\) by following majority replies until one label disappears and applying the pair bound. For depth \(d\), the sum of \(\sum_{j=0}^i\binom dj\) over live labels of credit \(i\) in the subset cannot exceed \(2^d\). After padding, different error positions give different binary transcripts for a label, and distinct labels need disjoint transcripts [1]. These bounds only prune losing states.
+
+\sub{Positive and negative tests}
+At \(e=0,1\), forcing each first interval and allowing all mixed continuations on \(G_1\) gives exactly the full-family lists. At one substitution, 91, 107 and 116 work with ordered comparisons and \(H_*\). Type 90 works with either 102 or 104. If both are absent, even all remaining intervals fail after 90. Both outer ranges pass the separate ordered tests for every successful range-separating start.
+
+The following tests use ordered cuts in addition to the indicated ternary options. Each negative test allows every interval partition left after the stated deletion.
+\begin{tbl}{@{}ccll}
+\hd{Budget}&\hd{Start}&\hd{Sufficient ternary options}&\hd{Deletion forcing failure}\\\midrule
+2&96&\(H_*\), 104 and either 113 or 114&104 alone, or both 113 and 114\\
+2&99&Any one of 104, 116 and 117&All of 104, 116 and 117\\
+2&87&108&108 is compulsory\\
+3&87&107&107\\
+3&99&116&116\\
+\end{tbl}
+Types 113 and 114 induce the same ordered blocks of sizes 7, 13 and 3 on \(G_1\). Every winning tree is checked through all children. A win remains a win with more actions, and a loss remains a loss with fewer. Thus the positive and maximal failing families settle every intermediate repertoire. The helper necessities use interval continuations.
+
+\pg{5a}{From the local games to a global strategy}
+\sub{Combining three ranges}
+We recall the argument of [1, Section 3] because it determines which queries may be used. Suppose local strategies share a range-separating first query, continue with range-separating queries and have initial credits \(b_i\le e\). Pad to depth \(d\ge2e+1\). After at least \(d-2z\) local replies at most one label can have at most \(b_i-z\) mismatches. Otherwise alternating charges on the last at most \(2z\) calls preserves two labels.
+
+Ask the common first query and advance the named range. Then ask the next query of the last named range, advancing it only when that range repeats. For a feasible label, \(z\) foreign replies cost \(z\) credits and at most \(z\) more local advances on returns. Its range has a strict majority and its local prefix satisfies the preceding criterion. This proves the combination even for unequal credits. Restriction to one range gives necessity.
+
+\sub{Ordinary starts and lower bounds}
+For \(e\ge2\) either outer range may ignore the first reply locally and use the 13-label strategy of [3] in \(3e+5\) calls, padding the six-label range. Among range-separating first types, precisely \emphnum{82, 83, 87, 96 and 99} fail to refine any central cut from 3 through 20. Types 82 and 83 are constant there. The other three have block sizes \((21,2)\), \((1,22)\) and \((2,21)\), respectively. For every range-separating start outside these five, [2, Lemma 3] supplies the central strategy.
+
+The truthful branch of either constant still needs \(D_e\) central calls [3]. The mixed lower certificates of [1] exclude 96 for \(e\ge3\), and 87 and 99 for \(e\ge4\). The verifier checks 12,007 rows and 336,196 maximal actions. The base obstructions at residual depths 14 and 17 lift by adding three calls per further substitution [1, Section 6]. The finite tests in Section 5 supply the remaining exceptions.
+
+\sub{Two repertoires outside the earlier domain}
+With \(e=2\) and \(u=0\), consider the respective first types 96 and 99 in
+\[
+\begin{aligned}
+ P_{96}&=\{85,86,89,90,91,92,94,96,97,99,101,104,106,108,110,111,112,117,120\},\\
+ P_{99}&=\{85,86,87,89,90,91,92,94,97,99,102,103,106,108,110,113,118,119\}.
+\end{aligned}
+\]
+Both satisfy Theorem 1 and remain separating without 81. In \(P_{96}\), type 104 is present but 113 and 114 are absent. Adding either reduces the cost from 13 to 12. In \(P_{99}\), all three of 104, 116 and 117 are absent. Adding any one gives the same improvement.
+
+\pg{6}{Type 81 and the remaining boundary}
+\sub{Completing Theorem 3}
+Type 81 is already settled for \(e=0,1\). Suppose \(e\ge2\). Its initial reply either identifies a pure block or gives the crossing block \([0,21]\).
+
+\thm{Pure reply}For the argument, refine the crossing block at 13 and keep both pure blocks unchanged. This virtual root is constant on each outer range and makes cut 9 in the middle. After a pure reply the actual and virtual residual credits coincide. Whenever a return leaves the local root pending, implement it on the next call by any available type in \(\{119,120,121\}\) on \(G_1\), merging to cut 9. The last clause in Section 2a guarantees such a type. On either outer range use the mandatory type 94 and merge to a constant. A return reply itself does not advance the local strategy. The ordered continuations of Section 5a now apply.
+
+\thm{Crossing reply}At residual depth \(3e+5\) start all three ranges with type 94. On \(G_0\) it makes cut 6, as required by the 13-label strategy. On \(G_2\) all credits are \(e-1\), leaving room to ignore 94. The first nine labels of \(G_1\) have credit \(e\) and the other fourteen have \(e-1\). Type 94 makes cut 15 there. For either local reply block \(R\), the remaining depth is \(d=3e+4\), and the normalized credits are
+\[
+ 3b_i-d=-4-3\mathbf1_{\{i\ge9\}}-3\mathbf1_{\{i\notin R\}},
+ \qquad 0\le i\le22.
+\]
+The table \file{data/after81.tsv} certifies both entries for \(d=10+3h\), \(h\ge0\), by the induction in [1, Section 5]. A match adds one to a normalized credit and a mismatch subtracts two. The verifier checks all 15,313 reachable rows and 30,626 explicit branches, including 12,989 weighted exits. All local comparisons use types other than 81. The common-start argument applies from 94 onward. The initial reply to 81 is charged once.
+
+Type 91 attains \(D_e\) at every substitution budget when there are no erasures. The mixed lower bound gives optimality. Ignoring any failed start and restarting at 91 costs one extra call. The erasure argument in Section 3 completes the proof.\qed
+
+\sub{The 13,559,040 repertoires requiring type 81}
+These contain 81 and 118 and lack 119, 120 and 121. For the global pair \((21,22)\), or local labels 8 and 9 in \(G_1\), only 81 remains available as a separator. Its alphabet crosses \(G_0\) and \(G_1\), so the range-separating construction above is unavailable. Theorem 2 still covers every erasure budget at zero substitutions. Determining the positive-substitution costs and optimal first types for this family remains open.
+
+\pg{7}{The least stabilization threshold at rank 73}
+\thm{Theorem 4}\(K(73)=2{,}639=K(72)+36\).
+For an odd star of size \(2m+1\), rank interior backward spans by decreasing absolute signed error [1, Section 7]. The threshold is the least odd size from which the longest 73 permanently lead in decreasing length.
+
+\textit{Proof.} Direct sums and binomial moments agree on 18,431 spans for the seven odd sizes 2,631 through 2,643. The boundary ranks are
+\begin{tbl}{@{}crrrr}
+\hd{Arms}&\hd{Target span}&\hd{Its rank}&\hd{Rank of span 2}&\hd{Correct prefix}\\\midrule
+2,637&2,561&74&73&72\\
+2,639&2,563&73&74&73\\
+\end{tbl}
+Put \(q=72\), \(m\ge1319\), \(s=d+3\) for span \(d\), \(p=2m-s\) and \(w=4m-s\). In the normalization of [1, 5], let \(E_p\) denote the signed error in this section, and write
+\[
+ L_p=(2m+p)^4(2m)_{\underline{p+3}},\qquad P_p=4mL_pE_p .
+\]
+The established degree bound \(p+8\) permits interpolation. For all 72 differences \(E_p-E_{p+1}\), \(0\le p<72\), the reduced numerator and denominator have nonnegative coefficients in \(m-1319\) and positive constant terms.
+
+Write \(E_{2m-s}=U_s/(4mw^4)-N/B\) as in [1]. With \(z=2m\), the factors are
+\[
+\begin{aligned}
+ B&=s(s-1)(s-2)\binom{z}{s},\\
+ U_s&=4ms^2w^2-s(48z^3-44sz^2+6s^2z-s^3)-2\mathbf1_{\{s=4\}}w^4.
+\end{aligned}
+\]
+The direct sum for \(N\) is given in Section 7a. Expand
+\[
+ (2m-s)_{\underline{72}}\big[P_{72}w^4B\pm L_{72}(U_sB-4mw^4N)\big]
+\]
+in the basis \(\binom mj\). With \(a=2j-s\), \(b=s-j\), \(\nu=156\), multiply coefficient \(j\) by the positive factor
+\[
+ \frac{2^{2\nu}(b+\nu)!\,a!\,(j-1)_{\underline{\nu+3}}}{2^a j!}.
+\]
+The bivariate degree bound is \(3\nu+6=474\). Each triangular difference table has 113,050 entries.
+
+\begin{tbl}{@{}llrrr}
+\hd{Base}&\hd{Sign}&\hd{Positive}&\hd{Zero}&\hd{Negative}\\\midrule
+\((0,600)\)&Plus&80,598&32,452&0\\
+\((0,600)\)&Minus&80,197&32,853&0\\
+\((1200,-156)\)&Plus&108,528&4,522&0\\
+\((1200,-156)\)&Minus&108,455&4,595&0\\
+\end{tbl}
+All 452,200 mixed differences are nonnegative. Newton expansion therefore proves nonnegativity on both integer quadrants. We next exhibit strict positivity.
+
+\pg{7a}{Strict inequalities and the boundary}
+\sub{Numerator of the signed error}
+For \(s\ge9\) sum over \(5\le j\le m\) with \(2\le b=s-j\le j\). Put \(a=j-b\), \(k=b-2\) and \(C_t=\binom{j-4}{t}\), taking out-of-range coefficients as zero. Then
+\[
+ N=(s-2)\sum_j\binom mj 2^a j\big[(a+5k)C_k+8kC_{k-1}+(4k-3)C_{k-2}\big].
+\]
+For \(s=4,\ldots,8\), write \(c_i=\binom mi\). The five numerators, in order, are
+\[
+ -12c_2-48c_3,\quad54c_3,\quad12c_3+128c_4,\quad320c_4+600c_5,\quad
+ 120c_4+1800c_5+2304c_6.
+\]
+\sub{Covering the support}
+On the support, \(a\ge0\) and \(b\ge-156\). If both \(a<1200\) and \(b<600\), integrality gives \(s=a+2b\le1199+2\cdot599=2397\). Thus the two quadrants cover all supported coefficients for \(s\ge2398\).
+
+At \(b=600\) the first strictly positive horizontal differences occur at orders 72 and 73 for the plus and minus signs, respectively. The calculation also checks every subsequent order through 74. Use the following choices to exhibit a positive coefficient for each parity.
+\begin{tbl}{@{}lrrl}
+\hd{Comparison}&\hd{Even \(s\)}&\hd{Odd \(s\)}&\hd{Required domain}\\\midrule
+\(E_{72}+E_p\)&\(a=72\)&\(a=73\)&\(p\ge72\)\\
+\(E_{72}-E_p\)&\(a=74\)&\(a=73\)&\(p>72\)\\
+\end{tbl}
+In every case \(a\) has the parity of \(s\). Since \(p=2m-s\) has that same parity, the stated bounds imply \(a\le p\). Hence \(j=(s+a)/2\le m\), and \(b=(s-a)/2\ge600\). The positive horizontal difference contributes a positive term at this point of the first quadrant. The coefficient multiplies a positive \(\binom mj\), so the comparison is strict.
+
+\sub{The finite strip}
+For \(4\le s\le2397\), the two signs give 4,788 rows. In 1,243 rows binomial addition translates the basis to
+\[
+ m_0=\max\!\left(1319,\left\lceil\frac{s+72}{2}\right\rceil\right).
+\]
+All resulting coefficients are nonnegative and all base values are positive. The other rows already have nonnegative coefficients with a positive contribution at the base. The exact row totals and quadrant data are supplied in \file{data/ray73.json}.
+
+\sub{Why the threshold is least}
+At \(p=72\) the plus comparison gives \(E_{72}>0\). For \(p>72\), both signs together give \(E_{72}>|E_p|\). Combining this with the adjacent differences yields
+\[
+ E_0>E_1>\cdots>E_{72}>|E_p|\qquad (p>72),
+\]
+where the \(E_p\) in this display are signed errors. Thus the required 73 spans lead for every \(m\ge1319\). Failure at \(2m+1=2637\) proves minimality.\qed
+
+\pg{8}{Every fixed pool on 181 arms}
+\thm{Theorem 5}For every starting leaf \(b\) and every one of the \(2^{32399}\) fixed pools \(S\), the shortest length is 91. Write \(C=180!/2^{90}\). The number of shortest chains is
+\[
+ \boxed{\displaystyle N_b(S)=3C+\sum_{(u,v)\in S}
+ w\big((u-b)\bmod181,(v-b)\bmod181\big).}
+\]
+
+\sub{The graph and the deletion budget}
+Label the leaves \(0,\ldots,180\) in directed rim order. The base graph consists of the rim and both directions between the centre and every leaf. Any subset of the other \(181\cdot179=32{,}399\) directed distinct-leaf arcs is a fixed pool. States are inclusion-minimal strongly connected spanning subgraphs. Each step deletes at most two arcs and permits simultaneous additions. Start with the rim and both centre arcs at \(b\), and end at the bidirectional star.
+
+\textit{Proof.} Removing the 181 rim arcs takes at least 91 steps. The empty pool already achieves this length [6]. The 182 deletion slots leave only one beyond the rim deletions. Any optional arc introduced must later be deleted, so a shortest chain uses at most one such arc and introduces it only once.
+
+Empty-pool chains contribute \(3C\). Partition the remaining chains by their unique optional arc. Subtracting \(b\) modulo 181 from both endpoints rotates the starting leaf to zero and preserves all transitions. The timing formulas on the next page give the weight of the rotated arc by summing over its introduction and removal times [1, 6]. This proves the formula.\qed
+
+\sub{A check across the cyclic boundary}
+For \(b=180\) and \(S=\{(180,1)\}\), the rotated pair is \((0,2)\). Its only contributing time pair is \((1,2)\). Thus \(w(0,2)=2\cdot178!/2^{90}=C/16110\), giving \(3C+C/16110\) chains.
+
+\begin{tbl}{@{}lrrrr}
+\hd{Arc family}&\hd{Arcs}&\hd{Profiles}&\hd{Positive bins}&\hd{Zero bins}\\\midrule
+Start-incident&358&179&16,200&1,449,810\\
+Forward&15,931&178&65,221,514&15,931\\
+Interior backward&15,753&177&63,090,765&1,417,770\\
+One boundary contact&356&178&509,970&947,850\\
+Two boundary contacts&1&1&90&4,005\\\midrule
+Total&32,399&713&128,838,539&3,835,366\\
+\end{tbl}
+
+\pg{8a}{Exact timing weights}
+Let \(1\le i<j\le91\) be the introduction and removal steps. Set \(L_t=182-2t\) and \(f(n,r)=(n)_{\underline r}\) for \(0\le r\le n\), with zero otherwise. Empty sums vanish. Each arc has weight \(w(u,v)=2^{-90}\sum_{i<j}x_{ij}\). Unlisted entries vanish.
+
+After rotation, use span \(d=(v-u)\bmod181\) when an endpoint is zero. Otherwise put \(d=|v-u|\). Among nonincident arcs a forward arc has \(u<v\). For a backward arc count one contact for each true condition \(u=180\) and \(v=1\).
+
+\sub{Arcs incident with the starting leaf}
+Only \(i=1\) and \(k=2(j-2)\le d-2\) contribute. Then
+\[
+ x_{1j}=2(178-k)!\,f(d-2,k).
+\]
+\sub{Forward arcs}
+Sum over \(0\le t\le j-3\) with \(2t\le d-2\). The two cases are
+\[
+ x_{1j}=4\sum_t f(d-2,2t)(177-2t)!,\qquad
+ x_{ij}=\big(16(91-i)-4\big)177!\quad(i>1).
+\]
+\sub{Backward arcs with one or two contacts}
+For two contacts only \(i=1\) contributes, with \(x_{1j}=4\cdot179!\). For a single contact put
+\[
+ U_j=f(L_j,d-1),\qquad V_t=f(L_t,d)+2(t-2)(d-1)f(L_t-1,d-2).
+\]
+Then
+\[
+ \begin{aligned}
+ x_{1j}&=2d(178-d)!\left[(179-d)U_j+2\sum_{t=2}^{j-1}V_t\right],\\
+ x_{ij}&=4d(178-d)!U_j\quad(i>1).
+ \end{aligned}
+\]
+\sub{Interior backward arcs}
+Here \(x_{1j}=0\). For \(i>1\) put \(z=L_i-1\), \(P=f(177,d)\), and define
+\[
+ \begin{aligned}
+ B_i&=4(P-f(z,d))+8z(P-f(z-1,d)),\\
+ T_{it}&=2f(L_t,d)+(d-1)(4(t-i)-3)f(L_t-1,d-2).
+ \end{aligned}
+\]
+With \(U_j\) as above, the remaining timing values are
+\[
+ x_{ij}=(177-d)!\left[B_i+8d(178-d)U_j+8d\sum_{t=i+1}^{j-1}T_{it}\right].
+\]
+
+\pg{9}{Reproduction and references}
+\sub{Finite certificates and numerical checks}
+Run \file{python -B verify123.py} in the extracted distribution with assertions enabled. The shorter \file{--quick} mode checks the stored rank and stream summaries and recomputes the classification, finite games, certificate tables, profile weights and horizontal differences. Full mode also recomputes the boundary rows, both quadrants and both timing streams. The package includes the scripts, input tables and execution records.
+
+For 181 arms, \(713\cdot4{,}095=2{,}919{,}735\) profile entries agree with the timing formulas. Direct expansion and separate decoding agree on \(32{,}399\cdot4{,}095=132{,}673{,}905\) labelled bins. Each stream contains 40,309,895,694 bytes including the header. The comparison covers the complete digest and 21 parts, each with nine consecutive tails except the last, which contains tail 180 alone. The expanded streams are processed without saving them.
+
+These are author-side reproducibility checks. The inherited results used in the proofs are cited below. The positive-error boundary in Section 6 remains open.
+\sub{References}
+\begingroup\small
+\begin{list}{}{\setlength{\leftmargin}{6.5mm}\setlength{\labelwidth}{5mm}\setlength{\itemsep}{4pt}\setlength{\parsep}{0pt}}
+\item[{[1]}] Okino, K. (2026). Generative Structural Theory v2.122 --- Optimal First Queries in 81,788,928 Interval Repertoires, Necessary and Sufficient Additional Types at Three Errors, and Shortest-Chain Counts for Every 179-Arm Pool. Zenodo. \newline DOI 10.5281/zenodo.24860251
+\item[{[2]}] Okino, K. (2026). Generative Structural Theory v2.121 --- Optimal First Queries for All Error Budgets in 78 Interval Repertoires, a Single Ternary Node at Two Errors, and Shortest-Chain Counts for Every 177-Arm Pool. Zenodo. \newline DOI 10.5281/zenodo.24860240
+\item[{[3]}] Okino, K. (2026). Generative Structural Theory v2.120 --- Exact Adaptive Identification for Every Error Budget with Each Minimum Interval Repertoire, a Common Optimal First Query, and Shortest-Chain Counts for Every 175-Arm Pool. Zenodo. \newline DOI 10.5281/zenodo.24860233
+\item[{[4]}] Okino, K. (2026). Generative Structural Theory v2.119 --- All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. \newline DOI 10.5281/zenodo.24860215
+\item[{[5]}] Okino, K. (2026). Generative Structural Theory v2.118 --- Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo. \newline DOI 10.5281/zenodo.24860206
+\item[{[6]}] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. \newline DOI 10.5281/zenodo.24575476
+\end{list}
+\endgroup
+\vfill
+{\small\color{slate}Copyright 2026 Koji Okino. Creative Commons Attribution 4.0 International.\par}
+\label{last}
+\end{document}

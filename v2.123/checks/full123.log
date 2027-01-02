@@ -1,0 +1,200 @@
+PASS saved boundary, infinite certificate, all 21 stream parts and complete digest
+RUN repertoires123.py
+PASS all 302818560 strong 289259520 forced81 13559040
+Minimal sizes {17: 14, 18: 172, 19: 454, 20: 368, 21: 72} cut witnesses 33696
+Incidences [('all', 8510739200), ('strong', 8142748160)]
+RUN classify123.py
+PASS 91 1 ternary (97, 108, 110) success True children [108, 17] states 154
+PASS 107 1 ternary (97, 108, 110) success True children [4, 12, 108] states 159
+PASS 116 1 ternary (97, 108, 110) success True children [5, 14, 110] states 159
+PASS 90 1 ternary (102,) success True children [6, 102] states 148
+PASS 90 1 ternary (104,) success True children [6, 104] states 147
+PASS 90 1 ternary (97, 100, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 96 2 ternary (97, 108, 110, 104, 113) success True children [104, 12] states 894
+PASS 96 2 ternary (97, 100, 102, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 96 2 ternary (97, 100, 102, 104, 106, 108, 110, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 99 2 ternary (104,) success True children [104, 12] states 793
+PASS 99 2 ternary (116,) success True children [116, 13] states 795
+PASS 99 2 ternary (117,) success True children [117, 13] states 817
+PASS 99 2 ternary (97, 100, 102, 106, 108, 110, 113, 120, 98, 107, 118) success False children [106, -1] states 0
+PASS 87 2 ternary (108,) success True children [11, 108] states 789
+PASS 87 3 ternary (107,) success True children [11, 107] states 3026
+PASS 87 3 ternary (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 116, 118) success False children [-1, 116] states 0
+PASS 99 3 ternary (116,) success True children [116, 13] states 3048
+PASS 99 3 ternary (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 107, 118) success False children [107, -1] states 0
+PASS repertoires 289259520 incidences 8142748160 optimal [6286210048, 871487232, 7788588800, 7539958016, 7327093760]
+Examples {'96': [85, 86, 89, 90, 91, 92, 94, 96, 97, 99, 101, 104, 106, 108, 110, 111, 112, 117, 120], '99': [85, 86, 87, 89, 90, 91, 92, 94, 97, 99, 102, 103, 106, 108, 110, 113, 118, 119]}
+RUN verify_lower.py
+PASS 3 [96] partitions 59 maximal 28 zones 6 rows 1850 checks 51800 {'triple': 39239, 'constant': 1113, 'volume': 8075, 'earlier': 3373}
+PASS 4 [99, 87] partitions 59 maximal 28 zones 6 rows 10157 checks 284396 {'constant': 9824, 'triple': 239367, 'volume': 15247, 'earlier': 19958}
+RUN verify81.py
+13 labels {'n': 13, 'rows': 218, 'distinct_weighted_tails': 192, 'pivot': 207, 'row_edges': 225, 'cut': 11, 'tail_edges': 211}
+PASS after 81 then 94 15313 rows 30626 edges {'cut': 1408, 'table': 17637, 'weighted': 12989, 'pivot': 13905}
+RUN weights181.py
+PASS: 2,919,735 timing integers, 32,399 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	358	179	16200	1449810
+forward	15931	178	65221514	15931
+interior	15753	177	63090765	1417770
+single	356	178	509970	947850
+double	1	1	90	4005
+RUN ray73.mjs --edge-only
+{"leastPositive":[72,73],"checkedThrough":74}
+RUN rank73.py
+(2631, 73, 2555, 74, 73, 72) 2627
+(2633, 73, 2557, 74, 73, 72) 2629
+(2635, 73, 2559, 74, 73, 72) 2631
+(2637, 73, 2561, 74, 73, 72) 2633
+(2639, 73, 2563, 73, 74, 73) 2635
+(2641, 73, 2565, 73, 74, 73) 2637
+(2643, 73, 2567, 73, 74, 73) 2639
+spans 18431
+RUN pool181.mjs
+Arcs, profiles, bins, positive, zero, profile entries: 32399 713 132673905 128838539 3835366 2919735
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 181,
+  distinctInteriorWeights181: 177,
+  interiorArcs181: 15753
+}
+PASS infinite ray recomputation
+RUN expanded181.mjs
+{
+  lines_excluding_header: 132673905,
+  size_bytes: 40309895694,
+  sha256: '7323ea1a7a3e27282936ae2f85a7c13547c92408487d12bb1043c64bbac5ee70',
+  parts: [
+    [
+      0,
+      8,
+      1825380379,
+      '88429e0c035389fb2a9d98f940ced96785501812bf261a16bdf58e32861ecf5d'
+    ],
+    [
+      9,
+      17,
+      2042742127,
+      '10811bfa716e9232f8fa441d73d194eb4b303d9cc9fa7641878c7fbd31751c36'
+    ],
+    [
+      18,
+      26,
+      2040262078,
+      'c854d63a9e676c2544805908c9076752b11e045227ae1537ca0276f940defc6f'
+    ],
+    [
+      27,
+      35,
+      2037122387,
+      'ec8f066420e93b4c9fa342f54e24b9e0102b23a4106209d2ffca21677afe9ee1'
+    ],
+    [
+      36,
+      44,
+      2034085892,
+      'c4e3362ec29749fed4e11d0712ba40e3e527caeca152d2cab7e2a13053e9b743'
+    ],
+    [
+      45,
+      53,
+      2031109671,
+      'b6c6cbae734ad38bd8d953d602a6ee033aa1c05df6171ae99eb15286628dad3f'
+    ],
+    [
+      54,
+      62,
+      2028221031,
+      '56940dcf44ad959c00279d8a007aef56d4e6b3b3954b4a6052a9aae6e23e14f4'
+    ],
+    [
+      63,
+      71,
+      2025385362,
+      'f6c2d888cd63b78775943a997e39518fd797671d1b11f03edb86403e3d39aa5e'
+    ],
+    [
+      72,
+      80,
+      2022626088,
+      'e44996c765674e1c7d6b9a78c9c2e6f0f03756901492b5ee2d74a17223b676e4'
+    ],
+    [
+      81,
+      89,
+      2019914096,
+      '583873042ec81c298c99412d94f71aeb860ff2ae2ede2c5da6d7b9f55e0d76e0'
+    ],
+    [
+      90,
+      98,
+      2017270662,
+      '1ff32d3df71ab4f416a63e362510bf34dcef1f6806400a08e10ca3efa6bf9dfa'
+    ],
+    [
+      99,
+      107,
+      2020465312,
+      'f6a603382130ec2cb78f7bdc0dcc3cd496f19562fcfc701d1a5127cead4035ce'
+    ],
+    [
+      108,
+      116,
+      2018655870,
+      'c00948cc818a98d012a79b5fc03e9b4ae0fb42432a64c5add08e485a1afcb93a'
+    ],
+    [
+      117,
+      125,
+      2016159433,
+      '6fff179e5055b3e6a30047d2f3e18a47207a82f7aa3f6884054d14f158bac87e'
+    ],
+    [
+      126,
+      134,
+      2013719407,
+      '00febed96c375a2e430e8b2a206a4bde2784ec042148ce0747a96dab48342f23'
+    ],
+    [
+      135,
+      143,
+      2011321290,
+      '5240eca2e4ab193bff3a3daa00bf73a5a69ac0c7472a73c628041502e97af56e'
+    ],
+    [
+      144,
+      152,
+      2008975925,
+      '71bc5997694bd445f94580496ee7961ae980930846e76ae606c5b8f10099350a'
+    ],
+    [
+      153,
+      161,
+      2006673983,
+      'a57c763636842f086654339f7b018f175fd4933517112a114b0e619bd9b42adb'
+    ],
+    [
+      162,
+      170,
+      2004422903,
+      'dedd2d4406800e8530d7aebeccf61a5cb07343092e9bb20d9d98d61a81fd3e07'
+    ],
+    [
+      171,
+      179,
+      2002219291,
+      '168efd8df56aa7150d277eddc163dfadcf47f4097a8c8a3109aa41a01354b245'
+    ],
+    [
+      180,
+      180,
+      83162507,
+      '9d0c6b8af3e32c37777e775a75e1d2990db60bc4f571e671c76073643b15628d'
+    ]
+  ]
+}
+RUN decode181.py
+Decoded 2919735 integers
+{'lines_excluding_header': 132673905, 'size_bytes': 40309895694, 'sha256': '7323ea1a7a3e27282936ae2f85a7c13547c92408487d12bb1043c64bbac5ee70', 'parts': [[0, 8, 1825380379, '88429e0c035389fb2a9d98f940ced96785501812bf261a16bdf58e32861ecf5d'], [9, 17, 2042742127, '10811bfa716e9232f8fa441d73d194eb4b303d9cc9fa7641878c7fbd31751c36'], [18, 26, 2040262078, 'c854d63a9e676c2544805908c9076752b11e045227ae1537ca0276f940defc6f'], [27, 35, 2037122387, 'ec8f066420e93b4c9fa342f54e24b9e0102b23a4106209d2ffca21677afe9ee1'], [36, 44, 2034085892, 'c4e3362ec29749fed4e11d0712ba40e3e527caeca152d2cab7e2a13053e9b743'], [45, 53, 2031109671, 'b6c6cbae734ad38bd8d953d602a6ee033aa1c05df6171ae99eb15286628dad3f'], [54, 62, 2028221031, '56940dcf44ad959c00279d8a007aef56d4e6b3b3954b4a6052a9aae6e23e14f4'], [63, 71, 2025385362, 'f6c2d888cd63b78775943a997e39518fd797671d1b11f03edb86403e3d39aa5e'], [72, 80, 2022626088, 'e44996c765674e1c7d6b9a78c9c2e6f0f03756901492b5ee2d74a17223b676e4'], [81, 89, 2019914096, '583873042ec81c298c99412d94f71aeb860ff2ae2ede2c5da6d7b9f55e0d76e0'], [90, 98, 2017270662, '1ff32d3df71ab4f416a63e362510bf34dcef1f6806400a08e10ca3efa6bf9dfa'], [99, 107, 2020465312, 'f6a603382130ec2cb78f7bdc0dcc3cd496f19562fcfc701d1a5127cead4035ce'], [108, 116, 2018655870, 'c00948cc818a98d012a79b5fc03e9b4ae0fb42432a64c5add08e485a1afcb93a'], [117, 125, 2016159433, '6fff179e5055b3e6a30047d2f3e18a47207a82f7aa3f6884054d14f158bac87e'], [126, 134, 2013719407, '00febed96c375a2e430e8b2a206a4bde2784ec042148ce0747a96dab48342f23'], [135, 143, 2011321290, '5240eca2e4ab193bff3a3daa00bf73a5a69ac0c7472a73c628041502e97af56e'], [144, 152, 2008975925, '71bc5997694bd445f94580496ee7961ae980930846e76ae606c5b8f10099350a'], [153, 161, 2006673983, 'a57c763636842f086654339f7b018f175fd4933517112a114b0e619bd9b42adb'], [162, 170, 2004422903, 'dedd2d4406800e8530d7aebeccf61a5cb07343092e9bb20d9d98d61a81fd3e07'], [171, 179, 2002219291, '168efd8df56aa7150d277eddc163dfadcf47f4097a8c8a3109aa41a01354b245'], [180, 180, 83162507, '9d0c6b8af3e32c37777e775a75e1d2990db60bc4f571e671c76073643b15628d']]}
+Largest child peak RSS bytes 1685954560
+PASS full seconds 473.893

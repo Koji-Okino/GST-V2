@@ -1,0 +1,102 @@
+Generative Structural Theory v2.123
+7 December 2026. DOI 10.5281/zenodo.24863839.
+Koji Okino, SD Lab LLC, ORCID 0009-0003-9273-9813.
+Author-side calculations, not independent verification.
+
+Environment: Python 3.12.16, Node.js v24.22.3, Linux.
+Resource ceiling: 27,500,000,000 bytes.
+
+New repertoire results
+861 class pairs, 318 distinct separator sets, 22 irredundant clauses.
+All separating repertoires: 302,818,560.
+All repertoire/start pairs: 8,510,739,200.
+Optimal pairs at zero substitutions: 6,567,034,624.
+Inclusion-minimal repertoires: 1,080, with sizes
+17:14, 18:172, 19:454, 20:368, 21:72.
+Every size coefficient agrees between component enumeration and an
+independent deletion-contraction recurrence within the same codebase.
+Minimal supports agree between iterative transversal extension and
+a Cartesian product of componentwise minimal supports.
+All 42,120 local-cut witnesses for these supports pass.
+
+Non-81-separating domain
+289,259,520 repertoires; 8,142,748,160 repertoire/start pairs.
+864 inclusion-minimal supports; 33,696 non-81 cut witnesses pass.
+Optimal pair totals at e=0,1,2,3,at least 4:
+6,286,210,048; 871,487,232; 7,788,588,800; 7,539,958,016; 7,327,093,760.
+Direct indicator summation and inclusion-exclusion agree.
+Start 96 at e=2 requires 104 AND (113 OR 114).
+Start 99 at e=2 requires 104 OR 116 OR 117.
+Each positive local construction is walked through every child state.
+Search-tree sizes in starts123.json are fixed-implementation diagnostics,
+not mathematical invariants or claimed independent-verifier counts.
+
+Scope boundary
+13,559,040 separating repertoires require type 81. Their zero-error rule
+is proved, but their positive-error costs are not classified here.
+They have 216 minimal supports, with size counts 18:28,19:92,20:80,21:16.
+
+Inherited certificates replayed
+Type-81 upper table: 15,313 rows and 30,626 explicit branches.
+Lower tables: 12,007 rows and 336,196 maximal-action checks.
+The 218-row 13-label table is also replayed. The exact experiment and
+query partitions are reconstructed from the included earlier inputs.
+
+Initial numerical calculation, before the full replay
+python -B rank73.py --write
+node pool181.mjs --write
+python -B weights181.py --write
+node ray73.mjs
+node expanded181.mjs --write
+python -B decode181.py --write
+
+These stages ran sequentially under the resource ceiling. The boundary
+compared direct sums and moments. Profile generation, all timing-formula
+entries, direct streaming and separate decoding were completed, not just
+read from old summaries. The stream reports were compared completely.
+Stage logs and the sequential driver transcript are in checks/.
+Elapsed stage-chain seconds: 485.014
+Largest child peak RSS bytes: 1705754624
+
+Rank 73: K(73)=2639; last failure 2637. Seven boundary rows and 18,431
+spans agree. The infinite certificate checks 72 adjacent comparisons,
+452,200 mixed forward differences with no negatives, 4,788 signed small
+rows, and 1,243 translations. The extra horizontal parity test checks
+orders through 74 and reports first positive orders 72 and 73.
+
+181 arms: shortest 91, 32,399 optional arcs, 713 profiles, 4,095 time
+pairs, 2,919,735 formula entries, 132,673,905 labelled bins.
+Positive bins: 128,838,539. Zero bins: 3,835,366.
+Both stream sizes including headers: 40309895694 bytes.
+All 21 part digests and the complete digest match; final part [180,180]
+has 83162507 bytes. No expanded stream file is saved.
+Complete SHA-256:
+7323ea1a7a3e27282936ae2f85a7c13547c92408487d12bb1043c64bbac5ee70
+
+Initial quick run
+python -B verify123.py --quick --skip-manifest
+PASS quick seconds 10.454. Largest child peak RSS bytes 56,029,184.
+The initial numerical and quick-run records are preserved in checks/.
+
+Full replay for v2.123
+python -B verify123.py --skip-manifest
+PASS full seconds 473.893. Largest child peak RSS bytes 1,685,954,560.
+See checks/full123.log. The replay computed the full rank certificate,
+the boundary rows and both complete timing streams. It separately
+compared each stream with its saved summary, including all 21 parts.
+The upfront file check was skipped while the documentation and logs
+were being assembled. To verify the packaged file set, run
+python -B verify123.py --manifest-only
+from a fresh extraction. The normal quick and full modes also check it.
+
+Additional consistency checks
+python -B audit123.py
+See checks/audit123.log. All 22 adjacent witnesses, five exceptional
+range-separating starts, the boundary polynomial and both example
+repertoires passed. Both rotated residues use modulus 181 throughout.
+The actual chosen-pool routine passed a wraparound test with a repeated
+arc for each of the 181 starting leaves.
+
+Review history
+REVIEW_NOTES.md distinguishes the reported comparison from this replay.
+The correction to the timing note does not alter any numerical input.

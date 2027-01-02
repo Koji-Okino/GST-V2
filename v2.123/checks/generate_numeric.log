@@ -1,0 +1,13 @@
+RUN rank73
+PASS rank73 seconds 13.216
+RUN pool181
+PASS pool181 seconds 20.183
+RUN weights181
+PASS weights181 seconds 2.63
+RUN ray73
+PASS ray73 seconds 289.555
+RUN expanded181
+PASS expanded181 seconds 95.389
+RUN decode181
+PASS decode181 seconds 64.04
+{'seconds': 485.0143656089999, 'max_child_rss_bytes': 1705754624}

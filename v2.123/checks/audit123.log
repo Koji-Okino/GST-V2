@@ -1,0 +1,6 @@
+PASS cut exceptions [82, 83, 87, 96, 99] and local partitions, including pair (21,22)
+PASS all 22 adjacent witnesses, boundary polynomial, 216 minimal sets and scope totals
+PASS start 96 cost 13 to 12 by any single addition from [113, 114]
+PASS start 99 cost 13 to 12 by any single addition from [104, 116, 117]
+PASS both endpoint residues in timing note, English and Japanese proofs and TeX
+PASS all 181 starting leaves for the rotated singleton (0,2), including duplicate input

@@ -1,0 +1,20 @@
+PASS 91 1 ternary (97, 108, 110) success True children [108, 17] states 154
+PASS 107 1 ternary (97, 108, 110) success True children [4, 12, 108] states 159
+PASS 116 1 ternary (97, 108, 110) success True children [5, 14, 110] states 159
+PASS 90 1 ternary (102,) success True children [6, 102] states 148
+PASS 90 1 ternary (104,) success True children [6, 104] states 147
+PASS 90 1 ternary (97, 100, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 96 2 ternary (97, 108, 110, 104, 113) success True children [104, 12] states 894
+PASS 96 2 ternary (97, 100, 102, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 96 2 ternary (97, 100, 102, 104, 106, 108, 110, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 99 2 ternary (104,) success True children [104, 12] states 793
+PASS 99 2 ternary (116,) success True children [116, 13] states 795
+PASS 99 2 ternary (117,) success True children [117, 13] states 817
+PASS 99 2 ternary (97, 100, 102, 106, 108, 110, 113, 120, 98, 107, 118) success False children [106, -1] states 0
+PASS 87 2 ternary (108,) success True children [11, 108] states 789
+PASS 87 3 ternary (107,) success True children [11, 107] states 3026
+PASS 87 3 ternary (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 116, 118) success False children [-1, 116] states 0
+PASS 99 3 ternary (116,) success True children [116, 13] states 3048
+PASS 99 3 ternary (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 107, 118) success False children [107, -1] states 0
+PASS repertoires 289259520 incidences 8142748160 optimal [6286210048, 871487232, 7788588800, 7539958016, 7327093760]
+Examples {'96': [85, 86, 89, 90, 91, 92, 94, 96, 97, 99, 101, 104, 106, 108, 110, 111, 112, 117, 120], '99': [85, 86, 87, 89, 90, 91, 92, 94, 97, 99, 102, 103, 106, 108, 110, 113, 118, 119]}
