@@ -1,0 +1,50 @@
+Title
+Generative Structural Theory v2.124 — Optimal First Queries at Every Error Budget in All 302,818,560 Separating Interval Repertoires, a Three-Block Reduction, and Shortest-Chain Counts for Every 183-Arm Pool
+
+DOI
+10.5281/zenodo.24891378
+
+Version
+v2.124
+
+Publication date
+2026-12-07
+
+Resource type
+Publication / Preprint
+
+Language
+English
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+Every separating interval repertoire in a fixed identification experiment admits an exact classification of its optimal first queries at every substitution and marked-erasure budget. There are 302,818,560 repertoires and 8,510,739,200 available repertoire–first-type pairs. With at most e substitutions and u marked erasures, the minimum worst-case cost is 5+u for e=0, 8+u for e=1, and 3e+6+u for e≥2. Prescribing a nonoptimal first type costs exactly one additional call.
+
+A trusted indexed increment tail fixes denominator 1,003,944. The 70 compatible continued-fraction histories form 42 observational classes. Each query reads both endpoints of an admissible interval as one symbol. Combining the two ranges crossed by type 81 produces an ordered set of 36 classes, with six classes in the remaining range. Among 33 first types, every truthful block in the combined range is contained in one of three maximal blocks: [0,21], [13,32], and [16,35]. Three finite induction certificates establish the required continuations for all substitution budgets at least two. Together with finite strategies and inherited lower bounds, this resolves the 13,559,040 repertoires left open for positive substitution budgets in v2.123.
+
+Type 91, represented by index 2831, is the unique first type that is available and optimal across all repertoires and budgets. The numbers of repertoires with one, two, three, and four first types common to every budget are 6,040,320; 68,188,032; 144,650,880; and 83,939,328. Only the first type is fixed before the budgets are known; the continuation may depend on them.
+
+The paper also establishes K(74)=2,677 and shortest length 92 for every fixed optional-arc pool on 183 arms. An exact additive formula counts shortest chains for all 2^33123 pools and every starting leaf. The distribution includes proofs, replay programs, exact certificates, timing formulas, and computation records. The three main induction tables contain 307,564 rows and 647,083 explicit transitions. The 183-arm direct expansion and separate decoder agree on 138,652,878 labelled timing entries, all 21 stream parts, and the complete digest.
+
+Keywords
+generative structural theory; adaptive identification; interval queries; adversarial substitutions; marked erasures; optimal first query; separating repertoire; ordered search; proof certificates; continued fractions; stabilization threshold; minimal strong digraphs; shortest chains; fixed arc pools
+
+References
+1. Okino, K. (2026). Generative Structural Theory v2.123 — All 302,818,560 Separating Interval Repertoires, Optimal First Queries in 289,259,520 Repertoires at Every Error Budget, and Shortest-Chain Counts for Every 181-Arm Pool. Zenodo. DOI 10.5281/zenodo.24863839
+2. Okino, K. (2026). Generative Structural Theory v2.122 — Optimal First Queries in 81,788,928 Interval Repertoires, Necessary and Sufficient Additional Types at Three Errors, and Shortest-Chain Counts for Every 179-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860251
+3. Okino, K. (2026). Generative Structural Theory v2.121 — Optimal First Queries for All Error Budgets in 78 Interval Repertoires, a Single Ternary Node at Two Errors, and Shortest-Chain Counts for Every 177-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860240
+4. Okino, K. (2026). Generative Structural Theory v2.120 — Exact Adaptive Identification for Every Error Budget with Each Minimum Interval Repertoire, a Common Optimal First Query, and Shortest-Chain Counts for Every 175-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860233
+5. Okino, K. (2026). Generative Structural Theory v2.119 — All Optimal Fixed Interval Designs, Minimum Query Repertoires for Error-Tolerant Adaptation, and Shortest-Chain Counts for Every 173-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860215
+6. Okino, K. (2026). Generative Structural Theory v2.118 — Optimal Adaptive Identification Using Only Admissible Intervals, Exact Costs through Eight Errors, and Shortest-Chain Counts for Every 171-Arm Pool. Zenodo. DOI 10.5281/zenodo.24860206
+7. Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+Files
+GST_v2.124_EN.pdf
+GST_v2.124_distribution.zip

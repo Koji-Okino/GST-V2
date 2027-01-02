@@ -1,0 +1,16 @@
+GST v2.124 confirmation revision
+7 December 2026. DOI 10.5281/zenodo.24891378.
+
+Source: GST_v2.124_proposal.zip, 12,248,052 bytes.
+SHA-256: a8f1044e75c14b85b09449c0b18a1c6e55099708495606483b7bf8748e1dd016
+
+Theorem values, certificate data and all numerical data are unchanged.
+The English and Japanese text now states the return accounting and
+pending-root repeat in Lemma 2, proves the six-label bound directly
+from the present weighted criterion, and explains x=151/200.
+The induction verifier adds exact rational assertions for x^3+x^2>1
+and 6*x^5<7/4. The main launcher's description names this distribution.
+The DOI, English PDF, metadata, revision record, confirmation run log
+and refreshed manifest are added. The supplied review report is
+identified as a report; its underlying files were not inspected here.
+All validation statements are author-side, not independent validation.

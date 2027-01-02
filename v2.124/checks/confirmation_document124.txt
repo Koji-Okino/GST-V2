@@ -1,0 +1,15 @@
+GST v2.124 confirmation document checks
+7 December 2026; author-side checks.
+Proposal manifest: PASS 87/87.
+Proposal archive SHA-256: a8f1044e75c14b85b09449c0b18a1c6e55099708495606483b7bf8748e1dd016
+All 38 data and inherited-baseline files are byte-identical.
+English PDF: seven pages; visual inspection completed.
+Missing-glyph warnings: 0; horizontal/vertical overflow warnings: 0.
+Main DOI and all seven reference DOIs: PASS extracted-text comparison.
+Literal --manifest-only and --quick: PASS extracted-text comparison.
+Published table totals: PASS extracted-text comparison.
+Japanese text outside PROOF_ja.md: none.
+PDF files in the distribution: English paper only.
+Source files, data, certificates and full numerical rerun log included.
+Final PDF: 121,319 bytes; extracted text, all page content streams and
+all seven page rasters agree exactly with the typeset source PDF.

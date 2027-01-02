@@ -1,0 +1,6 @@
+PASS 216 minimal menus, ordinary cuts, joint cut 22, guaranteed ternary choices, six-label cuts and separation
+PASS e 1 {'rows': 1126, 'edges': 2274, 'starts': 5}
+PASS e 2 {'rows': 16129, 'edges': 33599, 'starts': 38, 'crossing_while_both_live': 46}
+PASS e 3 {'rows': 47303, 'edges': 100711, 'crossing_while_both_live': 241, 'starts': 35}
+PASS e 4 {'rows': 132788, 'edges': 286955, 'crossing_while_both_live': 794, 'starts': 33}
+PASS e 5 {'rows': 450151, 'edges': 975481, 'crossing_while_both_live': 2869, 'starts': 33}

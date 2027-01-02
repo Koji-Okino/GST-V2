@@ -1,0 +1,63 @@
+PASS saved boundary, infinite certificate, all 21 stream parts and complete digest
+RUN repertoires123.py
+PASS all 302818560 strong 289259520 forced81 13559040
+Minimal sizes {17: 14, 18: 172, 19: 454, 20: 368, 21: 72} cut witnesses 33696
+Incidences [('all', 8510739200), ('strong', 8142748160)]
+RUN classify123.py
+PASS 91 1 ternary (97, 108, 110) success True children [108, 17] states 154
+PASS 107 1 ternary (97, 108, 110) success True children [4, 12, 108] states 159
+PASS 116 1 ternary (97, 108, 110) success True children [5, 14, 110] states 159
+PASS 90 1 ternary (102,) success True children [6, 102] states 148
+PASS 90 1 ternary (104,) success True children [6, 104] states 147
+PASS 90 1 ternary (97, 100, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 96 2 ternary (97, 108, 110, 104, 113) success True children [104, 12] states 894
+PASS 96 2 ternary (97, 100, 102, 106, 108, 110, 113, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 96 2 ternary (97, 100, 102, 104, 106, 108, 110, 117, 120, 98, 107, 116, 118) success False children [107, -1] states 0
+PASS 99 2 ternary (104,) success True children [104, 12] states 793
+PASS 99 2 ternary (116,) success True children [116, 13] states 795
+PASS 99 2 ternary (117,) success True children [117, 13] states 817
+PASS 99 2 ternary (97, 100, 102, 106, 108, 110, 113, 120, 98, 107, 118) success False children [106, -1] states 0
+PASS 87 2 ternary (108,) success True children [11, 108] states 789
+PASS 87 3 ternary (107,) success True children [11, 107] states 3026
+PASS 87 3 ternary (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 116, 118) success False children [-1, 116] states 0
+PASS 99 3 ternary (116,) success True children [116, 13] states 3048
+PASS 99 3 ternary (97, 100, 102, 104, 106, 108, 110, 113, 117, 120, 98, 107, 118) success False children [107, -1] states 0
+PASS repertoires 289259520 incidences 8142748160 optimal [6286210048, 871487232, 7788588800, 7539958016, 7327093760]
+Examples {'96': [85, 86, 89, 90, 91, 92, 94, 96, 97, 99, 101, 104, 106, 108, 110, 111, 112, 117, 120], '99': [85, 86, 87, 89, 90, 91, 92, 94, 97, 99, 102, 103, 106, 108, 110, 113, 118, 119]}
+RUN verify_lower.py
+PASS 3 [96] partitions 59 maximal 28 zones 6 rows 1850 checks 51800 {'triple': 39239, 'constant': 1113, 'volume': 8075, 'earlier': 3373}
+PASS 4 [99, 87] partitions 59 maximal 28 zones 6 rows 10157 checks 284396 {'constant': 9824, 'triple': 239367, 'volume': 15247, 'earlier': 19958}
+RUN count124.py
+all 302818560 8510739200 [6567034624, 912126336, 8139902720, 7879496192, 7656709760] common [(1, 6040320), (2, 68188032), (3, 144650880), (4, 83939328)]
+boundary 13559040 367991040 [280824576, 40639104, 351313920, 339538176, 329616000] common [(1, 278784), (2, 3129984), (3, 6500736), (4, 3649536)]
+PASS direct rule, inclusion-exclusion, conditional polynomials, v2.123 difference
+RUN verify_joint124.py
+PASS 216 minimal menus, ordinary cuts, joint cut 22, guaranteed ternary choices, six-label cuts and separation
+PASS e 1 {'rows': 1126, 'edges': 2274, 'starts': 5}
+PASS e 2 {'rows': 16129, 'edges': 33599, 'starts': 38, 'crossing_while_both_live': 46}
+PASS e 3 {'rows': 47303, 'edges': 100711, 'crossing_while_both_live': 241, 'starts': 35}
+PASS e 4 {'rows': 132788, 'edges': 286955, 'crossing_while_both_live': 794, 'starts': 33}
+PASS e 5 {'rows': 450151, 'edges': 975481, 'crossing_while_both_live': 2869, 'starts': 33}
+RUN verify_boxes124.py
+PASS physical actions, all 35 ordered cuts, 33 first types, maximal blocks from 81,85,101
+Read 10322 rows
+PASS all reachable 10322 {'ordinary': 2937, 'row_edges': 10987, 'weighted_exits': 12805, 'mandatory81': 82, 'pivot': 7385}
+Read 157321 rows
+PASS all reachable 157321 {'ordinary': 15964, 'row_edges': 179044, 'weighted_exits': 150766, 'mandatory81': 914, 'pivot': 141357}
+Read 139921 rows
+PASS all reachable 139921 {'ordinary': 13912, 'row_edges': 159006, 'mandatory81': 452, 'weighted_exits': 134475, 'pivot': 126009}
+Additional check for start 91
+Read 17969 rows
+PASS all reachable 17969 {'ordinary': 2604, 'row_edges': 19235, 'weighted_exits': 19487, 'pivot': 15365, 'mandatory81': 43}
+RUN weights183.py
+PASS: 3,018,106 timing integers, 33,123 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	362	181	16562	1498770
+forward	16290	180	68173650	16290
+interior	16110	179	65970450	1466010
+single	360	180	526890	980070
+double	1	1	91	4095
+RUN ray74.mjs --edge-only
+{"leastPositive":[73,74],"checkedThrough":75}
+Largest child peak RSS bytes 445345792
+PASS quick seconds 35.091

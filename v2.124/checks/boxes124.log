@@ -1,0 +1,10 @@
+PASS physical actions, all 35 ordered cuts, 33 first types, maximal blocks from 81,85,101
+Read 10322 rows
+PASS all reachable 10322 {'ordinary': 2937, 'row_edges': 10987, 'weighted_exits': 12805, 'mandatory81': 82, 'pivot': 7385}
+Read 157321 rows
+PASS all reachable 157321 {'ordinary': 15964, 'row_edges': 179044, 'weighted_exits': 150766, 'mandatory81': 914, 'pivot': 141357}
+Read 139921 rows
+PASS all reachable 139921 {'ordinary': 13912, 'row_edges': 159006, 'mandatory81': 452, 'weighted_exits': 134475, 'pivot': 126009}
+Additional check for start 91
+Read 17969 rows
+PASS all reachable 17969 {'ordinary': 2604, 'row_edges': 19235, 'weighted_exits': 19487, 'pivot': 15365, 'mandatory81': 43}

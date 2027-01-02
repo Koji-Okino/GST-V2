@@ -1,0 +1,78 @@
+Generative Structural Theory v2.124 confirmation distribution
+7 December 2026. DOI 10.5281/zenodo.24891378.
+
+PROPOSAL RUN RECORD (retained; not the confirmation rerun below). Koji Okino, SD Lab LLC.
+Author-side verification. Python 3.12.16 and Node.js v24.22.3 on Linux.
+Computational ceiling 27,500,000,000 bytes.
+
+All 302,818,560 repertoires and 8,510,739,200 available first-type pairs.
+The new part covers 13,559,040 repertoires and 367,991,040 pairs.
+At e=0,1,2,3,4 or more the optimal pair counts are
+6,567,034,624 / 912,126,336 / 8,139,902,720 / 7,879,496,192 / 7,656,709,760.
+The histogram of the number of starts optimal for all budgets is
+1: 6,040,320   2: 68,188,032   3: 144,650,880   4: 83,939,328.
+
+The three unbounded tables contain 10,322 / 157,321 / 139,921 rows.
+Total 307,564 rows. Of 647,083 explicit edges, 349,037 lead to rows
+and 298,046 exit to the strict weighted bound. The separate table
+for 91 has 17,969 rows. The four tables were regenerated using the
+included optional C++ search program and compared before compression.
+All decompressed rows were byte-identical in this environment.
+Finite strategies at e=1,2,3,4,5 have 1,126 / 16,129 / 47,303 /
+132,788 / 450,151 rows. All 647,497 rows and 1,399,020 live answer
+edges were replayed. These are certificate counts, not invariants.
+
+The sequential numerical stages are recorded in checks/generate124.log.
+They include rank74.py --write, pool183.mjs --write, weights183.py
+--write, ray74.mjs --edge-only, the full ray74.mjs computation,
+expanded183.mjs --write and decode183.py --write.
+Total 509.706 seconds, largest child peak RSS 1,713,954,816 bytes.
+These figures concern that stage sequence. Search and later checks
+were separate runs. The quick launcher without the final manifest
+passed in 35.091 seconds with largest child peak RSS 445,345,792 bytes.
+The full numerical stages were run individually during generation.
+The proposal record did not claim a second full launcher run.
+The confirmation rerun is separately recorded below.
+
+K(74)=2677, last failure 2675. Seven odd sizes, 18,697 spans.
+73 adjacent comparisons, 463,684 mixed forward differences, no negatives.
+4,788 signed rows, 1,260 translations, positive orders 73 and 74
+checked through 75. For 183 arms, 33,123 optional arcs, 721 profiles,
+4,186 time pairs per profile and 3,018,106 timing entries.
+138,652,878 bins, of which 134,687,643 are positive and 3,965,235 zero.
+Direct expansion and separate decoding each generated and hashed
+42,685,454,434 bytes. The complete digest and all 21 parts agree.
+The last part contains tails 180 through 182, 552,798,422 bytes.
+Stream SHA-256:
+f14dc3139eb38e700f77ba1d93f48964b03b7c7a96c32e3dd5ddc6524cdfaa47
+
+Earlier unsuccessful search trials did not establish any lower bound.
+The exact positive tables and their replay determine the new upper bounds.
+
+
+CONFIRMATION RERUN
+7 December 2026. Python 3.12.16 and Node.js v24.22.3 on Linux.
+Command: python -B verify124.py --skip-manifest
+Result: PASS full, 549.380 seconds.
+Largest child peak RSS: 1,716,559,872 bytes.
+Computational ceiling: 27,500,000,000 bytes.
+Full stdout: checks/confirmation_full124.log.
+
+This run used the confirmation verifiers, including the new exact
+rational checks. The manifest was skipped while documentation and PDF
+assembly were in progress; integrity is checked after final assembly.
+It replayed the complete finite and induction tables, inherited lower
+certificates, repertoire counts and arc weights, and recomputed the
+seven boundary rows, all timing profiles, the infinite rank comparison,
+and both complete labelled streams. All comparisons passed. Both
+42,685,454,434-byte streams were processed without creating stream files;
+all 21 part digests and the complete digest agree with the saved data.
+No numerical data or proof-certificate file was changed from the proposal.
+
+The English paper has seven pages. Rendering and text extraction were
+checked, including all seven reference DOIs and the literal double
+hyphens in --manifest-only and --quick. There were zero missing-glyph
+or overflow warnings. Japanese text occurs only in PROOF_ja.md and
+there is no Japanese PDF. These are author-side checks. The supplied
+review report is attributed in REVIEW124.md; independent validation
+is not claimed.
