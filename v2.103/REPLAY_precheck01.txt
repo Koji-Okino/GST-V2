@@ -1,0 +1,186 @@
+Printed rank, certificate, family, classification, large-count and metadata witnesses match stored data.
+v2.99 coverage.tsv and v2.100 jumps.tsv regenerated, both SHA-256 matched.
+h=1..1000. Cells, waits tested, positive masses: 1657730 656730 6431
+Cells with wait > 1, all at earliest penultimate time: 7601
+Closed mass law matched for all 1000 lengths. Positive joint masses verified: 660668
+Explicit law and binary scan: 100 lengths complete.
+Explicit law and binary scan: 200 lengths complete.
+Explicit law and binary scan: 300 lengths complete.
+Explicit law and binary scan: 400 lengths complete.
+Explicit law and binary scan: 500 lengths complete.
+Explicit law and binary scan: 600 lengths complete.
+Explicit law and binary scan: 700 lengths complete.
+Explicit law and binary scan: 800 lengths complete.
+Explicit law and binary scan: 900 lengths complete.
+Explicit law and binary scan: 1000 lengths complete.
+{
+  "lengths": 1000,
+  "phase_cells": 1657730,
+  "adjacent_arrival_gaps": 1037552705,
+  "positive_arrival_vectors": 1425245,
+  "cells_without_stall": 5666,
+  "formula_mismatches": 0,
+  "support_mismatches": 0,
+  "position_mismatches": 0,
+  "marginal_mismatches": 0,
+  "completion_mismatches": 0,
+  "canonical_joint_sha256": "b7c4669909f8af0b79bea9a13a710364aeca3aaebbbef244bf9745a13b4d568c",
+  "large_formula_evaluations": [
+    {
+      "h": 10000,
+      "p": 3927,
+      "q": 6638,
+      "Q": 30479,
+      "arrival_vectors": 40477
+    },
+    {
+      "h": 1000000,
+      "p": 104713,
+      "q": 591161,
+      "Q": 10154450,
+      "arrival_vectors": 11154449
+    },
+    {
+      "h": 1000000000,
+      "p": 51363411,
+      "q": 421061738,
+      "Q": 1735610363,
+      "arrival_vectors": 2735610362
+    },
+    {
+      "h": 1000000000000,
+      "p": 24247181671,
+      "q": 78369437840,
+      "Q": 1121419311431,
+      "arrival_vectors": 2121419311430
+    }
+  ],
+  "large_values_are_enumerated": false,
+  "convergents_through_next_over_trillion": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      4,
+      21
+    ],
+    [
+      15,
+      79
+    ],
+    [
+      19,
+      100
+    ],
+    [
+      53,
+      279
+    ],
+    [
+      231,
+      1216
+    ],
+    [
+      515,
+      2711
+    ],
+    [
+      746,
+      3927
+    ],
+    [
+      1261,
+      6638
+    ],
+    [
+      5790,
+      30479
+    ],
+    [
+      7051,
+      37117
+    ],
+    [
+      12841,
+      67596
+    ],
+    [
+      19892,
+      104713
+    ],
+    [
+      112301,
+      591161
+    ],
+    [
+      1929009,
+      10154450
+    ],
+    [
+      9757346,
+      51363411
+    ],
+    [
+      79987777,
+      421061738
+    ],
+    [
+      329708454,
+      1735610363
+    ],
+    [
+      1069113139,
+      5627892827
+    ],
+    [
+      4606161010,
+      24247181671
+    ],
+    [
+      14887596169,
+      78369437840
+    ],
+    [
+      213032507376,
+      1121419311431
+    ]
+  ]
+}
+All-span scan verified. Last failure at 1911 arms, success at 1913, 1915 and 1917.
+1907 arms: direct sum and moments agree on all 1903 spans.
+1909 arms: direct sum and moments agree on all 1905 spans.
+1911 arms: direct sum and moments agree on all 1907 spans.
+1913 arms: direct sum and moments agree on all 1909 spans.
+1915 arms: direct sum and moments agree on all 1911 spans.
+1917 arms: direct sum and moments agree on all 1913 spans.
+Rank 53 verified at every odd size from 1915 onwards.
+141-arm interior weight checks: 137 spans, 9453 labelled arcs. Five-arm bins: 45.
+139 arms: arcs.tsv | 4471956 bytes | 25cb5e55c0f5c86c8ef6e71afd3a2499e66c3f0c65697d5cfc9d9ed05597f964 | BYTE_EQUAL
+139 arms: timing_profiles.tsv | 1024876 bytes | 5d72cb1eba739057ff5cda3fd66d776358b4f1b1284429ca7c1b39aeec373a17 | BYTE_EQUAL
+141-arm formula replay complete. All 139-arm weights and timing profiles reproduce the preceding release.
+REJECTED: original precheck-01 report
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 141-arm coverage accepted; six wrong-scope cases rejected.
+{
+  lines_excluding_header: 48703515,
+  size_bytes: 10816237998,
+  sha256: '3d4902da50379adfafc2a24c7ac1fe92168e8f1fefb35f6b94e52b0ddfeafd76'
+}
+Timing check coverage verified against the arc table: 141 arms, 137 spans, 9453 arcs.
+Verified member hashes, 553 timing profiles, 19,599 arc weights and 48,703,515 bins.
+All 1,374,205 profile entries match the direct formula exactly.
+Expanded TSV: 10816237998 bytes, SHA-256 3d4902da50379adfafc2a24c7ac1fe92168e8f1fefb35f6b94e52b0ddfeafd76
+PASS: explicit collection classification and count, K(53) = 1913, and 141-arm enumeration.

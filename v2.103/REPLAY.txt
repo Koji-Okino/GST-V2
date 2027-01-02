@@ -1,0 +1,30 @@
+GST v2.103 precheck 02: author-side correction replay
+Started (UTC): 2026-12-04T14:06:50.766511+00:00
+ENVIRONMENT {"machine": "x86_64", "node": "v24.22.3", "platform": "Linux-6.18.64-x86_64-with-glibc2.41", "pointer_bits": 64, "python": "3.12.16", "windows_job_limit_applied": false, "windows_job_limit_bytes": 27500000000}
+RUN commands use archive-relative paths and the label python for the recorded Python version.
+Unchanged classification and rank calculations were not rerun; see REPLAY_precheck01.txt.
+RUN python scripts/check_release.py
+REJECTED: perturbed full-pool total against printed ratio.
+Description symbols, language, twelve keywords, citation [7] and Japanese-text scope agree.
+Printed rank, certificate, family, classification, large-count and metadata witnesses match stored data.
+EXIT 0
+RUN python scripts/check_timing_scope.py
+REJECTED: original precheck-01 report
+REJECTED: old values under current keys
+REJECTED: wrong explicit arm count
+REJECTED: missing explicit arm count
+REJECTED: missing longest interior profile
+REJECTED: missing interior arc
+PASS: current 141-arm coverage accepted; six wrong-scope cases rejected.
+EXIT 0
+RUN python scripts/verify_timing.py --digest
+Timing check coverage verified against the arc table: 141 arms, 137 spans, 9453 arcs.
+Decoded full-pool total matches the printed Section 7 ratio.
+Verified member hashes, 553 timing profiles, 19,599 arc weights and 48,703,515 bins.
+All 1,374,205 profile entries match the direct formula exactly.
+Expanded TSV: 10816237998 bytes, SHA-256 3d4902da50379adfafc2a24c7ac1fe92168e8f1fefb35f6b94e52b0ddfeafd76
+EXIT 0
+SUBSET {"label": "proposal", "lengths": [1, 5, 16, 21, 78, 79, 99, 100, 101, 177, 178, 278, 279, 1000], "cells": 7919, "gaps": 3531844}
+SUBSET {"label": "publication_examples", "lengths": [1, 5, 10, 16, 21, 79, 99, 100, 101, 177, 178, 278, 279, 1000], "cells": 7772, "gaps": 3518270}
+PASS: correction metadata, manuscript links, scope checks, printed full-pool ratio and timing digest.
+Finished (UTC): 2026-12-04T14:07:06.769461+00:00

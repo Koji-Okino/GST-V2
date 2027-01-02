@@ -1,0 +1,70 @@
+Title
+Generative Structural Theory v2.103 — An Explicit Continued-Fraction Classification and Count of Full Collection Processes for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 141-Arm Pool
+
+DOI
+10.5281/zenodo.24763597
+
+Version
+v2.103
+
+Publication date
+2026-12-04
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+For every fixed pattern length h, the h+1 recurring increment patterns of the least stabilization threshold are collected with at most one interval of repeated patterns. This paper gives an explicit joint distribution for the position J and excess length E of that interval, using three consecutive continued-fraction denominators p, q, Q and two approximation errors. The admissible stall positions are exactly p through h when q <= h <= p+q-2, and q through h when p+q-1 <= h < Q. A separate atom represents collection without a stall.
+
+An integer formula counts the distinct first-arrival vectors without enumerating them. In particular, S(Q-1)=Q, and S(q)=q+Q-2 when p >= 2. The support size need not increase with pattern length: S(177)=454, while S(178)=357. At h=10^12 the formula gives 2,121,419,311,430 arrival vectors. The explicit law is checked against binary-word discovery at lengths 1 through 1,000, covering 1,657,730 phase intervals and 1,425,245 positive masses.
+
+An exact integer certificate establishes K(53)=1,913, a 38-arm increase from K(52)=1,875. On 141 unit arms, every one of the 2^19599 fixed optional-arc pools has shortest distance 71. The archive supplies exact arc weights, compressed introduction/removal-time counts, reproduction programs and SHA-256 checks. It contains 553 timing profiles representing 48,703,515 bins. The English paper and Japanese proof text are included.
+
+Keywords
+Generative Structural Theory; least stabilization threshold; Sturmian words; continued fractions; pattern collection; first-arrival times; joint distribution; support size; initial non-repetitive complexity; waiting times; shortest chains; minimal strong connectivity
+
+References
+
+[1] Okino, K. (2026). Generative Structural Theory v2.99 — The Distribution of Observation Lengths Needed to See All Increment Patterns of the Least Stabilization Threshold and Shortest-Chain Counts for Every 133-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751060](https://doi.org/10.5281/zenodo.24751060).
+
+[2] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24715546](https://doi.org/10.5281/zenodo.24715546).
+
+[3] Morse, M. and Hedlund, G. A. (1940). Symbolic Dynamics II. Sturmian Trajectories. American Journal of Mathematics, 62(1), 1–42. [DOI 10.2307/2371431](https://doi.org/10.2307/2371431).
+
+[4] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24707377](https://doi.org/10.5281/zenodo.24707377).
+
+[5] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24707408](https://doi.org/10.5281/zenodo.24707408).
+
+[6] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. [DOI 10.5281/zenodo.24575476](https://doi.org/10.5281/zenodo.24575476).
+
+[7] Okino, K. (2026). Generative Structural Theory v2.98. Return Gaps and Shortest Complete Windows for Increment Patterns of the Least Stabilization Threshold and Shortest-Chain Counts for Every 131-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24732952](https://doi.org/10.5281/zenodo.24732952).
+
+[8] Okino, K. (2026). Generative Structural Theory v2.100 — The Distribution of Missing Pattern Counts for Increments of the Least Stabilization Threshold, Sharp Guarantees for Partial Collection, and Shortest-Chain Counts for Every 135-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751070](https://doi.org/10.5281/zenodo.24751070).
+
+[9] Nicholson, J. and Rampersad, N. (2016). Initial non-repetitive complexity of infinite words. Discrete Applied Mathematics, 208, 114–122. [DOI 10.1016/j.dam.2016.03.010](https://doi.org/10.1016/j.dam.2016.03.010).
+
+[10] Rotondo, P. and Vallée, B. (2017). The recurrence function of a random Sturmian word. Proceedings of ANALCO 2017, 100–114. [DOI 10.1137/1.9781611974775.10](https://doi.org/10.1137/1.9781611974775.10).
+
+[11] Wojcik, C. (2025). α-numbers, diophantine exponent and factorisations of sturmian words. [arXiv:2504.13636](https://arxiv.org/abs/2504.13636), §1.2.
+
+[12] Okino, K. (2026). Generative Structural Theory v2.101 — Waiting for the Last Increment Pattern of the Least Stabilization Threshold and Shortest-Chain Counts for Every 137-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751088](https://doi.org/10.5281/zenodo.24751088).
+
+[13] de Luca, A. (1999). On the combinatorics of finite words. Theoretical Computer Science, 218(1), 13–39. [DOI 10.1016/S0304-3975(98)00248-5](https://doi.org/10.1016/S0304-3975(98)00248-5).
+
+[14] Bucci, M., De Luca, A. and Fici, G. (2013). Enumeration and structure of trapezoidal words. Theoretical Computer Science, 468, 12–22. [DOI 10.1016/j.tcs.2012.11.007](https://doi.org/10.1016/j.tcs.2012.11.007).
+
+[15] Okino, K. (2026). Generative Structural Theory v2.102 — The Full Collection Process and the Unique Waiting Interval for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 139-Arm Pool. Zenodo. [DOI 10.5281/zenodo.24751115](https://doi.org/10.5281/zenodo.24751115).
+
+[16] Bugeaud, Y. and Laurent, M. (2023). Combinatorial structure of Sturmian words and continued fraction expansion of Sturmian numbers. Annales de l’Institut Fourier, 73(5), 2029–2078. [DOI 10.5802/aif.3561](https://doi.org/10.5802/aif.3561). [Author preprint, arXiv:2104.09239](https://arxiv.org/abs/2104.09239).
+

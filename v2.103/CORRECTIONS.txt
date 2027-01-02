@@ -1,0 +1,46 @@
+GST v2.103 preliminary check package 02
+Author-side corrections to review record v2103b; not external validation.
+
+Five reported FAIL items
+
+1. README: replace the localized Drive-root text with <My Drive>. The actual
+   folder is unchanged. Japanese characters are confined to PROOF_ja.md.
+2. Description: ZENODO.txt is the exact source for the displayed description,
+   including ASCII <=, >= and minus signs. Its description is unchanged from
+   precheck 01; the accompanying message must reproduce it without substitution.
+3. PDF keywords: use the same twelve keywords, spelling and order as ZENODO.txt,
+   including support size. The metadata separator is also identical.
+4. PDF delivery: distinguish the canonical archive member from the viewing copy.
+   The earlier byte-equality claim applied before delivery only. A received copy
+   can contain additional provenance. Use the PDF extracted from the verified
+   ZIP for deposit and final placement. No received-copy equality is asserted.
+5. Reference [7]: cite it at the recurrence bound in Section 8 of both proof
+   texts. Reference numbering and the bibliography are unchanged.
+
+Other reported information
+
+- Language is now English (eng) in ZENODO.txt.
+- Restore the relevant canonical-byte, viewing-copy, manifest and metadata
+  guidance. Version-specific v2.102 correction-history paragraphs are not copied
+  into this version as if they described v2.103.
+- REPLAY.txt records the correction environment, exact logical commands,
+  normalization of paths/interpreter labels, outputs and exit status.
+- REPLAY_precheck01.txt retains the original full transcript byte for byte. It
+  has no retrospective environment claim. Unchanged pattern and rank work is
+  not represented as rerun in the correction replay.
+- verify_timing.py directly compares the reconstructed full-pool total with
+  the printed Section 7 fraction, independently of data/pools.json.
+  check_release.py additionally binds these constants to both proof texts and
+  rejects a perturbed full-pool total.
+- The proposal and publication example sets differ by replacing 78 with 10.
+  Their respective (phase cells, adjacent gaps) are (7919,3531844) and
+  (7772,3518270). The full verification range is h=1..1000 in both releases.
+
+Scope
+
+All data files, classification/word/rank calculation programs, and theorems are
+unchanged. The only proof-text edit is the added reference [7] citation in both
+languages. PDF metadata and that citation are updated. The two OPEN items from
+the review are not relabelled as independently verified by these corrections.
+Primary-source support is documented in README, including the limits on direct
+inspection of references [3] and [13]. Zenodo upload remains with Koji Okino.
