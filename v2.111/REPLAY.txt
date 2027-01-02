@@ -1,0 +1,88 @@
+GST v2.111 | 5 December 2026 | DOI 10.5281/zenodo.24833092
+Linux | 64-bit Python 3.12.16 | Node.js 24.22.3
+Input GST_v2.111_proposal.zip SHA-256 335088a7194b069dd7fa57f8fa3ff02e6997ed295cf8b39daf8c4407d96df9ae
+Input GST_v2.110_distribution.zip SHA-256 138d658a413de4e3d3f12580d224a672a5048c4344d7011264ca35a5df8934a3
+
+1. Integrated numerical replay
+Command: python -B verify.py on a clean extraction of the 43-member input.
+The 42 manifest entries refer to this input. All numerical programs and their
+original data files in the transcript are retained byte for byte. The release
+launcher also checks the new documents and runs the additional audit in full mode.
+The streams are regenerated in memory, without a complete stream file.
+
+Manifest verified 42
+1000 {'blocks': 1976, 'hits': 270, 'pairs': 23758, 'empty': 5, 'empty_q_1': 1, 'empty_q_5': 1, 'empty_q_16': 1, 'empty_q_21': 1, 'empty_q_79': 1, 'multiple': 952, 'single': 1019, 'eligible': 1958, 'b3plus': 794, 'b3plus_hits': 119, 'b_ge_2_missing_2': 0, 'b1': 850, 'b1_hits': 96, 'b2': 314, 'b2_hits': 54, 'I_2_2': 218, 'lo_4': 233, 'h_equal_j': 153, 'I_2_3': 96, 'lo_3': 81, 'c3_given_b2': 32, 'both_given_c3_b2': 9, 'five_state_3': 14, 'five_state_2': 7, 'five_state_1': 28}
+2000 {'blocks': 3900, 'hits': 558, 'pairs': 102209, 'empty': 5, 'empty_q_1': 1, 'empty_q_5': 1, 'empty_q_16': 1, 'empty_q_21': 1, 'empty_q_79': 1, 'multiple': 1886, 'single': 2009, 'eligible': 3882, 'b3plus': 1560, 'b3plus_hits': 233, 'b_ge_2_missing_2': 0, 'b1': 1682, 'b1_hits': 206, 'b2': 640, 'b2_hits': 118, 'I_2_2': 442, 'lo_4': 474, 'h_equal_j': 307, 'I_2_3': 198, 'lo_3': 166, 'c3_given_b2': 51, 'both_given_c3_b2': 16, 'five_state_3': 35, 'five_state_2': 15, 'five_state_1': 51}
+PASS census111.py 7.165 s
+{'prefixes': 12440, 'first_4': 9330, 'keep_j': 6225, 'phase_checks': 174160, 'rectangle_checks': 74640, 'first_3': 3110, 'joint_checks': 27990}
+{'prefixes': 12440, 'first_4': 9330, 'keep_j': 6225, 'phase_checks': 174160, 'rectangle_checks': 74640, 'first_3': 3110, 'joint_checks': 27990, 'dense_checks': 660010, 'contrasting_pairs': 5, 'five_nodes': 3905, 'five_words': 3125, 'critical_positions': 2048, 'critical_words': 256}
+{'prefixes': 12440, 'first_4': 9330, 'keep_j': 6225, 'phase_checks': 174160, 'rectangle_checks': 74640, 'first_3': 3110, 'joint_checks': 27990, 'dense_checks': 660010, 'contrasting_pairs': 5, 'five_nodes': 3905, 'five_words': 3125, 'critical_positions': 2048, 'critical_words': 256, 'actual': 3900, 'actual_hit': 558, 'actual_b2_trials': 1280, 'mismatches': 0}
+PASS test111.py 28.937 s
+(2195, 61, 2131, 62, 61, 60) 2191
+(2197, 61, 2133, 62, 61, 60) 2193
+(2199, 61, 2135, 62, 61, 60) 2195
+(2201, 61, 2137, 62, 61, 60) 2197
+(2203, 61, 2139, 61, 62, 61) 2199
+(2205, 61, 2141, 61, 62, 61) 2201
+spans 13176
+PASS rank61.py 6.598 s
+PASS: 1,900,977 timing integers, 24,335 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	310	155	12168	942942
+forward	11935	154	36759800	11935
+interior	11781	153	35378343	918918
+single	308	154	334334	614614
+double	1	1	78	3003
+PASS weights.py 1.6 s
+PASS ray61.mjs 208.604 s
+Arcs, profiles, bins, positive, zero, profile entries: 24335 617 74976135 72484723 2491412 1900977
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 157,
+  distinctInteriorWeights157: 153,
+  interiorArcs157: 11781
+}
+155 arms arcs.tsv SHA256_EQUAL
+155 arms timing155_profiles.tsv SHA256_EQUAL
+PASS pool157.mjs 15.504 s
+{
+  lines_excluding_header: 74976135,
+  size_bytes: 19046219286,
+  sha256: '72816f81c958e67147d78fbb71c9f8c77c3f51e4a0ca1b58605ae91bd6779ca2'
+}
+PASS expanded157.mjs 32.832 s
+Decoded 1900977 integers
+{'lines_excluding_header': 74976135, 'size_bytes': 19046219286, 'sha256': '72816f81c958e67147d78fbb71c9f8c77c3f51e4a0ca1b58605ae91bd6779ca2'}
+PASS decode157.py 16.466 s
+PASS full.
+Total elapsed seconds 317.738
+
+2. Extended check of every candidate up to the first failed valley test,
+and explicit record tracking on small blocks. Wall time 138.460 seconds.
+Command: python -B audit111.py --write
+{'digit_tests': 298198, 'accepted': 102209, 'histories': 3898}
+{'digit_tests': 298198, 'accepted': 102209, 'histories': 3898, 'small_blocks': 696, 'windows': 16155384, 'mismatches': 0}
+
+3. Direct byte comparison with the two original v2.110 tables.
+Command: node pool157.mjs --old <extracted v2.110 data directory>
+Wall time 16.923 seconds.
+Arcs, profiles, bins, positive, zero, profile entries: 24335 617 74976135 72484723 2491412 1900977
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 157,
+  distinctInteriorWeights157: 153,
+  interiorArcs157: 11781
+}
+155 arms arcs.tsv BYTE_EQUAL
+155 arms timing155_profiles.tsv BYTE_EQUAL
+
+4. Document checks
+Command: python -B documents.py --pdf-text
+PASS PDF extraction, metadata, all 12 pages and selected text.
+PASS documents, census cardinalities, tables, rotated pools and input validation.
+
+The component times are observations. Some additional checks ran concurrently
+with the integrated replay. The shared count laws are also used in the tests.
+These checks do not constitute external peer review.

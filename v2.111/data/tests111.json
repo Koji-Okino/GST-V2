@@ -1,0 +1,19 @@
+{
+  "prefixes": 12440,
+  "first_4": 9330,
+  "keep_j": 6225,
+  "phase_checks": 174160,
+  "rectangle_checks": 74640,
+  "first_3": 3110,
+  "joint_checks": 27990,
+  "dense_checks": 660010,
+  "contrasting_pairs": 5,
+  "five_nodes": 3905,
+  "five_words": 3125,
+  "critical_positions": 2048,
+  "critical_words": 256,
+  "actual": 3900,
+  "actual_hit": 558,
+  "actual_b2_trials": 1280,
+  "mismatches": 0
+}

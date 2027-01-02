@@ -1,0 +1,58 @@
+Title
+Generative Structural Theory v2.111 — Admissible Continuations after Partial Quotient Two, the Sharp Threshold 3/32, Realization of Arbitrary Five-Symbol Sequences, and Shortest-Chain Counts for Every 157-Arm Pool
+
+DOI
+10.5281/zenodo.24833092
+
+Version
+v2.111
+
+Publication date
+2026-12-05
+
+Creator
+Okino, Koji
+Affiliation: SD Lab LLC
+ORCID: 0009-0003-9273-9813
+
+Resource type
+Preprint
+
+Language
+English (eng)
+
+License
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Description
+After the partial quotients c, 2, which next digits allow two runs of strict upper records and two runs of strict lower records in the same observation window? The records concern A(H)/H², where A(H) counts first-arrival vectors of positive limiting frequency across pattern lengths through H. For a continued-fraction prefix beginning with 5 and ending at a denominator r ≥ 10^6, increasing c changes the admissible set from {2} to {2, 3} and then to {3}. Two integer tests determine both endpoints. The sharp threshold for losing 2 is p/r² = 3/32, where p is the denominator reached by c.
+
+Together with the threshold 1/6 for the preceding block, this gives exactly five possible pairs of an actual outcome and a subsequent choice set. Every infinite sequence of these five states can be realized in the continued-fraction family, using two digits per symbol. For p ≥ 10^6, three final digits from {2, 3} force the singleton {2}. Two final digits do not suffice.
+
+For the fixed algebraic GST slope, a preceding digit of at least 2 eventually guarantees that 2 is admissible. A preceding digit of at least 3 eventually forces {2}. Among 3,900 blocks with left denominator q ≤ 10^2000, exactly 3,895 admit some choice and 558 admit the actual digit. Whether the five observed empty blocks exhaust the exceptions and whether actual successes occur infinitely often remain open.
+
+An integer certificate establishes K(61) = 2,203, an increase of 36 arms. Every one of the 2^24335 fixed optional-arc pools on 157 unit arms has shortest distance 79. The archive gives 24,335 arc weights and 617 timing profiles covering 74,976,135 labelled bins.
+
+Keywords
+Generative Structural Theory, continued fractions, partial quotients, convergent denominators, record values, first-arrival times, five-symbol coding, Diophantine approximation, Roth’s theorem, least stabilization threshold, shortest chains, minimal strong connectivity
+
+References
+[1] Okino, K. (2026). Generative Structural Theory v2.110 — Two Successive Partial Quotients for Simultaneous Record Runs, Eventual Admissibility at Algebraic Slopes, Binary Coding, and Shortest-Chain Counts for Every 155-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802417
+
+[2] Okino, K. (2026). Generative Structural Theory v2.109 — Admissible Next Partial Quotients for Simultaneous Upper and Lower Record Runs, a Sharp Asymptotic Bound on Their Number, and Shortest-Chain Counts for Every 153-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802373
+
+[3] Roth, K. F. (1955). Rational approximations to algebraic numbers. Mathematika, 2(1), 1–20. https://doi.org/10.1112/S0025579300000644
+
+[4] Okino, K. (2026). Generative Structural Theory v2.37. Counting Shortest Chains on Odd Unit-Arm Stars, with Exact Weights for Seven and Nine Arms. Zenodo. DOI 10.5281/zenodo.24575476
+
+[5] Okino, K. (2026). Generative Structural Theory v2.88. The Exact 1,367-Arm Threshold for the Thirty-Eighth-Largest Interior Backward-Chord Error and Shortest-Chain Counts for Every 111-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707377
+
+[6] Okino, K. (2026). Generative Structural Theory v2.90. Computing the Least Stabilization Threshold at Any Fixed Rank and Counting Shortest Chains for Every 115-Arm Pool. Zenodo. DOI 10.5281/zenodo.24707408
+
+[7] Okino, K. (2026). Generative Structural Theory v2.104 — Extrema, Growth and Cumulative Counts of Full Collection Processes for Increment Patterns of the Least Stabilization Threshold, and Shortest-Chain Counts for Every 143-Arm Pool. Zenodo. DOI 10.5281/zenodo.24763604
+
+[8] Okino, K. (2026). Generative Structural Theory v2.95. Finite Patterns and Frequencies of 36- and 38-Arm Increments in the Least Stabilization Threshold and Shortest-Chain Counts for Every 125-Arm Pool. Zenodo. DOI 10.5281/zenodo.24715546
+
+[9] Okino, K. (2026). Generative Structural Theory v2.107 — A Sharp Two-Interval Bound for Upper and Lower Records of Quadratically Normalized Cumulative Counts of Full Collection Processes, and Shortest-Chain Counts for Every 149-Arm Pool. Zenodo. DOI 10.5281/zenodo.24784830
+
+[10] Okino, K. (2026). Generative Structural Theory v2.108 — Classification and Rarity of Observation Windows Attaining Both Two-Interval Record Bounds for Quadratically Normalized Cumulative Counts of Full Collection Processes, and Shortest-Chain Counts for Every 151-Arm Pool. Zenodo. DOI 10.5281/zenodo.24802331
