@@ -1,0 +1,80 @@
+GST v2.114 | DOI 10.5281/zenodo.24850287
+Author-side numerical replay, 2026-12-05
+Linux, Python 3.12.16, SymPy 1.14.0, Node.js 24.22.3
+python -B verify.py
+GST_OLD_DATA was set to the extracted v2.113 data directory.
+The process tree was sampled every 0.18 s with a stop threshold of
+24,000,000,000 RSS bytes. The Windows launcher uses a 27,500,000,000-byte
+job limit. The observed peak below is a sampled value on Linux.
+
+The first manifest count refers to the numerical build before typesetting.
+All programs and data used in this run, including verify.py, are byte-identical
+to the distributed copies. The proof, README and manifest were updated.
+The additional four-history and rational tests are separate from this run.
+Their output appears below. The final package has its own SHA256SUMS.txt.
+
+PASS manifest 53
+{'identities': [{'boundary': 'lower', 'terms': 62, 'degree': 11, 'minimum': '1', 'constant': '44909169651988517813433291036503586'}, {'boundary': 'upper', 'terms': 34, 'degree': 8, 'minimum': '1/2', 'constant': '7967814671774279519980460'}], 'cover': {'prime': 601, 'residues': 300, 'multipliers': 600, 'maximum_gap': 16, 'attaining': 3}, 'sample': {'prefixes': 156, 'C': 22765084407, 'B': 2824006257, 'a': 7993142, 'sum_of_indices': 193250895217694957, 'sum_mod_B': 1409999681, 'phase': 2822013133, 'recovered_history': (5, 1000001, 1499994700008)}, 'census': [{'through': 1100000, 'denominators': 100001, 'certified_unique': 98823, 'undecided': 1178, 'central': 35}, {'through': 2000000, 'denominators': 1000001, 'certified_unique': 989308, 'undecided': 10693, 'central': 293}, {'through': 5000000, 'denominators': 4000001, 'certified_unique': 3965414, 'undecided': 34587, 'central': 874}, {'through': 10000000, 'denominators': 9000001, 'certified_unique': 8935640, 'undecided': 64361, 'central': 1529}]}
+PASS audit114.py 7.441 s
+292 51166 22
+PASS cone114.py 1.076 s
+PASS 292 coefficient lists, 51166 positive nonzero coefficients, all digests
+PASS coeff114.py 0.114 s
+Same intervals: 4095 paired indices, 32760 rectangle tests, two tail certificates from 4096.
+PASS collision113.py 2.458 s
+Counter({'tail': 70, 'tail_w': 32, 'tail_I': 23, 'all_I': 4, 'all_w': 4}) 35829 [485, 493, 517, 575]
+PASS class114.py 0.835 s
+(2305, 64, 2238, 65, 64, 63) 2301
+(2307, 64, 2240, 65, 64, 63) 2303
+(2309, 64, 2242, 65, 64, 63) 2305
+(2311, 64, 2244, 65, 64, 63) 2307
+(2313, 64, 2246, 64, 65, 64) 2309
+(2315, 64, 2248, 64, 65, 64) 2311
+(2317, 64, 2250, 64, 65, 64) 2313
+spans 16149
+PASS rank64.py 8.954 s
+PASS: 2,128,761 timing integers, 26,243 weights, five family subtotals, singleton and reduced ratio.
+family	arcs	profiles	positive	zero
+incident	322	161	13122	1056240
+forward	12880	160	42761600	12880
+interior	12720	159	41212800	1030320
+single	320	160	373680	689040
+double	1	1	81	3240
+PASS weights.py 1.715 s
+{'B': 20000, 'r': 3200080000, 'first_s': 111, 'last_s': 133, 'histories': 2, 'distinct_V': 2, 'sample_pairs': 426}
+{'B': 50000, 'r': 20000200000, 'first_s': 133, 'last_s': 499, 'histories': 14, 'distinct_V': 14, 'sample_pairs': 618}
+{'B': 1000003, 'r': 8000052000084, 'first_s': 167, 'last_s': 9973, 'histories': 245, 'distinct_V': 245, 'sample_pairs': 4314}
+{'B': 10000019, 'r': 800003080002964, 'first_s': 115, 'last_s': 99989, 'histories': 3361, 'distinct_V': 3361, 'sample_pairs': 54170}
+{'B': 100000007, 'r': 80000011600000420, 'first_s': 173, 'last_s': 999983, 'histories': 26590, 'distinct_V': 26590, 'sample_pairs': 425834}
+PASS family114.py 12.355 s
+PASS ray64.mjs 224.318 s
+Arcs, profiles, bins, positive, zero, profile entries: 26243 641 87153003 84361283 2791720 2128761
+{
+  physicalFiveArmBins: 45,
+  emptyFive: '18',
+  checkedArms: 163,
+  distinctInteriorWeights163: 159,
+  interiorArcs163: 12720
+}
+161 arms arcs.tsv BYTE_EQUAL
+161 arms timing161_profiles.tsv BYTE_EQUAL
+PASS pool163.mjs 18.57 s
+{
+  lines_excluding_header: 87153003,
+  size_bytes: 23232195510,
+  sha256: '8e2b2878a3d954a47ffc806633245e05e2166fe68c1cee4255ae1fbda8dcc216'
+}
+PASS expanded163.mjs 38.772 s
+Decoded 2128761 integers
+{'lines_excluding_header': 87153003, 'size_bytes': 23232195510, 'sha256': '8e2b2878a3d954a47ffc806633245e05e2166fe68c1cee4255ae1fbda8dcc216'}
+PASS decode163.py 19.731 s
+PASS ['full'] 336.374 s
+Peak sampled aggregate RSS (bytes) 1011642368
+
+Supplementary runs
+PASS manifest 63
+PASS PDF text and all 16 page footers
+PASS metadata and bilingual result checks
+PASS 2336 exact rational spot comparisons for 292 polynomials
+PASS four histories, 65520 window tests and four certificates from 4096
+Peak sampled aggregate RSS (bytes) 32333824

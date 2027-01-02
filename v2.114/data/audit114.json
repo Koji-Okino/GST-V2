@@ -1,0 +1,69 @@
+{
+  "identities": [
+    {
+      "boundary": "lower",
+      "terms": 62,
+      "degree": 11,
+      "minimum": "1",
+      "constant": "44909169651988517813433291036503586"
+    },
+    {
+      "boundary": "upper",
+      "terms": 34,
+      "degree": 8,
+      "minimum": "1/2",
+      "constant": "7967814671774279519980460"
+    }
+  ],
+  "cover": {
+    "prime": 601,
+    "residues": 300,
+    "multipliers": 600,
+    "maximum_gap": 16,
+    "attaining": 3
+  },
+  "sample": {
+    "prefixes": 156,
+    "C": 22765084407,
+    "B": 2824006257,
+    "a": 7993142,
+    "sum_of_indices": 193250895217694957,
+    "sum_mod_B": 1409999681,
+    "phase": 2822013133,
+    "recovered_history": [
+      5,
+      1000001,
+      1499994700008
+    ]
+  },
+  "census": [
+    {
+      "through": 1100000,
+      "denominators": 100001,
+      "certified_unique": 98823,
+      "undecided": 1178,
+      "central": 35
+    },
+    {
+      "through": 2000000,
+      "denominators": 1000001,
+      "certified_unique": 989308,
+      "undecided": 10693,
+      "central": 293
+    },
+    {
+      "through": 5000000,
+      "denominators": 4000001,
+      "certified_unique": 3965414,
+      "undecided": 34587,
+      "central": 874
+    },
+    {
+      "through": 10000000,
+      "denominators": 9000001,
+      "certified_unique": 8935640,
+      "undecided": 64361,
+      "central": 1529
+    }
+  ]
+}

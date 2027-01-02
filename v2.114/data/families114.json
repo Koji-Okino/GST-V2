@@ -1,0 +1,47 @@
+[
+  {
+    "B": 20000,
+    "r": 3200080000,
+    "first_s": 111,
+    "last_s": 133,
+    "histories": 2,
+    "distinct_V": 2,
+    "sample_pairs": 426
+  },
+  {
+    "B": 50000,
+    "r": 20000200000,
+    "first_s": 133,
+    "last_s": 499,
+    "histories": 14,
+    "distinct_V": 14,
+    "sample_pairs": 618
+  },
+  {
+    "B": 1000003,
+    "r": 8000052000084,
+    "first_s": 167,
+    "last_s": 9973,
+    "histories": 245,
+    "distinct_V": 245,
+    "sample_pairs": 4314
+  },
+  {
+    "B": 10000019,
+    "r": 800003080002964,
+    "first_s": 115,
+    "last_s": 99989,
+    "histories": 3361,
+    "distinct_V": 3361,
+    "sample_pairs": 54170
+  },
+  {
+    "B": 100000007,
+    "r": 80000011600000420,
+    "first_s": 173,
+    "last_s": 999983,
+    "histories": 26590,
+    "distinct_V": 26590,
+    "sample_pairs": 425834
+  }
+]
